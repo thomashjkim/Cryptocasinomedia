@@ -629,14 +629,33 @@ def renderSectionPage(title, description, filterCategory, filterTopic=None):
         page_size = 20
         total_pages = (len(other_articles) + page_size - 1) // page_size if other_articles else 1
 
+        # Render only first 20 rows in initial SSR HTML (keeps hub HTML ~65KB instead of 21MB!)
         rows = []
-        for idx, a in enumerate(other_articles):
-            p_num = (idx // page_size) + 1
-            style_str = '' if p_num == 1 else 'style="display: none;"'
+        for idx, a in enumerate(other_articles[:page_size]):
             row_markup = renderStoryRow(a)
-            rows.append(f'<div class="section-page-item" data-index="{idx}" data-page="{p_num}" {style_str}>{row_markup}</div>')
+            rows.append(f'<div class="section-page-item" data-index="{idx}">{row_markup}</div>')
 
         paginated_rows_html = "".join(rows)
+
+        # Write compact JSON feed for client-side pagination across all 10,000+ articles
+        feed_key = re.sub(r'[^a-z0-9-]+', '-', f"{filterCategory or 'all'}-{filterTopic or 'main'}".lower()).strip('-')
+        feeds_dir = os.path.join(output_base_dir, "feeds")
+        os.makedirs(feeds_dir, exist_ok=True)
+        feed_items = [
+            {
+                "s": a.get("slug", ""),
+                "t": a.get("title", ""),
+                "d": (a.get("firstPublishedAt") or a.get("publishedAt") or "")[:10],
+                "c": (a.get("primaryCategory") or "press-releases").replace("-", " "),
+                "src": a.get("sourceName") or a.get("company") or "Wire",
+                "img": buster(a.get("thumbnailUrl") or a.get("imageUrl") or "https://cryptocasinomedia.com/og-image.jpg"),
+                "ex": (a.get("excerpt") or "")[:200]
+            }
+            for a in other_articles
+        ]
+        with open(os.path.join(feeds_dir, f"{feed_key}.json"), "w", encoding="utf-8") as ff:
+            json.dump(feed_items, ff, ensure_ascii=False, separators=(",", ":"))
+        feed_url = f"/feeds/{feed_key}.json"
 
         pagination_controls = ""
         if total_pages > 1:
@@ -728,24 +747,62 @@ def renderSectionPage(title, description, filterCategory, filterTopic=None):
                         window.navSectionPage(1);
                     }};
 
+                    var feedCache = null;
+                    var feedUrl = "{feed_url}";
+
+                    function esc(str) {{
+                        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+                    }}
+
+                    function renderSlice(items) {{
+                        var container = document.getElementById('section-feed-list');
+                        if (!container) return;
+                        var startIdx = (curP - 1) * pSize;
+                        var slice = items.slice(startIdx, startIdx + pSize);
+                        var out = '';
+                        for (var i = 0; i < slice.length; i++) {{
+                            var a = slice[i];
+                            out += '<div class="section-page-item"><a href="/press-releases/' + esc(a.s) + '/" class="group flex flex-col sm:flex-row gap-5 py-5 border-b border-gray-100 hover:bg-gray-50/60 transition-colors">' +
+                                '<div class="sm:w-[188px] sm:h-[105px] shrink-0 aspect-video bg-gray-100 overflow-hidden border border-gray-200">' +
+                                '<img src="' + esc(a.img) + '" alt="' + esc(a.t) + '" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />' +
+                                '</div><div class="flex-1 min-w-0">' +
+                                '<div class="flex items-center text-[11px] uppercase tracking-wider text-gray-500 mb-1.5">' +
+                                '<span class="text-blue-700 font-semibold">' + esc(a.c) + '</span>' +
+                                '<span class="mx-2 text-gray-300">|</span><span>' + esc(a.d) + '</span>' +
+                                '<span class="mx-2 text-gray-300">&bull;</span><span class="truncate">' + esc(a.src) + '</span></div>' +
+                                '<h3 class="text-base font-semibold text-gray-900 group-hover:text-blue-700 transition-colors leading-snug mb-1.5">' + esc(a.t) + '</h3>' +
+                                '<p class="text-sm text-gray-600 line-clamp-2">' + esc(a.ex) + '</p>' +
+                                '</div></a></div>';
+                        }}
+                        container.innerHTML = out;
+                    }}
+
                     window.navSectionPage = function(targetP) {{
                         if (targetP < 1) targetP = 1;
                         if (targetP > totalP) targetP = totalP;
                         curP = targetP;
 
-                        var items = document.querySelectorAll('.section-page-item');
-                        var startIdx = (curP - 1) * pSize;
-                        var endIdx = curP * pSize;
-
-                        for (var i = 0; i < items.length; i++) {{
-                            items[i].style.display = (i >= startIdx && i < endIdx) ? 'block' : 'none';
+                        if (curP === 1 && pSize === 20 && !feedCache && !hasInteracted) {{
+                            renderButtons();
+                            return;
                         }}
 
-                        renderButtons();
+                        var apply = function(data) {{
+                            renderSlice(data);
+                            renderButtons();
+                            var feedAnchor = document.getElementById('section-feed-anchor');
+                            if (feedAnchor && hasInteracted) {{
+                                feedAnchor.scrollIntoView({{ behavior: 'smooth' }});
+                            }}
+                        }};
 
-                        var feedAnchor = document.getElementById('section-feed-anchor');
-                        if (feedAnchor && hasInteracted) {{
-                            feedAnchor.scrollIntoView({{ behavior: 'smooth' }});
+                        if (feedCache) {{
+                            apply(feedCache);
+                        }} else {{
+                            fetch(feedUrl).then(function(r) {{ return r.json(); }}).then(function(data) {{
+                                feedCache = data;
+                                apply(data);
+                            }}).catch(function() {{ renderButtons(); }});
                         }}
 
                         if (window.history && window.history.pushState) {{
@@ -788,7 +845,7 @@ def renderSectionPage(title, description, filterCategory, filterTopic=None):
                         </div>
                     </a>
                     <div id="section-feed-anchor" class="w-full h-[1px] bg-gray-200 mb-6"></div>
-                    <div class="flex flex-col">
+                    <div id="section-feed-list" class="flex flex-col">
                         {paginated_rows_html}
                     </div>
                     {pagination_controls}
@@ -2682,10 +2739,14 @@ ENTITY_MAPPINGS = {
     "LBLOCK": "https://www.wikidata.org/wiki/Q110823377"
 }
 
-# Clean up any stale press release output directories for unpublished or future scheduled releases
+# Only pre-render static HTML/JSON for active master editorial articles;
+# historical wire archive articles (9,696+) are served via Edge-cached SSR (/api/archive)
+master_published = [a for a in articles_data if is_article_published(a)]
+master_published_sorted = sorted(master_published, key=lambda x: x.get('firstPublishedAt') or x['publishedAt'], reverse=True)
+valid_pr_slugs = {article['slug'] for article in master_published_sorted}
+
 pr_output_dir = os.path.join(output_base_dir, "press-releases")
 if os.path.exists(pr_output_dir):
-    valid_pr_slugs = {article['slug'] for article in articles_sorted}
     for item in os.listdir(pr_output_dir):
         full_item_path = os.path.join(pr_output_dir, item)
         if os.path.isdir(full_item_path) and item not in valid_pr_slugs:
@@ -2694,8 +2755,8 @@ if os.path.exists(pr_output_dir):
 pages_generated = 0
 
 # List of pages to compile:
-# 1. Published Articles
-for article in articles_sorted:
+# 1. Published Master Editorial Articles (Archive articles served via Edge-cached /api/archive)
+for article in master_published_sorted:
     slug = article['slug']
     path = f"/press-releases/{slug}/"
     title = f"{article['title']} — CryptoCasinoMedia"

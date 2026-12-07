@@ -6,6 +6,9 @@
   "functions": {
     "api/mcp.js": {
       "includeFiles": "data/articles_*.json"
+    },
+    "api/archive.js": {
+      "includeFiles": "data/articles_*.json"
     }
   },
   "redirects": [
@@ -254,6 +257,18 @@
     {
       "source": "/_vercel/insights/:match*",
       "destination": "/_vercel/insights/:match*"
+    },
+    {
+      "source": "/press-releases/:slug/data.json",
+      "destination": "/api/archive?slug=:slug&format=json"
+    },
+    {
+      "source": "/press-releases/:slug/",
+      "destination": "/api/archive?slug=:slug&format=html"
+    },
+    {
+      "source": "/press-releases/:slug",
+      "destination": "/api/archive?slug=:slug&format=html"
     }
   ],
   "headers": [

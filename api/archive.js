@@ -1,0 +1,302 @@
+const fs = require("fs");
+const path = require("path");
+
+const DATA_DIR = path.join(process.cwd(), "data");
+let articleMap = null;
+
+function loadArticleMap() {
+  if (articleMap) return articleMap;
+  const map = new Map();
+  const files = [];
+  const masterPath = path.join(DATA_DIR, "articles_master.json");
+  if (fs.existsSync(masterPath)) files.push(masterPath);
+  if (fs.existsSync(DATA_DIR)) {
+    const archiveFiles = fs
+      .readdirSync(DATA_DIR)
+      .filter((f) => f.startsWith("articles_archive_") && f.endsWith(".json"))
+      .sort();
+    for (const f of archiveFiles) files.push(path.join(DATA_DIR, f));
+  }
+  for (const fp of files) {
+    try {
+      const items = JSON.parse(fs.readFileSync(fp, "utf8"));
+      for (const a of items) {
+        if (a && a.slug && !map.has(a.slug)) {
+          map.set(a.slug, a);
+        }
+      }
+    } catch (_) {}
+  }
+  articleMap = map;
+  return articleMap;
+}
+
+function escHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function buildSchema(a, canonicalUrl) {
+  const imgUrl = a.imageUrl || a.thumbnailUrl || "https://cryptocasinomedia.com/og-image.jpg";
+  const pubIso = a.publishedAt || "2026-10-01T12:00:00Z";
+  const modIso = a.modifiedAt || pubIso;
+  const cat = a.primaryCategory || "press-releases";
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        name: "CryptoCasinoMedia",
+        url: "https://cryptocasinomedia.com/",
+        logo: {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          url: "https://cryptocasinomedia.com/favicon.ico",
+          caption: "CryptoCasinoMedia Logo",
+        },
+        sameAs: ["https://x.com/CryptoCasinoM"],
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        name: "CryptoCasinoMedia",
+        url: "https://cryptocasinomedia.com/",
+        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${canonicalUrl}#webpage`,
+        url: canonicalUrl,
+        name: `${a.title} — CryptoCasinoMedia`,
+        description: a.excerpt || a.lede || a.title,
+        isPartOf: { "@id": "https://cryptocasinomedia.com/#website" },
+        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": `${canonicalUrl}#article`,
+        mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
+        headline: a.title,
+        description: a.excerpt || a.lede || a.title,
+        datePublished: pubIso,
+        dateModified: modIso,
+        author: {
+          "@type": "Organization",
+          name: a.sourceName || a.company || "CryptoCasinoMedia Newsroom",
+        },
+        publisher: { "@id": "https://cryptocasinomedia.com/#organization" },
+        image: {
+          "@type": "ImageObject",
+          url: imgUrl,
+          caption: a.title,
+        },
+        articleSection: cat,
+        keywords: Array.isArray(a.topics) ? a.topics.join(", ") : cat,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://cryptocasinomedia.com/" },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Press Releases",
+            item: "https://cryptocasinomedia.com/press-releases/",
+          },
+          { "@type": "ListItem", position: 3, name: a.title, item: canonicalUrl },
+        ],
+      },
+    ],
+  };
+}
+
+function renderHtml(a) {
+  const slug = a.slug;
+  const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
+  const jsonUrl = `${canonicalUrl}data.json`;
+  const title = `${a.title} — CryptoCasinoMedia`;
+  const desc = a.excerpt || a.lede || a.title;
+  const imgUrl = a.imageUrl || a.thumbnailUrl || "https://cryptocasinomedia.com/og-image.jpg";
+  const cat = a.primaryCategory || "press-releases";
+  const catLabel = cat.replace(/-/g, " ").toUpperCase();
+  const sourceName = a.sourceName || a.company || "Wire Archive";
+  const pubDate = (a.publishedAt || "").slice(0, 10);
+  const schema = buildSchema(a, canonicalUrl);
+  const bodyHtml = (Array.isArray(a.body) ? a.body : [])
+    .map((p) => `<p class="mb-5 text-[16px] leading-relaxed text-gray-800">${escHtml(p)}</p>`)
+    .join("\n");
+  const topicBadges = (Array.isArray(a.topics) ? a.topics : [])
+    .map(
+      (t) =>
+        `<a href="/topic/${encodeURIComponent(
+          String(t).toLowerCase().replace(/\s+/g, "-")
+        )}/" class="px-2.5 py-1 bg-gray-100 text-xs font-medium text-gray-700 hover:bg-gray-200 rounded-sm">${escHtml(
+          t
+        )}</a>`
+    )
+    .join(" ");
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${escHtml(title)}</title>
+    <meta name="description" content="${escHtml(desc)}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="google-site-verification" content="jT0u-wjF0hK6kYAO7URMjigaG2SEwGZLDJUat1LOPB0">
+    <link rel="canonical" href="${canonicalUrl}">
+    <link rel="alternate" type="application/json" href="${jsonUrl}">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="${escHtml(title)}">
+    <meta property="og:description" content="${escHtml(desc)}">
+    <meta property="og:url" content="${canonicalUrl}">
+    <meta property="og:site_name" content="CryptoCasinoMedia">
+    <meta property="og:image" content="${escHtml(imgUrl)}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${escHtml(title)}">
+    <meta name="twitter:description" content="${escHtml(desc)}">
+    <meta name="twitter:image" content="${escHtml(imgUrl)}">
+    <meta name="twitter:site" content="@CryptoCasinoM">
+    <script type="application/ld+json">${JSON.stringify(schema)}</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-248GHH3FQZ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-248GHH3FQZ');</script>
+    <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <link rel="stylesheet" href="/tailwind.css">
+    <style>body{font-family:'Inter',system-ui,-apple-system,sans-serif;}</style>
+</head>
+<body class="min-h-screen bg-white text-gray-900 flex flex-col">
+    <header class="border-b border-gray-200 bg-white sticky top-0 z-40">
+        <div class="max-w-[1200px] mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2 font-bold text-lg text-gray-900 tracking-tight">
+                <span class="bg-gray-900 text-white px-1.5 py-0.5 text-xs font-extrabold">CCM</span>
+                <span>CryptoCasinoMedia</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-gray-700">
+                <a href="/press-releases/" class="hover:text-blue-700">Press Releases</a>
+                <a href="/crypto-casinos/" class="hover:text-blue-700">Crypto Casinos</a>
+                <a href="/sportsbook/" class="hover:text-blue-700">Sportsbook</a>
+                <a href="/regulation/" class="hover:text-blue-700">Regulation</a>
+                <a href="/payments/" class="hover:text-blue-700">Payments</a>
+                <a href="/sweepstakes/" class="hover:text-blue-700">Sweepstakes</a>
+                <a href="/guides/" class="hover:text-blue-700">Guides</a>
+            </nav>
+        </div>
+    </header>
+    <main class="flex-1 max-w-[900px] w-full mx-auto px-4 py-8">
+        <nav class="text-xs text-gray-500 mb-4 flex items-center gap-2">
+            <a href="/" class="hover:underline">Home</a>
+            <span>/</span>
+            <a href="/press-releases/" class="hover:underline">Press Releases</a>
+            <span>/</span>
+            <a href="/${escHtml(cat)}/" class="hover:underline uppercase">${escHtml(catLabel)}</a>
+        </nav>
+        <article>
+            <div class="text-xs uppercase tracking-wider text-blue-700 font-semibold mb-2">${escHtml(catLabel)} &middot; ${escHtml(pubDate)} &middot; ${escHtml(sourceName)}</div>
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">${escHtml(a.title)}</h1>
+            <p class="text-lg text-gray-600 leading-relaxed mb-6">${escHtml(desc)}</p>
+            <figure class="mb-8 border border-gray-200 bg-gray-50 p-1">
+                <img src="${escHtml(imgUrl)}" alt="${escHtml(a.title)}" width="1200" height="675" fetchpriority="high" class="w-full h-auto object-cover max-h-[450px]" />
+                <figcaption class="text-[12px] text-gray-500 mt-2 px-2 pb-1 flex flex-col sm:flex-row sm:justify-between gap-1 border-t border-gray-100 pt-2">
+                    <span><strong>Caption:</strong> ${escHtml(a.title)}</span>
+                    <span class="text-gray-400 shrink-0">Source: ${escHtml(sourceName)}</span>
+                </figcaption>
+            </figure>
+            <div class="prose max-w-none">
+                ${bodyHtml}
+            </div>
+            ${
+              a.sourceUrl
+                ? `<div class="mt-8 pt-4 border-t border-gray-200 text-xs text-gray-500">Original Source: <a href="${escHtml(
+                    a.sourceUrl
+                  )}" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-700 hover:underline">${escHtml(
+                    sourceName
+                  )}</a></div>`
+                : ""
+            }
+            <div class="mt-6 flex flex-wrap gap-2">${topicBadges}</div>
+        </article>
+    </main>
+    <footer class="bg-gray-900 text-gray-400 text-xs py-8 mt-12">
+        <div class="max-w-[1200px] mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4">
+            <div>&copy; 2026 CryptoCasinoMedia. Independent B2B Crypto Casino &amp; iGaming Intelligence.</div>
+            <div class="flex gap-4">
+                <a href="/about/" class="hover:text-white">About</a>
+                <a href="/editorial-standards/" class="hover:text-white">Editorial Standards</a>
+                <a href="/submit/" class="hover:text-white">Submit PR</a>
+                <a href="/contact/" class="hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>`;
+}
+
+module.exports = (req, res) => {
+  const slug = String((req.query && req.query.slug) || "")
+    .trim()
+    .replace(/^\/+|\/+$/g, "");
+  const format = String((req.query && req.query.format) || "html").toLowerCase();
+
+  const map = loadArticleMap();
+  const article = map.get(slug);
+
+  if (!article) {
+    if (format === "json") {
+      return res.status(404).json({ error: "Article not found", slug });
+    }
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    return res.status(404).send("<h1>404 - Article Not Found</h1>");
+  }
+
+  const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
+  const jsonUrl = `${canonicalUrl}data.json`;
+
+  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate for instant bot/crawler responses
+  res.setHeader("Cache-Control", "public, s-maxage=86400, stale-while-revalidate=604800");
+  res.setHeader("Access-Control-Allow-Origin", "*");
+
+  if (format === "json") {
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    return res.status(200).json({
+      url: canonicalUrl,
+      jsonUrl,
+      title: `${article.title} — CryptoCasinoMedia`,
+      description: article.excerpt || article.lede || article.title,
+      type: "article",
+      image: article.imageUrl || article.thumbnailUrl,
+      publisher: "CryptoCasinoMedia",
+      article: {
+        id: article.id,
+        slug: article.slug,
+        title: article.title,
+        publishedAt: article.publishedAt,
+        modifiedAt: article.modifiedAt || article.publishedAt,
+        dateline: article.dateline,
+        company: article.company,
+        sourceName: article.sourceName,
+        sourceUrl: article.sourceUrl,
+        primaryCategory: article.primaryCategory,
+        topics: article.topics || [],
+        region: article.region || "Global",
+        imageUrl: article.imageUrl || article.thumbnailUrl,
+        excerpt: article.excerpt,
+        lede: article.lede,
+        body: article.body || [],
+      },
+      schema: buildSchema(article, canonicalUrl),
+    });
+  }
+
+  res.setHeader("Content-Type", "text/html; charset=utf-8");
+  res.setHeader("Link", `<${jsonUrl}>; rel="alternate"; type="application/json"`);
+  return res.status(200).send(renderHtml(article));
+};
