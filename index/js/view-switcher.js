@@ -6,6 +6,59 @@
     return;
   }
 
+  function formatSegmentLabel(seg) {
+    var map = {
+      "press-releases": "Press Releases",
+      "crypto-casinos": "Crypto Casinos",
+      "editorial-standards": "Editorial Standards",
+      "how-crypto-casino-news-works": "How Crypto Casino News Works",
+      "aeo-best-practices": "AEO Best Practices",
+      "press-release-seo": "Press Release SEO",
+      "igaming": "iGaming"
+    };
+    if (map[seg]) return map[seg];
+    return decodeURIComponent(seg)
+      .replace(/-/g, " ")
+      .replace(/\b\w/g, function (c) {
+        return c.toUpperCase();
+      });
+  }
+
+  function buildFallbackBreadcrumb(pathStr) {
+    var nav = document.createElement("nav");
+    nav.setAttribute("aria-label", "Breadcrumb");
+    nav.className = "ccm-inline-bc";
+
+    var homeLink = document.createElement("a");
+    homeLink.href = "/";
+    homeLink.textContent = "Home";
+    nav.appendChild(homeLink);
+
+    var segments = pathStr.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+    var acc = "";
+    for (var i = 0; i < segments.length; i++) {
+      var sep = document.createElement("span");
+      sep.className = "ccm-bc-sep";
+      sep.textContent = "/";
+      nav.appendChild(sep);
+
+      acc += "/" + segments[i];
+      var isLast = i === segments.length - 1;
+      if (isLast) {
+        var cur = document.createElement("span");
+        cur.className = "ccm-bc-cur";
+        cur.textContent = formatSegmentLabel(segments[i]);
+        nav.appendChild(cur);
+      } else {
+        var a = document.createElement("a");
+        a.href = acc + "/";
+        a.textContent = formatSegmentLabel(segments[i]);
+        nav.appendChild(a);
+      }
+    }
+    return nav;
+  }
+
   function init() {
     var mainEl = document.querySelector("main");
     if (!mainEl || !mainEl.parentNode) return;
@@ -22,52 +75,96 @@
       jsonPathDisplay = new URL(jsonUrl, window.location.origin).pathname;
     } catch (_) {}
 
+    var isHome = pathname === "/" || pathname === "/index.html";
     var isNarrowMain =
       mainEl.classList.contains("max-w-[900px]") ||
       !!mainEl.querySelector(".max-w-\\[900px\\]");
     var maxWidthPx = isNarrowMain ? "900px" : "1200px";
+    var fixed16Padding =
+      mainEl.classList.contains("px-4") && !mainEl.classList.contains("sm:px-6");
+
+    var existingNav = null;
+    var candidateNav = mainEl.querySelector('nav[aria-label="Breadcrumb"], nav');
+    if (candidateNav && candidateNav.querySelector('a[href="/"]')) {
+      existingNav = candidateNav;
+    }
 
     if (!document.getElementById("ccm-view-switcher-styles")) {
+      var padRule = fixed16Padding
+        ? ""
+        : "@media (min-width: 640px) { #ccm-view-bar, #ccm-machine-view { padding-left: 24px; padding-right: 24px; } }\n" +
+          "@media (min-width: 1024px) { #ccm-view-bar, #ccm-machine-view { padding-left: 32px; padding-right: 32px; } }\n";
+
       var styleEl = document.createElement("style");
       styleEl.id = "ccm-view-switcher-styles";
       styleEl.textContent = [
         "#ccm-view-bar {",
         "  max-width: " + maxWidthPx + ";",
         "  margin: 0 auto;",
-        "  padding: 10px 16px 2px;",
+        "  padding: " + (isHome ? "8px" : "12px") + " 16px 0;",
         "  display: flex;",
         "  align-items: center;",
-        "  justify-content: flex-end;",
-        "  gap: 8px;",
+        "  justify-content: " + (isHome && !existingNav ? "flex-end" : "space-between") + ";",
+        "  gap: 10px;",
         "  box-sizing: border-box;",
         "  width: 100%;",
         "}",
-        "@media (min-width: 640px) {",
-        "  #ccm-view-bar { padding: 10px 24px 2px; }",
+        "#ccm-view-bar .ccm-bc-host {",
+        "  flex: 1 1 auto;",
+        "  min-width: 0;",
+        "  display: flex;",
+        "  align-items: center;",
         "}",
-        "@media (min-width: 1024px) {",
-        "  #ccm-view-bar { padding: 10px 32px 2px; }",
+        ".ccm-inline-bc {",
+        "  display: flex;",
+        "  flex-wrap: wrap;",
+        "  align-items: center;",
+        "  row-gap: 2px;",
+        "  font-family: Inter, system-ui, -apple-system, sans-serif;",
+        "  font-size: 11px;",
+        "  line-height: 1.35;",
+        "  text-transform: uppercase;",
+        "  letter-spacing: 0.05em;",
+        "  color: #6b7280;",
+        "  min-width: 0;",
+        "}",
+        ".ccm-inline-bc a {",
+        "  color: #6b7280;",
+        "  text-decoration: none;",
+        "  transition: color 150ms ease;",
+        "}",
+        ".ccm-inline-bc a:hover {",
+        "  color: #111827;",
+        "}",
+        ".ccm-inline-bc .ccm-bc-sep {",
+        "  margin: 0 7px;",
+        "  color: #d1d5db;",
+        "}",
+        ".ccm-inline-bc .ccm-bc-cur {",
+        "  color: #111827;",
+        "  font-weight: 600;",
         "}",
         ".ccm-pill-group {",
         "  display: inline-flex;",
         "  align-items: center;",
-        "  padding: 2px;",
+        "  padding: 1.5px;",
         "  border-radius: 9999px;",
         "  background: #f1f5f9;",
         "  border: 1px solid #e2e8f0;",
-        "  gap: 2px;",
+        "  gap: 1px;",
+        "  flex-shrink: 0;",
         "  font-family: Inter, system-ui, -apple-system, sans-serif;",
         "}",
         ".ccm-pill-btn {",
         "  appearance: none;",
         "  -webkit-appearance: none;",
-        "  border: 1.5px solid transparent;",
+        "  border: 1px solid transparent;",
         "  background: transparent;",
         "  color: #64748b;",
-        "  font-size: 11px;",
+        "  font-size: 10px;",
         "  font-weight: 500;",
         "  line-height: 1;",
-        "  padding: 5px 10px;",
+        "  padding: 3.5px 7.5px;",
         "  border-radius: 9999px;",
         "  cursor: pointer;",
         "  transition: all 150ms ease;",
@@ -81,7 +178,7 @@
         "  color: #0f172a;",
         "  font-weight: 600;",
         "  border-color: #4f46e5;",
-        "  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);",
+        "  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);",
         "}",
         "#ccm-machine-view {",
         "  display: none;",
@@ -92,12 +189,7 @@
         "  box-sizing: border-box;",
         "  flex: 1 0 auto;",
         "}",
-        "@media (min-width: 640px) {",
-        "  #ccm-machine-view { padding: 12px 24px 40px; }",
-        "}",
-        "@media (min-width: 1024px) {",
-        "  #ccm-machine-view { padding: 12px 32px 48px; }",
-        "}",
+        padRule,
         ".ccm-json-card {",
         "  background: #0f172a;",
         "  border: 1px solid #1e293b;",
@@ -203,6 +295,8 @@
         "  -webkit-overflow-scrolling: touch;",
         "}",
         "@media (max-width: 640px) {",
+        "  #ccm-view-bar { flex-wrap: wrap; row-gap: 4px; }",
+        "  .ccm-pill-group { margin-left: auto; }",
         "  #ccm-machine-view { max-width: 100vw; overflow-x: hidden; }",
         "  .ccm-json-meta { width: 100%; }",
         "  .ccm-json-path { flex: 1 1 0%; }",
@@ -214,11 +308,42 @@
 
     var bar = document.createElement("div");
     bar.id = "ccm-view-bar";
-    bar.innerHTML =
-      '<div class="ccm-pill-group" role="tablist" aria-label="View format">' +
+
+    if (existingNav) {
+      existingNav.style.marginBottom = "0";
+      existingNav.style.flex = "1 1 auto";
+      existingNav.style.minWidth = "0";
+      existingNav.style.display = "flex";
+      existingNav.style.flexWrap = "wrap";
+      existingNav.style.alignItems = "center";
+      existingNav.style.rowGap = "2px";
+      bar.appendChild(existingNav);
+    } else if (!isHome) {
+      var bcHost = document.createElement("div");
+      bcHost.className = "ccm-bc-host";
+      bcHost.appendChild(buildFallbackBreadcrumb(pathname));
+      bar.appendChild(bcHost);
+    }
+
+    var pillGroup = document.createElement("div");
+    pillGroup.className = "ccm-pill-group";
+    pillGroup.setAttribute("role", "tablist");
+    pillGroup.setAttribute("aria-label", "View format");
+    pillGroup.innerHTML =
       '<button type="button" id="ccm-btn-human" class="ccm-pill-btn is-active" role="tab" aria-selected="true">Human</button>' +
-      '<button type="button" id="ccm-btn-machine" class="ccm-pill-btn" role="tab" aria-selected="false">Machine</button>' +
-      "</div>";
+      '<button type="button" id="ccm-btn-machine" class="ccm-pill-btn" role="tab" aria-selected="false">Machine</button>';
+    bar.appendChild(pillGroup);
+
+    // Tighten main top padding so there is no double vertical gap below the shared breadcrumb row
+    var mainPt = parseFloat(window.getComputedStyle(mainEl).paddingTop || "0");
+    if (mainPt > 12) {
+      mainEl.style.paddingTop = isHome ? "10px" : "12px";
+    } else if (mainEl.firstElementChild) {
+      var childPt = parseFloat(window.getComputedStyle(mainEl.firstElementChild).paddingTop || "0");
+      if (childPt > 12) {
+        mainEl.firstElementChild.style.paddingTop = isHome ? "10px" : "14px";
+      }
+    }
 
     var machineEl = document.createElement("section");
     machineEl.id = "ccm-machine-view";
