@@ -762,15 +762,17 @@ def renderSectionPage(title, description, filterCategory, filterTopic=None):
                         var out = '';
                         for (var i = 0; i < slice.length; i++) {{
                             var a = slice[i];
-                            out += '<div class="section-page-item"><a href="/press-releases/' + esc(a.s) + '/" class="group flex flex-col sm:flex-row gap-5 py-5 border-b border-gray-100 hover:bg-gray-50/60 transition-colors">' +
-                                '<div class="sm:w-[188px] sm:h-[105px] shrink-0 aspect-video bg-gray-100 overflow-hidden border border-gray-200">' +
-                                '<img src="' + esc(a.img) + '" alt="' + esc(a.t) + '" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />' +
-                                '</div><div class="flex-1 min-w-0">' +
+                            out += '<div class="section-page-item"><a href="/press-releases/' + esc(a.s) + '/" class="group flex flex-col sm:flex-row gap-4 py-5 border-b border-gray-200 hover:bg-gray-50 transition-colors -mx-4 px-4 sm:mx-0 sm:px-0 rounded-sm">' +
+                                '<div class="sm:w-1/3 md:w-1/4 flex-shrink-0">' +
+                                '<div class="aspect-video w-full bg-gray-100 overflow-hidden border border-gray-200">' +
+                                '<img src="' + esc(a.img) + '" alt="' + esc(a.t) + '" width="300" height="169" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />' +
+                                '</div></div>' +
+                                '<div class="flex-1 flex flex-col justify-center min-w-0">' +
                                 '<div class="flex items-center text-[11px] uppercase tracking-wider text-gray-500 mb-1.5">' +
                                 '<span class="text-blue-700 font-semibold">' + esc(a.c) + '</span>' +
                                 '<span class="mx-2 text-gray-300">|</span><span>' + esc(a.d) + '</span>' +
                                 '<span class="mx-2 text-gray-300">&bull;</span><span class="truncate">' + esc(a.src) + '</span></div>' +
-                                '<h3 class="text-base font-semibold text-gray-900 group-hover:text-blue-700 transition-colors leading-snug mb-1.5">' + esc(a.t) + '</h3>' +
+                                '<h3 class="text-lg font-semibold text-gray-900 group-hover:text-blue-700 transition-colors leading-snug mb-2">' + esc(a.t) + '</h3>' +
                                 '<p class="text-sm text-gray-600 line-clamp-2">' + esc(a.ex) + '</p>' +
                                 '</div></a></div>';
                         }}
@@ -1798,8 +1800,8 @@ def renderAboutPage():
                         <h2 class="text-2xl font-semibold text-gray-900 mb-4">Our Reach</h2>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
                             <div class="border border-gray-200 p-4">
-                                <div class="text-3xl font-bold text-gray-900">75+</div>
-                                <div class="text-sm text-gray-500 mt-1">Articles Published</div>
+                                <div class="text-3xl font-bold text-gray-900">10,000+</div>
+                                <div class="text-sm text-gray-500 mt-1">Articles Indexed</div>
                             </div>
                             <div class="border border-gray-200 p-4">
                                 <div class="text-3xl font-bold text-gray-900">6</div>
@@ -1810,9 +1812,47 @@ def renderAboutPage():
                                 <div class="text-sm text-gray-500 mt-1">Audience Reach</div>
                             </div>
                             <div class="border border-gray-200 p-4">
-                                <div class="text-3xl font-bold text-gray-900">2026</div>
-                                <div class="text-sm text-gray-500 mt-1">Founded</div>
+                                <div class="text-3xl font-bold text-gray-900">MCP</div>
+                                <div class="text-sm text-gray-500 mt-1">AI Agent Ready</div>
                             </div>
+                        </div>
+                    </section>
+
+                    <section id="mcp-server" class="mb-12 bg-gray-50 border border-gray-200 p-6 sm:p-8 rounded-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <h2 class="text-2xl font-semibold text-gray-900">Model Context Protocol (MCP) &amp; AI Agent Access</h2>
+                            <span class="px-2.5 py-1 bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold rounded-sm">Official MCP Registry Verified</span>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-5">CryptoCasinoMedia operates a public, zero-authentication <strong>Streamable HTTP MCP server</strong> registered in the Official MCP Registry under the domain-verified namespace <code class="bg-white border border-gray-200 px-1.5 py-0.5 text-xs text-gray-900">com.cryptocasinomedia/newsroom</code>. Autonomous AI agents, Claude, ChatGPT, Cursor, and research workflows can query 10,000+ structured crypto casino &amp; iGaming releases or submit press releases directly.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+                            <div class="bg-white border border-gray-200 p-4">
+                                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Remote MCP Endpoint (Streamable HTTP)</div>
+                                <code class="text-xs text-blue-700 break-all">https://cryptocasinomedia.com/api/mcp/</code>
+                            </div>
+                            <div class="bg-white border border-gray-200 p-4">
+                                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Available MCP Tools</div>
+                                <div class="text-xs text-gray-700 leading-relaxed"><code class="font-semibold">search_articles</code>, <code class="font-semibold">get_article_details</code>, <code class="font-semibold">get_newsroom_metrics</code>, <code class="font-semibold">submit_press_release</code></div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-900 text-gray-100 p-4 rounded-sm overflow-x-auto mb-5">
+                            <div class="text-[11px] uppercase tracking-wider text-gray-400 mb-2">mcp.json Configuration (Claude / Cursor / VS Code)</div>
+                            <pre class="text-xs font-mono leading-relaxed">{
+  "mcpServers": {
+    "cryptocasinomedia": {
+      "url": "https://cryptocasinomedia.com/api/mcp/"
+    }
+  }
+}</pre>
+                        </div>
+
+                        <div class="flex flex-wrap gap-3 text-xs font-medium">
+                            <a href="/.well-known/agent.json" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">A2A Agent Card (/.well-known/agent.json)</a>
+                            <a href="/openapi.json" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">OpenAPI 3.1 (/openapi.json)</a>
+                            <a href="/sitemaps/json-feeds.xml" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">Per-Page JSON Sitemap (11,293+)</a>
+                            <a href="/llms.txt" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">llms.txt</a>
+                            <a href="https://glama.ai/mcp/connectors/com.cryptocasinomedia/newsroom" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">Glama Connector</a>
                         </div>
                     </section>
 
