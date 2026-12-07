@@ -768,10 +768,10 @@ def renderSectionPage(title, description, filterCategory, filterTopic=None):
                                 '<img src="' + esc(a.img) + '" alt="' + esc(a.t) + '" width="300" height="169" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />' +
                                 '</div></div>' +
                                 '<div class="flex-1 flex flex-col justify-center min-w-0">' +
-                                '<div class="flex items-center text-[11px] uppercase tracking-wider text-gray-500 mb-1.5">' +
+                                '<div class="flex items-center text-[12px] uppercase tracking-wider text-gray-500 mb-2">' +
                                 '<span class="text-blue-700 font-semibold">' + esc(a.c) + '</span>' +
                                 '<span class="mx-2 text-gray-300">|</span><span>' + esc(a.d) + '</span>' +
-                                '<span class="mx-2 text-gray-300">&bull;</span><span class="truncate">' + esc(a.src) + '</span></div>' +
+                                '<span class="mx-2 text-gray-300">&bull;</span><span class="truncate max-w-[120px]" title="' + esc(a.src) + '">' + esc(a.src) + '</span></div>' +
                                 '<h3 class="text-lg font-semibold text-gray-900 group-hover:text-blue-700 transition-colors leading-snug mb-2">' + esc(a.t) + '</h3>' +
                                 '<p class="text-sm text-gray-600 line-clamp-2">' + esc(a.ex) + '</p>' +
                                 '</div></a></div>';
@@ -1818,27 +1818,48 @@ def renderAboutPage():
                         </div>
                     </section>
 
-                    <section id="mcp-server" class="mb-12 bg-gray-50 border border-gray-200 p-6 sm:p-8 rounded-sm">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <h2 class="text-2xl font-semibold text-gray-900">Model Context Protocol (MCP) &amp; AI Agent Access</h2>
-                            <span class="px-2.5 py-1 bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold rounded-sm">Official MCP Registry Verified</span>
+                    <section id="mcp-server" class="ccm-mcp">
+                        <style>
+                            .ccm-mcp { margin-bottom: 48px; background: #f9fafb; border: 1px solid #e5e7eb; padding: 24px; border-radius: 2px; }
+                            @media (min-width: 640px) { .ccm-mcp { padding: 32px; } }
+                            .ccm-mcp * { box-sizing: border-box; }
+                            .ccm-mcp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+                            .ccm-mcp-title { font-size: 24px; line-height: 1.25; font-weight: 600; color: #111827; margin: 0; }
+                            .ccm-mcp-badge { padding: 4px 10px; background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; font-size: 12px; font-weight: 600; border-radius: 2px; }
+                            .ccm-mcp-lead { color: #374151; line-height: 1.65; margin: 0 0 20px; }
+                            .ccm-mcp-code { background: #ffffff; border: 1px solid #e5e7eb; padding: 2px 6px; font-size: 12px; color: #111827; word-break: break-all; }
+                            .ccm-mcp-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 20px; }
+                            @media (min-width: 640px) { .ccm-mcp-grid { grid-template-columns: 1fr 1fr; } }
+                            .ccm-mcp-card { background: #ffffff; border: 1px solid #e5e7eb; padding: 16px; min-width: 0; }
+                            .ccm-mcp-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #6b7280; margin-bottom: 4px; }
+                            .ccm-mcp-endpoint { font-size: 12px; color: #1d4ed8; word-break: break-all; }
+                            .ccm-mcp-tools { font-size: 12px; color: #374151; line-height: 1.6; word-break: break-word; }
+                            .ccm-mcp-tools code { font-weight: 600; }
+                            .ccm-mcp-pre { background: #111827; color: #f3f4f6; padding: 16px; border-radius: 2px; overflow-x: auto; margin-bottom: 20px; }
+                            .ccm-mcp-pre-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #9ca3af; margin-bottom: 8px; }
+                            .ccm-mcp-pre pre { margin: 0; font-size: 12px; line-height: 1.6; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; white-space: pre; }
+                            .ccm-mcp-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; font-weight: 500; }
+                            .ccm-mcp-links a { padding: 6px 12px; background: #ffffff; border: 1px solid #d1d5db; color: #1f2937; border-radius: 2px; text-decoration: none; }
+                            .ccm-mcp-links a:hover { border-color: #2563eb; color: #1d4ed8; }
+                        </style>
+                        <div class="ccm-mcp-head">
+                            <h2 class="ccm-mcp-title">Model Context Protocol (MCP) &amp; AI Agent Access</h2>
+                            <span class="ccm-mcp-badge">Official MCP Registry Verified</span>
                         </div>
-                        <p class="text-gray-700 leading-relaxed mb-5">CryptoCasinoMedia operates a public, zero-authentication <strong>Streamable HTTP MCP server</strong> registered in the Official MCP Registry under the domain-verified namespace <code class="bg-white border border-gray-200 px-1.5 py-0.5 text-xs text-gray-900">com.cryptocasinomedia/newsroom</code>. Autonomous AI agents, Claude, ChatGPT, Cursor, and research workflows can query 10,000+ structured crypto casino &amp; iGaming releases or submit press releases directly.</p>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
-                            <div class="bg-white border border-gray-200 p-4">
-                                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Remote MCP Endpoint (Streamable HTTP)</div>
-                                <code class="text-xs text-blue-700 break-all">https://cryptocasinomedia.com/api/mcp/</code>
+                        <p class="ccm-mcp-lead">CryptoCasinoMedia operates a public, zero-authentication <strong>Streamable HTTP MCP server</strong> registered in the Official MCP Registry under the domain-verified namespace <code class="ccm-mcp-code">com.cryptocasinomedia/newsroom</code>. Autonomous AI agents, Claude, ChatGPT, Cursor, and research workflows can query 10,000+ structured crypto casino &amp; iGaming releases or submit press releases directly.</p>
+                        <div class="ccm-mcp-grid">
+                            <div class="ccm-mcp-card">
+                                <div class="ccm-mcp-label">Remote MCP Endpoint (Streamable HTTP)</div>
+                                <code class="ccm-mcp-endpoint">https://cryptocasinomedia.com/api/mcp/</code>
                             </div>
-                            <div class="bg-white border border-gray-200 p-4">
-                                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Available MCP Tools</div>
-                                <div class="text-xs text-gray-700 leading-relaxed"><code class="font-semibold">search_articles</code>, <code class="font-semibold">get_article_details</code>, <code class="font-semibold">get_newsroom_metrics</code>, <code class="font-semibold">submit_press_release</code></div>
+                            <div class="ccm-mcp-card">
+                                <div class="ccm-mcp-label">Available MCP Tools</div>
+                                <div class="ccm-mcp-tools"><code>search_articles</code>, <code>get_article_details</code>, <code>get_newsroom_metrics</code>, <code>submit_press_release</code></div>
                             </div>
                         </div>
-
-                        <div class="bg-gray-900 text-gray-100 p-4 rounded-sm overflow-x-auto mb-5">
-                            <div class="text-[11px] uppercase tracking-wider text-gray-400 mb-2">mcp.json Configuration (Claude / Cursor / VS Code)</div>
-                            <pre class="text-xs font-mono leading-relaxed">{
+                        <div class="ccm-mcp-pre">
+                            <div class="ccm-mcp-pre-label">mcp.json Configuration (Claude / Cursor / VS Code)</div>
+                            <pre>{
   "mcpServers": {
     "cryptocasinomedia": {
       "url": "https://cryptocasinomedia.com/api/mcp/"
@@ -1846,13 +1867,12 @@ def renderAboutPage():
   }
 }</pre>
                         </div>
-
-                        <div class="flex flex-wrap gap-3 text-xs font-medium">
-                            <a href="/.well-known/agent.json" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">A2A Agent Card (/.well-known/agent.json)</a>
-                            <a href="/openapi.json" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">OpenAPI 3.1 (/openapi.json)</a>
-                            <a href="/sitemaps/json-feeds.xml" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">Per-Page JSON Sitemap (11,293+)</a>
-                            <a href="/llms.txt" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">llms.txt</a>
-                            <a href="https://glama.ai/mcp/connectors/com.cryptocasinomedia/newsroom" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-800 hover:border-blue-600 hover:text-blue-700 rounded-sm transition-colors">Glama Connector</a>
+                        <div class="ccm-mcp-links">
+                            <a href="/.well-known/agent.json">A2A Agent Card (/.well-known/agent.json)</a>
+                            <a href="/openapi.json">OpenAPI 3.1 (/openapi.json)</a>
+                            <a href="/sitemaps/json-feeds.xml">Per-Page JSON Sitemap (11,293+)</a>
+                            <a href="/llms.txt">llms.txt</a>
+                            <a href="https://glama.ai/mcp/connectors/com.cryptocasinomedia/newsroom" target="_blank" rel="noopener noreferrer">Glama Connector</a>
                         </div>
                     </section>
 
