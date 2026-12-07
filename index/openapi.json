@@ -1,0 +1,133 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CryptoCasinoMedia Newsroom & Agent Intelligence API",
+    "version": "1.1.0",
+    "description": "Public machine-readable API and Streamable HTTP MCP interface for searching, retrieving, and submitting B2B crypto casino and iGaming press releases across 10,000+ indexed articles.",
+    "contact": {
+      "name": "CryptoCasinoMedia Editorial Desk",
+      "email": "press@cryptocasinomedia.com",
+      "url": "https://cryptocasinomedia.com/contact/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://cryptocasinomedia.com",
+      "description": "Production Edge CDN"
+    }
+  ],
+  "paths": {
+    "/api/mcp/": {
+      "get": {
+        "operationId": "getMcpDiscovery",
+        "summary": "Retrieve MCP server metadata, available tools, and prompts",
+        "responses": {
+          "200": {
+            "description": "MCP server discovery document",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      },
+      "post": {
+        "operationId": "callMcpJsonRpc",
+        "summary": "Execute MCP JSON-RPC 2.0 methods (initialize, tools/list, tools/call, prompts/list, prompts/get)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["jsonrpc", "id", "method"],
+                "properties": {
+                  "jsonrpc": { "type": "string", "const": "2.0" },
+                  "id": { "type": "integer" },
+                  "method": {
+                    "type": "string",
+                    "enum": ["initialize", "ping", "tools/list", "tools/call", "prompts/list", "prompts/get"]
+                  },
+                  "params": { "type": "object" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/press-releases/{slug}/data.json": {
+      "get": {
+        "operationId": "getArticleJson",
+        "summary": "Retrieve full structured JSON and Schema.org metadata for any of the 10,000+ press releases",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" },
+            "description": "Canonical article slug"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured article JSON",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          },
+          "404": { "description": "Article not found" }
+        }
+      }
+    },
+    "/press-releases/{slug}/": {
+      "get": {
+        "operationId": "getArticleNegotiated",
+        "summary": "Retrieve article in HTML, Markdown (Accept: text/markdown), or JSON (Accept: application/json)",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Article representation negotiated via Accept header",
+            "content": {
+              "text/html": {},
+              "text/markdown": {},
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/data.json": {
+      "get": {
+        "operationId": "getRootJson",
+        "summary": "Retrieve root publisher metadata and Schema.org graph",
+        "responses": {
+          "200": {
+            "description": "Root JSON document",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/.well-known/agent.json": {
+      "get": {
+        "operationId": "getA2AAgentCard",
+        "summary": "Retrieve Google A2A Protocol Agent Card",
+        "responses": {
+          "200": {
+            "description": "A2A Agent Card JSON",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    }
+  }
+}

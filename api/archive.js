@@ -240,11 +240,49 @@ function renderHtml(a) {
 </html>`;
 }
 
+function renderMarkdown(a, canonicalUrl, jsonUrl) {
+  const imgUrl = a.imageUrl || a.thumbnailUrl || "";
+  const sourceName = a.sourceName || a.company || "CryptoCasinoMedia";
+  const pubDate = a.publishedAt || "";
+  const cat = a.primaryCategory || "press-releases";
+  const topics = Array.isArray(a.topics) ? a.topics.join(", ") : cat;
+  const bodyMd = (Array.isArray(a.body) ? a.body : []).join("\n\n");
+  return [
+    `# ${a.title}`,
+    "",
+    `- **Publisher**: CryptoCasinoMedia`,
+    `- **Canonical URL**: ${canonicalUrl}`,
+    `- **JSON Endpoint**: ${jsonUrl}`,
+    `- **Published**: ${pubDate}`,
+    `- **Category**: ${cat}`,
+    `- **Source**: ${sourceName}${a.sourceUrl ? ` (${a.sourceUrl})` : ""}`,
+    `- **Topics**: ${topics}`,
+    imgUrl ? `- **Image**: ${imgUrl}` : "",
+    "",
+    `> ${a.excerpt || a.lede || ""}`,
+    "",
+    bodyMd,
+    "",
+  ]
+    .filter((line) => line !== null)
+    .join("\n");
+}
+
 module.exports = (req, res) => {
   const slug = String((req.query && req.query.slug) || "")
     .trim()
     .replace(/^\/+|\/+$/g, "");
-  const format = String((req.query && req.query.format) || "html").toLowerCase();
+  const explicitFormat = String((req.query && req.query.format) || "").toLowerCase();
+  const accept = String((req.headers && req.headers.accept) || "").toLowerCase();
+
+  let format = explicitFormat || "html";
+  if (!explicitFormat || explicitFormat === "html") {
+    if (accept.includes("text/markdown") || accept.includes("text/x-markdown")) {
+      format = "md";
+    } else if (accept.includes("application/json") && !accept.includes("text/html")) {
+      format = "json";
+    }
+  }
 
   const map = loadArticleMap();
   const article = map.get(slug);
@@ -260,12 +298,20 @@ module.exports = (req, res) => {
   const canonicalUrl = `https://cryptocasinomedia.com/press-releases/${slug}/`;
   const jsonUrl = `${canonicalUrl}data.json`;
 
-  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate for instant bot/crawler responses
+  // Edge CDN Cache: 24h fresh + 7d stale-while-revalidate, split by Accept header
   res.setHeader("Cache-Control", "public, s-maxage=86400, stale-while-revalidate=604800");
+  res.setHeader("Vary", "Accept");
   res.setHeader("Access-Control-Allow-Origin", "*");
+
+  if (format === "md" || format === "markdown") {
+    res.setHeader("Content-Type", "text/markdown; charset=utf-8");
+    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical", <${jsonUrl}>; rel="alternate"; type="application/json"`);
+    return res.status(200).send(renderMarkdown(article, canonicalUrl, jsonUrl));
+  }
 
   if (format === "json") {
     res.setHeader("Content-Type", "application/json; charset=utf-8");
+    res.setHeader("Link", `<${canonicalUrl}>; rel="canonical"`);
     return res.status(200).json({
       url: canonicalUrl,
       jsonUrl,

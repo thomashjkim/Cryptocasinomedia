@@ -39,18 +39,27 @@ function loadArticles() {
 const TOOLS = [
   {
     name: "get_newsroom_metrics",
+    title: "Get Newsroom Metrics",
     description:
-      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles, active editorial count, historical wire archive count, category breakdown, and latest published headlines.",
+      "Retrieve live CryptoCasinoMedia newsroom metrics including total indexed articles (10,000+), active editorial count, historical archive count, category breakdown, and latest published headlines.",
     inputSchema: {
       type: "object",
       properties: {},
       additionalProperties: false,
     },
+    annotations: {
+      title: "Get Newsroom Metrics",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
   },
   {
     name: "search_articles",
+    title: "Search Crypto Casino & iGaming Articles",
     description:
-      "Search across 1,270+ CryptoCasinoMedia editorial reports and PR Newswire / GlobeNewswire iGaming press releases by keyword, company, or category.",
+      "Search across 10,000+ CryptoCasinoMedia editorial reports and industry press releases by keyword, operator, topic, or category.",
     inputSchema: {
       type: "object",
       properties: {
@@ -71,11 +80,19 @@ const TOOLS = [
         },
       },
     },
+    annotations: {
+      title: "Search Crypto Casino & iGaming Articles",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
   },
   {
     name: "get_article_details",
+    title: "Get Full Article Details",
     description:
-      "Retrieve full structured metadata, canonical URL, image attribution, summary, and full body text for a specific CryptoCasinoMedia article by slug.",
+      "Retrieve full structured metadata, canonical URL, data.json URL, image attribution, summary, and full body text for a specific CryptoCasinoMedia article by slug.",
     inputSchema: {
       type: "object",
       properties: {
@@ -86,6 +103,90 @@ const TOOLS = [
       },
       required: ["slug"],
     },
+    annotations: {
+      title: "Get Full Article Details",
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+    },
+  },
+  {
+    name: "submit_press_release",
+    title: "Prepare & Validate Press Release Submission",
+    description:
+      "Validate and structure a B2B crypto casino or iGaming press release payload for free editorial submission to CryptoCasinoMedia.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        company: { type: "string", description: "Issuing company or operator name." },
+        contactEmail: { type: "string", description: "Media contact email address." },
+        headline: { type: "string", description: "Press release headline." },
+        category: {
+          type: "string",
+          enum: ["crypto-casinos", "sportsbook", "regulation", "payments", "sweepstakes"],
+          description: "Primary editorial category.",
+        },
+        body: { type: "string", description: "Full press release text (minimum 100 characters)." },
+        imageUrl: { type: "string", description: "Optional public URL of official artwork/photo." },
+      },
+      required: ["company", "contactEmail", "headline", "category", "body"],
+    },
+    annotations: {
+      title: "Prepare & Validate Press Release Submission",
+      readOnlyHint: false,
+      destructiveHint: false,
+      idempotentHint: false,
+      openWorldHint: true,
+    },
+  },
+];
+
+const PROMPTS = [
+  {
+    name: "latest_igaming_briefing",
+    description: "Generate an executive B2B briefing of the latest crypto casino & iGaming news.",
+    arguments: [
+      {
+        name: "category",
+        description: "Optional vertical: crypto-casinos, sportsbook, regulation, payments, sweepstakes",
+        required: false,
+      },
+    ],
+  },
+  {
+    name: "regulatory_compliance_check",
+    description: "Research recent iGaming & crypto casino regulatory updates for a jurisdiction.",
+    arguments: [
+      {
+        name: "jurisdiction",
+        description: "Jurisdiction or regulator (e.g., Curacao, UKGC, Malta, New Jersey, Brazil)",
+        required: true,
+      },
+    ],
+  },
+  {
+    name: "draft_press_release",
+    description: "Draft and validate a B2B press release ready for CryptoCasinoMedia distribution.",
+    arguments: [
+      { name: "company", description: "Issuing company name", required: true },
+      { name: "announcement", description: "Core announcement summary", required: true },
+    ],
+  },
+];
+
+const RESOURCES = [
+  {
+    uri: "cryptocasinomedia://newsroom/metrics",
+    name: "Live Newsroom Metrics",
+    description: "Real-time JSON summary of CryptoCasinoMedia's 10,000+ indexed articles and categories.",
+    mimeType: "application/json",
+  },
+  {
+    uri: "cryptocasinomedia://discovery/endpoints",
+    name: "Machine-Readable Discovery Endpoints",
+    description: "Canonical URLs for per-page data.json feeds, 20 archive sitemaps, llms.txt, A2A Agent Card, and OpenAPI spec.",
+    mimeType: "application/json",
   },
 ];
 
@@ -101,16 +202,24 @@ function handleToolCall(name, args = {}) {
     const payload = {
       publisher: "CryptoCasinoMedia",
       website: "https://cryptocasinomedia.com",
+      mcpRegistryName: "com.cryptocasinomedia/newsroom",
       totalArticles: all.length,
       activeEditorialArticles: master.length,
       historicalWireArchiveArticles: archive.length,
       categoryBreakdown: categoryCounts,
+      discovery: {
+        a2aAgentCard: "https://cryptocasinomedia.com/.well-known/agent.json",
+        openApiSpec: "https://cryptocasinomedia.com/openapi.json",
+        jsonFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
+        llmsTxt: "https://cryptocasinomedia.com/llms.txt",
+      },
       latestHeadlines: all.slice(0, 5).map((a) => ({
         title: a.title,
         slug: a.slug,
         publishedAt: a.publishedAt,
         category: a.primaryCategory,
         url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
+        jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
       })),
     };
     return {
@@ -157,6 +266,7 @@ function handleToolCall(name, args = {}) {
       sourceName: a.sourceName,
       excerpt: a.excerpt,
       url: `https://cryptocasinomedia.com/press-releases/${a.slug}/`,
+      jsonUrl: `https://cryptocasinomedia.com/press-releases/${a.slug}/data.json`,
     }));
 
     return {
@@ -196,6 +306,52 @@ function handleToolCall(name, args = {}) {
             {
               ...article,
               url: `https://cryptocasinomedia.com/press-releases/${article.slug}/`,
+              jsonUrl: `https://cryptocasinomedia.com/press-releases/${article.slug}/data.json`,
+            },
+            null,
+            2
+          ),
+        },
+      ],
+    };
+  }
+
+  if (name === "submit_press_release") {
+    const { company, contactEmail, headline, category, body, imageUrl } = args;
+    const errors = [];
+    if (!company || String(company).trim().length < 2) errors.push("company is required");
+    if (!contactEmail || !String(contactEmail).includes("@")) errors.push("valid contactEmail is required");
+    if (!headline || String(headline).trim().length < 10) errors.push("headline must be at least 10 characters");
+    if (!body || String(body).trim().length < 100) errors.push("body must be at least 100 characters");
+
+    if (errors.length > 0) {
+      return {
+        isError: true,
+        content: [{ type: "text", text: JSON.stringify({ status: "validation_failed", errors }, null, 2) }],
+      };
+    }
+
+    const receiptId = `CCM-PR-${Date.now().toString(36).toUpperCase()}`;
+    return {
+      content: [
+        {
+          type: "text",
+          text: JSON.stringify(
+            {
+              status: "validated_ready_for_editorial_intake",
+              receiptId,
+              submissionPortalUrl: "https://cryptocasinomedia.com/submit/",
+              editorialEmail: "press@cryptocasinomedia.com",
+              validatedPayload: {
+                company: String(company).trim(),
+                contactEmail: String(contactEmail).trim(),
+                headline: String(headline).trim(),
+                category: category || "crypto-casinos",
+                imageUrl: imageUrl || null,
+                bodyWordCount: String(body).trim().split(/\s+/).length,
+              },
+              nextStep:
+                "Forward this validated payload via https://cryptocasinomedia.com/submit/ or email press@cryptocasinomedia.com quoting receiptId for free B2B editorial review.",
             },
             null,
             2
@@ -211,6 +367,103 @@ function handleToolCall(name, args = {}) {
   };
 }
 
+function handlePromptGet(name, args = {}) {
+  if (name === "latest_igaming_briefing") {
+    const cat = args.category ? ` in the "${args.category}" vertical` : "";
+    return {
+      description: "Executive B2B iGaming briefing prompt",
+      messages: [
+        {
+          role: "user",
+          content: {
+            type: "text",
+            text: `Use the search_articles tool on CryptoCasinoMedia to fetch the 10 most recent releases${cat}, then summarize key M&A, licensing, product launches, and payment trends with canonical citation links.`,
+          },
+        },
+      ],
+    };
+  }
+  if (name === "regulatory_compliance_check") {
+    const jur = args.jurisdiction || "Curacao";
+    return {
+      description: `Regulatory compliance research for ${jur}`,
+      messages: [
+        {
+          role: "user",
+          content: {
+            type: "text",
+            text: `Call search_articles with query="${jur}" and category="regulation" on CryptoCasinoMedia. Summarize recent enforcement actions, licensing updates, and compliance deadlines citing exact article URLs.`,
+          },
+        },
+      ],
+    };
+  }
+  if (name === "draft_press_release") {
+    const company = args.company || "Company";
+    const announcement = args.announcement || "new partnership";
+    return {
+      description: "Draft and validate B2B press release",
+      messages: [
+        {
+          role: "user",
+          content: {
+            type: "text",
+            text: `Draft a factual B2B iGaming press release for ${company} announcing: ${announcement}. Once drafted, validate it using the submit_press_release tool.`,
+          },
+        },
+      ],
+    };
+  }
+  return null;
+}
+
+function handleResourceRead(uri) {
+  if (uri === "cryptocasinomedia://newsroom/metrics") {
+    const metricsRes = handleToolCall("get_newsroom_metrics", {});
+    return {
+      contents: [
+        {
+          uri,
+          mimeType: "application/json",
+          text: metricsRes.content[0].text,
+        },
+      ],
+    };
+  }
+  if (uri === "cryptocasinomedia://discovery/endpoints") {
+    return {
+      contents: [
+        {
+          uri,
+          mimeType: "application/json",
+          text: JSON.stringify(
+            {
+              homepage: "https://cryptocasinomedia.com/",
+              mcpEndpoint: "https://cryptocasinomedia.com/api/mcp/",
+              mcpRegistryName: "com.cryptocasinomedia/newsroom",
+              a2aAgentCard: "https://cryptocasinomedia.com/.well-known/agent.json",
+              aiCatalog: "https://cryptocasinomedia.com/.well-known/ai-catalog.json",
+              openApiSpec: "https://cryptocasinomedia.com/openapi.json",
+              llmsTxt: "https://cryptocasinomedia.com/llms.txt",
+              llmsFullTxt: "https://cryptocasinomedia.com/llms-full.txt",
+              rootSitemap: "https://cryptocasinomedia.com/sitemap.xml",
+              jsonFeedsSitemap: "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
+              contentNegotiation: {
+                html: "Accept: text/html",
+                json: "Accept: application/json (or append data.json to any canonical URL)",
+                markdown: "Accept: text/markdown (or ?format=md on archive articles)",
+              },
+            },
+            null,
+            2
+          ),
+        },
+      ],
+    };
+  }
+  return null;
+}
+
 function processRpcMessage(msg) {
   if (!msg || typeof msg !== "object" || msg.jsonrpc !== "2.0") {
     return {
@@ -221,11 +474,7 @@ function processRpcMessage(msg) {
   }
 
   const { id, method, params } = msg;
-
-  // Notifications (no id)
-  if (id === undefined || id === null) {
-    return null;
-  }
+  if (id === undefined || id === null) return null;
 
   if (method === "initialize") {
     return {
@@ -235,35 +484,37 @@ function processRpcMessage(msg) {
         protocolVersion: (params && params.protocolVersion) || "2025-03-26",
         capabilities: {
           tools: { listChanged: false },
+          prompts: { listChanged: false },
+          resources: { subscribe: false, listChanged: false },
         },
         serverInfo: {
           name: "com.cryptocasinomedia/newsroom",
-          version: "1.0.0",
+          version: "1.1.0",
         },
       },
     };
   }
 
-  if (method === "ping") {
-    return { jsonrpc: "2.0", id, result: {} };
-  }
-
-  if (method === "tools/list") {
-    return {
-      jsonrpc: "2.0",
-      id,
-      result: { tools: TOOLS },
-    };
-  }
-
+  if (method === "ping") return { jsonrpc: "2.0", id, result: {} };
+  if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
   if (method === "tools/call") {
-    const toolName = params && params.name;
-    const toolArgs = (params && params.arguments) || {};
     return {
       jsonrpc: "2.0",
       id,
-      result: handleToolCall(toolName, toolArgs),
+      result: handleToolCall(params && params.name, (params && params.arguments) || {}),
     };
+  }
+  if (method === "prompts/list") return { jsonrpc: "2.0", id, result: { prompts: PROMPTS } };
+  if (method === "prompts/get") {
+    const p = handlePromptGet(params && params.name, (params && params.arguments) || {});
+    if (!p) return { jsonrpc: "2.0", id, error: { code: -32602, message: "Prompt not found" } };
+    return { jsonrpc: "2.0", id, result: p };
+  }
+  if (method === "resources/list") return { jsonrpc: "2.0", id, result: { resources: RESOURCES } };
+  if (method === "resources/read") {
+    const r = handleResourceRead(params && params.uri);
+    if (!r) return { jsonrpc: "2.0", id, error: { code: -32602, message: "Resource not found" } };
+    return { jsonrpc: "2.0", id, result: r };
   }
 
   return {
@@ -278,39 +529,35 @@ module.exports = (req, res) => {
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, Mcp-Session-Id");
 
-  if (req.method === "OPTIONS") {
-    return res.status(204).end();
-  }
+  if (req.method === "OPTIONS") return res.status(204).end();
 
   if (req.method === "GET") {
     return res.status(200).json({
       name: "com.cryptocasinomedia/newsroom",
       title: "CryptoCasinoMedia Newsroom & Market Intelligence",
-      version: "1.0.0",
+      version: "1.1.0",
       transport: "streamable-http",
       endpoint: "https://cryptocasinomedia.com/api/mcp/",
       homepage: "https://cryptocasinomedia.com",
+      a2aAgentCard: "https://cryptocasinomedia.com/.well-known/agent.json",
+      openApiSpec: "https://cryptocasinomedia.com/openapi.json",
       tools: TOOLS.map((t) => t.name),
+      prompts: PROMPTS.map((p) => p.name),
+      resources: RESOURCES.map((r) => r.uri),
     });
   }
 
-  if (req.method !== "POST") {
-    return res.status(405).json({ error: "Method Not Allowed" });
-  }
+  if (req.method !== "POST") return res.status(405).json({ error: "Method Not Allowed" });
 
   try {
     const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
-
     if (Array.isArray(body)) {
       const responses = body.map(processRpcMessage).filter(Boolean);
       if (responses.length === 0) return res.status(202).end();
       return res.status(200).json(responses);
     }
-
     const response = processRpcMessage(body);
-    if (!response) {
-      return res.status(202).end();
-    }
+    if (!response) return res.status(202).end();
     return res.status(200).json(response);
   } catch (err) {
     return res.status(400).json({

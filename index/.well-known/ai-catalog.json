@@ -86,6 +86,28 @@
         "cryptocasinomedia mcp server",
         "igaming press release search mcp tool"
       ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:protocol:a2a-agent-card",
+      "type": "application/json",
+      "displayName": "Google A2A Protocol Agent Card",
+      "url": "https://cryptocasinomedia.com/.well-known/agent.json",
+      "description": "Standard Agent-to-Agent (A2A) protocol discovery card advertising skills, MCP endpoint, OpenAPI 3.1 spec, and content negotiation modes.",
+      "representativeQueries": [
+        "cryptocasinomedia a2a agent card",
+        "agent to agent igaming newsroom"
+      ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:api:openapi",
+      "type": "application/json",
+      "displayName": "OpenAPI 3.1.0 Specification",
+      "url": "https://cryptocasinomedia.com/openapi.json",
+      "description": "OpenAPI 3.1 machine-readable API specification covering MCP JSON-RPC, per-page data.json, and Markdown/JSON content negotiation endpoints.",
+      "representativeQueries": [
+        "cryptocasinomedia openapi json",
+        "igaming press release api spec"
+      ]
     }
   ]
 }
