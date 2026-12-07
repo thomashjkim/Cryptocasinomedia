@@ -1,0 +1,116 @@
+{
+  "url": "https://cryptocasinomedia.com/payments/topic/stablecoins/",
+  "jsonUrl": "https://cryptocasinomedia.com/payments/topic/stablecoins/data.json",
+  "title": "Stablecoins News & Press Releases — CryptoCasinoMedia",
+  "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Stablecoins in the online gaming ecosystem.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/payments/topic/stablecoins/#webpage",
+        "url": "https://cryptocasinomedia.com/payments/topic/stablecoins/",
+        "name": "Stablecoins News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Stablecoins in the online gaming ecosystem.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Stablecoins News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Stablecoins in the online gaming ecosystem.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/edx-markets-partners-paxos-digital-asset-liquidity-global-dollar-network-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/pnc-bank-launches-incoming-usdc-stablecoin-payments-powered-by-coinbase-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/polaris-market-research-stablecoins-market-surges-409-billion-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/solana-pay-base-layer-2-crypto-casino-settlement-volume-record-1-2-billion-september-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/stablecoins-cross-75-percent-global-crypto-casino-wager-volume-september-2026-bitcoin-volatility/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/florida-targets-stake-us-vgw-payment-rails-sweepstakes-crackdown/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/stablecoin-surge-usdt-usdc-cross-70-percent-crypto-casino-deposits-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/stablecoin-settlements-dominate-world-cup-betting-deposits/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/bcgame-integrates-layer-two-usdt-settlements/"
+          }
+        ]
+      }
+    ]
+  }
+}

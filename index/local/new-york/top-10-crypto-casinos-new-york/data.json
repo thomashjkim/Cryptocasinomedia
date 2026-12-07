@@ -1,0 +1,72 @@
+{
+  "url": "https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/data.json",
+  "title": "Top 10 Crypto Casinos in New York by Search Interest — CryptoCasinoMedia",
+  "description": "Discover the Top 10 crypto casino operators in New York ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Top 10 Crypto Casinos in New York by Search Interest",
+      "description": "Discover the Top 10 crypto casino operators in New York ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia's Local Attention Score.",
+      "url": "https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
+      "datePublished": "2026-08-23T15:00:00Z",
+      "dateModified": "2026-09-29T10:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/new-york/top-10-crypto-casinos-new-york/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Data Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are crypto casinos legal for New York residents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New York regulates commercial sports betting via the NYSGC but has not legalized commercial online casino gambling. New York residents accessing crypto casino platforms interact with offshore operators licensed in Curaçao and Anjouan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the tax rate on crypto casino payouts in New York State and NYC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crypto casino winnings in New York are subject to New York State personal income tax (up to 10.9%), NYC local income tax (up to 3.876% for city residents), and federal income tax reported on IRS Form 1040 Schedule 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does New York DFS BitLicense regulation affect online casino deposits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because NYDFS BitLicense rules prevent regulated domestic exchanges from processing direct casino transactions, players use personal Web3 self-custody wallets (such as MetaMask or Phantom) for on-chain crypto deposits and withdrawals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the typical settlement speeds for crypto withdrawals in New York?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On-chain settlements via Solana (SOL) and stablecoins (TRC-20 / ERC-20 USDT) settle in 2 to 10 minutes, while native Bitcoin transactions process within 10 to 20 minutes depending on network confirmations."
+          }
+        }
+      ]
+    }
+  ]
+}

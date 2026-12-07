@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/data.json",
+  "title": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations — CryptoCasinoMedia",
+  "description": "Waystar (Nasdaq: WAY), a leading provider of healthcare payment software, today announced that West Virginia University Health System, which...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS672710/Waystar-Logo.jpg?id=OA3090764&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations",
+        "description": "Waystar (Nasdaq: WAY), a leading provider of healthcare payment software, today announced that West Virginia University Health System, which...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS672710/Waystar-Logo.jpg?id=OA3090764&p=facebook",
+          "caption": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "WVU Medicine will initially consolidate more than a dozen revenue cycle vendors onto the Waystar platform, connecting financial clearance, clinical integrity and revenue capture, claim management, and denial recovery. The deployment is designed to simplify administrative complexity, improve financial performance, and accelerate its journey toward a more autonomous revenue cycle. The Health System, which operates 31 hospitals across West Virginia and surrounding states, is advancing an enterprise-wide effort to modernize its technology infrastructure and strengthen financial operations. By bringing revenue cycle capabilities together on Waystar's platform, the health system aims to gain greater visibility and control across the entire revenue cycle and reduce the complexity of managing multiple vendors and disconnected systems. Powered by Waystar AltitudeAI™, the platform will serve as a connected financial operating layer and system of action across the revenue cycle. By unifying data and workflows from patient access through final payment, Waystar will help WVU Medicine prevent revenue leakage, reduce denials, accelerate reimbursement, and automate manual work. This approach aims to improve financial performance while freeing teams to focus on higher-value activities. \"WVU Medicine is investing in technology that simplifies healthcare administration for our patients and teams while strengthening the financial foundation that supports our mission,\" said Bahar Bazmi, Chief Revenue Officer for the WVU Health System. \"By bringing our revenue cycle operations onto one connected platform, we can reduce complexity, improve financial performance, and give our teams the tools and insights they need to work more effectively. Ultimately, we're building a more sustainable, efficient health system that allows us to invest more in the care we deliver to our communities.\" \"We're proud to partner with WVU Medicine as it leads the way toward a more autonomous revenue cycle,\" said Matt Hawkins, Chief Executive Officer of Waystar. \"Health systems are recognizing that managing the revenue cycle across dozens of disconnected solutions is no longer sustainable. WVU Medicine is making a significant investment in a simpler, more effective approach. By bringing financial and clinical workflows together on one platform, we can help its teams capture full reimbursement, reduce administrative work, and focus more resources on patient care.\" About WaystarWaystar's mission-critical software is purpose-built to simplify healthcare payments so providers can prioritize patient care and optimize their financial performance. Waystar serves approximately 30,000 clients, representing approximately 1.5 million distinct providers, including 16 of 20 institutions on the U.S. News Best Hospitals list. Waystar's enterprise-grade platform annually processes over 8.5 billion healthcare payment transactions, including over $3.0 trillion in annual gross claims and spanning approximately 60% of U.S. patients. Waystar strives to transform healthcare payments so providers can focus on what matters most: their patients and communities. Discover the way forward at waystar.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has West introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WVU Medicine will initially consolidate more than a dozen revenue cycle vendors onto the Waystar platform, connecting financial clearance, clinical integrity and revenue capture, claim management, and denial recovery. The deployment is designed to simplify administrative complexity, improve financial performance, and accelerate its journey toward a more autonomous revenue cycle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Health System, which operates 31 hospitals across West Virginia and surrounding states, is advancing an enterprise-wide effort to modernize its technology infrastructure and strengthen financial operations. By bringing revenue cycle capabilities together on Waystar's platform, the health system aims to gain greater visibility and control across the entire revenue cycle and reduce the complexity of managing multiple vendors and disconnected systems."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations",
+            "item": "https://cryptocasinomedia.com/press-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1383704",
+    "slug": "west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-t-2026",
+    "title": "West Virginia University Health System Selects Waystar's AI-Powered Platform to Transform End-to-End Revenue Cycle Operations",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "West",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/west-virginia-university-health-system-selects-waystars-ai-powered-platform-to-transform-end-to-end-revenue-cycle-operations-302944739.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS672710/Waystar-Logo.jpg?id=OA3090764&p=facebook",
+    "excerpt": "Waystar (Nasdaq: WAY), a leading provider of healthcare payment software, today announced that West Virginia University Health System, which...",
+    "lede": "WVU Medicine will initially consolidate more than a dozen revenue cycle vendors onto the Waystar platform, connecting financial clearance, clinical integrity and revenue capture, claim management, and denial recovery. The deployment is designed to simplify administrative complexity, improve financial performance, and accelerate its journey toward a more autonomous revenue cycle.",
+    "body": [
+      "WVU Medicine will initially consolidate more than a dozen revenue cycle vendors onto the Waystar platform, connecting financial clearance, clinical integrity and revenue capture, claim management, and denial recovery. The deployment is designed to simplify administrative complexity, improve financial performance, and accelerate its journey toward a more autonomous revenue cycle.",
+      "The Health System, which operates 31 hospitals across West Virginia and surrounding states, is advancing an enterprise-wide effort to modernize its technology infrastructure and strengthen financial operations. By bringing revenue cycle capabilities together on Waystar's platform, the health system aims to gain greater visibility and control across the entire revenue cycle and reduce the complexity of managing multiple vendors and disconnected systems.",
+      "Powered by Waystar AltitudeAI™, the platform will serve as a connected financial operating layer and system of action across the revenue cycle. By unifying data and workflows from patient access through final payment, Waystar will help WVU Medicine prevent revenue leakage, reduce denials, accelerate reimbursement, and automate manual work. This approach aims to improve financial performance while freeing teams to focus on higher-value activities.",
+      "\"WVU Medicine is investing in technology that simplifies healthcare administration for our patients and teams while strengthening the financial foundation that supports our mission,\" said Bahar Bazmi, Chief Revenue Officer for the WVU Health System. \"By bringing our revenue cycle operations onto one connected platform, we can reduce complexity, improve financial performance, and give our teams the tools and insights they need to work more effectively. Ultimately, we're building a more sustainable, efficient health system that allows us to invest more in the care we deliver to our communities.\"",
+      "\"We're proud to partner with WVU Medicine as it leads the way toward a more autonomous revenue cycle,\" said Matt Hawkins, Chief Executive Officer of Waystar. \"Health systems are recognizing that managing the revenue cycle across dozens of disconnected solutions is no longer sustainable. WVU Medicine is making a significant investment in a simpler, more effective approach. By bringing financial and clinical workflows together on one platform, we can help its teams capture full reimbursement, reduce administrative work, and focus more resources on patient care.\"",
+      "About WaystarWaystar's mission-critical software is purpose-built to simplify healthcare payments so providers can prioritize patient care and optimize their financial performance. Waystar serves approximately 30,000 clients, representing approximately 1.5 million distinct providers, including 16 of 20 institutions on the U.S. News Best Hospitals list. Waystar's enterprise-grade platform annually processes over 8.5 billion healthcare payment transactions, including over $3.0 trillion in annual gross claims and spanning approximately 60% of U.S. patients. Waystar strives to transform healthcare payments so providers can focus on what matters most: their patients and communities. Discover the way forward at waystar.com."
+    ]
+  }
+}

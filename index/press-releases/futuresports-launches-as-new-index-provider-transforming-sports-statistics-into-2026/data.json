@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026/data.json",
+  "title": "FutureSports launches as new index provider transforming sports statistics into tradable financial instruments — CryptoCasinoMedia",
+  "description": "FutureSports, the new independent index administrator transforming professional and college sports statistics into rules-based, benchmark...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1891712/FS_Logo_blue_transparent.jpg?id=OA2780974&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FutureSports launches as new index provider transforming sports statistics into tradable financial instruments",
+        "description": "FutureSports, the new independent index administrator transforming professional and college sports statistics into rules-based, benchmark...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1891712/FS_Logo_blue_transparent.jpg?id=OA2780974&p=facebook",
+          "caption": "FutureSports launches as new index provider transforming sports statistics into tradable financial instruments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Backed by leading financial and sports institutions, firm will leverage partnerships to bring critical new hedging vehicles to sports ecosystem FutureSports previously raised a seed investment round co-led by Marquee Ventures, spun out of the ownership group of the Chicago Cubs. Major financial industry leaders joined the round, including CME Ventures (the corporate venture capital division of CME Group), Robinhood Markets, Inc., WEDBUSH and DRW Special Investments (an investment arm of DRW).&nbsp;Other investors include Motivate VC, Phoenix Capital Ventures, and John and Linda Henry (Fenway Sports Group). The company also announced the addition of industry experts to its board of directors, including Chairman Mark Wassersug, longtime Chief Operating & Information Officer of Intercontinental Exchange (ICE); Tim McCourt, Senior Managing Director, Global Head of Equity, FX, and Alternative Products at CME Group, and Erik Hammer, Managing Partner at Marquee Ventures. The firm will soon unveil its first series of exclusive partnerships with major sports leagues, paving the way for institutional investors and companies in and around the sports industry to manage their risk in an unprecedented fashion and participate in regulated, tradable, broad-based index futures contracts based on team and athlete statistical performance. FutureSports creates rules-based financial indexes, known as FutureSports Performance Indexes (FSPI), that accurately represent the performance of teams and athletes in prominent sports leagues. By utilizing transparent, rules-based methodologies based on officially reported statistical outcomes, the company creates continuous values designed to underpin tradable financial products, such as listed derivatives, exchange-traded funds (ETFs) and over-the-counter (OTC) swaps. Potential market participants will include league broadcasting partners, team and athlete sponsors and endorsers, insurers, stadium owners and operators, private equity investors, lenders, and apparel manufacturers. Asset managers, pension funds and professional trading firms are expected to participate in the contracts and contribute to liquidity in this new uncorrelated asset class. Retail investors will also be able to participate in the first-of-their-kind trading vehicles, which the company expects to capture the interest of sophisticated traders looking for more traditional financial trading instruments Leigh Taylforth, FutureSports Co-Founder, said: \"The global sporting industry generates $650 billion a year, yet there has been no liquid, robust opportunity to hedge the extensive and varied industry risks that range from weather events, to injuries, to unanticipated behavior issues and more. That is about to change. We've been truly gratified to see the interest our business has generated within the sports and sports-adjacent industries and the quality of investors we have attracted already.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FutureSports introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Backed by leading financial and sports institutions, firm will leverage partnerships to bring critical new hedging vehicles to sports ecosystem"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FutureSports previously raised a seed investment round co-led by Marquee Ventures, spun out of the ownership group of the Chicago Cubs. Major financial industry leaders joined the round, including CME Ventures (the corporate venture capital division of CME Group), Robinhood Markets, Inc., WEDBUSH and DRW Special Investments (an investment arm of DRW).&nbsp;Other investors include Motivate VC, Phoenix Capital Ventures, and John and Linda Henry (Fenway Sports Group)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FutureSports launches as new index provider transforming sports statistics into tradable financial instruments",
+            "item": "https://cryptocasinomedia.com/press-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-381283",
+    "slug": "futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-2026",
+    "title": "FutureSports launches as new index provider transforming sports statistics into tradable financial instruments",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FutureSports",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/futuresports-launches-as-new-index-provider-transforming-sports-statistics-into-tradable-financial-instruments-302832829.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1891712/FS_Logo_blue_transparent.jpg?id=OA2780974&p=facebook",
+    "excerpt": "FutureSports, the new independent index administrator transforming professional and college sports statistics into rules-based, benchmark...",
+    "lede": "Backed by leading financial and sports institutions, firm will leverage partnerships to bring critical new hedging vehicles to sports ecosystem",
+    "body": [
+      "Backed by leading financial and sports institutions, firm will leverage partnerships to bring critical new hedging vehicles to sports ecosystem",
+      "FutureSports previously raised a seed investment round co-led by Marquee Ventures, spun out of the ownership group of the Chicago Cubs. Major financial industry leaders joined the round, including CME Ventures (the corporate venture capital division of CME Group), Robinhood Markets, Inc., WEDBUSH and DRW Special Investments (an investment arm of DRW).&nbsp;Other investors include Motivate VC, Phoenix Capital Ventures, and John and Linda Henry (Fenway Sports Group).",
+      "The company also announced the addition of industry experts to its board of directors, including Chairman Mark Wassersug, longtime Chief Operating & Information Officer of Intercontinental Exchange (ICE); Tim McCourt, Senior Managing Director, Global Head of Equity, FX, and Alternative Products at CME Group, and Erik Hammer, Managing Partner at Marquee Ventures.",
+      "The firm will soon unveil its first series of exclusive partnerships with major sports leagues, paving the way for institutional investors and companies in and around the sports industry to manage their risk in an unprecedented fashion and participate in regulated, tradable, broad-based index futures contracts based on team and athlete statistical performance. FutureSports creates rules-based financial indexes, known as FutureSports Performance Indexes (FSPI), that accurately represent the performance of teams and athletes in prominent sports leagues. By utilizing transparent, rules-based methodologies based on officially reported statistical outcomes, the company creates continuous values designed to underpin tradable financial products, such as listed derivatives, exchange-traded funds (ETFs) and over-the-counter (OTC) swaps.",
+      "Potential market participants will include league broadcasting partners, team and athlete sponsors and endorsers, insurers, stadium owners and operators, private equity investors, lenders, and apparel manufacturers. Asset managers, pension funds and professional trading firms are expected to participate in the contracts and contribute to liquidity in this new uncorrelated asset class. Retail investors will also be able to participate in the first-of-their-kind trading vehicles, which the company expects to capture the interest of sophisticated traders looking for more traditional financial trading instruments",
+      "Leigh Taylforth, FutureSports Co-Founder, said: \"The global sporting industry generates $650 billion a year, yet there has been no liquid, robust opportunity to hedge the extensive and varied industry risks that range from weather events, to injuries, to unanticipated behavior issues and more. That is about to change. We've been truly gratified to see the interest our business has generated within the sports and sports-adjacent industries and the quality of investors we have attracted already.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026/data.json",
+  "title": "Robo.ai Inc. Announces Reverse Stock Split and Extraordinary General Meeting on October 26, 2026 — CryptoCasinoMedia",
+  "description": "Robo.ai Inc. (Nasdaq: AIIO) (the \"Company\"), a UAE-based, U.S.-listed company, today announced that, subject to shareholder approval, the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1973536/roboai-logo.jpg?id=OA3024326&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Robo.ai Inc. Announces Reverse Stock Split and Extraordinary General Meeting on October 26, 2026",
+        "description": "Robo.ai Inc. (Nasdaq: AIIO) (the \"Company\"), a UAE-based, U.S.-listed company, today announced that, subject to shareholder approval, the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1973536/roboai-logo.jpg?id=OA3024326&p=facebook",
+          "caption": "Robo.ai Inc. Announces Reverse Stock Split and Extraordinary General Meeting on October 26, 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "As a result of the reverse stock split, the trading price of the Class B ordinary shares is expected to increase proportionately after the effectiveness of the reverse stock split, although the Company can give no assurance that the trading price of the Class B ordinary shares after the reverse stock split will be equal to or greater than twenty-five (25) times the trading price before the reverse stock split. The reverse stock split affects all shareholders uniformly and will not alter any shareholder's percentage interest in the Company's outstanding share capital, except for adjustments that may result from the treatment of fractional shares. Outstanding Company options, warrants, and other applicable convertible securities will be proportionately adjusted in accordance with their respective terms. No fractional shares will be issued in connection with the reverse stock split. Shareholders otherwise entitled to receive a fractional ordinary share as a result of the reverse share split will receive a full ordinary share in lieu of such fractional ordinary share. In connection with the proposed reverse stock split, the Company will hold an extraordinary general meeting of shareholders (the \"EGM\") at 8:30 am, U.S. Eastern Time (4:30 pm, Dubai local time) on October 26, 2026 at Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, United Arab Emirates. Shareholders can also participate in the EGM, vote, and submit questions via live webcast by visiting&nbsp;www.proxydocs.com/aiio. Holders of ordinary shares of record at the close of business on October 14, 2026 (the \"Record Date\") or their proxy holders are entitled to vote at the EGM or any adjournment or postponements thereof. As of the Record Date, each Class&nbsp;A ordinary share is entitled to twenty-five&nbsp;votes, and each Class&nbsp;B ordinary share is entitled to one vote. At the EGM, the following resolutions will be considered and voted upon.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Robo.ai introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a result of the reverse stock split, the trading price of the Class B ordinary shares is expected to increase proportionately after the effectiveness of the reverse stock split, although the Company can give no assurance that the trading price of the Class B ordinary shares after the reverse stock split will be equal to or greater than twenty-five (25) times the trading price before the reverse stock split."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reverse stock split affects all shareholders uniformly and will not alter any shareholder's percentage interest in the Company's outstanding share capital, except for adjustments that may result from the treatment of fractional shares."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Robo.ai Inc. Announces Reverse Stock Split and Extraordinary General Meeting on October 26, 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1862190",
+    "slug": "roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-oc-2026",
+    "title": "Robo.ai Inc. Announces Reverse Stock Split and Extraordinary General Meeting on October 26, 2026",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Robo.ai",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/roboai-inc-announces-reverse-stock-split-and-extraordinary-general-meeting-on-october-26-2026-302911558.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1973536/roboai-logo.jpg?id=OA3024326&p=facebook",
+    "excerpt": "Robo.ai Inc. (Nasdaq: AIIO) (the \"Company\"), a UAE-based, U.S.-listed company, today announced that, subject to shareholder approval, the...",
+    "lede": "As a result of the reverse stock split, the trading price of the Class B ordinary shares is expected to increase proportionately after the effectiveness of the reverse stock split, although the Company can give no assurance that the trading price of the Class B ordinary shares after the reverse stock split will be equal to or greater than twenty-five (25) times the trading price before the reverse stock split.",
+    "body": [
+      "As a result of the reverse stock split, the trading price of the Class B ordinary shares is expected to increase proportionately after the effectiveness of the reverse stock split, although the Company can give no assurance that the trading price of the Class B ordinary shares after the reverse stock split will be equal to or greater than twenty-five (25) times the trading price before the reverse stock split.",
+      "The reverse stock split affects all shareholders uniformly and will not alter any shareholder's percentage interest in the Company's outstanding share capital, except for adjustments that may result from the treatment of fractional shares.",
+      "Outstanding Company options, warrants, and other applicable convertible securities will be proportionately adjusted in accordance with their respective terms. No fractional shares will be issued in connection with the reverse stock split. Shareholders otherwise entitled to receive a fractional ordinary share as a result of the reverse share split will receive a full ordinary share in lieu of such fractional ordinary share.",
+      "In connection with the proposed reverse stock split, the Company will hold an extraordinary general meeting of shareholders (the \"EGM\") at 8:30 am, U.S. Eastern Time (4:30 pm, Dubai local time) on October 26, 2026 at Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, United Arab Emirates. Shareholders can also participate in the EGM, vote, and submit questions via live webcast by visiting&nbsp;www.proxydocs.com/aiio.",
+      "Holders of ordinary shares of record at the close of business on October 14, 2026 (the \"Record Date\") or their proxy holders are entitled to vote at the EGM or any adjournment or postponements thereof. As of the Record Date, each Class&nbsp;A ordinary share is entitled to twenty-five&nbsp;votes, and each Class&nbsp;B ordinary share is entitled to one vote.",
+      "At the EGM, the following resolutions will be considered and voted upon."
+    ]
+  }
+}

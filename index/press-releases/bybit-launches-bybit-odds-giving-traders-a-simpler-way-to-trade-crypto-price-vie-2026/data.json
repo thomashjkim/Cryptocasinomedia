@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026/data.json",
+  "title": "Bybit Launches Bybit Odds, Giving Traders a Simpler Way to Trade Crypto Price Views — CryptoCasinoMedia",
+  "description": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, today announced the launch of Bybit Odds, a new Price View...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1988673/20260915082809EDT_image_1.jpg?id=OA2949581&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bybit Launches Bybit Odds, Giving Traders a Simpler Way to Trade Crypto Price Views",
+        "description": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, today announced the launch of Bybit Odds, a new Price View...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1988673/20260915082809EDT_image_1.jpg?id=OA2949581&p=facebook",
+          "caption": "Bybit Launches Bybit Odds, Giving Traders a Simpler Way to Trade Crypto Price Views",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "New Price View Contract product gives traders a defined return and maximum exposure without leverage or liquidation Bybit Odds gives traders an alternative to conventional leveraged products. Users select a price view, choose the amount of USDT to allocate and see the potential return before confirming the trade. The product does not use leverage, and positions are not subject to liquidation. This provides a straightforward way for traders to participate in crypto price movements without managing a leveraged position. The launch adds a new format to the growing range of crypto odds products available through centralized exchanges, while keeping the trading process within Bybit's existing platform and account infrastructure. Bybit Odds is initially available for BTC and ETH through three Price View Contract formats: Available trading periods range from five minutes, 15 minutes to seven days, covering both short term and longer duration price views. The return for each Bybit Odds trade is displayed before the order is placed. Users can start with an allocation of 5 USDT, while the amount allocated to a trade represents the maximum amount at risk for that position.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bybit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New Price View Contract product gives traders a defined return and maximum exposure without leverage or liquidation"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bybit Odds gives traders an alternative to conventional leveraged products. Users select a price view, choose the amount of USDT to allocate and see the potential return before confirming the trade. The product does not use leverage, and positions are not subject to liquidation. This provides a straightforward way for traders to participate in crypto price movements without managing a leveraged position."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bybit Launches Bybit Odds, Giving Traders a Simpler Way to Trade Crypto Price Views",
+            "item": "https://cryptocasinomedia.com/press-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5346924",
+    "slug": "bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-vie-2026",
+    "title": "Bybit Launches Bybit Odds, Giving Traders a Simpler Way to Trade Crypto Price Views",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bybit",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bybit-launches-bybit-odds-giving-traders-a-simpler-way-to-trade-crypto-price-views-302879905.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1988673/20260915082809EDT_image_1.jpg?id=OA2949581&p=facebook",
+    "excerpt": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, today announced the launch of Bybit Odds, a new Price View...",
+    "lede": "New Price View Contract product gives traders a defined return and maximum exposure without leverage or liquidation",
+    "body": [
+      "New Price View Contract product gives traders a defined return and maximum exposure without leverage or liquidation",
+      "Bybit Odds gives traders an alternative to conventional leveraged products. Users select a price view, choose the amount of USDT to allocate and see the potential return before confirming the trade. The product does not use leverage, and positions are not subject to liquidation. This provides a straightforward way for traders to participate in crypto price movements without managing a leveraged position.",
+      "The launch adds a new format to the growing range of crypto odds products available through centralized exchanges, while keeping the trading process within Bybit's existing platform and account infrastructure.",
+      "Bybit Odds is initially available for BTC and ETH through three Price View Contract formats:",
+      "Available trading periods range from five minutes, 15 minutes to seven days, covering both short term and longer duration price views.",
+      "The return for each Bybit Odds trade is displayed before the order is placed. Users can start with an allocation of 5 USDT, while the amount allocated to a trade represents the maximum amount at risk for that position."
+    ]
+  }
+}

@@ -64,6 +64,28 @@
         "free crypto casino press release distribution form",
         "agentic form submission igaming newswire"
       ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:data:json-feeds",
+      "type": "application/json",
+      "displayName": "Per-Page Machine-Readable JSON Feeds",
+      "url": "https://cryptocasinomedia.com/sitemaps/json-feeds.xml",
+      "description": "Companion structured data.json endpoints available on every public page (append data.json to any canonical URL) for zero-scraping ingestion by search engines and AI agents.",
+      "representativeQueries": [
+        "cryptocasinomedia json api articles",
+        "machine readable crypto casino press releases json"
+      ]
+    },
+    {
+      "identifier": "urn:air:cryptocasinomedia.com:protocol:mcp",
+      "type": "application/json",
+      "displayName": "CryptoCasinoMedia Newsroom MCP Server (Streamable HTTP)",
+      "url": "https://cryptocasinomedia.com/api/mcp/",
+      "description": "Official domain-verified remote MCP server (com.cryptocasinomedia/newsroom) providing search_articles, get_article_details, and get_newsroom_metrics tools.",
+      "representativeQueries": [
+        "cryptocasinomedia mcp server",
+        "igaming press release search mcp tool"
+      ]
     }
   ]
 }

@@ -1,0 +1,180 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/data.json",
+  "title": "MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures — CryptoCasinoMedia",
+  "description": "MGM Resorts International reported strong Q3 2026 financial performance, highlighted by all-time record average daily rates (ADR) on the Las Vegas Strip and continued double-digit growth in international digital gaming operations.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures",
+        "description": "MGM Resorts International reported strong Q3 2026 financial performance, highlighted by all-time record average daily rates (ADR) on the Las Vegas Strip and continued double-digit growth in international digital gaming operations.",
+        "datePublished": "2026-11-04T15:30:00Z",
+        "dateModified": "2026-11-04T15:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026.jpg?v=3",
+          "caption": "MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "MGM Resorts, Earnings, Las Vegas Strip, BetMGM, Digital iGaming, Q3 2026 Financials",
+        "articleBody": "LAS VEGAS, Nov. 4, 2026 /PRNewswire/ — MGM Resorts International (NYSE: MGM) today announced its financial results for the quarter ended September 30, 2026. Consolidated net revenues reached $4.2 billion, driven by sustained demand for luxury accommodations and record event programming across Las Vegas Strip properties. \"Our third-quarter performance reflects the enduring appeal of our destination resorts and the strength of our hospitality and gaming offerings,\" stated Bill Hornbuckle, Chief Executive Officer and President of MGM Resorts. The company's digital business, including BetMGM and LeoVegas international operations, generated significant margin expansion as proprietary sports betting engines and automated payments drove higher player lifetime values. MGM continued its disciplined capital allocation policy, repurchasing approximately 12 million shares of common stock during the quarter while advancing construction on MGM Osaka in Japan.",
+        "dateline": "LAS VEGAS, Nov. 4, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "BetMGM",
+            "sameAs": "https://en.wikipedia.org/wiki/BetMGM"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MGM Resorts International introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MGM Resorts International (NYSE: MGM) today reported financial results for the third quarter ended September 30, 2026, demonstrating resilient premium consumer demand across its destination resorts and digital entertainment platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Consolidated net revenues reached $4.2 billion, driven by sustained demand for luxury accommodations and record event programming across Las Vegas Strip properties."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-195-mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026",
+    "slug": "mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026",
+    "title": "MGM Resorts Reports Q3 2026 Results Driven by Record Las Vegas Strip ADR and Expanding Digital iGaming Ventures",
+    "publishedAt": "2026-11-04T15:30:00Z",
+    "modifiedAt": "2026-11-04T15:30:00Z",
+    "dateline": "LAS VEGAS, Nov. 4, 2026 /PRNewswire/",
+    "company": "MGM Resorts International",
+    "sourceName": "PR Newswire / MGM Resorts Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mgm-resorts-international-reports-third-quarter-2026-financial-and-operating-results-302922584.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "MGM Resorts",
+      "Earnings",
+      "Las Vegas Strip",
+      "BetMGM",
+      "Digital iGaming",
+      "Q3 2026 Financials"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/mgm-resorts-reports-q3-2026-financial-results-digital-growth-2026.jpg?v=3",
+    "excerpt": "MGM Resorts International reported strong Q3 2026 financial performance, highlighted by all-time record average daily rates (ADR) on the Las Vegas Strip and continued double-digit growth in international digital gaming operations.",
+    "lede": "MGM Resorts International (NYSE: MGM) today reported financial results for the third quarter ended September 30, 2026, demonstrating resilient premium consumer demand across its destination resorts and digital entertainment platforms.",
+    "body": [
+      "LAS VEGAS, Nov. 4, 2026 /PRNewswire/ — MGM Resorts International (NYSE: MGM) today announced its financial results for the quarter ended September 30, 2026.",
+      "Consolidated net revenues reached $4.2 billion, driven by sustained demand for luxury accommodations and record event programming across Las Vegas Strip properties.",
+      "\"Our third-quarter performance reflects the enduring appeal of our destination resorts and the strength of our hospitality and gaming offerings,\" stated Bill Hornbuckle, Chief Executive Officer and President of MGM Resorts.",
+      "The company's digital business, including BetMGM and LeoVegas international operations, generated significant margin expansion as proprietary sports betting engines and automated payments drove higher player lifetime values.",
+      "MGM continued its disciplined capital allocation policy, repurchasing approximately 12 million shares of common stock during the quarter while advancing construction on MGM Osaka in Japan."
+    ]
+  }
+}

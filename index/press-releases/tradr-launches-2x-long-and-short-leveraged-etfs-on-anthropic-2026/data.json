@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026/data.json",
+  "title": "Tradr Launches 2X Long and Short Leveraged ETFs on Anthropic — CryptoCasinoMedia",
+  "description": "Tradr ETFs, a provider of ETFs designed for sophisticated investors and professional traders, today announced the launch of the Tradr 2X Long...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1604770/Tradr-ETFs-Logo.jpg?id=OA3094532&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tradr Launches 2X Long and Short Leveraged ETFs on Anthropic",
+        "description": "Tradr ETFs, a provider of ETFs designed for sophisticated investors and professional traders, today announced the launch of the Tradr 2X Long...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1604770/Tradr-ETFs-Logo.jpg?id=OA3094532&p=facebook",
+          "caption": "Tradr Launches 2X Long and Short Leveraged ETFs on Anthropic",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "\"Many active investors will want a leg up on the Anthropic trade without having to use options or margin\" ANTT and ANTZ allow investors to express either a bullish or bearish short-term view on ANT through a single provider, without the hassle of margin or the complexity of options trading. Each fund resets daily and is intended to be used as a short-term trading vehicle. \"The Anthropic IPO has been on investors' mind for months now and we're excited to finally bring these tools for traders to magnify their view on how the stock will perform,\" said Russell Tencer, President of Tradr ETFs. \"We expect that many active investors will want a leg up on the Anthropic trade without having to use options or margin,\" said Matt Markiewicz, Head of Product and Capital Markets. \"ANTT and ANTZ make it much more straightforward to position for that trade.\" Tradr's product line currently includes 78 leveraged ETFs. Its strategies can be accessed through most brokerage platforms and allow investors to avoid the hassle of using margin and the complexity of options trading. The firm continues its mission of providing sophisticated investors with innovative trading tools that enhance their ability to express market views with precision and efficiency. For detailed information on Tradr ETFs and the significant risks involved with leveraged ETFs, please visit www.tradretfs.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Tradr introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Many active investors will want a leg up on the Anthropic trade without having to use options or margin\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ANTT and ANTZ allow investors to express either a bullish or bearish short-term view on ANT through a single provider, without the hassle of margin or the complexity of options trading. Each fund resets daily and is intended to be used as a short-term trading vehicle."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tradr Launches 2X Long and Short Leveraged ETFs on Anthropic",
+            "item": "https://cryptocasinomedia.com/press-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2462881",
+    "slug": "tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-2026",
+    "title": "Tradr Launches 2X Long and Short Leveraged ETFs on Anthropic",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Tradr",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tradr-launches-2x-long-and-short-leveraged-etfs-on-anthropic-302947356.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1604770/Tradr-ETFs-Logo.jpg?id=OA3094532&p=facebook",
+    "excerpt": "Tradr ETFs, a provider of ETFs designed for sophisticated investors and professional traders, today announced the launch of the Tradr 2X Long...",
+    "lede": "\"Many active investors will want a leg up on the Anthropic trade without having to use options or margin\"",
+    "body": [
+      "\"Many active investors will want a leg up on the Anthropic trade without having to use options or margin\"",
+      "ANTT and ANTZ allow investors to express either a bullish or bearish short-term view on ANT through a single provider, without the hassle of margin or the complexity of options trading. Each fund resets daily and is intended to be used as a short-term trading vehicle.",
+      "\"The Anthropic IPO has been on investors' mind for months now and we're excited to finally bring these tools for traders to magnify their view on how the stock will perform,\" said Russell Tencer, President of Tradr ETFs.",
+      "\"We expect that many active investors will want a leg up on the Anthropic trade without having to use options or margin,\" said Matt Markiewicz, Head of Product and Capital Markets. \"ANTT and ANTZ make it much more straightforward to position for that trade.\"",
+      "Tradr's product line currently includes 78 leveraged ETFs. Its strategies can be accessed through most brokerage platforms and allow investors to avoid the hassle of using margin and the complexity of options trading. The firm continues its mission of providing sophisticated investors with innovative trading tools that enhance their ability to express market views with precision and efficiency.",
+      "For detailed information on Tradr ETFs and the significant risks involved with leveraged ETFs, please visit www.tradretfs.com."
+    ]
+  }
+}

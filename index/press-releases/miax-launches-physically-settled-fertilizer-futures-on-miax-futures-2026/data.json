@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026/data.json",
+  "title": "MIAX Launches Physically-settled Fertilizer Futures on MIAX Futures — CryptoCasinoMedia",
+  "description": "Miami International Holdings, Inc. (MIAX®) (NYSE: MIAX), a technology-driven leader in building and operating regulated financial markets...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS683388/MIAX-New-Logo.jpg?id=OA3030387&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MIAX Launches Physically-settled Fertilizer Futures on MIAX Futures",
+        "description": "Miami International Holdings, Inc. (MIAX®) (NYSE: MIAX), a technology-driven leader in building and operating regulated financial markets...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS683388/MIAX-New-Logo.jpg?id=OA3030387&p=facebook",
+          "caption": "MIAX Launches Physically-settled Fertilizer Futures on MIAX Futures",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The four new products are traded on the MIAX Futures Onyx electronic trading platform and cleared through MIAX Futures Clearing.&nbsp; \"Imported fertilizer is a vital input for global food production and with one third of all fertilizer traded by sea passing through the Strait of Hormuz, ongoing volatility in the region exposed significant vulnerabilities in the commodity's supply chain,\" said Thomas P. Gallagher, Chairman and Chief Executive Officer of MIAX. \"MIAX Futures' physically-settled fertilizer futures provide a transparent, exchange-traded mechanism for managing risk and establishing price discovery during times of uncertainty.\" \"Volatility in global fertilizer markets reinforces the importance of risk-management tools and price transparency throughout the supply chain,\" said Roger Baker, Vice President, Crop Nutrients Product Line at CHS, a leading global agribusiness and the largest farmer-owned cooperative in the United States. \"Customers and suppliers benefit from having access to tools and strategies that can help manage risk as they make purchasing, production and marketing decisions.\" \"MIAX Futures has worked closely with the agricultural industry for over a century, and we remain committed to supporting the needs of our customers with product and technology innovation,\" said Shelly Brown, Chief Strategy Officer of MIAX and Chief Executive Officer of MIAX Futures. For more information, visit https://www.miaxglobal.com/fertilizer-futures-products. About MIAXMiami International Holdings, Inc. (NYSE: MIAX) is a technology-driven leader in building and operating regulated financial markets across multiple asset classes and geographies. MIAX®&nbsp;operates eight exchanges across options, futures, equities and international markets including MIAX Options®, MIAX Pearl®, MIAX Emerald®, MIAX Sapphire®, MIAX Pearl Equities™, MIAX Futures®, The Bermuda Stock Exchange (BSX), and The International Stock Exchange (TISE). MIAX also owns Dorman Trading, a full-service Futures Commission Merchant and Notice Registered Broker-Dealer with the National Futures Association for purposes of facilitating transactions of security futures. To learn more about MIAX please visit&nbsp;www.miaxglobal.com.&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MIAX introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The four new products are traded on the MIAX Futures Onyx electronic trading platform and cleared through MIAX Futures Clearing.&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Imported fertilizer is a vital input for global food production and with one third of all fertilizer traded by sea passing through the Strait of Hormuz, ongoing volatility in the region exposed significant vulnerabilities in the commodity's supply chain,\" said Thomas P. Gallagher, Chairman and Chief Executive Officer of MIAX. \"MIAX Futures' physically-settled fertilizer futures provide a transparent, exchange-traded mechanism for managing risk and establishing price discovery during times of uncertainty.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MIAX Launches Physically-settled Fertilizer Futures on MIAX Futures",
+            "item": "https://cryptocasinomedia.com/press-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5928844",
+    "slug": "miax-launches-physically-settled-fertilizer-futures-on-miax-futures-2026",
+    "title": "MIAX Launches Physically-settled Fertilizer Futures on MIAX Futures",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "MIAX",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/miax-launches-physically-settled-fertilizer-futures-on-miax-futures-302914807.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS683388/MIAX-New-Logo.jpg?id=OA3030387&p=facebook",
+    "excerpt": "Miami International Holdings, Inc. (MIAX®) (NYSE: MIAX), a technology-driven leader in building and operating regulated financial markets...",
+    "lede": "The four new products are traded on the MIAX Futures Onyx electronic trading platform and cleared through MIAX Futures Clearing.&nbsp;",
+    "body": [
+      "The four new products are traded on the MIAX Futures Onyx electronic trading platform and cleared through MIAX Futures Clearing.&nbsp;",
+      "\"Imported fertilizer is a vital input for global food production and with one third of all fertilizer traded by sea passing through the Strait of Hormuz, ongoing volatility in the region exposed significant vulnerabilities in the commodity's supply chain,\" said Thomas P. Gallagher, Chairman and Chief Executive Officer of MIAX. \"MIAX Futures' physically-settled fertilizer futures provide a transparent, exchange-traded mechanism for managing risk and establishing price discovery during times of uncertainty.\"",
+      "\"Volatility in global fertilizer markets reinforces the importance of risk-management tools and price transparency throughout the supply chain,\" said Roger Baker, Vice President, Crop Nutrients Product Line at CHS, a leading global agribusiness and the largest farmer-owned cooperative in the United States. \"Customers and suppliers benefit from having access to tools and strategies that can help manage risk as they make purchasing, production and marketing decisions.\"",
+      "\"MIAX Futures has worked closely with the agricultural industry for over a century, and we remain committed to supporting the needs of our customers with product and technology innovation,\" said Shelly Brown, Chief Strategy Officer of MIAX and Chief Executive Officer of MIAX Futures.",
+      "For more information, visit https://www.miaxglobal.com/fertilizer-futures-products.",
+      "About MIAXMiami International Holdings, Inc. (NYSE: MIAX) is a technology-driven leader in building and operating regulated financial markets across multiple asset classes and geographies. MIAX®&nbsp;operates eight exchanges across options, futures, equities and international markets including MIAX Options®, MIAX Pearl®, MIAX Emerald®, MIAX Sapphire®, MIAX Pearl Equities™, MIAX Futures®, The Bermuda Stock Exchange (BSX), and The International Stock Exchange (TISE). MIAX also owns Dorman Trading, a full-service Futures Commission Merchant and Notice Registered Broker-Dealer with the National Futures Association for purposes of facilitating transactions of security futures. To learn more about MIAX please visit&nbsp;www.miaxglobal.com.&nbsp;"
+    ]
+  }
+}

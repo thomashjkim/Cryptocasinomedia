@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026/data.json",
+  "title": "Vail Turns Up the Volume, Unveils First Wave of Artists for Its Biggest Music Season Yet — CryptoCasinoMedia",
+  "description": "With the first snowfall on Vail Mountain's peaks this week and snowmaking kicked off last night, anticipation for winter is building fast. This...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2015005/Vail-Mountain-Back-Bowis.jpg?id=OA3023554&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vail Turns Up the Volume, Unveils First Wave of Artists for Its Biggest Music Season Yet",
+        "description": "With the first snowfall on Vail Mountain's peaks this week and snowmaking kicked off last night, anticipation for winter is building fast. This...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2015005/Vail-Mountain-Back-Bowis.jpg?id=OA3023554&p=facebook",
+          "caption": "Vail Turns Up the Volume, Unveils First Wave of Artists for Its Biggest Music Season Yet",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Headliners and New VenuesKicking off the season on December 11, GRAMMY®-nominated, multi-platinum artist ILLENIUM&nbsp;will headline a marquee performance at the new Dobson Arena, ushering in a winter packed with music experiences designed for the mountains. With the potential for surprise performances throughout the weekend, fans will want to keep a close eye on social media at @VailMtn&nbsp;for artist announcements and unexpected moments. On January 16, Southern California DJ, producer and remix sensation Ian Asher&nbsp;takes over Dobson Arena. Best known for his viral electronic and house remixes, including the billion-stream \"Makeba\" remix that earned Remix of the Year honors, Asher represents the next generation of dance music talent and expands Vail's growing lineup of nationally recognized artists. Freshly transformed into a premier entertainment venue, Dobson Arena combines more than 56,000 square feet of state-of-the-art production capabilities with unmistakable alpine character, creating a concert experience unlike any other in the Rockies. \"There's nothing quite like live music in the mountains, and we're excited to bring even more of it to Vail this winter,\" said Shaydar Edelmann, vice president and chief operating officer of Vail Mountain. \"Working alongside the Town of Vail and our community partners, we're creating more opportunities for guests to come together and enjoy incredible music in a legendary setting.\" This winter builds on a breakout 2025/26 season, when Vail hosted on-mountain performances from globally recognized artists including SOFI TUKKER, Dillon Francis, Chris Lorenzo and John Summit. Always dreaming bigger, Vail is expanding its music footprint even further with seven on-mountain performances, three more than last season, plus two brand-new music venues. Following the success of last season's first-ever sunrise concert beneath the Legendary Back Bowls sign, Vail is once again pushing the boundaries of what an alpine music experience can be. Additional artists, venues and mountain activations will be unveiled throughout the season, giving fans new reasons to visit and new ways to experience music at elevation. Announcements will be released throughout the winter on @VailMtn.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Vail Turns Up the Volume, introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Headliners and New VenuesKicking off the season on December 11, GRAMMY®-nominated, multi-platinum artist ILLENIUM&nbsp;will headline a marquee performance at the new Dobson Arena, ushering in a winter packed with music experiences designed for the mountains. With the potential for surprise performances throughout the weekend, fans will want to keep a close eye on social media at @VailMtn&nbsp;for artist announcements and unexpected moments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On January 16, Southern California DJ, producer and remix sensation Ian Asher&nbsp;takes over Dobson Arena. Best known for his viral electronic and house remixes, including the billion-stream \"Makeba\" remix that earned Remix of the Year honors, Asher represents the next generation of dance music talent and expands Vail's growing lineup of nationally recognized artists."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vail Turns Up the Volume, Unveils First Wave of Artists for Its Biggest Music Season Yet",
+            "item": "https://cryptocasinomedia.com/press-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7147389",
+    "slug": "vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-sea-2026",
+    "title": "Vail Turns Up the Volume, Unveils First Wave of Artists for Its Biggest Music Season Yet",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Vail Turns Up the Volume,",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/vail-turns-up-the-volume-unveils-first-wave-of-artists-for-its-biggest-music-season-yet-302911397.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2015005/Vail-Mountain-Back-Bowis.jpg?id=OA3023554&p=facebook",
+    "excerpt": "With the first snowfall on Vail Mountain's peaks this week and snowmaking kicked off last night, anticipation for winter is building fast. This...",
+    "lede": "Headliners and New VenuesKicking off the season on December 11, GRAMMY®-nominated, multi-platinum artist ILLENIUM&nbsp;will headline a marquee performance at the new Dobson Arena, ushering in a winter packed with music experiences designed for the mountains. With the potential for surprise performances throughout the weekend, fans will want to keep a close eye on social media at @VailMtn&nbsp;for artist announcements and unexpected moments.",
+    "body": [
+      "Headliners and New VenuesKicking off the season on December 11, GRAMMY®-nominated, multi-platinum artist ILLENIUM&nbsp;will headline a marquee performance at the new Dobson Arena, ushering in a winter packed with music experiences designed for the mountains. With the potential for surprise performances throughout the weekend, fans will want to keep a close eye on social media at @VailMtn&nbsp;for artist announcements and unexpected moments.",
+      "On January 16, Southern California DJ, producer and remix sensation Ian Asher&nbsp;takes over Dobson Arena. Best known for his viral electronic and house remixes, including the billion-stream \"Makeba\" remix that earned Remix of the Year honors, Asher represents the next generation of dance music talent and expands Vail's growing lineup of nationally recognized artists.",
+      "Freshly transformed into a premier entertainment venue, Dobson Arena combines more than 56,000 square feet of state-of-the-art production capabilities with unmistakable alpine character, creating a concert experience unlike any other in the Rockies.",
+      "\"There's nothing quite like live music in the mountains, and we're excited to bring even more of it to Vail this winter,\" said Shaydar Edelmann, vice president and chief operating officer of Vail Mountain. \"Working alongside the Town of Vail and our community partners, we're creating more opportunities for guests to come together and enjoy incredible music in a legendary setting.\"",
+      "This winter builds on a breakout 2025/26 season, when Vail hosted on-mountain performances from globally recognized artists including SOFI TUKKER, Dillon Francis, Chris Lorenzo and John Summit. Always dreaming bigger, Vail is expanding its music footprint even further with seven on-mountain performances, three more than last season, plus two brand-new music venues.",
+      "Following the success of last season's first-ever sunrise concert beneath the Legendary Back Bowls sign, Vail is once again pushing the boundaries of what an alpine music experience can be. Additional artists, venues and mountain activations will be unveiled throughout the season, giving fans new reasons to visit and new ways to experience music at elevation. Announcements will be released throughout the winter on @VailMtn."
+    ]
+  }
+}

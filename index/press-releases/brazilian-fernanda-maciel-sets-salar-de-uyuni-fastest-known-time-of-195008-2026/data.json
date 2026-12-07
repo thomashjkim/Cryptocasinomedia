@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026/data.json",
+  "title": "Brazilian Fernanda Maciel Sets Salar de Uyuni Fastest Known Time of 19:50:08 — CryptoCasinoMedia",
+  "description": "Red Bull athlete Fernanda Maciel (Brazil) set a new overall fastest known time (FKT) across Bolivia's Salar de Uyuni, the world's largest salt...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2015052/SI202610150234.jpg?id=OA3023747&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brazilian Fernanda Maciel Sets Salar de Uyuni Fastest Known Time of 19:50:08",
+        "description": "Red Bull athlete Fernanda Maciel (Brazil) set a new overall fastest known time (FKT) across Bolivia's Salar de Uyuni, the world's largest salt...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2015052/SI202610150234.jpg?id=OA3023747&p=facebook",
+          "caption": "Brazilian Fernanda Maciel Sets Salar de Uyuni Fastest Known Time of 19:50:08",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Red Bull athlete Fernanda Maciel (Brazil) crossed 172.8 kilometres of Bolivia's Salar de Uyuni, the world's largest salt flat, more than 13 hours faster than the previous record The Llica-to-Uyuni route sits at approximately 3,700 metres above sea level, close to the 3,776-metre summit elevation of Mount Fuji. At that altitude, each breath delivers about 35 percent less oxygen than at sea level. The route has approximately 311 metres of positive elevation gain. Fernanda Maciel started at 05:00 on September 28, 2026, beneath the arch in Llica on the western side of the salt flat. Maciel navigated by phone along the route Leonardo used in 2023. A hailstorm had turned sections of the Salar de Uyuni into shallow water and mud, with hidden water-filled holes beneath the surface. Around kilometre 145, Maciel crossed a series of pools and stopped to change shoes and socks. Maciel's stomach began to struggle with food after the first 100 kilometres, and Maciel did not follow a fixed target pace. \"I had to adapt my legs to a pace where my body was comfortable running 170 kilometres at altitude in a desert,\" Maciel said. Maciel reached the road after 16 hours and 45 minutes of running. Maciel covered the final road section of approximately 27 kilometres at around 10 kilometres per hour, reaching Uyuni Cathedral at 00:50 on September 29, 2026.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Brazilian introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Red Bull athlete Fernanda Maciel (Brazil) crossed 172.8 kilometres of Bolivia's Salar de Uyuni, the world's largest salt flat, more than 13 hours faster than the previous record"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Llica-to-Uyuni route sits at approximately 3,700 metres above sea level, close to the 3,776-metre summit elevation of Mount Fuji. At that altitude, each breath delivers about 35 percent less oxygen than at sea level. The route has approximately 311 metres of positive elevation gain."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brazilian Fernanda Maciel Sets Salar de Uyuni Fastest Known Time of 19:50:08",
+            "item": "https://cryptocasinomedia.com/press-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9698886",
+    "slug": "brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-2026",
+    "title": "Brazilian Fernanda Maciel Sets Salar de Uyuni Fastest Known Time of 19:50:08",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Brazilian",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/brazilian-fernanda-maciel-sets-salar-de-uyuni-fastest-known-time-of-195008-302911404.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2015052/SI202610150234.jpg?id=OA3023747&p=facebook",
+    "excerpt": "Red Bull athlete Fernanda Maciel (Brazil) set a new overall fastest known time (FKT) across Bolivia's Salar de Uyuni, the world's largest salt...",
+    "lede": "Red Bull athlete Fernanda Maciel (Brazil) crossed 172.8 kilometres of Bolivia's Salar de Uyuni, the world's largest salt flat, more than 13 hours faster than the previous record",
+    "body": [
+      "Red Bull athlete Fernanda Maciel (Brazil) crossed 172.8 kilometres of Bolivia's Salar de Uyuni, the world's largest salt flat, more than 13 hours faster than the previous record",
+      "The Llica-to-Uyuni route sits at approximately 3,700 metres above sea level, close to the 3,776-metre summit elevation of Mount Fuji. At that altitude, each breath delivers about 35 percent less oxygen than at sea level. The route has approximately 311 metres of positive elevation gain.",
+      "Fernanda Maciel started at 05:00 on September 28, 2026, beneath the arch in Llica on the western side of the salt flat. Maciel navigated by phone along the route Leonardo used in 2023. A hailstorm had turned sections of the Salar de Uyuni into shallow water and mud, with hidden water-filled holes beneath the surface. Around kilometre 145, Maciel crossed a series of pools and stopped to change shoes and socks.",
+      "Maciel's stomach began to struggle with food after the first 100 kilometres, and Maciel did not follow a fixed target pace.",
+      "\"I had to adapt my legs to a pace where my body was comfortable running 170 kilometres at altitude in a desert,\" Maciel said.",
+      "Maciel reached the road after 16 hours and 45 minutes of running. Maciel covered the final road section of approximately 27 kilometres at around 10 kilometres per hour, reaching Uyuni Cathedral at 00:50 on September 29, 2026."
+    ]
+  }
+}

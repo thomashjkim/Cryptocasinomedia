@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/unisys-announces-3q26-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/unisys-announces-3q26-results-2026/data.json",
+  "title": "Unisys Announces 3Q26 Results — CryptoCasinoMedia",
+  "description": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3058295&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/unisys-announces-3q26-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Unisys Announces 3Q26 Results",
+        "description": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/unisys-announces-3q26-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3058295&p=facebook",
+          "caption": "Unisys Announces 3Q26 Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in constant currency(1) Technology Solutions & Services(13) (TS&S) revenue of $387.1 million, up 2.6% YoY, up 0.9% in constant currency Unisys increases 2026 full-year constant currency revenue guidance; reaffirms full-year non-GAAP operating profit(6) margin guidance Gross profit margin of 26.7%, up 120 basis points (bps) YoY Operating profit margin of 5.0% improved YoY; non-GAAP operating profit margin of 7.2%, improved 180 bps YoY",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Unisys introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in constant currency(1)"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Unisys Announces 3Q26 Results",
+            "item": "https://cryptocasinomedia.com/press-releases/unisys-announces-3q26-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7300061",
+    "slug": "unisys-announces-3q26-results-2026",
+    "title": "Unisys Announces 3Q26 Results",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Unisys",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/unisys-announces-3q26-results-302929621.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3058295&p=facebook",
+    "excerpt": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in...",
+    "lede": "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance",
+    "body": [
+      "Unisys Continues Strong New Business Signings and Raises Full-Year Revenue Guidance",
+      "Revenue of $471.5 million, up 2.5% year over year (YoY), up 0.6% in constant currency(1)",
+      "Technology Solutions & Services(13) (TS&S) revenue of $387.1 million, up 2.6% YoY, up 0.9% in constant currency",
+      "Unisys increases 2026 full-year constant currency revenue guidance; reaffirms full-year non-GAAP operating profit(6) margin guidance",
+      "Gross profit margin of 26.7%, up 120 basis points (bps) YoY",
+      "Operating profit margin of 5.0% improved YoY; non-GAAP operating profit margin of 7.2%, improved 180 bps YoY"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026/data.json",
+  "title": "Index Industries Raises $50 Million in Funding to Reinvent How the World Invests in Real Estate — CryptoCasinoMedia",
+  "description": "Index Industries emerges from stealth with a $50 million seed round led by Lightspeed Venture Partners, with participation from Polychain...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2031123/index-industries.jpg?id=OA3067970&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Index Industries Raises $50 Million in Funding to Reinvent How the World Invests in Real Estate",
+        "description": "Index Industries emerges from stealth with a $50 million seed round led by Lightspeed Venture Partners, with participation from Polychain...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2031123/index-industries.jpg?id=OA3067970&p=facebook",
+          "caption": "Index Industries Raises $50 Million in Funding to Reinvent How the World Invests in Real Estate",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "U.S. housing is a $55 trillion market, making it one of the largest asset classes in the U.S. Yet despite its scale, broad-based investment exposure to U.S. home prices has remained difficult to access through traditional financial products. Index Industries was founded to close that gap. Index Industries' first offering will be the U.S. Home Price Index (USHP Index), a proprietary benchmark for U.S. home prices. Calculated daily, it integrates data from the major housing indices into a single national measure, providing a continuous and comprehensive read on home prices. The index is intended to support housing-market research, reporting, and portfolio monitoring and housing-related financial products. Index Industries is co-founded by Josh Rosenthal, who joins as CEO following his role as President and General Partner of Polychain Capital, and Brian Hardecker, a former Principal at Blackstone and the Founder and CEO of Longmark, a leading residential real estate platform formed in 2021 that has $2 billion in assets under management. Index Industries combines two worlds of expertise to bring breakthrough tokenization technology to new real estate assets. \"Indexing is one of the most important and least celebrated innovations in modern finance. It reduces the expertise and cost barriers to investing in an entire market, which is what U.S. housing needs,\" said Josh Rosenthal, co-founder & CEO of Index Industries. \"I've spent my career looking for industry-shaping financial technology, and Index Industries is exactly that. It has the potential to change how the world sees housing: not just as a roof over your head or something that is out of reach, but as an investable asset class.\" \"U.S. housing is a massive market. It accounts for roughly a quarter of the aggregate value of the U.S. economy, yet it draws far less attention because there haven't been accessible ways to take a position in it,\" said Brian Hardecker, co-founder and chairman of Index Industries and CEO of Longmark Group. \"Housing is uniquely inflation-protected, uncorrelated to other asset classes, and has arguably been one of the most stable paths to wealth accumulation. It hasn't seen the benefits of financial innovation that other sectors have. That's beginning to change with USHP, and we're proud to play a role.\" \"Real estate is one of tokenization's biggest opportunities, but bringing a $55 trillion asset class onchain requires traditional institutional infrastructure no crypto-native team has ever had. That's the gap Index Industries closes. It's rare to see two worlds of expertise converge at this caliber: traditional institutional rigor paired with scalable, secure, compliant technology that will unlock access and liquidity for the world's largest asset class. Index Industries' partnership with Longmark made leading this investment an easy decision for Lightspeed,\" said Justin Overdorff, Partner at Lightspeed Venture Partners.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Index introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. housing is a $55 trillion market, making it one of the largest asset classes in the U.S. Yet despite its scale, broad-based investment exposure to U.S. home prices has remained difficult to access through traditional financial products. Index Industries was founded to close that gap."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Index Industries' first offering will be the U.S. Home Price Index (USHP Index), a proprietary benchmark for U.S. home prices. Calculated daily, it integrates data from the major housing indices into a single national measure, providing a continuous and comprehensive read on home prices. The index is intended to support housing-market research, reporting, and portfolio monitoring and housing-related financial products."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Index Industries Raises $50 Million in Funding to Reinvent How the World Invests in Real Estate",
+            "item": "https://cryptocasinomedia.com/press-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2208864",
+    "slug": "index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-2026",
+    "title": "Index Industries Raises $50 Million in Funding to Reinvent How the World Invests in Real Estate",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Index",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/index-industries-raises-50-million-in-funding-to-reinvent-how-the-world-invests-in-real-estate-302935231.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2031123/index-industries.jpg?id=OA3067970&p=facebook",
+    "excerpt": "Index Industries emerges from stealth with a $50 million seed round led by Lightspeed Venture Partners, with participation from Polychain...",
+    "lede": "U.S. housing is a $55 trillion market, making it one of the largest asset classes in the U.S. Yet despite its scale, broad-based investment exposure to U.S. home prices has remained difficult to access through traditional financial products. Index Industries was founded to close that gap.",
+    "body": [
+      "U.S. housing is a $55 trillion market, making it one of the largest asset classes in the U.S. Yet despite its scale, broad-based investment exposure to U.S. home prices has remained difficult to access through traditional financial products. Index Industries was founded to close that gap.",
+      "Index Industries' first offering will be the U.S. Home Price Index (USHP Index), a proprietary benchmark for U.S. home prices. Calculated daily, it integrates data from the major housing indices into a single national measure, providing a continuous and comprehensive read on home prices. The index is intended to support housing-market research, reporting, and portfolio monitoring and housing-related financial products.",
+      "Index Industries is co-founded by Josh Rosenthal, who joins as CEO following his role as President and General Partner of Polychain Capital, and Brian Hardecker, a former Principal at Blackstone and the Founder and CEO of Longmark, a leading residential real estate platform formed in 2021 that has $2 billion in assets under management. Index Industries combines two worlds of expertise to bring breakthrough tokenization technology to new real estate assets.",
+      "\"Indexing is one of the most important and least celebrated innovations in modern finance. It reduces the expertise and cost barriers to investing in an entire market, which is what U.S. housing needs,\" said Josh Rosenthal, co-founder & CEO of Index Industries. \"I've spent my career looking for industry-shaping financial technology, and Index Industries is exactly that. It has the potential to change how the world sees housing: not just as a roof over your head or something that is out of reach, but as an investable asset class.\"",
+      "\"U.S. housing is a massive market. It accounts for roughly a quarter of the aggregate value of the U.S. economy, yet it draws far less attention because there haven't been accessible ways to take a position in it,\" said Brian Hardecker, co-founder and chairman of Index Industries and CEO of Longmark Group. \"Housing is uniquely inflation-protected, uncorrelated to other asset classes, and has arguably been one of the most stable paths to wealth accumulation. It hasn't seen the benefits of financial innovation that other sectors have. That's beginning to change with USHP, and we're proud to play a role.\"",
+      "\"Real estate is one of tokenization's biggest opportunities, but bringing a $55 trillion asset class onchain requires traditional institutional infrastructure no crypto-native team has ever had. That's the gap Index Industries closes. It's rare to see two worlds of expertise converge at this caliber: traditional institutional rigor paired with scalable, secure, compliant technology that will unlock access and liquidity for the world's largest asset class. Index Industries' partnership with Longmark made leading this investment an easy decision for Lightspeed,\" said Justin Overdorff, Partner at Lightspeed Venture Partners."
+    ]
+  }
+}

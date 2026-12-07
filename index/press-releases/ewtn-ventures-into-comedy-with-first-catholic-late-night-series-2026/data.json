@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026/data.json",
+  "title": "EWTN Ventures into Comedy with First Catholic 'Late-Night' Series — CryptoCasinoMedia",
+  "description": "EWTN Global Catholic Network is entering a new genre with the premiere of EWTN Studios' latest original series, It's Not Too Late with Paul...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039978/Hosted-by-a-bankruptcy-lawyer-turned-comedian-EWTN-Studios-latest-original-series-Its-Not-Too-Late.jpg?id=OA3092187&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EWTN Ventures into Comedy with First Catholic 'Late-Night' Series",
+        "description": "EWTN Global Catholic Network is entering a new genre with the premiere of EWTN Studios' latest original series, It's Not Too Late with Paul...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039978/Hosted-by-a-bankruptcy-lawyer-turned-comedian-EWTN-Studios-latest-original-series-Its-Not-Too-Late.jpg?id=OA3092187&p=facebook",
+          "caption": "EWTN Ventures into Comedy with First Catholic 'Late-Night' Series",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "It's&nbsp;Not Too Late with Paul Laudiero&nbsp;debuts Nov. 20 on EWTN+ with a Catholic twist on the comedy talk show experience to deliver high-energy entertainment for the whole family. It's Not Too Late with Paul Laudiero is where comedy, culture, and Catholicism collide on EWTN+ smart app and EWTN.com. Featuring celebrity interviews, stand-up comedy, audience games, and inspiring stories,&nbsp;It's&nbsp;Not Too Late with Paul Laudiero&nbsp;delivers&nbsp;the spontaneity of traditional late-night television while remaining rooted in faith and family values. \"It's Not Too Late&nbsp;is really about good storytelling and engaging the viewer,\" said Peter Gagnon, President of EWTN Studios. \"The truths of the faith can be presented in a number of ways, and a late-night-style talk show, especially with guests who are living out their faith, can be another way to help people encounter those truths.\" The new series marks EWTN's foray into the late-night style of entertainment with a Catholic twist, tapping the 30-something, fast-talking Italian American Laudiero to connect with a multigenerational audience. \"Viewers often tell us they are looking for entertainment that families can watch together,\" Gagnon said. \"Paul is smart, funny, and has a heart for evangelizing in creative ways. He brings a unique energy to the show while remaining grounded in the joy and beauty of the Catholic faith.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has EWTN introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It's&nbsp;Not Too Late with Paul Laudiero&nbsp;debuts Nov. 20 on EWTN+ with a Catholic twist on the comedy talk show experience to deliver high-energy entertainment for the whole family."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It's Not Too Late with Paul Laudiero is where comedy, culture, and Catholicism collide on EWTN+ smart app and EWTN.com."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EWTN Ventures into Comedy with First Catholic 'Late-Night' Series",
+            "item": "https://cryptocasinomedia.com/press-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1631",
+    "slug": "ewtn-ventures-into-comedy-with-first-catholic-late-night-series-2026",
+    "title": "EWTN Ventures into Comedy with First Catholic 'Late-Night' Series",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "EWTN",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ewtn-ventures-into-comedy-with-first-catholic-late-night-series-302945852.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039978/Hosted-by-a-bankruptcy-lawyer-turned-comedian-EWTN-Studios-latest-original-series-Its-Not-Too-Late.jpg?id=OA3092187&p=facebook",
+    "excerpt": "EWTN Global Catholic Network is entering a new genre with the premiere of EWTN Studios' latest original series, It's Not Too Late with Paul...",
+    "lede": "It's&nbsp;Not Too Late with Paul Laudiero&nbsp;debuts Nov. 20 on EWTN+ with a Catholic twist on the comedy talk show experience to deliver high-energy entertainment for the whole family.",
+    "body": [
+      "It's&nbsp;Not Too Late with Paul Laudiero&nbsp;debuts Nov. 20 on EWTN+ with a Catholic twist on the comedy talk show experience to deliver high-energy entertainment for the whole family.",
+      "It's Not Too Late with Paul Laudiero is where comedy, culture, and Catholicism collide on EWTN+ smart app and EWTN.com.",
+      "Featuring celebrity interviews, stand-up comedy, audience games, and inspiring stories,&nbsp;It's&nbsp;Not Too Late with Paul Laudiero&nbsp;delivers&nbsp;the spontaneity of traditional late-night television while remaining rooted in faith and family values.",
+      "\"It's Not Too Late&nbsp;is really about good storytelling and engaging the viewer,\" said Peter Gagnon, President of EWTN Studios. \"The truths of the faith can be presented in a number of ways, and a late-night-style talk show, especially with guests who are living out their faith, can be another way to help people encounter those truths.\"",
+      "The new series marks EWTN's foray into the late-night style of entertainment with a Catholic twist, tapping the 30-something, fast-talking Italian American Laudiero to connect with a multigenerational audience.",
+      "\"Viewers often tell us they are looking for entertainment that families can watch together,\" Gagnon said. \"Paul is smart, funny, and has a heart for evangelizing in creative ways. He brings a unique energy to the show while remaining grounded in the joy and beauty of the Catholic faith.\""
+    ]
+  }
+}

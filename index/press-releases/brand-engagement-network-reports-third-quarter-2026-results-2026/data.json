@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/brand-engagement-network-reports-third-quarter-2026-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/brand-engagement-network-reports-third-quarter-2026-results-2026/data.json",
+  "title": "Brand Engagement Network Reports Third Quarter 2026 Results — CryptoCasinoMedia",
+  "description": "Brand Engagement Network Inc. (Nasdaq: BNAI) (\"BEN\"), the Engagement AI Company, today reported results for the third quarter ended September...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1714005/Brand-Engagement-Network-LOGO.jpg?id=OA3095606&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/brand-engagement-network-reports-third-quarter-2026-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Brand Engagement Network Reports Third Quarter 2026 Results",
+        "description": "Brand Engagement Network Inc. (Nasdaq: BNAI) (\"BEN\"), the Engagement AI Company, today reported results for the third quarter ended September...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/brand-engagement-network-reports-third-quarter-2026-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1714005/Brand-Engagement-Network-LOGO.jpg?id=OA3095606&p=facebook",
+          "caption": "Brand Engagement Network Reports Third Quarter 2026 Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "\"In the third quarter, we expanded our revenue base and began integrating our AI into our&nbsp;MYDAS advertising platform, which supports more than 1,000 media brands,\" said Tyler Luck, Co-Founder and Chief Executive Officer. \"We streamlined operations, delivered our first AI results inside MYDAS, and demonstrated at IBC in Amsterdam how a commercial break can become a conversation. We are focused on strengthening the foundation for growth across the combined business.\" Revenue and margin. Revenue increased primarily due to the addition of the MYDAS advertising platform, acquired on June 30, 2026. Gross profit was $1.35 million, a 69% gross margin, reflecting the combined business's software-based revenue. Expenses and net loss. Operating expenses were $2.9 million, including $1.26 million of non-cash depreciation and amortization, up from $0.93 million a year earlier, mainly due to intangibles related to the June 30, 2026 acquisition. Net loss included a $0.4 million gain on debt extinguishment, primarily from settlements of legacy payables. Net loss per basic and diluted share was $(0.17).Year to date. For the nine months ended September 30, 2026, revenue was $2.2 million, compared with $75,000 a year earlier, reflecting the contribution of the MYDAS advertising platform since the acquisition closed on June 30, 2026. Net loss for the nine months was $7.7 million, compared with $5.2 million a year earlier. Balance sheet. Total liabilities were $12.1 million as of September 30, 2026, compared with $11.8 million at December 31, 2025, reflecting liabilities assumed in the June 30, 2026 acquisition. Accounts payable, accrued expenses and short-term debt declined by approximately $4.0 million in aggregate over the same period. BEN agreed to settle a legacy payable of approximately $1.3 million with Evora Partners for $825,000, payable in installments through December 2026. In September 2026, BEN entered into a $1.05 million private placement of common stock at $8.50 per share, funded in monthly installments through February 2027, with warrants covering 100% of the shares at an exercise price of $8.50 per share. In the fourth quarter, BEN is focused on integrating the MYDAS business, bringing AI to its media customers and building advertising on its transportation network as it works toward profitability. At the request of MYDAS media customers, additional AI use cases, including support-ticket sorting and ad copy rotation, are now in testing. \"What excites me most is that our media customers are now asking for more AI,\" Luck said. \"When customers pull new use cases into testing, it tells us we are building something the market wants. We look forward to carrying that momentum into 2027.\" A detailed discussion of BEN's results is included in its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, available at www.sec.gov&nbsp;and on the Company's investor relations website.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Brand Engagement Network introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"In the third quarter, we expanded our revenue base and began integrating our AI into our&nbsp;MYDAS advertising platform, which supports more than 1,000 media brands,\" said Tyler Luck, Co-Founder and Chief Executive Officer. \"We streamlined operations, delivered our first AI results inside MYDAS, and demonstrated at IBC in Amsterdam how a commercial break can become a conversation. We are focused on strengthening the foundation for growth across the combined business.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Revenue and margin. Revenue increased primarily due to the addition of the MYDAS advertising platform, acquired on June 30, 2026. Gross profit was $1.35 million, a 69% gross margin, reflecting the combined business's software-based revenue."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Brand Engagement Network Reports Third Quarter 2026 Results",
+            "item": "https://cryptocasinomedia.com/press-releases/brand-engagement-network-reports-third-quarter-2026-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6994575",
+    "slug": "brand-engagement-network-reports-third-quarter-2026-results-2026",
+    "title": "Brand Engagement Network Reports Third Quarter 2026 Results",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Brand Engagement Network",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/brand-engagement-network-reports-third-quarter-2026-results-302947983.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1714005/Brand-Engagement-Network-LOGO.jpg?id=OA3095606&p=facebook",
+    "excerpt": "Brand Engagement Network Inc. (Nasdaq: BNAI) (\"BEN\"), the Engagement AI Company, today reported results for the third quarter ended September...",
+    "lede": "\"In the third quarter, we expanded our revenue base and began integrating our AI into our&nbsp;MYDAS advertising platform, which supports more than 1,000 media brands,\" said Tyler Luck, Co-Founder and Chief Executive Officer. \"We streamlined operations, delivered our first AI results inside MYDAS, and demonstrated at IBC in Amsterdam how a commercial break can become a conversation. We are focused on strengthening the foundation for growth across the combined business.\"",
+    "body": [
+      "\"In the third quarter, we expanded our revenue base and began integrating our AI into our&nbsp;MYDAS advertising platform, which supports more than 1,000 media brands,\" said Tyler Luck, Co-Founder and Chief Executive Officer. \"We streamlined operations, delivered our first AI results inside MYDAS, and demonstrated at IBC in Amsterdam how a commercial break can become a conversation. We are focused on strengthening the foundation for growth across the combined business.\"",
+      "Revenue and margin. Revenue increased primarily due to the addition of the MYDAS advertising platform, acquired on June 30, 2026. Gross profit was $1.35 million, a 69% gross margin, reflecting the combined business's software-based revenue.",
+      "Expenses and net loss. Operating expenses were $2.9 million, including $1.26 million of non-cash depreciation and amortization, up from $0.93 million a year earlier, mainly due to intangibles related to the June 30, 2026 acquisition. Net loss included a $0.4 million gain on debt extinguishment, primarily from settlements of legacy payables. Net loss per basic and diluted share was $(0.17).Year to date. For the nine months ended September 30, 2026, revenue was $2.2 million, compared with $75,000 a year earlier, reflecting the contribution of the MYDAS advertising platform since the acquisition closed on June 30, 2026. Net loss for the nine months was $7.7 million, compared with $5.2 million a year earlier.",
+      "Balance sheet. Total liabilities were $12.1 million as of September 30, 2026, compared with $11.8 million at December 31, 2025, reflecting liabilities assumed in the June 30, 2026 acquisition. Accounts payable, accrued expenses and short-term debt declined by approximately $4.0 million in aggregate over the same period. BEN agreed to settle a legacy payable of approximately $1.3 million with Evora Partners for $825,000, payable in installments through December 2026. In September 2026, BEN entered into a $1.05 million private placement of common stock at $8.50 per share, funded in monthly installments through February 2027, with warrants covering 100% of the shares at an exercise price of $8.50 per share.",
+      "In the fourth quarter, BEN is focused on integrating the MYDAS business, bringing AI to its media customers and building advertising on its transportation network as it works toward profitability. At the request of MYDAS media customers, additional AI use cases, including support-ticket sorting and ad copy rotation, are now in testing. \"What excites me most is that our media customers are now asking for more AI,\" Luck said. \"When customers pull new use cases into testing, it tells us we are building something the market wants. We look forward to carrying that momentum into 2027.\"",
+      "A detailed discussion of BEN's results is included in its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, available at www.sec.gov&nbsp;and on the Company's investor relations website."
+    ]
+  }
+}

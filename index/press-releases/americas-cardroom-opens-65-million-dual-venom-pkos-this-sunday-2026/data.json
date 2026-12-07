@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026/data.json",
+  "title": "Americas Cardroom Opens $6.5 Million Dual Venom PKOs This Sunday — CryptoCasinoMedia",
+  "description": "Americas Cardroom will launch its Dual Venom PKO tournaments this Sunday, October 4, with $6.5 million guaranteed. The $5 million guaranteed...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2001188/Americas-Cardroom-1.jpg?id=OA2983736&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Americas Cardroom Opens $6.5 Million Dual Venom PKOs This Sunday",
+        "description": "Americas Cardroom will launch its Dual Venom PKO tournaments this Sunday, October 4, with $6.5 million guaranteed. The $5 million guaranteed...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2001188/Americas-Cardroom-1.jpg?id=OA2983736&p=facebook",
+          "caption": "Americas Cardroom Opens $6.5 Million Dual Venom PKOs This Sunday",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The Sunday schedule also includes the $25,000 guaranteed Ladies Online Championship. Both events carry a $2,650 buy-in. The PLO tournament ties the largest PLO PKO guarantee in Americas Cardroom history. Players compete for tournament prize money and collect bounties by eliminating opponents; individual NLH bounties can reach tens of thousands of dollars. Five Day 1 flights are scheduled for each tournament on October 4, 8, 11, 15 and 18, all at 1:05 p.m. ET. Day 2 takes place Monday, October 19, and both final tables are scheduled for Wednesday, October 21. Venom Fever satellites are underway and run through October 18. Qualification options include Direct Satellites, Mega Satellites and Survivor Flips Step Satellites. Mega Satellite paths start at $0, and Survivor Flips Step Satellites begin at $0.80. The Ladies Online Championship follows at 2:05 p.m. ET this Sunday. The ladies-only event has a $215 buy-in, $25,000 guaranteed and a championship trophy for the winner. Two earlier satellites each guarantee five Ladies Championship seats: a $22 Turbo at 11:05 a.m. ET and a $21 Hyper at 12:30 p.m. ET.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Americas introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Sunday schedule also includes the $25,000 guaranteed Ladies Online Championship."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both events carry a $2,650 buy-in. The PLO tournament ties the largest PLO PKO guarantee in Americas Cardroom history. Players compete for tournament prize money and collect bounties by eliminating opponents; individual NLH bounties can reach tens of thousands of dollars."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Americas Cardroom Opens $6.5 Million Dual Venom PKOs This Sunday",
+            "item": "https://cryptocasinomedia.com/press-releases/americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4028806",
+    "slug": "americas-cardroom-opens-65-million-dual-venom-pkos-this-sunday-2026",
+    "title": "Americas Cardroom Opens $6.5 Million Dual Venom PKOs This Sunday",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Americas",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/americas-cardroom-opens-6-5-million-dual-venom-pkos-this-sunday-302896702.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2001188/Americas-Cardroom-1.jpg?id=OA2983736&p=facebook",
+    "excerpt": "Americas Cardroom will launch its Dual Venom PKO tournaments this Sunday, October 4, with $6.5 million guaranteed. The $5 million guaranteed...",
+    "lede": "The Sunday schedule also includes the $25,000 guaranteed Ladies Online Championship.",
+    "body": [
+      "The Sunday schedule also includes the $25,000 guaranteed Ladies Online Championship.",
+      "Both events carry a $2,650 buy-in. The PLO tournament ties the largest PLO PKO guarantee in Americas Cardroom history. Players compete for tournament prize money and collect bounties by eliminating opponents; individual NLH bounties can reach tens of thousands of dollars.",
+      "Five Day 1 flights are scheduled for each tournament on October 4, 8, 11, 15 and 18, all at 1:05 p.m. ET. Day 2 takes place Monday, October 19, and both final tables are scheduled for Wednesday, October 21.",
+      "Venom Fever satellites are underway and run through October 18. Qualification options include Direct Satellites, Mega Satellites and Survivor Flips Step Satellites. Mega Satellite paths start at $0, and Survivor Flips Step Satellites begin at $0.80.",
+      "The Ladies Online Championship follows at 2:05 p.m. ET this Sunday. The ladies-only event has a $215 buy-in, $25,000 guaranteed and a championship trophy for the winner.",
+      "Two earlier satellites each guarantee five Ladies Championship seats: a $22 Turbo at 11:05 a.m. ET and a $21 Hyper at 12:30 p.m. ET."
+    ]
+  }
+}

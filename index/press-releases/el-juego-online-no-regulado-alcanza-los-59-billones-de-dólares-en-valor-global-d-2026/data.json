@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026/data.json",
+  "title": "El juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas — CryptoCasinoMedia",
+  "description": "Un nuevo análisis de Gaming Compliance International revela que el juego online no regulado alcanzó los 5,9 billones de dólares en valor global...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/2979874/5970168/GCI_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "El juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+        "description": "Un nuevo análisis de Gaming Compliance International revela que el juego online no regulado alcanzó los 5,9 billones de dólares en valor global...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/2979874/5970168/GCI_Logo.jpg?p=facebook",
+          "caption": "El juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "- El problema del billón de dólares: el juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas Los operadores no regulados dominan los mercados globales a medida que la actividad del consumidor se desplaza a través de un ecosistema fragmentado de tres sectores Mercados globales dominados por la falta de regulación El análisis global de GCI, resumido en un nuevo informe, GCI Online Gaming 2025: Global, muestra que el mercado promedio de juegos en línea está estructuralmente desequilibrado: Esto refleja la distribución global de la cuota de mercado de los ingresos brutos del juego (GGR), lo que demuestra que la mayor parte de los ingresos generados por los consumidores fluye fuera de los entornos regulados, sujetos a impuestos y controlados. No se trata de un asunto menor: el sector no regulado domina el mercado. Existe un único mercado que engloba industrias reguladas y no reguladas que compiten por el mismo público, atención y gasto. Sin embargo, esta consideración de dos sectores ya no es suficiente. Una tercera categoría —el juego no reconocido— ha surgido ahora a gran escala.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has El introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "- El problema del billón de dólares: el juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los operadores no regulados dominan los mercados globales a medida que la actividad del consumidor se desplaza a través de un ecosistema fragmentado de tres sectores"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "El juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+            "item": "https://cryptocasinomedia.com/press-releases/el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-296460",
+    "slug": "el-juego-online-no-regulado-alcanza-los-59-billones-de-dólares-en-valor-global-d-2026",
+    "title": "El juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "El",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/el-juego-online-no-regulado-alcanza-los-5-9-billones-de-dolares-en-valor-global-de-apuestas-302773439.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/2979874/5970168/GCI_Logo.jpg?p=facebook",
+    "excerpt": "Un nuevo análisis de Gaming Compliance International revela que el juego online no regulado alcanzó los 5,9 billones de dólares en valor global...",
+    "lede": "- El problema del billón de dólares: el juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+    "body": [
+      "- El problema del billón de dólares: el juego online no regulado alcanza los 5,9 billones de dólares en valor global de apuestas",
+      "Los operadores no regulados dominan los mercados globales a medida que la actividad del consumidor se desplaza a través de un ecosistema fragmentado de tres sectores",
+      "Mercados globales dominados por la falta de regulación",
+      "El análisis global de GCI, resumido en un nuevo informe, GCI Online Gaming 2025: Global, muestra que el mercado promedio de juegos en línea está estructuralmente desequilibrado:",
+      "Esto refleja la distribución global de la cuota de mercado de los ingresos brutos del juego (GGR), lo que demuestra que la mayor parte de los ingresos generados por los consumidores fluye fuera de los entornos regulados, sujetos a impuestos y controlados. No se trata de un asunto menor: el sector no regulado domina el mercado.",
+      "Existe un único mercado que engloba industrias reguladas y no reguladas que compiten por el mismo público, atención y gasto. Sin embargo, esta consideración de dos sectores ya no es suficiente. Una tercera categoría —el juego no reconocido— ha surgido ahora a gran escala."
+    ]
+  }
+}

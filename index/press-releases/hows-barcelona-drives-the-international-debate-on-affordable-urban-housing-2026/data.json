@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026/data.json",
+  "title": "HOWS Barcelona drives the international debate on affordable urban housing — CryptoCasinoMedia",
+  "description": "Housing World Summit, the new international congress on urban and affordable housing hosted by the Barcelona City Council and organized by Fira...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039707/00013.jpg?id=OA3091286&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HOWS Barcelona drives the international debate on affordable urban housing",
+        "description": "Housing World Summit, the new international congress on urban and affordable housing hosted by the Barcelona City Council and organized by Fira...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039707/00013.jpg?id=OA3091286&p=facebook",
+          "caption": "HOWS Barcelona drives the international debate on affordable urban housing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The program, featured 39 sessions structured around five topics (Urban Planning & Land Policy; Housing Regulation; Social and Affordable Housing; Building Innovation; and Renovation, Retrofit & Reuse), addressed every dimension of housing, from land availability and the regulation of rental markets strained by tourism and speculation to public, cooperative and co-housing models, new financing schemes, industrialized construction and the rehabilitation of existing housing stock. Among the 109 speakers were Anne Hidalgo, former Mayor of Paris and Global Ambassador of the Global Covenant of Mayors for Climate & Energy; Anna Minton, author and Reader in Architecture at the University of East London; and Anacláudia Rossbach, Executive Director of UN-Habitat, together with the mayors of Milan, Giuseppe Sala; Budapest, Gergely Karácsony; and Atlanta, Andre Dickens; and Eamon Ryan, Chair of the Housing Advisory Board of the European Commission. HOWS Barcelona held the Housing Mayors Meeting, a closed-door working session bringing together mayors and senior housing officials from international cities, and the Housing Mayors Roundtable, an open discussion with mayors and global urban leaders led by the Mayor of Barcelona, Jaume Collboni. The program also incorporated the Barcelona Housing and Renovation Forum (FHAR), previously held as a standalone event over four editions. HOWS Barcelona is hosted by the Barcelona City Council and supported by the European Union, the Spanish Ministry of Housing and Urban Agenda, and the Government of Catalonia, and is held in collaboration with the Barcelona Metropolitan Area (AMB), the European Investment Bank (EIB), C40 Cities, UN-Habitat and Metropolis. The summit was held alongside Smart City Expo World Congress, Tomorrow.Mobility World Congress –organized with EIT Urban Mobility–, Tomorrow.Blue Economy, the Barcelona Deep Tech Summit and the Barcelona Cybersecurity Congress, which together gathered 29,721 attendees and 1,276 exhibitors. Der Housing World Summit, der neue internationale Kongress zum Thema städtisches und bezahlbares Wohnen, der vom Stadtrat von Barcelona veranstaltet...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has HOWS introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The program, featured 39 sessions structured around five topics (Urban Planning & Land Policy; Housing Regulation; Social and Affordable Housing; Building Innovation; and Renovation, Retrofit & Reuse), addressed every dimension of housing, from land availability and the regulation of rental markets strained by tourism and speculation to public, cooperative and co-housing models, new financing schemes, industrialized construction and the rehabilitation of existing housing stock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Among the 109 speakers were Anne Hidalgo, former Mayor of Paris and Global Ambassador of the Global Covenant of Mayors for Climate & Energy; Anna Minton, author and Reader in Architecture at the University of East London; and Anacláudia Rossbach, Executive Director of UN-Habitat, together with the mayors of Milan, Giuseppe Sala; Budapest, Gergely Karácsony; and Atlanta, Andre Dickens; and Eamon Ryan, Chair of the Housing Advisory Board of the European Commission."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HOWS Barcelona drives the international debate on affordable urban housing",
+            "item": "https://cryptocasinomedia.com/press-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2363707",
+    "slug": "hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-2026",
+    "title": "HOWS Barcelona drives the international debate on affordable urban housing",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "HOWS",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hows-barcelona-drives-the-international-debate-on-affordable-urban-housing-302945183.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039707/00013.jpg?id=OA3091286&p=facebook",
+    "excerpt": "Housing World Summit, the new international congress on urban and affordable housing hosted by the Barcelona City Council and organized by Fira...",
+    "lede": "The program, featured 39 sessions structured around five topics (Urban Planning & Land Policy; Housing Regulation; Social and Affordable Housing; Building Innovation; and Renovation, Retrofit & Reuse), addressed every dimension of housing, from land availability and the regulation of rental markets strained by tourism and speculation to public, cooperative and co-housing models, new financing schemes, industrialized construction and the rehabilitation of existing housing stock.",
+    "body": [
+      "The program, featured 39 sessions structured around five topics (Urban Planning & Land Policy; Housing Regulation; Social and Affordable Housing; Building Innovation; and Renovation, Retrofit & Reuse), addressed every dimension of housing, from land availability and the regulation of rental markets strained by tourism and speculation to public, cooperative and co-housing models, new financing schemes, industrialized construction and the rehabilitation of existing housing stock.",
+      "Among the 109 speakers were Anne Hidalgo, former Mayor of Paris and Global Ambassador of the Global Covenant of Mayors for Climate & Energy; Anna Minton, author and Reader in Architecture at the University of East London; and Anacláudia Rossbach, Executive Director of UN-Habitat, together with the mayors of Milan, Giuseppe Sala; Budapest, Gergely Karácsony; and Atlanta, Andre Dickens; and Eamon Ryan, Chair of the Housing Advisory Board of the European Commission.",
+      "HOWS Barcelona held the Housing Mayors Meeting, a closed-door working session bringing together mayors and senior housing officials from international cities, and the Housing Mayors Roundtable, an open discussion with mayors and global urban leaders led by the Mayor of Barcelona, Jaume Collboni. The program also incorporated the Barcelona Housing and Renovation Forum (FHAR), previously held as a standalone event over four editions.",
+      "HOWS Barcelona is hosted by the Barcelona City Council and supported by the European Union, the Spanish Ministry of Housing and Urban Agenda, and the Government of Catalonia, and is held in collaboration with the Barcelona Metropolitan Area (AMB), the European Investment Bank (EIB), C40 Cities, UN-Habitat and Metropolis.",
+      "The summit was held alongside Smart City Expo World Congress, Tomorrow.Mobility World Congress –organized with EIT Urban Mobility–, Tomorrow.Blue Economy, the Barcelona Deep Tech Summit and the Barcelona Cybersecurity Congress, which together gathered 29,721 attendees and 1,276 exhibitors.",
+      "Der Housing World Summit, der neue internationale Kongress zum Thema städtisches und bezahlbares Wohnen, der vom Stadtrat von Barcelona veranstaltet..."
+    ]
+  }
+}

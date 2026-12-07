@@ -1,0 +1,179 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/data.json",
+  "title": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements — CryptoCasinoMedia",
+  "description": "Online poker flagship ACR Poker has integrated TRON TRC20 and Coinbase's Base Layer-2 network into its cashier, dramatically reducing gas fees for USDT and ETH depositors.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
+        "description": "Online poker flagship ACR Poker has integrated TRON TRC20 and Coinbase's Base Layer-2 network into its cashier, dramatically reducing gas fees for USDT and ETH depositors.",
+        "datePublished": "2026-11-17T15:30:00Z",
+        "dateModified": "2026-11-17T15:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026.jpg?v=3",
+          "caption": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Poker, ACR Poker, TRC20, Base L2, Cashier Rails",
+        "articleBody": "Leading online poker room ACR Poker has broadened the blockchain networks available through its cashier interface to enhance transaction speed and minimize network fees. Players depositing via Tether (USDT) can now select the TRC20 standard on the TRON network, benefiting from fast finality and low transmission overhead. Additionally, the cashier now accepts native Ethereum and token settlements on Base, the Layer-2 protocol incubated by Coinbase, allowing instant balance top-ups without mainnet gas spikes. The enhancements arrive in tandem with the room's flagship $20 Million GTD Online Super Series (OSS) Quattro tournament festival. ACR Poker continues to support over 60 cryptocurrencies, reinforcing its status as the most versatile digital currency gaming room in the world.",
+        "dateline": "SAN JOSE, Costa Rica, Nov. 17, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Base",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase#Base"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ACR Poker announced an expansion of its cashier payment infrastructure, adding native support for TRC20 token transfers and the Ethereum Layer-2 network Base."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Players depositing via Tether (USDT) can now select the TRC20 standard on the TRON network, benefiting from fast finality and low transmission overhead."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-244-acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026",
+    "slug": "acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026",
+    "title": "ACR Poker Adds TRC20 and Base Layer-2 to Cryptocurrency Deposit Networks for Instant Low-Fee Cashier Settlements",
+    "publishedAt": "2026-11-17T15:30:00Z",
+    "modifiedAt": "2026-11-17T15:30:00Z",
+    "dateline": "SAN JOSE, Costa Rica, Nov. 17, 2026 /PRNewswire/",
+    "company": "ACR Poker",
+    "sourceName": "PR Newswire / ACR Poker",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-302941909.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Poker",
+      "ACR Poker",
+      "TRC20",
+      "Base L2",
+      "Cashier Rails"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-adds-trc20-and-base-to-cryptocurrency-deposit-networks-2026.jpg?v=3",
+    "excerpt": "Online poker flagship ACR Poker has integrated TRON TRC20 and Coinbase's Base Layer-2 network into its cashier, dramatically reducing gas fees for USDT and ETH depositors.",
+    "lede": "ACR Poker announced an expansion of its cashier payment infrastructure, adding native support for TRC20 token transfers and the Ethereum Layer-2 network Base.",
+    "body": [
+      "Leading online poker room ACR Poker has broadened the blockchain networks available through its cashier interface to enhance transaction speed and minimize network fees.",
+      "Players depositing via Tether (USDT) can now select the TRC20 standard on the TRON network, benefiting from fast finality and low transmission overhead.",
+      "Additionally, the cashier now accepts native Ethereum and token settlements on Base, the Layer-2 protocol incubated by Coinbase, allowing instant balance top-ups without mainnet gas spikes.",
+      "The enhancements arrive in tandem with the room's flagship $20 Million GTD Online Super Series (OSS) Quattro tournament festival.",
+      "ACR Poker continues to support over 60 cryptocurrencies, reinforcing its status as the most versatile digital currency gaming room in the world."
+    ]
+  }
+}

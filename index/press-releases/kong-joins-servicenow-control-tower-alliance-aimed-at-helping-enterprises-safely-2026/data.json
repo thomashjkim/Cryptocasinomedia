@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026/data.json",
+  "title": "Kong Joins ServiceNow Control Tower Alliance Aimed At Helping Enterprises Safely Adopt AI — CryptoCasinoMedia",
+  "description": "Kong Inc., the AI Connectivity Company, today announced it is a founding member of the ServiceNow Control Tower Alliance, a new ecosystem of...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1859151/Kong-Inc-logo.jpg?id=OA3045321&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kong Joins ServiceNow Control Tower Alliance Aimed At Helping Enterprises Safely Adopt AI",
+        "description": "Kong Inc., the AI Connectivity Company, today announced it is a founding member of the ServiceNow Control Tower Alliance, a new ecosystem of...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1859151/Kong-Inc-logo.jpg?id=OA3045321&p=facebook",
+          "caption": "Kong Joins ServiceNow Control Tower Alliance Aimed At Helping Enterprises Safely Adopt AI",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The alliance is built around the ServiceNow Super Intelligence Control Tower, a centralized control plane to discover, secure, govern, observe, and measure enterprise AI. As part of the alliance, Kong will work alongside ServiceNow and the other founding members to help bring security and governance to the models, tools, and agents that AI applications depend on. \"AI governance depends on enforcing what agents can access and do,\" said Augusto Marietti, CEO and co-founder of Kong. \"Together, ServiceNow and Kong can turn enterprise AI policies into control points across APIs, models, and tools, helping customers put AI agents to work with confidence.\" As a founding member of the Control Tower Alliance, Kong will work with ServiceNow in three ways: Kong enables a universal enforcement layer for enterprise AI through Kong Konnect, the AI Connectivity Platform. It gives enterprises consistent enforcement of security and access policies across the APIs, models, and tools their agents use, with the freedom to change models, providers, and environments without rebuilding governance. Within the alliance, Kong brings this enforcement to LLM, MCP, and agent-to-agent traffic through Kong AI Gateway, translating enterprise AI governance into real-time control over how AI connects to the business. Learn more about the ServiceNow Control Tower Alliance, here.&nbsp; Kong Inc., the AI Connectivity Company, is building the connectivity layer of AI. Trusted by the Fortune 500® and AI-native startups alike, Kong's unified API and AI platform enables organizations to secure, manage, accelerate, govern, and monetize the flow of intelligence across APIs and AI traffic — on any model, any cloud. For more information, visit www.Kong.AI",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Kong introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The alliance is built around the ServiceNow Super Intelligence Control Tower, a centralized control plane to discover, secure, govern, observe, and measure enterprise AI. As part of the alliance, Kong will work alongside ServiceNow and the other founding members to help bring security and governance to the models, tools, and agents that AI applications depend on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"AI governance depends on enforcing what agents can access and do,\" said Augusto Marietti, CEO and co-founder of Kong. \"Together, ServiceNow and Kong can turn enterprise AI policies into control points across APIs, models, and tools, helping customers put AI agents to work with confidence.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kong Joins ServiceNow Control Tower Alliance Aimed At Helping Enterprises Safely Adopt AI",
+            "item": "https://cryptocasinomedia.com/press-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4417582",
+    "slug": "kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-2026",
+    "title": "Kong Joins ServiceNow Control Tower Alliance Aimed At Helping Enterprises Safely Adopt AI",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Kong",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kong-joins-servicenow-control-tower-alliance-aimed-at-helping-enterprises-safely-adopt-ai-302922679.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1859151/Kong-Inc-logo.jpg?id=OA3045321&p=facebook",
+    "excerpt": "Kong Inc., the AI Connectivity Company, today announced it is a founding member of the ServiceNow Control Tower Alliance, a new ecosystem of...",
+    "lede": "The alliance is built around the ServiceNow Super Intelligence Control Tower, a centralized control plane to discover, secure, govern, observe, and measure enterprise AI. As part of the alliance, Kong will work alongside ServiceNow and the other founding members to help bring security and governance to the models, tools, and agents that AI applications depend on.",
+    "body": [
+      "The alliance is built around the ServiceNow Super Intelligence Control Tower, a centralized control plane to discover, secure, govern, observe, and measure enterprise AI. As part of the alliance, Kong will work alongside ServiceNow and the other founding members to help bring security and governance to the models, tools, and agents that AI applications depend on.",
+      "\"AI governance depends on enforcing what agents can access and do,\" said Augusto Marietti, CEO and co-founder of Kong. \"Together, ServiceNow and Kong can turn enterprise AI policies into control points across APIs, models, and tools, helping customers put AI agents to work with confidence.\"",
+      "As a founding member of the Control Tower Alliance, Kong will work with ServiceNow in three ways:",
+      "Kong enables a universal enforcement layer for enterprise AI through Kong Konnect, the AI Connectivity Platform. It gives enterprises consistent enforcement of security and access policies across the APIs, models, and tools their agents use, with the freedom to change models, providers, and environments without rebuilding governance. Within the alliance, Kong brings this enforcement to LLM, MCP, and agent-to-agent traffic through Kong AI Gateway, translating enterprise AI governance into real-time control over how AI connects to the business.",
+      "Learn more about the ServiceNow Control Tower Alliance, here.&nbsp;",
+      "Kong Inc., the AI Connectivity Company, is building the connectivity layer of AI. Trusted by the Fortune 500® and AI-native startups alike, Kong's unified API and AI platform enables organizations to secure, manage, accelerate, govern, and monetize the flow of intelligence across APIs and AI traffic — on any model, any cloud. For more information, visit www.Kong.AI"
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "url": "https://cryptocasinomedia.com/regulation/",
+  "jsonUrl": "https://cryptocasinomedia.com/regulation/data.json",
+  "title": "Regulation & Compliance — CryptoCasinoMedia",
+  "description": "Regulatory compliance, licensing standards, and legal updates in key jurisdictions.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/regulation/#collection",
+        "name": "Regulation & Compliance — CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/regulation/",
+        "description": "Regulatory compliance, licensing standards, and legal updates in key jurisdictions.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "about": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Article",
+                "headline": "OrcaRouter Launches Shield: Active Deception Against Autonomous Agents Like ARTEX, Strix, CyberStrike, Cairn and PentestAgent etc.",
+                "url": "https://cryptocasinomedia.com/press-releases/orcarouter-launches-shield-active-deception-against-autonomous-agents-like-artex-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Article",
+                "headline": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY",
+                "url": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Article",
+                "headline": "Phoenix Gems Provides Additional Public Court Information Regarding the Final Judgment in Civil Action No. 0034186-18.2011.8.17.0001",
+                "url": "https://cryptocasinomedia.com/press-releases/phoenix-gems-provides-additional-public-court-information-regarding-the-final-ju-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Article",
+                "headline": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™",
+                "url": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Article",
+                "headline": "Katarská iniciatíva Years of Culture oznamuje partnerské krajiny do roku 2030",
+                "url": "https://cryptocasinomedia.com/press-releases/katarská-iniciatíva-years-of-culture-oznamuje-partnerské-krajiny-do-roku-2030-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Article",
+                "headline": "RADICL Names Former Huntress CRO Mike LaPeters Chief Revenue Officer to Scale Autonomous Cyber Defense",
+                "url": "https://cryptocasinomedia.com/press-releases/radicl-names-former-huntress-cro-mike-lapeters-chief-revenue-officer-to-scale-au-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Article",
+                "headline": "Qualcomm Statement on Trial Verdict Win",
+                "url": "https://cryptocasinomedia.com/press-releases/qualcomm-statement-on-trial-verdict-win-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "Article",
+                "headline": "In HelloNation, Criminal Defense Attorney Ed Weinstock Explains Aggravated Assault And Illegal Gun Possession Under New Jersey Law",
+                "url": "https://cryptocasinomedia.com/press-releases/in-hellonation-criminal-defense-attorney-ed-weinstock-explains-aggravated-assaul-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "Article",
+                "headline": "Jury Awards $17 Million to Woman Whose Bladder Was Mistakenly Removed During Routine Surgery",
+                "url": "https://cryptocasinomedia.com/press-releases/jury-awards-17-million-to-woman-whose-bladder-was-mistakenly-removed-during-rout-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "Article",
+                "headline": "Barry-Wehmiller Design Group and Kasm Technologies Partner to Bring Controlled Remote Access to the Plant Floor",
+                "url": "https://cryptocasinomedia.com/press-releases/barry-wehmiller-design-group-and-kasm-technologies-partner-to-bring-controlled-r-2026/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Regulation & Compliance",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Regulation & Compliance — CryptoCasinoMedia",
+        "description": "Regulatory compliance, licensing standards, and legal updates in key jurisdictions.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/orcarouter-launches-shield-active-deception-against-autonomous-agents-like-artex-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/phoenix-gems-provides-additional-public-court-information-regarding-the-final-ju-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/katarská-iniciatíva-years-of-culture-oznamuje-partnerské-krajiny-do-roku-2030-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/radicl-names-former-huntress-cro-mike-lapeters-chief-revenue-officer-to-scale-au-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/qualcomm-statement-on-trial-verdict-win-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/in-hellonation-criminal-defense-attorney-ed-weinstock-explains-aggravated-assaul-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/jury-awards-17-million-to-woman-whose-bladder-was-mistakenly-removed-during-rout-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/barry-wehmiller-design-group-and-kasm-technologies-partner-to-bring-controlled-r-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

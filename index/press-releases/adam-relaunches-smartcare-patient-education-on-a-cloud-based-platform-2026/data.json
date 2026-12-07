@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026/data.json",
+  "title": "A.D.A.M. Relaunches SmartCare Patient Education on a Cloud-Based Platform — CryptoCasinoMedia",
+  "description": "A.D.A.M. Patient Education Solutions, part of Ebix Health Content and Wellness, today announced the launch of the redesigned SmartCare platform....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1886676/Ebix-Logo.jpg?id=OA3066934&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A.D.A.M. Relaunches SmartCare Patient Education on a Cloud-Based Platform",
+        "description": "A.D.A.M. Patient Education Solutions, part of Ebix Health Content and Wellness, today announced the launch of the redesigned SmartCare platform....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1886676/Ebix-Logo.jpg?id=OA3066934&p=facebook",
+          "caption": "A.D.A.M. Relaunches SmartCare Patient Education on a Cloud-Based Platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "SmartCare&nbsp;offers more than 4,500 evidence-based articles in English and Spanish. The redesign centers on three everyday tasks: Built to scaleSmartCare now runs on cloud-hosted technology, with centralized updates that reduce local maintenance for customers. HL7 Infobutton, FHIR APIs, and single sign-on support make it straightforward to connect SmartCare to EHRs, enterprise platforms and health plan systems. SmartCare is already built into eClinicalWorks (eCW), where more than 1,000 organizations use it at the point of care. \"Patient education only helps if clinicians can deliver it in the moment,\" said Mary Beth Titsworth, vice president of health content at A.D.A.M. \"With the redesigned SmartCare, a clinician can find what a patient needs, share it in a few clicks and get back to the visit.\" \"A.D.A.M. gives Ebix trusted clinical content delivered inside the daily workflow of care teams,\" said Gagan Sethi, CEO of Ebix. \"Moving SmartCare to a API-first foundation lets us take that library to new AI models, EHRs, health plans and enterprise partners without rebuilding it each time.\" Organizations interested in adding SmartCare can request a demo or discuss integration options by visiting or www.adam.com/smartcare-announcement&nbsp;emailing [email protected]. About Ebix Health Content and WellnessEbix Health Content and Wellness includes A.D.A.M., Oakstone CME, and a portfolio of wellness solutions that support education, engagement, and health improvement. A.D.A.M. is a globally deployed patient education library offering extensive clinical topics, structured metadata, and medically accurate illustrations used across healthcare and digital platforms. Oakstone CME delivers accredited continuing medical education designed to meet medical board certification requirements while supporting lifelong learning and clinical excellence.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has A.D.A.M. introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SmartCare&nbsp;offers more than 4,500 evidence-based articles in English and Spanish. The redesign centers on three everyday tasks:"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Built to scaleSmartCare now runs on cloud-hosted technology, with centralized updates that reduce local maintenance for customers. HL7 Infobutton, FHIR APIs, and single sign-on support make it straightforward to connect SmartCare to EHRs, enterprise platforms and health plan systems. SmartCare is already built into eClinicalWorks (eCW), where more than 1,000 organizations use it at the point of care."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A.D.A.M. Relaunches SmartCare Patient Education on a Cloud-Based Platform",
+            "item": "https://cryptocasinomedia.com/press-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3578451",
+    "slug": "adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-2026",
+    "title": "A.D.A.M. Relaunches SmartCare Patient Education on a Cloud-Based Platform",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "A.D.A.M.",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/adam-relaunches-smartcare-patient-education-on-a-cloud-based-platform-302933637.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1886676/Ebix-Logo.jpg?id=OA3066934&p=facebook",
+    "excerpt": "A.D.A.M. Patient Education Solutions, part of Ebix Health Content and Wellness, today announced the launch of the redesigned SmartCare platform....",
+    "lede": "SmartCare&nbsp;offers more than 4,500 evidence-based articles in English and Spanish. The redesign centers on three everyday tasks:",
+    "body": [
+      "SmartCare&nbsp;offers more than 4,500 evidence-based articles in English and Spanish. The redesign centers on three everyday tasks:",
+      "Built to scaleSmartCare now runs on cloud-hosted technology, with centralized updates that reduce local maintenance for customers. HL7 Infobutton, FHIR APIs, and single sign-on support make it straightforward to connect SmartCare to EHRs, enterprise platforms and health plan systems. SmartCare is already built into eClinicalWorks (eCW), where more than 1,000 organizations use it at the point of care.",
+      "\"Patient education only helps if clinicians can deliver it in the moment,\" said Mary Beth Titsworth, vice president of health content at A.D.A.M. \"With the redesigned SmartCare, a clinician can find what a patient needs, share it in a few clicks and get back to the visit.\"",
+      "\"A.D.A.M. gives Ebix trusted clinical content delivered inside the daily workflow of care teams,\" said Gagan Sethi, CEO of Ebix. \"Moving SmartCare to a API-first foundation lets us take that library to new AI models, EHRs, health plans and enterprise partners without rebuilding it each time.\"",
+      "Organizations interested in adding SmartCare can request a demo or discuss integration options by visiting or www.adam.com/smartcare-announcement&nbsp;emailing [email protected].",
+      "About Ebix Health Content and WellnessEbix Health Content and Wellness includes A.D.A.M., Oakstone CME, and a portfolio of wellness solutions that support education, engagement, and health improvement. A.D.A.M. is a globally deployed patient education library offering extensive clinical topics, structured metadata, and medically accurate illustrations used across healthcare and digital platforms. Oakstone CME delivers accredited continuing medical education designed to meet medical board certification requirements while supporting lifelong learning and clinical excellence."
+    ]
+  }
+}

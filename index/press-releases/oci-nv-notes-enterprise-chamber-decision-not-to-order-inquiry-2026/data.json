@@ -1,0 +1,167 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026/data.json",
+  "title": "OCI N.V. Notes Enterprise Chamber Decision Not to Order Inquiry — CryptoCasinoMedia",
+  "description": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) notes that the Enterprise Chamber of the Amsterdam Court of Appeal has today dismissed the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1872666/OCI-Global-Logo.jpg?id=OA2993038&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "OCI N.V. Notes Enterprise Chamber Decision Not to Order Inquiry",
+        "description": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) notes that the Enterprise Chamber of the Amsterdam Court of Appeal has today dismissed the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1872666/OCI-Global-Logo.jpg?id=OA2993038&p=facebook",
+          "caption": "OCI N.V. Notes Enterprise Chamber Decision Not to Order Inquiry",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) today announced that its shareholders have approved all resolutions relating to the proposed... OCI Global N.V. (\"OCI\") (Euronext: OCI) OCI N.V. today publishes the letter received from the Dutch association for retail investors (VEB) dated 18...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has OCI introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) today announced that its shareholders have approved all resolutions relating to the proposed..."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCI Global N.V. (\"OCI\") (Euronext: OCI) OCI N.V. today publishes the letter received from the Dutch association for retail investors (VEB) dated 18..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "OCI N.V. Notes Enterprise Chamber Decision Not to Order Inquiry",
+            "item": "https://cryptocasinomedia.com/press-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2322086",
+    "slug": "oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-2026",
+    "title": "OCI N.V. Notes Enterprise Chamber Decision Not to Order Inquiry",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "OCI",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/oci-nv-notes-enterprise-chamber-decision-not-to-order-inquiry-302901574.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1872666/OCI-Global-Logo.jpg?id=OA2993038&p=facebook",
+    "excerpt": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) notes that the Enterprise Chamber of the Amsterdam Court of Appeal has today dismissed the...",
+    "lede": "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) today announced that its shareholders have approved all resolutions relating to the proposed...",
+    "body": [
+      "OCI N.V. (\"OCI\" or the \"Company\") (Euronext: OCI) today announced that its shareholders have approved all resolutions relating to the proposed...",
+      "OCI Global N.V. (\"OCI\") (Euronext: OCI) OCI N.V. today publishes the letter received from the Dutch association for retail investors (VEB) dated 18..."
+    ]
+  }
+}

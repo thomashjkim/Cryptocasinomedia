@@ -1,0 +1,88 @@
+{
+  "url": "https://cryptocasinomedia.com/local/texas/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/texas/data.json",
+  "title": "Texas Crypto Casino Search Trends & Regional Market Hub (2026) — CryptoCasinoMedia",
+  "description": "2026 crypto casino search attention trends, regional media market data, and regulatory baseline for Texas.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "headline": "Texas Local — CryptoCasinoMedia",
+      "description": "Local editorial stories, legal regulatory analysis, and search-trend coverage across Texas.",
+      "url": "https://cryptocasinomedia.com/local/texas/",
+      "datePublished": "2026-08-20T09:00:00Z",
+      "dateModified": "2026-09-29T10:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/texas/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Legal Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the legal status of online crypto casinos in Texas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Texas does not authorize or license commercial online casinos or sportsbooks under Texas Penal Code Chapter 47. Residents participating in cryptocurrency casino gaming utilize offshore platforms licensed in jurisdictions such as Curaçao and Anjouan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Texas tax cryptocurrency casino winnings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Texas imposes 0% state personal income tax. However, under IRS federal tax guidelines, all gambling winnings in cryptocurrency must be reported as taxable income on Form 1040 Schedule 1 at fair market value at distribution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Texas regulate sweepstakes and social casinos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Texas law requires strict adherence to 'no purchase necessary' promotional standards. Dual-currency sweepstakes platforms operate in Texas but face continuous scrutiny from state regulators regarding whether token exchanges constitute illegal gambling devices."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "12-Week Search Attention Index: Texas",
+      "description": "Weekly normalized search attention index (June 21 - September 12, 2026) for crypto gambling and casino queries in Texas, benchmarked against U.S. national averages.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Research",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "temporalCoverage": "2026-06-21/2026-09-12",
+      "spatialCoverage": "Texas",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Market Score",
+          "description": "Normalized search attention index for Texas (0-100)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "U.S. Benchmark",
+          "description": "National baseline search attention index (0-100)"
+        }
+      ]
+    }
+  ]
+}

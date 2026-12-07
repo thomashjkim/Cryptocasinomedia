@@ -1,0 +1,58 @@
+{
+  "url": "https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/data.json",
+  "title": "Johnstown Altoona State College Crypto Casino Search Trends & Market Data (2026) — CryptoCasinoMedia",
+  "description": "2026 crypto casino search trends, market demand index, and regulatory compliance intelligence for Johnstown Altoona State College, Pennsylvania.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Johnstown-Altoona-State College Local — CryptoCasinoMedia",
+      "description": "Metropolitan search-trend, legal regulatory analysis, and market coverage for Johnstown-Altoona-State College.",
+      "url": "https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/",
+      "datePublished": "2026-08-20T09:00:00Z",
+      "dateModified": "2026-08-20T09:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/pennsylvania/johnstown-altoona-state-college/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Legal Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "12-Week Search Attention Index: Johnstown Altoona State College, Pennsylvania",
+      "description": "Weekly normalized search attention index (June 21 - September 12, 2026) for crypto gambling and casino queries in Johnstown Altoona State College, Pennsylvania, benchmarked against U.S. national averages.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Research",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "temporalCoverage": "2026-06-21/2026-09-12",
+      "spatialCoverage": "Johnstown Altoona State College, Pennsylvania",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Market Score",
+          "description": "Normalized search attention index for Johnstown Altoona State College, Pennsylvania (0-100)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "U.S. Benchmark",
+          "description": "National baseline search attention index (0-100)"
+        }
+      ]
+    }
+  ]
+}

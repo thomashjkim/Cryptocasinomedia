@@ -1,0 +1,167 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026/data.json",
+  "title": "Multiliquid Treasury Launches 24/7 T-Bill Yield and Instant Settlement for Corporate Cash — CryptoCasinoMedia",
+  "description": "Multiliquid, the instant settlement layer for tokenized assets, today launched Multiliquid Treasury: an institutional cash management solution...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2014396/Multiliquid-Logo-White-on-Blue-ok-scuro-ID-11d6f9fc3f50.jpg?id=OA3058357&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Multiliquid Treasury Launches 24/7 T-Bill Yield and Instant Settlement for Corporate Cash",
+        "description": "Multiliquid, the instant settlement layer for tokenized assets, today launched Multiliquid Treasury: an institutional cash management solution...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2014396/Multiliquid-Logo-White-on-Blue-ok-scuro-ID-11d6f9fc3f50.jpg?id=OA3058357&p=facebook",
+          "caption": "Multiliquid Treasury Launches 24/7 T-Bill Yield and Instant Settlement for Corporate Cash",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Uniform Labs, the developer of Multiliquid, the institutional liquidity protocol for tokenized assets, today announced the close of its seed round... Uniform Labs and Metalayer Ventures today announced the launch of an institutional liquidity facility designed to provide instant redemption capacity ...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Multiliquid Treasury introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Uniform Labs, the developer of Multiliquid, the institutional liquidity protocol for tokenized assets, today announced the close of its seed round..."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Uniform Labs and Metalayer Ventures today announced the launch of an institutional liquidity facility designed to provide instant redemption capacity ..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Multiliquid Treasury Launches 24/7 T-Bill Yield and Instant Settlement for Corporate Cash",
+            "item": "https://cryptocasinomedia.com/press-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8568013",
+    "slug": "multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corpor-2026",
+    "title": "Multiliquid Treasury Launches 24/7 T-Bill Yield and Instant Settlement for Corporate Cash",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Multiliquid Treasury",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/multiliquid-treasury-launches-247-t-bill-yield-and-instant-settlement-for-corporate-cash-302931080.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2014396/Multiliquid-Logo-White-on-Blue-ok-scuro-ID-11d6f9fc3f50.jpg?id=OA3058357&p=facebook",
+    "excerpt": "Multiliquid, the instant settlement layer for tokenized assets, today launched Multiliquid Treasury: an institutional cash management solution...",
+    "lede": "Uniform Labs, the developer of Multiliquid, the institutional liquidity protocol for tokenized assets, today announced the close of its seed round...",
+    "body": [
+      "Uniform Labs, the developer of Multiliquid, the institutional liquidity protocol for tokenized assets, today announced the close of its seed round...",
+      "Uniform Labs and Metalayer Ventures today announced the launch of an institutional liquidity facility designed to provide instant redemption capacity ..."
+    ]
+  }
+}

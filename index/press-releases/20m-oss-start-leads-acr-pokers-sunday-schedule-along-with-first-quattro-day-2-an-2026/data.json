@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026/data.json",
+  "title": "$20M OSS Start Leads ACR Poker's Sunday Schedule Along With First Quattro Day 2 and WSOP Paradise Action — CryptoCasinoMedia",
+  "description": "ACR Poker will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "$20M OSS Start Leads ACR Poker's Sunday Schedule Along With First Quattro Day 2 and WSOP Paradise Action",
+        "description": "ACR Poker will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule...",
+        "datePublished": "2026-11-14T14:00:00Z",
+        "dateModified": "2026-11-14T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026.jpg?v=3",
+          "caption": "$20M OSS Start Leads ACR Poker's Sunday Schedule Along With First Quattro Day 2 and WSOP Paradise Action",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "The OSS opens November 8 as The Quattro reaches its bounty stage and seven $30,000 Bahamas packages are guaranteed SAN JOSÉ, Costa Rica, Nov. 6, 2026 /PRNewswire/ -- ACR Poker&nbsp;will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule also includes The Quattro's first Day 2 and a satellite guaranteeing seven $30,000 Bahamas packages. The OSS schedule includes four Main Events offering $4.25 million in combined guarantees. Buy-ins are $66, $215, $1,050 and $2,650. Qualifying stacks from multiple Day 1 flights combine for Day 2, with two flights this Sunday for the $66 event. The $109 Moneymaker Mystery PKO offers $1 million guaranteed and a $100,000 top mystery bounty. Its Day 1 flights are underway, with qualifying stacks combining for Day 2 on November 22. Separate Day and Evening Series leaderboards offer over $77,000 in added cash prizes and tournament tickets. The Quattro reaches its first Day 2 Sunday at 2:30 p.m. ET, when bounties become active. Its weekly Mystery PKOs guarantee $50,000 for $33, $20,000 for $5.50 and $5,000 for $1.10. Top mystery bounties are $5,000, $1,500 and $250, respectively. Qualifying stacks combine; the final Sunday Day 1 starts at 12:05 p.m. ET.",
+        "dateline": "NEW YORK, Nov. 14, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The OSS opens November 8 as The Quattro reaches its bounty stage and seven $30,000 Bahamas packages are guaranteed"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSÉ, Costa Rica, Nov. 6, 2026 /PRNewswire/ -- ACR Poker&nbsp;will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule also includes The Quattro's first Day 2 and a satellite guaranteeing seven $30,000 Bahamas packages."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "$20M OSS Start Leads ACR Poker's Sunday Schedule Along With First Quattro Day 2 and WSOP Paradise Action",
+            "item": "https://cryptocasinomedia.com/press-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-229-20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026",
+    "slug": "20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026",
+    "title": "$20M OSS Start Leads ACR Poker's Sunday Schedule Along With First Quattro Day 2 and WSOP Paradise Action",
+    "publishedAt": "2026-11-14T14:00:00Z",
+    "modifiedAt": "2026-11-14T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 14, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-and-wsop-paradise-action-302931079.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-an-2026.jpg?v=3",
+    "excerpt": "ACR Poker will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule...",
+    "lede": "The OSS opens November 8 as The Quattro reaches its bounty stage and seven $30,000 Bahamas packages are guaranteed",
+    "body": [
+      "The OSS opens November 8 as The Quattro reaches its bounty stage and seven $30,000 Bahamas packages are guaranteed",
+      "SAN JOSÉ, Costa Rica, Nov. 6, 2026 /PRNewswire/ -- ACR Poker&nbsp;will launch its Online Super Series (OSS) this Sunday, November 8, with $20 million guaranteed through November 24. Sunday's schedule also includes The Quattro's first Day 2 and a satellite guaranteeing seven $30,000 Bahamas packages.",
+      "The OSS schedule includes four Main Events offering $4.25 million in combined guarantees. Buy-ins are $66, $215, $1,050 and $2,650. Qualifying stacks from multiple Day 1 flights combine for Day 2, with two flights this Sunday for the $66 event.",
+      "The $109 Moneymaker Mystery PKO offers $1 million guaranteed and a $100,000 top mystery bounty. Its Day 1 flights are underway, with qualifying stacks combining for Day 2 on November 22.",
+      "Separate Day and Evening Series leaderboards offer over $77,000 in added cash prizes and tournament tickets.",
+      "The Quattro reaches its first Day 2 Sunday at 2:30 p.m. ET, when bounties become active. Its weekly Mystery PKOs guarantee $50,000 for $33, $20,000 for $5.50 and $5,000 for $1.10. Top mystery bounties are $5,000, $1,500 and $250, respectively. Qualifying stacks combine; the final Sunday Day 1 starts at 12:05 p.m. ET."
+    ]
+  }
+}

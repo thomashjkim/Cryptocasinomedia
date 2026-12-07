@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-2026/data.json",
+  "title": "Coveo Reports Second Quarter Fiscal 2027 Financial Results — CryptoCasinoMedia",
+  "description": "Coveo (TSX: CVO), the Experience AI leader, delivering best-in-class search and generative experiences, today announced financial results for...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1086306/Coveo-Solutions-Inc-Coveo-Reports-Second-Quarter-Fiscal-2027-Fi.jpg?id=OA3046414&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Coveo Reports Second Quarter Fiscal 2027 Financial Results",
+        "description": "Coveo (TSX: CVO), the Experience AI leader, delivering best-in-class search and generative experiences, today announced financial results for...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1086306/Coveo-Solutions-Inc-Coveo-Reports-Second-Quarter-Fiscal-2027-Fi.jpg?id=OA3046414&p=facebook",
+          "caption": "Coveo Reports Second Quarter Fiscal 2027 Financial Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Coveo reports in U.S. dollars and in accordance with International Financial Reporting Standards (\"IFRS\") \"Two seven-figure per year transactions helped us achieve the strongest new business bookings quarter in our history,\" said Laurent Simoneau, Co-Founder and CEO of Coveo. \"The commitment from leading organizations reinforces our strategic relevance in the enterprise AI market. Customers trust our platform to turn complex enterprise data into secure, relevant and high-performing AI experiences. To build on that momentum, we are excited to welcome Anglera to Coveo, adding agentic product data enrichment to our AI commerce capabilities.\" \"People now expect conversational and intelligent experiences with AI,\" said Louis Têtu, Coveo's Executive Chairman. \"Enterprises can turn every intent into a better outcome, help millions of people buy confidently, technicians solve problems faster, help customers self-serve and workers be more effective. Not only does it set the new competitive gold standard; it drives tangible and measurable return on investment for our customers. This is Experience AI, and our ambition is to make Coveo the defining company of this fast-growing category.\" Second Quarter Fiscal 2027 Summary Financial Highlights The following table summarizes our financial results for the second quarter of fiscal year 2027: (All comparisons are relative to the three-month period ended September 30, 2025, unless otherwise stated)",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Coveo introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coveo reports in U.S. dollars and in accordance with International Financial Reporting Standards (\"IFRS\")"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Two seven-figure per year transactions helped us achieve the strongest new business bookings quarter in our history,\" said Laurent Simoneau, Co-Founder and CEO of Coveo. \"The commitment from leading organizations reinforces our strategic relevance in the enterprise AI market. Customers trust our platform to turn complex enterprise data into secure, relevant and high-performing AI experiences. To build on that momentum, we are excited to welcome Anglera to Coveo, adding agentic product data enrichment to our AI commerce capabilities.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Coveo Reports Second Quarter Fiscal 2027 Financial Results",
+            "item": "https://cryptocasinomedia.com/press-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4508665",
+    "slug": "coveo-reports-second-quarter-fiscal-2027-financial-results-2026",
+    "title": "Coveo Reports Second Quarter Fiscal 2027 Financial Results",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Coveo",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/coveo-reports-second-quarter-fiscal-2027-financial-results-302924157.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1086306/Coveo-Solutions-Inc-Coveo-Reports-Second-Quarter-Fiscal-2027-Fi.jpg?id=OA3046414&p=facebook",
+    "excerpt": "Coveo (TSX: CVO), the Experience AI leader, delivering best-in-class search and generative experiences, today announced financial results for...",
+    "lede": "Coveo reports in U.S. dollars and in accordance with International Financial Reporting Standards (\"IFRS\")",
+    "body": [
+      "Coveo reports in U.S. dollars and in accordance with International Financial Reporting Standards (\"IFRS\")",
+      "\"Two seven-figure per year transactions helped us achieve the strongest new business bookings quarter in our history,\" said Laurent Simoneau, Co-Founder and CEO of Coveo. \"The commitment from leading organizations reinforces our strategic relevance in the enterprise AI market. Customers trust our platform to turn complex enterprise data into secure, relevant and high-performing AI experiences. To build on that momentum, we are excited to welcome Anglera to Coveo, adding agentic product data enrichment to our AI commerce capabilities.\"",
+      "\"People now expect conversational and intelligent experiences with AI,\" said Louis Têtu, Coveo's Executive Chairman. \"Enterprises can turn every intent into a better outcome, help millions of people buy confidently, technicians solve problems faster, help customers self-serve and workers be more effective. Not only does it set the new competitive gold standard; it drives tangible and measurable return on investment for our customers. This is Experience AI, and our ambition is to make Coveo the defining company of this fast-growing category.\"",
+      "Second Quarter Fiscal 2027 Summary Financial Highlights",
+      "The following table summarizes our financial results for the second quarter of fiscal year 2027:",
+      "(All comparisons are relative to the three-month period ended September 30, 2025, unless otherwise stated)"
+    ]
+  }
+}

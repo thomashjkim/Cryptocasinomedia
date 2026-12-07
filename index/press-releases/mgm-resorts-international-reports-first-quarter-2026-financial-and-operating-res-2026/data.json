@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/data.json",
+  "title": "MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS — CryptoCasinoMedia",
+  "description": "MGM Resorts International (NYSE: MGM) (\"MGM Resorts\" or the \"Company\") today reported financial results for the quarter ended March 31, 2026....",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/537819/MGM_Resorts_International_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS",
+        "description": "MGM Resorts International (NYSE: MGM) (\"MGM Resorts\" or the \"Company\") today reported financial results for the quarter ended March 31, 2026....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/537819/MGM_Resorts_International_Logo.jpg?p=facebook",
+          "caption": "MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The following table shows key hotel statistics for Las Vegas Strip Resorts:&nbsp; During the first quarter of 2026, the Company repurchased approximately 2 million shares of its common stock for an aggregate amount of $90 million, pursuant to its repurchase plan. The remaining availability under the April 2025 stock repurchase plan was approximately $1.5 billion as of March 31, 2026. All shares repurchased under the Company's repurchase plan have been retired. Statements in this release that are not historical facts are forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995 and involve risks and/or uncertainties, including those described in the Company's public filings with the Securities and Exchange Commission. The Company has based forward-looking statements on management's current expectations and assumptions and not on historical facts. Examples of these statements include, but are not limited to: the Company's expectations regarding its financial outlook (including expectations regarding booking pace and the Company's liquidity position); any benefits expected to be received from the Company's transactions and capital investments; the Company's ability to execute on its strategic plans, including the Company's development projects in Japan and Dubai; expectations regarding the amount and frequency of any distributions from the BetMGM North America Venture or MGM China; and the Company's ability to return capital to shareholders (including the timing and amount of any share repurchases). These forward-looking statements involve a number of risks and uncertainties. Among the important factors that could cause actual results to differ materially from those indicated in such forward-looking statements include: the effects of economic conditions and market conditions in the markets in which the Company and its unconsolidated affiliates (including BetMGM North America Venture) operate and competition with online gaming and sports betting operators and destination travel locations throughout the United States and the world; the design, timing and costs of expansion and capital investment projects in Japan and Dubai; changes in applicable laws or regulations, particularly with respect to iGaming and online sports betting; risks relating to domestic and international operations, permits, licenses, financings, approvals and other contingencies in connection with growth in new or existing jurisdictions; disruptions in the availability of the Company's information and other systems or those of third parties on which the Company rely, through cyber-attacks, or otherwise; and additional risks and uncertainties described in the Company's Form 10-K, Form 10-Q and Form 8-K reports (including all amendments to those reports). In providing forward-looking statements, the Company is not undertaking any duty or obligation to update these statements publicly as a result of new information, future events or otherwise, except as required by law. If the Company updates one or more forward-looking statements, no inference should be drawn that it will make additional updates with respect to those other forward-looking statements. Investment CommunitySARAH ROGERSSenior Vice President of Corporate Finance & Treasurer[email protected] HOWARD WANGVice President of Investor Relations[email protected] News MediaBRIAN AHERNExecutive Director of Communications[email protected]",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MGM RESORTS INTERNATIONAL introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The following table shows key hotel statistics for Las Vegas Strip Resorts:&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During the first quarter of 2026, the Company repurchased approximately 2 million shares of its common stock for an aggregate amount of $90 million, pursuant to its repurchase plan. The remaining availability under the April 2025 stock repurchase plan was approximately $1.5 billion as of March 31, 2026. All shares repurchased under the Company's repurchase plan have been retired."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS",
+            "item": "https://cryptocasinomedia.com/press-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7134176",
+    "slug": "mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-res-2026",
+    "title": "MGM RESORTS INTERNATIONAL REPORTS FIRST QUARTER 2026 FINANCIAL AND OPERATING RESULTS",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "MGM RESORTS INTERNATIONAL",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mgm-resorts-international-reports-first-quarter-2026-financial-and-operating-results-302756621.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/537819/MGM_Resorts_International_Logo.jpg?p=facebook",
+    "excerpt": "MGM Resorts International (NYSE: MGM) (\"MGM Resorts\" or the \"Company\") today reported financial results for the quarter ended March 31, 2026....",
+    "lede": "The following table shows key hotel statistics for Las Vegas Strip Resorts:&nbsp;",
+    "body": [
+      "The following table shows key hotel statistics for Las Vegas Strip Resorts:&nbsp;",
+      "During the first quarter of 2026, the Company repurchased approximately 2 million shares of its common stock for an aggregate amount of $90 million, pursuant to its repurchase plan. The remaining availability under the April 2025 stock repurchase plan was approximately $1.5 billion as of March 31, 2026. All shares repurchased under the Company's repurchase plan have been retired.",
+      "Statements in this release that are not historical facts are forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995 and involve risks and/or uncertainties, including those described in the Company's public filings with the Securities and Exchange Commission. The Company has based forward-looking statements on management's current expectations and assumptions and not on historical facts. Examples of these statements include, but are not limited to: the Company's expectations regarding its financial outlook (including expectations regarding booking pace and the Company's liquidity position); any benefits expected to be received from the Company's transactions and capital investments; the Company's ability to execute on its strategic plans, including the Company's development projects in Japan and Dubai; expectations regarding the amount and frequency of any distributions from the BetMGM North America Venture or MGM China; and the Company's ability to return capital to shareholders (including the timing and amount of any share repurchases). These forward-looking statements involve a number of risks and uncertainties. Among the important factors that could cause actual results to differ materially from those indicated in such forward-looking statements include: the effects of economic conditions and market conditions in the markets in which the Company and its unconsolidated affiliates (including BetMGM North America Venture) operate and competition with online gaming and sports betting operators and destination travel locations throughout the United States and the world; the design, timing and costs of expansion and capital investment projects in Japan and Dubai; changes in applicable laws or regulations, particularly with respect to iGaming and online sports betting; risks relating to domestic and international operations, permits, licenses, financings, approvals and other contingencies in connection with growth in new or existing jurisdictions; disruptions in the availability of the Company's information and other systems or those of third parties on which the Company rely, through cyber-attacks, or otherwise; and additional risks and uncertainties described in the Company's Form 10-K, Form 10-Q and Form 8-K reports (including all amendments to those reports). In providing forward-looking statements, the Company is not undertaking any duty or obligation to update these statements publicly as a result of new information, future events or otherwise, except as required by law. If the Company updates one or more forward-looking statements, no inference should be drawn that it will make additional updates with respect to those other forward-looking statements.",
+      "Investment CommunitySARAH ROGERSSenior Vice President of Corporate Finance & Treasurer[email protected]",
+      "HOWARD WANGVice President of Investor Relations[email protected]",
+      "News MediaBRIAN AHERNExecutive Director of Communications[email protected]"
+    ]
+  }
+}

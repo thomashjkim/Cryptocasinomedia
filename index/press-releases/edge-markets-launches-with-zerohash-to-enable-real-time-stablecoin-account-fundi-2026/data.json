@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026/data.json",
+  "title": "EDGE Markets Launches with zerohash to Enable Real-Time Stablecoin Account Funding for 24/7/365 Markets — CryptoCasinoMedia",
+  "description": "zerohash, the leading onchain infrastructure provider, and EDGE Markets, the platform for trading and gaming customers, today announced a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2927637&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EDGE Markets Launches with zerohash to Enable Real-Time Stablecoin Account Funding for 24/7/365 Markets",
+        "description": "zerohash, the leading onchain infrastructure provider, and EDGE Markets, the platform for trading and gaming customers, today announced a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2927637&p=facebook",
+          "caption": "EDGE Markets Launches with zerohash to Enable Real-Time Stablecoin Account Funding for 24/7/365 Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "EDGE Markets customers can now fund their accounts with stablecoins and onchain assets, unlocking a payment mechanism that matches the \"always on\" nature of prediction markets and gaming The integration, now live and powered by zerohash's Account Funding product, gives eligible EDGE Boost customers a fast, reliable way to fund their accounts instantly and 24/7/365 with stablecoins as well as digital assets including Bitcoin and Ethereum. With this new capability, customers can link their EDGE Boost wallets to cryptocurrency platforms, including Coinbase, Gemini, and Robinhood, facilitating the exchange of authorized digital assets into U.S. dollars. The EDGE Markets and zerohash partnership comes as trading and customer activity increasingly extends beyond traditional market hours. Prediction markets, digital assets, sports and gaming now operate around the clock, creating demand for infrastructure that can move at the same speed. For EDGE Markets, the integration advances a broader strategy to build financial infrastructure around increasingly real-time markets. Since launching EDGE Boost in 2025, the company has processed more than $2 billion in transactions. In June, EDGE Markets introduced EDGE Connect, its real-time payment rail for prediction markets. \"Extending real-time stablecoin funding to EDGE Markets allows customers to move money at the same velocity as the markets that they are active in,\" said Adam Tesan, Chief Revenue Officer at zerohash. \"We're excited to support EDGE Markets as we continue scaling the onchain infrastructure that always-on markets require.\" \"Our customers trade around the clock. They need a platform that moves at the same speed, not one that closes on nights and weekends,\" said Seni Thomas, Founder and CEO of EDGE Markets. \"zerohash unlocks onchain money in a trusted form, accelerating EDGE Boost as the default platform for the gaming and predictions space.\" The companies initially announced the integration in May 2026 of crypto-to-fiat conversion capabilities to EDGE Markets. The expanded integration extends that relationship into real-time stablecoin account funding.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EDGE Markets customers can now fund their accounts with stablecoins and onchain assets, unlocking a payment mechanism that matches the \"always on\" nature of prediction markets and gaming"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The integration, now live and powered by zerohash's Account Funding product, gives eligible EDGE Boost customers a fast, reliable way to fund their accounts instantly and 24/7/365 with stablecoins as well as digital assets including Bitcoin and Ethereum. With this new capability, customers can link their EDGE Boost wallets to cryptocurrency platforms, including Coinbase, Gemini, and Robinhood, facilitating the exchange of authorized digital assets into U.S. dollars. The EDGE Markets and zerohash partnership comes as trading and customer activity increasingly extends beyond traditional market hours. Prediction markets, digital assets, sports and gaming now operate around the clock, creating demand for infrastructure that can move at the same speed."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EDGE Markets Launches with zerohash to Enable Real-Time Stablecoin Account Funding for 24/7/365 Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8772385",
+    "slug": "edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-fundi-2026",
+    "title": "EDGE Markets Launches with zerohash to Enable Real-Time Stablecoin Account Funding for 24/7/365 Markets",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "EDGE Markets",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/edge-markets-launches-with-zerohash-to-enable-real-time-stablecoin-account-funding-for-247365-markets-302868865.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2927637&p=facebook",
+    "excerpt": "zerohash, the leading onchain infrastructure provider, and EDGE Markets, the platform for trading and gaming customers, today announced a...",
+    "lede": "EDGE Markets customers can now fund their accounts with stablecoins and onchain assets, unlocking a payment mechanism that matches the \"always on\" nature of prediction markets and gaming",
+    "body": [
+      "EDGE Markets customers can now fund their accounts with stablecoins and onchain assets, unlocking a payment mechanism that matches the \"always on\" nature of prediction markets and gaming",
+      "The integration, now live and powered by zerohash's Account Funding product, gives eligible EDGE Boost customers a fast, reliable way to fund their accounts instantly and 24/7/365 with stablecoins as well as digital assets including Bitcoin and Ethereum. With this new capability, customers can link their EDGE Boost wallets to cryptocurrency platforms, including Coinbase, Gemini, and Robinhood, facilitating the exchange of authorized digital assets into U.S. dollars. The EDGE Markets and zerohash partnership comes as trading and customer activity increasingly extends beyond traditional market hours. Prediction markets, digital assets, sports and gaming now operate around the clock, creating demand for infrastructure that can move at the same speed.",
+      "For EDGE Markets, the integration advances a broader strategy to build financial infrastructure around increasingly real-time markets. Since launching EDGE Boost in 2025, the company has processed more than $2 billion in transactions. In June, EDGE Markets introduced EDGE Connect, its real-time payment rail for prediction markets.",
+      "\"Extending real-time stablecoin funding to EDGE Markets allows customers to move money at the same velocity as the markets that they are active in,\" said Adam Tesan, Chief Revenue Officer at zerohash. \"We're excited to support EDGE Markets as we continue scaling the onchain infrastructure that always-on markets require.\"",
+      "\"Our customers trade around the clock. They need a platform that moves at the same speed, not one that closes on nights and weekends,\" said Seni Thomas, Founder and CEO of EDGE Markets. \"zerohash unlocks onchain money in a trusted form, accelerating EDGE Boost as the default platform for the gaming and predictions space.\"",
+      "The companies initially announced the integration in May 2026 of crypto-to-fiat conversion capabilities to EDGE Markets. The expanded integration extends that relationship into real-time stablecoin account funding."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026/data.json",
+  "title": "AT&T, NBA and WNBA Launch Next-Generation Network Built for the Future of Basketball — CryptoCasinoMedia",
+  "description": "Fourth-Generation High-Speed Arena Network Marks the Latest Evolution of the Leagues' Connectivity Backbone, Connecting Leading Arenas, Production Facilities...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS594853/AT-T-Logo-V1.jpg?id=OA3024660&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AT&T, NBA and WNBA Launch Next-Generation Network Built for the Future of Basketball",
+        "description": "Fourth-Generation High-Speed Arena Network Marks the Latest Evolution of the Leagues' Connectivity Backbone, Connecting Leading Arenas, Production Facilities...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS594853/AT-T-Logo-V1.jpg?id=OA3024660&p=facebook",
+          "caption": "AT&T, NBA and WNBA Launch Next-Generation Network Built for the Future of Basketball",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Supported by more than 68,000 miles of AT&T's expansive fiber and network infrastructure, the fourth-generation HSAN will be designed to transport more than 118 concurrent, high-quality, low-latency streams per game, supporting millions of hours of basketball consumption during the 2027-28 NBA season. \"Today's fans follow the game across live broadcasts, replays, highlights, social media and NBA digital platforms,\" said Kellyn Smith Kenny, chief marketing & growth officer, AT&T. \"Together with the NBA, AT&T is helping build the connectivity foundation that moves game content quickly and reliably across the league, so fans can stay closer to the moments that matter wherever they are watching.\" \"For nearly a decade, AT&T has helped us connect with fans in new and innovative ways, and we're excited to expand our partnership to leverage their next-generation network for HSAN to deepen that connection,\" said Kerry Tatlock, EVP Global Marketing Partnerships and Media, NBA. \"Together, we look forward to building experiences that bring fans closer to the NBA in ways that are personalized and customized for each fan.\" \"AT&T has been an integral partner in the WNBA's growth, helping us reach new fans and elevate the experience for our players, teams, and communities,\" said WNBA Chief Growth Officer Colie Edison. \"As our inaugural WNBA Changemaker, we look forward to continuing our work together to drive innovation, visibility, and opportunity for the next generation of players and fans.\" AT&T, the NBA and the WNBA have also extended their longstanding marketing partnership, continuing AT&T's role as the leagues' Official Connectivity Partner, building on a relationship that began in 2018. The extension also continues AT&T's partnership with the NBA G League, USA Basketball and NBA Take-Two Media. As part of the extended marketing partnership, AT&T and the NBA will create new fan touchpoints across content and retail activations that debut around American Express NBA Tip-Off. Fans will have additional opportunities to engage with NBA stars and AT&T athletes, including Shai Gilgeous-Alexander, through unique experiences, special access moments and original content over the course of the NBA season. AT&T will also continue to connect fans with their favorite teams and players through its partnerships with the Chicago Bulls, Dallas Mavericks, Miami HEAT and LA Clippers.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has AT&T, introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supported by more than 68,000 miles of AT&T's expansive fiber and network infrastructure, the fourth-generation HSAN will be designed to transport more than 118 concurrent, high-quality, low-latency streams per game, supporting millions of hours of basketball consumption during the 2027-28 NBA season."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Today's fans follow the game across live broadcasts, replays, highlights, social media and NBA digital platforms,\" said Kellyn Smith Kenny, chief marketing & growth officer, AT&T. \"Together with the NBA, AT&T is helping build the connectivity foundation that moves game content quickly and reliably across the league, so fans can stay closer to the moments that matter wherever they are watching.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AT&T, NBA and WNBA Launch Next-Generation Network Built for the Future of Basketball",
+            "item": "https://cryptocasinomedia.com/press-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9224932",
+    "slug": "att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketba-2026",
+    "title": "AT&T, NBA and WNBA Launch Next-Generation Network Built for the Future of Basketball",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "AT&T,",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/att-nba-and-wnba-launch-next-generation-network-built-for-the-future-of-basketball-302912017.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS594853/AT-T-Logo-V1.jpg?id=OA3024660&p=facebook",
+    "excerpt": "Fourth-Generation High-Speed Arena Network Marks the Latest Evolution of the Leagues' Connectivity Backbone, Connecting Leading Arenas, Production Facilities...",
+    "lede": "Supported by more than 68,000 miles of AT&T's expansive fiber and network infrastructure, the fourth-generation HSAN will be designed to transport more than 118 concurrent, high-quality, low-latency streams per game, supporting millions of hours of basketball consumption during the 2027-28 NBA season.",
+    "body": [
+      "Supported by more than 68,000 miles of AT&T's expansive fiber and network infrastructure, the fourth-generation HSAN will be designed to transport more than 118 concurrent, high-quality, low-latency streams per game, supporting millions of hours of basketball consumption during the 2027-28 NBA season.",
+      "\"Today's fans follow the game across live broadcasts, replays, highlights, social media and NBA digital platforms,\" said Kellyn Smith Kenny, chief marketing & growth officer, AT&T. \"Together with the NBA, AT&T is helping build the connectivity foundation that moves game content quickly and reliably across the league, so fans can stay closer to the moments that matter wherever they are watching.\"",
+      "\"For nearly a decade, AT&T has helped us connect with fans in new and innovative ways, and we're excited to expand our partnership to leverage their next-generation network for HSAN to deepen that connection,\" said Kerry Tatlock, EVP Global Marketing Partnerships and Media, NBA. \"Together, we look forward to building experiences that bring fans closer to the NBA in ways that are personalized and customized for each fan.\"",
+      "\"AT&T has been an integral partner in the WNBA's growth, helping us reach new fans and elevate the experience for our players, teams, and communities,\" said WNBA Chief Growth Officer Colie Edison. \"As our inaugural WNBA Changemaker, we look forward to continuing our work together to drive innovation, visibility, and opportunity for the next generation of players and fans.\"",
+      "AT&T, the NBA and the WNBA have also extended their longstanding marketing partnership, continuing AT&T's role as the leagues' Official Connectivity Partner, building on a relationship that began in 2018. The extension also continues AT&T's partnership with the NBA G League, USA Basketball and NBA Take-Two Media.",
+      "As part of the extended marketing partnership, AT&T and the NBA will create new fan touchpoints across content and retail activations that debut around American Express NBA Tip-Off. Fans will have additional opportunities to engage with NBA stars and AT&T athletes, including Shai Gilgeous-Alexander, through unique experiences, special access moments and original content over the course of the NBA season. AT&T will also continue to connect fans with their favorite teams and players through its partnerships with the Chicago Bulls, Dallas Mavericks, Miami HEAT and LA Clippers."
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "url": "https://cryptocasinomedia.com/terms/",
+  "jsonUrl": "https://cryptocasinomedia.com/terms/data.json",
+  "title": "Terms of Service — CryptoCasinoMedia",
+  "description": "Read the terms and conditions governing the use of the CryptoCasinoMedia news and submission portal.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/terms/#webpage",
+        "url": "https://cryptocasinomedia.com/terms/",
+        "name": "Terms of Service — CryptoCasinoMedia",
+        "description": "Read the terms and conditions governing the use of the CryptoCasinoMedia news and submission portal.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      }
+    ]
+  }
+}

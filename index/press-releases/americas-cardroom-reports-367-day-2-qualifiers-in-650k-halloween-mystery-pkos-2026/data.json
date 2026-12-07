@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026/data.json",
+  "title": "Americas Cardroom Reports 367 Day 2 Qualifiers in $650K Halloween Mystery PKOs — CryptoCasinoMedia",
+  "description": "Americas Cardroom has recorded 367 Day 2 qualifiers across its three Halloween Mystery PKO tournaments, which offer $650,000 in combined...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2017506/1200x720-PR.jpg?id=OA3030395&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Americas Cardroom Reports 367 Day 2 Qualifiers in $650K Halloween Mystery PKOs",
+        "description": "Americas Cardroom has recorded 367 Day 2 qualifiers across its three Halloween Mystery PKO tournaments, which offer $650,000 in combined...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2017506/1200x720-PR.jpg?id=OA3030395&p=facebook",
+          "caption": "Americas Cardroom Reports 367 Day 2 Qualifiers in $650K Halloween Mystery PKOs",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Daily starting flights continue through Nov. 1, when the bounty phase begins in all three events. The Halloween Special features buy-ins of $109, $33 and $5.50. Daily Day 1 flights continue through Sunday, Nov. 1, with all three tournaments beginning their Day 2 bounty phase. The $109 event guarantees $500,000 and has attracted 622 entries, with 75 players advancing. The $33 tournament carries a $100,000 guarantee and has recorded 536 entries and 44 qualifiers. The $5.50 event leads participation with 2,057 entries and 248 qualifiers, offering $50,000 guaranteed. Players may enter multiple starting flights and combine qualifying chip stacks for Day 2. Bounties do not begin during Day 1, and each player starts Day 2 with $0 in accumulated Progressive Bounty. Exclusive to the Winning Poker Network, Mystery PKO combines hidden Mystery Bounties with visible Progressive Bounties. Each qualifying knockout reveals a mystery prize. The eliminator receives half immediately, while the remaining half is added to that player's visible bounty. An eliminated opponent's accumulated Progressive Bounty is also split equally between immediate payment and the eliminator's own bounty. Portions of mystery prizes therefore remain available to win through later eliminations after their initial reveal.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Americas Cardroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Daily starting flights continue through Nov. 1, when the bounty phase begins in all three events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Halloween Special features buy-ins of $109, $33 and $5.50. Daily Day 1 flights continue through Sunday, Nov. 1, with all three tournaments beginning their Day 2 bounty phase."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Americas Cardroom Reports 367 Day 2 Qualifiers in $650K Halloween Mystery PKOs",
+            "item": "https://cryptocasinomedia.com/press-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2398578",
+    "slug": "americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-2026",
+    "title": "Americas Cardroom Reports 367 Day 2 Qualifiers in $650K Halloween Mystery PKOs",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Americas Cardroom",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/americas-cardroom-reports-367-day-2-qualifiers-in-650k-halloween-mystery-pkos-302914957.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2017506/1200x720-PR.jpg?id=OA3030395&p=facebook",
+    "excerpt": "Americas Cardroom has recorded 367 Day 2 qualifiers across its three Halloween Mystery PKO tournaments, which offer $650,000 in combined...",
+    "lede": "Daily starting flights continue through Nov. 1, when the bounty phase begins in all three events.",
+    "body": [
+      "Daily starting flights continue through Nov. 1, when the bounty phase begins in all three events.",
+      "The Halloween Special features buy-ins of $109, $33 and $5.50. Daily Day 1 flights continue through Sunday, Nov. 1, with all three tournaments beginning their Day 2 bounty phase.",
+      "The $109 event guarantees $500,000 and has attracted 622 entries, with 75 players advancing. The $33 tournament carries a $100,000 guarantee and has recorded 536 entries and 44 qualifiers. The $5.50 event leads participation with 2,057 entries and 248 qualifiers, offering $50,000 guaranteed.",
+      "Players may enter multiple starting flights and combine qualifying chip stacks for Day 2. Bounties do not begin during Day 1, and each player starts Day 2 with $0 in accumulated Progressive Bounty.",
+      "Exclusive to the Winning Poker Network, Mystery PKO combines hidden Mystery Bounties with visible Progressive Bounties. Each qualifying knockout reveals a mystery prize. The eliminator receives half immediately, while the remaining half is added to that player's visible bounty.",
+      "An eliminated opponent's accumulated Progressive Bounty is also split equally between immediate payment and the eliminator's own bounty. Portions of mystery prizes therefore remain available to win through later eliminations after their initial reveal."
+    ]
+  }
+}

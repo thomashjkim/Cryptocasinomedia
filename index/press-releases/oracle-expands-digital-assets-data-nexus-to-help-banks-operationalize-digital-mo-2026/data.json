@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026/data.json",
+  "title": "Oracle Expands Digital Assets Data Nexus to Help Banks Operationalize Digital Money — CryptoCasinoMedia",
+  "description": "Oracle today announced an expansion of Oracle Digital Assets Data Nexus1, with payment execution integrations, configurable wallet and smart...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS605173/Oracle-Logo-Logo.jpg?id=OA2967941&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oracle Expands Digital Assets Data Nexus to Help Banks Operationalize Digital Money",
+        "description": "Oracle today announced an expansion of Oracle Digital Assets Data Nexus1, with payment execution integrations, configurable wallet and smart...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS605173/Oracle-Logo-Logo.jpg?id=OA2967941&p=facebook",
+          "caption": "Oracle Expands Digital Assets Data Nexus to Help Banks Operationalize Digital Money",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Built for regulated financial services, Oracle Digital Assets Data Nexus is designed to provide an enterprise foundation for blockchain-based digital-asset issuance, custody, transactions, governance, and embedded supervision, helping customers move from pilot to production with enterprise-grade resilience and security. The platform will support provisioning and operation of multiple blockchain ledgers, alongside custodial wallets, prebuilt and composable smart contracts, and workflow orchestration to coordinate on-chain and off-chain activity, including atomic transactions across participating systems. Integration with Oracle AI Database will bring ledger history, smart-contract state, and workflow records into a unified data foundation for reconciliation, audit, monitoring, and analysis. \"As tokenized deposits, stablecoins, CBDCs, and other digital forms of money become more widely used in payments, settlement, and liquidity management, banks must support a growing range of assets, networks, and settlement models. At the same time, they need to preserve control over liquidity, risk, customer relationships, and operations,\" said Mark Rakhmilevich, vice president, mission critical data platform technologies, Oracle. \"Oracle Digital Assets Data Nexus helps financial institutions move from experimentation to production by integrating digital assets with existing banking and payment systems. It provides resilience, and enables governance and compliance controls for regulated operations, supporting a common operating model for money movement without creating a new silo for every asset or network.\" These new Digital Assets Data Nexus capabilities build on the platform's multi-ledger tokenization foundation, digital-asset lifecycle management, and modular cloud and on-premises deployment. The offering also provides low-code tools with reference smart contracts, APIs, and sample applications that support use cases spanning tokenized deposits and stablecoins, CBDCs, digital bonds and funds, and real-world assets across banking environments and emerging multi-bank interoperability models such as Commercial Bank Money Token (CBMT) and Swift Ledger. Extend existing payment operations into digital money Digital Assets Data Nexus&nbsp;will integrate with existing ISO 20022-based payment hubs and enterprise systems to support digital-money transactions rather than creating a separate payment stack. It will map payment instructions, customers, and accounts to wallets and digital-money rails; coordinate on- and off-chain execution; and return payment status, account reporting, and transaction notifications to existing payment hubs.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Oracle introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Built for regulated financial services, Oracle Digital Assets Data Nexus is designed to provide an enterprise foundation for blockchain-based digital-asset issuance, custody, transactions, governance, and embedded supervision, helping customers move from pilot to production with enterprise-grade resilience and security."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform will support provisioning and operation of multiple blockchain ledgers, alongside custodial wallets, prebuilt and composable smart contracts, and workflow orchestration to coordinate on-chain and off-chain activity, including atomic transactions across participating systems. Integration with Oracle AI Database will bring ledger history, smart-contract state, and workflow records into a unified data foundation for reconciliation, audit, monitoring, and analysis."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oracle Expands Digital Assets Data Nexus to Help Banks Operationalize Digital Money",
+            "item": "https://cryptocasinomedia.com/press-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4921758",
+    "slug": "oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-mo-2026",
+    "title": "Oracle Expands Digital Assets Data Nexus to Help Banks Operationalize Digital Money",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Oracle",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/oracle-expands-digital-assets-data-nexus-to-help-banks-operationalize-digital-money-302888209.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS605173/Oracle-Logo-Logo.jpg?id=OA2967941&p=facebook",
+    "excerpt": "Oracle today announced an expansion of Oracle Digital Assets Data Nexus1, with payment execution integrations, configurable wallet and smart...",
+    "lede": "Built for regulated financial services, Oracle Digital Assets Data Nexus is designed to provide an enterprise foundation for blockchain-based digital-asset issuance, custody, transactions, governance, and embedded supervision, helping customers move from pilot to production with enterprise-grade resilience and security.",
+    "body": [
+      "Built for regulated financial services, Oracle Digital Assets Data Nexus is designed to provide an enterprise foundation for blockchain-based digital-asset issuance, custody, transactions, governance, and embedded supervision, helping customers move from pilot to production with enterprise-grade resilience and security.",
+      "The platform will support provisioning and operation of multiple blockchain ledgers, alongside custodial wallets, prebuilt and composable smart contracts, and workflow orchestration to coordinate on-chain and off-chain activity, including atomic transactions across participating systems. Integration with Oracle AI Database will bring ledger history, smart-contract state, and workflow records into a unified data foundation for reconciliation, audit, monitoring, and analysis.",
+      "\"As tokenized deposits, stablecoins, CBDCs, and other digital forms of money become more widely used in payments, settlement, and liquidity management, banks must support a growing range of assets, networks, and settlement models. At the same time, they need to preserve control over liquidity, risk, customer relationships, and operations,\" said Mark Rakhmilevich, vice president, mission critical data platform technologies, Oracle.",
+      "\"Oracle Digital Assets Data Nexus helps financial institutions move from experimentation to production by integrating digital assets with existing banking and payment systems. It provides resilience, and enables governance and compliance controls for regulated operations, supporting a common operating model for money movement without creating a new silo for every asset or network.\"",
+      "These new Digital Assets Data Nexus capabilities build on the platform's multi-ledger tokenization foundation, digital-asset lifecycle management, and modular cloud and on-premises deployment. The offering also provides low-code tools with reference smart contracts, APIs, and sample applications that support use cases spanning tokenized deposits and stablecoins, CBDCs, digital bonds and funds, and real-world assets across banking environments and emerging multi-bank interoperability models such as Commercial Bank Money Token (CBMT) and Swift Ledger.",
+      "Extend existing payment operations into digital money Digital Assets Data Nexus&nbsp;will integrate with existing ISO 20022-based payment hubs and enterprise systems to support digital-money transactions rather than creating a separate payment stack. It will map payment instructions, customers, and accounts to wallets and digital-money rails; coordinate on- and off-chain execution; and return payment status, account reporting, and transaction notifications to existing payment hubs."
+    ]
+  }
+}

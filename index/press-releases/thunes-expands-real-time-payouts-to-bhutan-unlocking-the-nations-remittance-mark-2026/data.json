@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026/data.json",
+  "title": "Thunes Expands Real-Time Payouts to Bhutan, Unlocking the Nation's Remittance Market — CryptoCasinoMedia",
+  "description": "Thunes, the Smart Superhighway to move money around the world, today announced the expansion of its Direct Global Network into the Kingdom of...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1761509/Thunes-Logo.jpg?id=OA3077405&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Thunes Expands Real-Time Payouts to Bhutan, Unlocking the Nation's Remittance Market",
+        "description": "Thunes, the Smart Superhighway to move money around the world, today announced the expansion of its Direct Global Network into the Kingdom of...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1761509/Thunes-Logo.jpg?id=OA3077405&p=facebook",
+          "caption": "Thunes Expands Real-Time Payouts to Bhutan, Unlocking the Nation's Remittance Market",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Thunes' Direct Global Network enables instant, 24/7 payments to all bank accounts in Bhutan, empowering Members to support the nation's rapidly expanding remittance corridor. The direct integration allows Non-Resident Bhutanese and expatriates across Australia, the Middle East, Southeast Asia, and North America to send funds home in Bhutanese Ngultrum (BTN) in seconds, avoiding multi-day clearing cycles and unpredictable intermediary markups.&nbsp; For Thunes' Members, the new connection unlocks three key benefits: With over 70,000 Bhutanese nationals - nearly 10% of the population - living abroad, personal remittances account for 3% to 4% of national GDP and grew 69% from 2024 to 2025. Historically, these flows have relied on complex correspondent banking networks, incurring costs and delays. With banks as the primary channel to send money home, Thunes clears these payments in seconds, supporting recurring salary transfers, personal savings, and family support for living expenses, healthcare, and education. Every transaction is backed by Thunes' Fortress Compliance engine for strict AML and regulatory adherence, alongside its SmartX Treasury System for advanced liquidity management.&nbsp; Alex Young, Chief Network Officer at Thunes, said: \"Bhutan represents a vital corridor where cross-border remittances serve as an indispensable financial lifeline for families. By connecting Bhutan's entire banking sector directly into our Direct Global Network, we have established an effective, transparent way to ensure hard-earned funds arrive safely, securely, and in real time.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Thunes introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Thunes' Direct Global Network enables instant, 24/7 payments to all bank accounts in Bhutan, empowering Members to support the nation's rapidly expanding remittance corridor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The direct integration allows Non-Resident Bhutanese and expatriates across Australia, the Middle East, Southeast Asia, and North America to send funds home in Bhutanese Ngultrum (BTN) in seconds, avoiding multi-day clearing cycles and unpredictable intermediary markups.&nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Thunes Expands Real-Time Payouts to Bhutan, Unlocking the Nation's Remittance Market",
+            "item": "https://cryptocasinomedia.com/press-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9714892",
+    "slug": "thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-mark-2026",
+    "title": "Thunes Expands Real-Time Payouts to Bhutan, Unlocking the Nation's Remittance Market",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Thunes",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/thunes-expands-real-time-payouts-to-bhutan-unlocking-the-nations-remittance-market-302939095.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1761509/Thunes-Logo.jpg?id=OA3077405&p=facebook",
+    "excerpt": "Thunes, the Smart Superhighway to move money around the world, today announced the expansion of its Direct Global Network into the Kingdom of...",
+    "lede": "Thunes' Direct Global Network enables instant, 24/7 payments to all bank accounts in Bhutan, empowering Members to support the nation's rapidly expanding remittance corridor.",
+    "body": [
+      "Thunes' Direct Global Network enables instant, 24/7 payments to all bank accounts in Bhutan, empowering Members to support the nation's rapidly expanding remittance corridor.",
+      "The direct integration allows Non-Resident Bhutanese and expatriates across Australia, the Middle East, Southeast Asia, and North America to send funds home in Bhutanese Ngultrum (BTN) in seconds, avoiding multi-day clearing cycles and unpredictable intermediary markups.&nbsp;",
+      "For Thunes' Members, the new connection unlocks three key benefits:",
+      "With over 70,000 Bhutanese nationals - nearly 10% of the population - living abroad, personal remittances account for 3% to 4% of national GDP and grew 69% from 2024 to 2025. Historically, these flows have relied on complex correspondent banking networks, incurring costs and delays.",
+      "With banks as the primary channel to send money home, Thunes clears these payments in seconds, supporting recurring salary transfers, personal savings, and family support for living expenses, healthcare, and education. Every transaction is backed by Thunes' Fortress Compliance engine for strict AML and regulatory adherence, alongside its SmartX Treasury System for advanced liquidity management.&nbsp;",
+      "Alex Young, Chief Network Officer at Thunes, said: \"Bhutan represents a vital corridor where cross-border remittances serve as an indispensable financial lifeline for families. By connecting Bhutan's entire banking sector directly into our Direct Global Network, we have established an effective, transparent way to ensure hard-earned funds arrive safely, securely, and in real time.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026/data.json",
+  "title": "Great American Media Expands Faith and Family Programming with Launch of Pure Flix Podcasts — CryptoCasinoMedia",
+  "description": "Great American Media announced that Pure Flix Podcasts will launch November 18, 2026, bringing faith-centered programming to a dedicated...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1534645/Great-American-Pure-Flix-Logo-Logo.jpg?id=OA3085790&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Great American Media Expands Faith and Family Programming with Launch of Pure Flix Podcasts",
+        "description": "Great American Media announced that Pure Flix Podcasts will launch November 18, 2026, bringing faith-centered programming to a dedicated...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1534645/Great-American-Pure-Flix-Logo-Logo.jpg?id=OA3085790&p=facebook",
+          "caption": "Great American Media Expands Faith and Family Programming with Launch of Pure Flix Podcasts",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "\"Faith and family are at the heart of everything we do at Great American Media,\" said Bill Abbott, President and CEO of Great American Media. \"Pure Flix Podcasts gives us another meaningful way to serve our audience, bringing together voices that offer encouragement, thoughtful conversation and a deeper connection to faith. We are excited to welcome these podcasts and their hosts to Pure Flix and introduce them to families who share those values.\" Faith. Family. Amplified. Pure Flix Podcasts launches Nov. 18 with 9 shows. Start streaming on Great American Pure Flix. The nine-podcast launch lineup brings together conversations on marriage and parenting, practical encouragement for men and women, in-depth Bible study and devotionals for children and families. At launch, viewers will have access to at least five episodes from each podcast, with new episodes every Wednesday. Pure Flix Podcasts will be included in the base Great American Pure Flix subscription, with no separate subscription tier required. The first episode of every podcast will also be free to watch, no subscription needed. \"We are bringing together podcasts that help people connect their faith to the things they experience every day, including family life and raising children,\" said Joshua Moore, SVP of Production, Post-Production, Live Events, and Podcast at Great American Media. \"Our focus is on meaningful, useful conversations and making those conversations easier to discover on Pure Flix. This gives us an opportunity to introduce viewers to different voices and perspectives grounded in a shared commitment to faith.\" Watch Pure Flix Podcasts at PureFlix.com&nbsp;or on the Pure Flix app from the App Store&nbsp;and Google Play. Pure Flix is also available on Apple TV, Roku, Amazon Fire TV, Android TV, Chromecast, LG, Samsung Smart TV&nbsp;and Vizio. Viewers can also subscribe to Great American Pure Flix on Roku and through the Great American Pure Flix channel on Prime Video.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Great American Media introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Faith and family are at the heart of everything we do at Great American Media,\" said Bill Abbott, President and CEO of Great American Media. \"Pure Flix Podcasts gives us another meaningful way to serve our audience, bringing together voices that offer encouragement, thoughtful conversation and a deeper connection to faith. We are excited to welcome these podcasts and their hosts to Pure Flix and introduce them to families who share those values.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Faith. Family. Amplified. Pure Flix Podcasts launches Nov. 18 with 9 shows. Start streaming on Great American Pure Flix."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Great American Media Expands Faith and Family Programming with Launch of Pure Flix Podcasts",
+            "item": "https://cryptocasinomedia.com/press-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9390079",
+    "slug": "great-american-media-expands-faith-and-family-programming-with-launch-of-pure-fl-2026",
+    "title": "Great American Media Expands Faith and Family Programming with Launch of Pure Flix Podcasts",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Great American Media",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/great-american-media-expands-faith-and-family-programming-with-launch-of-pure-flix-podcasts-302943187.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1534645/Great-American-Pure-Flix-Logo-Logo.jpg?id=OA3085790&p=facebook",
+    "excerpt": "Great American Media announced that Pure Flix Podcasts will launch November 18, 2026, bringing faith-centered programming to a dedicated...",
+    "lede": "\"Faith and family are at the heart of everything we do at Great American Media,\" said Bill Abbott, President and CEO of Great American Media. \"Pure Flix Podcasts gives us another meaningful way to serve our audience, bringing together voices that offer encouragement, thoughtful conversation and a deeper connection to faith. We are excited to welcome these podcasts and their hosts to Pure Flix and introduce them to families who share those values.\"",
+    "body": [
+      "\"Faith and family are at the heart of everything we do at Great American Media,\" said Bill Abbott, President and CEO of Great American Media. \"Pure Flix Podcasts gives us another meaningful way to serve our audience, bringing together voices that offer encouragement, thoughtful conversation and a deeper connection to faith. We are excited to welcome these podcasts and their hosts to Pure Flix and introduce them to families who share those values.\"",
+      "Faith. Family. Amplified. Pure Flix Podcasts launches Nov. 18 with 9 shows. Start streaming on Great American Pure Flix.",
+      "The nine-podcast launch lineup brings together conversations on marriage and parenting, practical encouragement for men and women, in-depth Bible study and devotionals for children and families.",
+      "At launch, viewers will have access to at least five episodes from each podcast, with new episodes every Wednesday. Pure Flix Podcasts will be included in the base Great American Pure Flix subscription, with no separate subscription tier required. The first episode of every podcast will also be free to watch, no subscription needed.",
+      "\"We are bringing together podcasts that help people connect their faith to the things they experience every day, including family life and raising children,\" said Joshua Moore, SVP of Production, Post-Production, Live Events, and Podcast at Great American Media. \"Our focus is on meaningful, useful conversations and making those conversations easier to discover on Pure Flix. This gives us an opportunity to introduce viewers to different voices and perspectives grounded in a shared commitment to faith.\"",
+      "Watch Pure Flix Podcasts at PureFlix.com&nbsp;or on the Pure Flix app from the App Store&nbsp;and Google Play. Pure Flix is also available on Apple TV, Roku, Amazon Fire TV, Android TV, Chromecast, LG, Samsung Smart TV&nbsp;and Vizio. Viewers can also subscribe to Great American Pure Flix on Roku and through the Great American Pure Flix channel on Prime Video."
+    ]
+  }
+}

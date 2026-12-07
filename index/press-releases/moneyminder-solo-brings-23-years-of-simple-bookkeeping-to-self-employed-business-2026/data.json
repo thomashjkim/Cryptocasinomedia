@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/data.json",
+  "title": "MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners — CryptoCasinoMedia",
+  "description": "MoneyMinder, the bookkeeping software trusted by thousands of volunteer treasurers since 2003, today announced the launch of MoneyMinder Solo,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041533/MoneyMinder_Solo_Logo.jpg?id=OA3096612&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners",
+        "description": "MoneyMinder, the bookkeeping software trusted by thousands of volunteer treasurers since 2003, today announced the launch of MoneyMinder Solo,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041533/MoneyMinder_Solo_Logo.jpg?id=OA3096612&p=facebook",
+          "caption": "MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Trusted by volunteer treasurers since 2003, MoneyMinder launches a new edition for freelancers and one-person businesses that takes them from first estimate and invoice to reconciled accounts and tax-ready books. Available now at solo.moneyminder.com. MoneyMinder Solo applies more than two decades of experience making bookkeeping simple for non-accountants to a new audience: people who run a business on their own and need clean, tax-ready books without hiring a bookkeeper. What MoneyMinder Solo doesMoneyMinder Solo covers the full money cycle of a one-person business: Collect, Track, Spend, Report, Organize and Prepare. Key capabilities include: \"For more than 20 years, MoneyMinder has helped people who never trained as accountants keep honest, organized books,\" said Julie Rice, general manager at MoneyMinder. \"Solopreneurs face the same problem our treasurers do: the money side of the work is essential, but it isn't why they started. MoneyMinder Solo gives them a simple way to invoice, get paid and walk into tax time with numbers they trust.\" Nonprofits and solopreneurs: Two editions, one MoneyMinder MoneyMinder Solo is a separate edition with its own website, pricing, sign-up and login. The original MoneyMinder product continues unchanged for volunteer treasurers of nonprofit groups.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MoneyMinder introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trusted by volunteer treasurers since 2003, MoneyMinder launches a new edition for freelancers and one-person businesses that takes them from first estimate and invoice to reconciled accounts and tax-ready books. Available now at solo.moneyminder.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MoneyMinder Solo applies more than two decades of experience making bookkeeping simple for non-accountants to a new audience: people who run a business on their own and need clean, tax-ready books without hiring a bookkeeper."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners",
+            "item": "https://cryptocasinomedia.com/press-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1300225",
+    "slug": "moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-2026",
+    "title": "MoneyMinder Solo Brings 23 Years of Simple Bookkeeping to Self-Employed Business Owners",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "MoneyMinder",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/moneyminder-solo-brings-23-years-of-simple-bookkeeping-to-self-employed-business-owners-302948758.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041533/MoneyMinder_Solo_Logo.jpg?id=OA3096612&p=facebook",
+    "excerpt": "MoneyMinder, the bookkeeping software trusted by thousands of volunteer treasurers since 2003, today announced the launch of MoneyMinder Solo,...",
+    "lede": "Trusted by volunteer treasurers since 2003, MoneyMinder launches a new edition for freelancers and one-person businesses that takes them from first estimate and invoice to reconciled accounts and tax-ready books. Available now at solo.moneyminder.com.",
+    "body": [
+      "Trusted by volunteer treasurers since 2003, MoneyMinder launches a new edition for freelancers and one-person businesses that takes them from first estimate and invoice to reconciled accounts and tax-ready books. Available now at solo.moneyminder.com.",
+      "MoneyMinder Solo applies more than two decades of experience making bookkeeping simple for non-accountants to a new audience: people who run a business on their own and need clean, tax-ready books without hiring a bookkeeper.",
+      "What MoneyMinder Solo doesMoneyMinder Solo covers the full money cycle of a one-person business: Collect, Track, Spend, Report, Organize and Prepare. Key capabilities include:",
+      "\"For more than 20 years, MoneyMinder has helped people who never trained as accountants keep honest, organized books,\" said Julie Rice, general manager at MoneyMinder. \"Solopreneurs face the same problem our treasurers do: the money side of the work is essential, but it isn't why they started. MoneyMinder Solo gives them a simple way to invoice, get paid and walk into tax time with numbers they trust.\"",
+      "Nonprofits and solopreneurs: Two editions, one MoneyMinder",
+      "MoneyMinder Solo is a separate edition with its own website, pricing, sign-up and login. The original MoneyMinder product continues unchanged for volunteer treasurers of nonprofit groups."
+    ]
+  }
+}

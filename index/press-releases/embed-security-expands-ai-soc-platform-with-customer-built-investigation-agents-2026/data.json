@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026/data.json",
+  "title": "Embed Security Expands AI SOC Platform with Customer-Built Investigation Agents, Dynamic Memories, and Detection Engineering — CryptoCasinoMedia",
+  "description": "Embed Security announced new capabilities that let security teams teach Embed how they investigate, what matters in their environment, and how...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2032819/Embed-Logo-Horizontal_Full-Color.jpg?id=OA3072465&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Embed Security Expands AI SOC Platform with Customer-Built Investigation Agents, Dynamic Memories, and Detection Engineering",
+        "description": "Embed Security announced new capabilities that let security teams teach Embed how they investigate, what matters in their environment, and how...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2032819/Embed-Logo-Horizontal_Full-Color.jpg?id=OA3072465&p=facebook",
+          "caption": "Embed Security Expands AI SOC Platform with Customer-Built Investigation Agents, Dynamic Memories, and Detection Engineering",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With customer-built iSteps™, expanded NoiseIQ™ Memories, and Detection Engineering, organizations can extend Embed's built-in security expertise with their own knowledge and operating practices. Rather than programming workflows, analysts can teach Embed what they know, and its decision layer applies that expertise autonomously. \"Everyone is telling security teams to build agents.&nbsp;We think security teams should be teaching AI, not building it,\" said Seth Summersett, co-founder and CEO of Embed Security. \"Analysts already know how to investigate. Our job is to make that expertise executable and apply it consistently across every investigation.\" Embed's library of iSteps is engineered by its security and AI experts, combining deterministic logic with LLM reasoning for consistency and robustness. Customer-built iSteps extend this library, letting teams capture their own investigative expertise as natural-language investigation agents that run on the same orchestration framework. Analysts describe how they approach a security question, and Embed transforms their expertise into executable investigations that run autonomously when relevant, without requiring customers to program AI workflows. Building on NoiseIQ's organizational context capabilities, Memories expands how teams teach Embed about their environment. Rather than relying solely on predefined relationships, Embed dynamically connects organizational knowledge with investigative evidence, including context that changes over time. This enables accurate, context-aware decisions without requiring analysts to anticipate every scenario. Embed's new Detection Engineering capabilities leverage investigation outcomes to help security teams identify and improve detections across endpoint, cloud, email, and identity. Analyzing investigated alerts, Embed provides visibility into detection performance and recommends improvements to customer-authored detections in supported SIEM platforms, giving teams actionable insights and ready-to-apply recommendations. \"Every investigation Embed runs tells us something about the detection that triggered it,\" said Jeffrey Johns, CTO of Embed Security. \"Detection Engineering closes that loop, turning investigation outcomes into actionable intelligence teams can use to improve the detections themselves.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Embed Security introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With customer-built iSteps™, expanded NoiseIQ™ Memories, and Detection Engineering, organizations can extend Embed's built-in security expertise with their own knowledge and operating practices. Rather than programming workflows, analysts can teach Embed what they know, and its decision layer applies that expertise autonomously."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Everyone is telling security teams to build agents.&nbsp;We think security teams should be teaching AI, not building it,\" said Seth Summersett, co-founder and CEO of Embed Security. \"Analysts already know how to investigate. Our job is to make that expertise executable and apply it consistently across every investigation.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Embed Security Expands AI SOC Platform with Customer-Built Investigation Agents, Dynamic Memories, and Detection Engineering",
+            "item": "https://cryptocasinomedia.com/press-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5241380",
+    "slug": "embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-2026",
+    "title": "Embed Security Expands AI SOC Platform with Customer-Built Investigation Agents, Dynamic Memories, and Detection Engineering",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Embed Security",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/embed-security-expands-ai-soc-platform-with-customer-built-investigation-agents-dynamic-memories-and-detection-engineering-302936539.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2032819/Embed-Logo-Horizontal_Full-Color.jpg?id=OA3072465&p=facebook",
+    "excerpt": "Embed Security announced new capabilities that let security teams teach Embed how they investigate, what matters in their environment, and how...",
+    "lede": "With customer-built iSteps™, expanded NoiseIQ™ Memories, and Detection Engineering, organizations can extend Embed's built-in security expertise with their own knowledge and operating practices. Rather than programming workflows, analysts can teach Embed what they know, and its decision layer applies that expertise autonomously.",
+    "body": [
+      "With customer-built iSteps™, expanded NoiseIQ™ Memories, and Detection Engineering, organizations can extend Embed's built-in security expertise with their own knowledge and operating practices. Rather than programming workflows, analysts can teach Embed what they know, and its decision layer applies that expertise autonomously.",
+      "\"Everyone is telling security teams to build agents.&nbsp;We think security teams should be teaching AI, not building it,\" said Seth Summersett, co-founder and CEO of Embed Security. \"Analysts already know how to investigate. Our job is to make that expertise executable and apply it consistently across every investigation.\"",
+      "Embed's library of iSteps is engineered by its security and AI experts, combining deterministic logic with LLM reasoning for consistency and robustness. Customer-built iSteps extend this library, letting teams capture their own investigative expertise as natural-language investigation agents that run on the same orchestration framework. Analysts describe how they approach a security question, and Embed transforms their expertise into executable investigations that run autonomously when relevant, without requiring customers to program AI workflows.",
+      "Building on NoiseIQ's organizational context capabilities, Memories expands how teams teach Embed about their environment. Rather than relying solely on predefined relationships, Embed dynamically connects organizational knowledge with investigative evidence, including context that changes over time. This enables accurate, context-aware decisions without requiring analysts to anticipate every scenario.",
+      "Embed's new Detection Engineering capabilities leverage investigation outcomes to help security teams identify and improve detections across endpoint, cloud, email, and identity. Analyzing investigated alerts, Embed provides visibility into detection performance and recommends improvements to customer-authored detections in supported SIEM platforms, giving teams actionable insights and ready-to-apply recommendations.",
+      "\"Every investigation Embed runs tells us something about the detection that triggered it,\" said Jeffrey Johns, CTO of Embed Security. \"Detection Engineering closes that loop, turning investigation outcomes into actionable intelligence teams can use to improve the detections themselves.\""
+    ]
+  }
+}

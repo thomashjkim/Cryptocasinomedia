@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026/data.json",
+  "title": "ICBA Adds Jack Henry's Treasury Management Solution to Preferred Service Provider Program — CryptoCasinoMedia",
+  "description": "Jack Henry® (Nasdaq: JKHY) announced today that JHA Treasury Management™ has been added to the Independent Community Bankers of America® (ICBA)...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3051043&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICBA Adds Jack Henry's Treasury Management Solution to Preferred Service Provider Program",
+        "description": "Jack Henry® (Nasdaq: JKHY) announced today that JHA Treasury Management™ has been added to the Independent Community Bankers of America® (ICBA)...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3051043&p=facebook",
+          "caption": "ICBA Adds Jack Henry's Treasury Management Solution to Preferred Service Provider Program",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "JHA Treasury Management is a comprehensive commercial banking platform designed to help community banks attract, serve, and retain larger, more complex business customers. The platform equips businesses with tools to manage their daily financial workflows, while creating opportunities for banks to grow deposits and generate fee income. Jack Henry also provides one-on-one consulting services to guide banks through product transitions and optimize their strategy. The platform provides businesses with greater visibility and control over their finances, bringing payments, account and transaction management, and reporting into a centralized workflow. Businesses can process ACH and wire payments, manage and transfer funds across multiple accounts, and access customizable reports for greater insight into transactions and balances. Built-in fraud mitigation capabilities, including positive pay, account reconciliation, two-factor authentication, and security alerts, provide additional protection. Jack Henry is seeing growing demand for its treasury management capabilities, signing 45 new contracts in fiscal 2026, up 25% from the prior year. The platform is also attracting larger financial institutions, with the average asset size of banks signing deals over the past two years reaching $2.1 billion, up 43% from fiscal years 2023 and 2024. \"As businesses scale and become more complex, they need a banking partner that can solve for their evolving needs,\" ICBA Senior Vice President of Innovation Operations Adam Mahone said. \"Through this arrangement with Jack Henry, community banks can pair their trusted financial guidance with treasury management tools to help businesses manage payments, monitor cash flow and make informed decisions, while helping community banks strengthen these key relationships and create new opportunities for growth.\" Theresa Anuszewski, SVP and Head of Commercial Banking at $6.5 billion Alpine Bank, said, \"Jack Henry's treasury management solution has transformed our commercial banking offering. We're winning business today that we weren't winning three years ago, including large municipalities and corporations with complex needs. We've even had new customers coming from much larger banks tell us our platform is better. It allows us to go head-to-head with much larger financial institutions while delivering the high-touch service that sets us apart.\" Jack Henry has been an ICBA Preferred Service Provider (PSP) for 17&nbsp;years. Many Jack Henry digital banking, payments, lending, commercial banking, information security and technology, and operations solutions are included in the PSP program.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ICBA introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JHA Treasury Management is a comprehensive commercial banking platform designed to help community banks attract, serve, and retain larger, more complex business customers. The platform equips businesses with tools to manage their daily financial workflows, while creating opportunities for banks to grow deposits and generate fee income. Jack Henry also provides one-on-one consulting services to guide banks through product transitions and optimize their strategy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform provides businesses with greater visibility and control over their finances, bringing payments, account and transaction management, and reporting into a centralized workflow. Businesses can process ACH and wire payments, manage and transfer funds across multiple accounts, and access customizable reports for greater insight into transactions and balances. Built-in fraud mitigation capabilities, including positive pay, account reconciliation, two-factor authentication, and security alerts, provide additional protection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICBA Adds Jack Henry's Treasury Management Solution to Preferred Service Provider Program",
+            "item": "https://cryptocasinomedia.com/press-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5763402",
+    "slug": "icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-2026",
+    "title": "ICBA Adds Jack Henry's Treasury Management Solution to Preferred Service Provider Program",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ICBA",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/icba-adds-jack-henrys-treasury-management-solution-to-preferred-service-provider-program-302925765.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3051043&p=facebook",
+    "excerpt": "Jack Henry® (Nasdaq: JKHY) announced today that JHA Treasury Management™ has been added to the Independent Community Bankers of America® (ICBA)...",
+    "lede": "JHA Treasury Management is a comprehensive commercial banking platform designed to help community banks attract, serve, and retain larger, more complex business customers. The platform equips businesses with tools to manage their daily financial workflows, while creating opportunities for banks to grow deposits and generate fee income. Jack Henry also provides one-on-one consulting services to guide banks through product transitions and optimize their strategy.",
+    "body": [
+      "JHA Treasury Management is a comprehensive commercial banking platform designed to help community banks attract, serve, and retain larger, more complex business customers. The platform equips businesses with tools to manage their daily financial workflows, while creating opportunities for banks to grow deposits and generate fee income. Jack Henry also provides one-on-one consulting services to guide banks through product transitions and optimize their strategy.",
+      "The platform provides businesses with greater visibility and control over their finances, bringing payments, account and transaction management, and reporting into a centralized workflow. Businesses can process ACH and wire payments, manage and transfer funds across multiple accounts, and access customizable reports for greater insight into transactions and balances. Built-in fraud mitigation capabilities, including positive pay, account reconciliation, two-factor authentication, and security alerts, provide additional protection.",
+      "Jack Henry is seeing growing demand for its treasury management capabilities, signing 45 new contracts in fiscal 2026, up 25% from the prior year. The platform is also attracting larger financial institutions, with the average asset size of banks signing deals over the past two years reaching $2.1 billion, up 43% from fiscal years 2023 and 2024.",
+      "\"As businesses scale and become more complex, they need a banking partner that can solve for their evolving needs,\" ICBA Senior Vice President of Innovation Operations Adam Mahone said. \"Through this arrangement with Jack Henry, community banks can pair their trusted financial guidance with treasury management tools to help businesses manage payments, monitor cash flow and make informed decisions, while helping community banks strengthen these key relationships and create new opportunities for growth.\"",
+      "Theresa Anuszewski, SVP and Head of Commercial Banking at $6.5 billion Alpine Bank, said, \"Jack Henry's treasury management solution has transformed our commercial banking offering. We're winning business today that we weren't winning three years ago, including large municipalities and corporations with complex needs. We've even had new customers coming from much larger banks tell us our platform is better. It allows us to go head-to-head with much larger financial institutions while delivering the high-touch service that sets us apart.\"",
+      "Jack Henry has been an ICBA Preferred Service Provider (PSP) for 17&nbsp;years. Many Jack Henry digital banking, payments, lending, commercial banking, information security and technology, and operations solutions are included in the PSP program."
+    ]
+  }
+}

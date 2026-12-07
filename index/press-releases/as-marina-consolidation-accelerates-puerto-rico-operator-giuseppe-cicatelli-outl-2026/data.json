@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026/data.json",
+  "title": "As Marina Consolidation Accelerates, Puerto Rico Operator Giuseppe Cicatelli Outlines What Infrastructure Buyers Are Paying For — CryptoCasinoMedia",
+  "description": "As institutional capital consolidates the U.S. marina sector, Giuseppe Cicatelli, Founder and Principal of Bacalia Group and Executive Chairman...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038799/Bacalia-Group-Aerial-view-of-Marina-Puerto-Chico-Image.jpg?id=OA3088655&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "As Marina Consolidation Accelerates, Puerto Rico Operator Giuseppe Cicatelli Outlines What Infrastructure Buyers Are Paying For",
+        "description": "As institutional capital consolidates the U.S. marina sector, Giuseppe Cicatelli, Founder and Principal of Bacalia Group and Executive Chairman...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038799/Bacalia-Group-Aerial-view-of-Marina-Puerto-Chico-Image.jpg?id=OA3088655&p=facebook",
+          "caption": "As Marina Consolidation Accelerates, Puerto Rico Operator Giuseppe Cicatelli Outlines What Infrastructure Buyers Are Paying For",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Bacalia Group founder draws on Grand Caribbean Marinas' six-marina network and post-hurricane rebuilding in Fajardo On November 11, MarineMax shareholders approved the company's sale to Safe Harbor Marinas, a Blackstone Infrastructure portfolio company, in an all-cash deal valued at about $1.5 billion, according to MarineMax's SEC filings. In a November 4 SuperyachtNews column, \"What the American Marina Roll-Up Is Really Paying For\" (https://www.superyachtnews.com/opinion/what-the-american-marina-roll-up-is-really-paying-for), Cicatelli argues that buyers price regional scale, location, customer tenure and revenue mix. In his view, only recurring storage income, from wet slips, dry stack and boats on the hard, should be valued as infrastructure; restaurants, repair work and charter businesses warrant lower multiples. In an October 9 Forbes Business Council column (https://www.forbes.com/councils/forbesbusinesscouncil/2026/10/09/why-marinas-could-be-the-infrastructure-asset-class-the-market-is-missing/), he makes the broader case for marinas as an infrastructure asset class while cautioning that hurricanes, insurance gaps and deferred maintenance mean investors should test cash flow under adverse conditions. Bacalia Group's Grand Caribbean Marinas runs six marinas in and around Fajardo on Puerto Rico's east coast: Marina Puerto Chico, The Reserve, Renaissance Villa Marina, Isleta Marina, Marina Sardinera and Blue Coast Boat Park. The company estimates the network serves about 3,000 boats and some 50 tenant businesses and supports about 1,000 direct and indirect jobs. The company estimates it has invested about $50 million to rebuild and upgrade its facilities since hurricanes Irma and María in 2017, including projects still under way, News is my Business reported in October. According to Cicatelli, damaged wooden docks were replaced with floating concrete docks designed for Category 4 and 5 conditions.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has As introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bacalia Group founder draws on Grand Caribbean Marinas' six-marina network and post-hurricane rebuilding in Fajardo"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On November 11, MarineMax shareholders approved the company's sale to Safe Harbor Marinas, a Blackstone Infrastructure portfolio company, in an all-cash deal valued at about $1.5 billion, according to MarineMax's SEC filings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "As Marina Consolidation Accelerates, Puerto Rico Operator Giuseppe Cicatelli Outlines What Infrastructure Buyers Are Paying For",
+            "item": "https://cryptocasinomedia.com/press-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3792255",
+    "slug": "as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outl-2026",
+    "title": "As Marina Consolidation Accelerates, Puerto Rico Operator Giuseppe Cicatelli Outlines What Infrastructure Buyers Are Paying For",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "As",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/as-marina-consolidation-accelerates-puerto-rico-operator-giuseppe-cicatelli-outlines-what-infrastructure-buyers-are-paying-for-302944854.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038799/Bacalia-Group-Aerial-view-of-Marina-Puerto-Chico-Image.jpg?id=OA3088655&p=facebook",
+    "excerpt": "As institutional capital consolidates the U.S. marina sector, Giuseppe Cicatelli, Founder and Principal of Bacalia Group and Executive Chairman...",
+    "lede": "Bacalia Group founder draws on Grand Caribbean Marinas' six-marina network and post-hurricane rebuilding in Fajardo",
+    "body": [
+      "Bacalia Group founder draws on Grand Caribbean Marinas' six-marina network and post-hurricane rebuilding in Fajardo",
+      "On November 11, MarineMax shareholders approved the company's sale to Safe Harbor Marinas, a Blackstone Infrastructure portfolio company, in an all-cash deal valued at about $1.5 billion, according to MarineMax's SEC filings.",
+      "In a November 4 SuperyachtNews column, \"What the American Marina Roll-Up Is Really Paying For\" (https://www.superyachtnews.com/opinion/what-the-american-marina-roll-up-is-really-paying-for), Cicatelli argues that buyers price regional scale, location, customer tenure and revenue mix. In his view, only recurring storage income, from wet slips, dry stack and boats on the hard, should be valued as infrastructure; restaurants, repair work and charter businesses warrant lower multiples.",
+      "In an October 9 Forbes Business Council column (https://www.forbes.com/councils/forbesbusinesscouncil/2026/10/09/why-marinas-could-be-the-infrastructure-asset-class-the-market-is-missing/), he makes the broader case for marinas as an infrastructure asset class while cautioning that hurricanes, insurance gaps and deferred maintenance mean investors should test cash flow under adverse conditions.",
+      "Bacalia Group's Grand Caribbean Marinas runs six marinas in and around Fajardo on Puerto Rico's east coast: Marina Puerto Chico, The Reserve, Renaissance Villa Marina, Isleta Marina, Marina Sardinera and Blue Coast Boat Park. The company estimates the network serves about 3,000 boats and some 50 tenant businesses and supports about 1,000 direct and indirect jobs.",
+      "The company estimates it has invested about $50 million to rebuild and upgrade its facilities since hurricanes Irma and María in 2017, including projects still under way, News is my Business reported in October. According to Cicatelli, damaged wooden docks were replaced with floating concrete docks designed for Category 4 and 5 conditions."
+    ]
+  }
+}

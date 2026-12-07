@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/data.json",
+  "title": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera — CryptoCasinoMedia",
+  "description": "Bron, a next-gen self-custodial platform for securely owning digital assets, has joined The Hashgraph Association's Global Membership Program,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2021694/20261027085637EDT_image_1.jpg?id=OA3041905&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera",
+        "description": "Bron, a next-gen self-custodial platform for securely owning digital assets, has joined The Hashgraph Association's Global Membership Program,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2021694/20261027085637EDT_image_1.jpg?id=OA3041905&p=facebook",
+          "caption": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Bron brings&nbsp;efficient self-custody and digital wealth infrastructure to Hedera's growing financial ecosystem High-net-worth individuals, founders, businesses and professional financial organizations increasingly need infrastructure that lets them interact directly with on-chain markets while maintaining the security, governance and operational controls expected when managing significant capital. The Hashgraph Association, a Swiss-based non-profit organization supporting digital enablement, innovation and education on Hedera, has been operating in an environment where digital assets are now embedded in the financial ecosystem, as adoption has matured. The Bron platform combines self-custody with MPC-based security, sophisticated recovery options, team permissions, transaction controls and support for an expanding range of digital assets and networks. It provides users with control over their assets while reducing the operational risks associated with traditional seed phrase-based self-custody. \"The next phase of digital assets will be defined by far more than the movement of cryptocurrencies between wallets,\" said Dmitry Tokarev, Founder of Bron. \"We are moving towards financial markets in which assets, collateral and settlement increasingly operate on-chain, bringing with them individuals and businesses that expect the same standards of security and control they would demand anywhere else they hold their wealth. Hedera has built infrastructure with the performance and efficiency to play an important role in that transition, which makes joining The Hashgraph Association a natural step for Bron as we continue building for this next generation of digital finance.\" \"Bron is a strong addition to our global membership community,\" said Kamal Youssefi, President of The Hashgraph Association. \"As on-chain finance becomes more sophisticated, users and businesses need secure, accessible infrastructure that can support real adoption. Bron's focus on digital wealth, governance and self-custody brings an important perspective to the Hedera ecosystem.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bron introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bron brings&nbsp;efficient self-custody and digital wealth infrastructure to Hedera's growing financial ecosystem"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "High-net-worth individuals, founders, businesses and professional financial organizations increasingly need infrastructure that lets them interact directly with on-chain markets while maintaining the security, governance and operational controls expected when managing significant capital."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera",
+            "item": "https://cryptocasinomedia.com/press-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6122281",
+    "slug": "bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-2026",
+    "title": "Bron Joins the Hashgraph Association to Advance Secure Digital Wealth on Hedera",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bron",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bron-joins-the-hashgraph-association-to-advance-secure-digital-wealth-on-hedera-302920986.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2021694/20261027085637EDT_image_1.jpg?id=OA3041905&p=facebook",
+    "excerpt": "Bron, a next-gen self-custodial platform for securely owning digital assets, has joined The Hashgraph Association's Global Membership Program,...",
+    "lede": "Bron brings&nbsp;efficient self-custody and digital wealth infrastructure to Hedera's growing financial ecosystem",
+    "body": [
+      "Bron brings&nbsp;efficient self-custody and digital wealth infrastructure to Hedera's growing financial ecosystem",
+      "High-net-worth individuals, founders, businesses and professional financial organizations increasingly need infrastructure that lets them interact directly with on-chain markets while maintaining the security, governance and operational controls expected when managing significant capital.",
+      "The Hashgraph Association, a Swiss-based non-profit organization supporting digital enablement, innovation and education on Hedera, has been operating in an environment where digital assets are now embedded in the financial ecosystem, as adoption has matured.",
+      "The Bron platform combines self-custody with MPC-based security, sophisticated recovery options, team permissions, transaction controls and support for an expanding range of digital assets and networks. It provides users with control over their assets while reducing the operational risks associated with traditional seed phrase-based self-custody.",
+      "\"The next phase of digital assets will be defined by far more than the movement of cryptocurrencies between wallets,\" said Dmitry Tokarev, Founder of Bron. \"We are moving towards financial markets in which assets, collateral and settlement increasingly operate on-chain, bringing with them individuals and businesses that expect the same standards of security and control they would demand anywhere else they hold their wealth. Hedera has built infrastructure with the performance and efficiency to play an important role in that transition, which makes joining The Hashgraph Association a natural step for Bron as we continue building for this next generation of digital finance.\"",
+      "\"Bron is a strong addition to our global membership community,\" said Kamal Youssefi, President of The Hashgraph Association. \"As on-chain finance becomes more sophisticated, users and businesses need secure, accessible infrastructure that can support real adoption. Bron's focus on digital wealth, governance and self-custody brings an important perspective to the Hedera ecosystem.\""
+    ]
+  }
+}

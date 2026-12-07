@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026/data.json",
+  "title": "Mark43 Announces Public Safety Platform Deployment at Aurora Police Department — CryptoCasinoMedia",
+  "description": "Mark43 today announced that the Aurora Police Department (APD) in Illinois has launched its Computer-Aided Dispatch (CAD), Records Management...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1968891/Mark43-Logo-Fullcolor-1.jpg?id=OA3063938&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mark43 Announces Public Safety Platform Deployment at Aurora Police Department",
+        "description": "Mark43 today announced that the Aurora Police Department (APD) in Illinois has launched its Computer-Aided Dispatch (CAD), Records Management...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1968891/Mark43-Logo-Fullcolor-1.jpg?id=OA3063938&p=facebook",
+          "caption": "Mark43 Announces Public Safety Platform Deployment at Aurora Police Department",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "\"In Illinois' second-largest city, Aurora PD officers handle complex calls and investigations every day,\" said Bob Hughes, CEO of Mark43. \"Chief Thomas and his team are connecting dispatch and records so officers can access the information they need as they respond, investigate and work to keep their community safe. We're grateful for Aurora PD's partnership and trust.\" With Mark43 OnScene and First Responder, officers can access real-time dispatch information, receive updates and manage calls from their vehicles or mobile devices. Mark43 Insights brings together operational data from CAD and&nbsp;RMS in dashboards that help command staff track agency, spot trends and assess resource needs. &nbsp; The neighboring North Aurora Police Department also operates within Aurora PD's Mark43 environment. This gives the departments a shared technology foundation for information sharing and coordinated responses across both cities. Aurora PD adds to Mark43's growing presence in Illinois, alongside recent launches by the Chicago Park District Police Department, Brookfield Zoo Police Department and Forest Preserves of Cook County Law Enforcement Department. Mark43 brings modern technology to enhance public safety, making state, local and federal agencies faster, smarter, and their communities safer. Its integrated Records Management System, Computer-Aided Dispatch, and Data Analytics form the backbone of a unified, real-time public safety operating platform to streamline workflows, improve response times, and foster collaboration. Trusted by over 300 agencies, Mark43 increases effectiveness and efficiency amid rising demands and limited resources. By supporting first responders with innovative tools, AI technology, and a strong cybersecurity foundation, Mark43 equips public safety agencies to address the challenges of today and tomorrow. Visit www.mark43.com&nbsp;for more information. Mark43, the leading cloud-native public safety operations platform, today announced that the Police and Crime Commissioners for Bedfordshire,...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Mark43 introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"In Illinois' second-largest city, Aurora PD officers handle complex calls and investigations every day,\" said Bob Hughes, CEO of Mark43. \"Chief Thomas and his team are connecting dispatch and records so officers can access the information they need as they respond, investigate and work to keep their community safe. We're grateful for Aurora PD's partnership and trust.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Mark43 OnScene and First Responder, officers can access real-time dispatch information, receive updates and manage calls from their vehicles or mobile devices. Mark43 Insights brings together operational data from CAD and&nbsp;RMS in dashboards that help command staff track agency, spot trends and assess resource needs. &nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mark43 Announces Public Safety Platform Deployment at Aurora Police Department",
+            "item": "https://cryptocasinomedia.com/press-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1909450",
+    "slug": "mark43-announces-public-safety-platform-deployment-at-aurora-police-department-2026",
+    "title": "Mark43 Announces Public Safety Platform Deployment at Aurora Police Department",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Mark43",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mark43-announces-public-safety-platform-deployment-at-aurora-police-department-302933005.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1968891/Mark43-Logo-Fullcolor-1.jpg?id=OA3063938&p=facebook",
+    "excerpt": "Mark43 today announced that the Aurora Police Department (APD) in Illinois has launched its Computer-Aided Dispatch (CAD), Records Management...",
+    "lede": "\"In Illinois' second-largest city, Aurora PD officers handle complex calls and investigations every day,\" said Bob Hughes, CEO of Mark43. \"Chief Thomas and his team are connecting dispatch and records so officers can access the information they need as they respond, investigate and work to keep their community safe. We're grateful for Aurora PD's partnership and trust.\"",
+    "body": [
+      "\"In Illinois' second-largest city, Aurora PD officers handle complex calls and investigations every day,\" said Bob Hughes, CEO of Mark43. \"Chief Thomas and his team are connecting dispatch and records so officers can access the information they need as they respond, investigate and work to keep their community safe. We're grateful for Aurora PD's partnership and trust.\"",
+      "With Mark43 OnScene and First Responder, officers can access real-time dispatch information, receive updates and manage calls from their vehicles or mobile devices. Mark43 Insights brings together operational data from CAD and&nbsp;RMS in dashboards that help command staff track agency, spot trends and assess resource needs. &nbsp;",
+      "The neighboring North Aurora Police Department also operates within Aurora PD's Mark43 environment. This gives the departments a shared technology foundation for information sharing and coordinated responses across both cities.",
+      "Aurora PD adds to Mark43's growing presence in Illinois, alongside recent launches by the Chicago Park District Police Department, Brookfield Zoo Police Department and Forest Preserves of Cook County Law Enforcement Department.",
+      "Mark43 brings modern technology to enhance public safety, making state, local and federal agencies faster, smarter, and their communities safer. Its integrated Records Management System, Computer-Aided Dispatch, and Data Analytics form the backbone of a unified, real-time public safety operating platform to streamline workflows, improve response times, and foster collaboration. Trusted by over 300 agencies, Mark43 increases effectiveness and efficiency amid rising demands and limited resources. By supporting first responders with innovative tools, AI technology, and a strong cybersecurity foundation, Mark43 equips public safety agencies to address the challenges of today and tomorrow. Visit www.mark43.com&nbsp;for more information.",
+      "Mark43, the leading cloud-native public safety operations platform, today announced that the Police and Crime Commissioners for Bedfordshire,..."
+    ]
+  }
+}

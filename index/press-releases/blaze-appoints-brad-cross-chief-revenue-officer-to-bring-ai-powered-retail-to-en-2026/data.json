@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026/data.json",
+  "title": "BLAZE Appoints Brad Cross Chief Revenue Officer to Bring AI-Powered Retail to Enterprise Operators — CryptoCasinoMedia",
+  "description": "BLAZE, the all-in-one retail operating system for regulated retail operators, today announced the appointment of Brad Cross as Chief Revenue...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041879/BLAZE-appoints-new-Chief-Revenue-Officer.jpg?id=OA3097634&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BLAZE Appoints Brad Cross Chief Revenue Officer to Bring AI-Powered Retail to Enterprise Operators",
+        "description": "BLAZE, the all-in-one retail operating system for regulated retail operators, today announced the appointment of Brad Cross as Chief Revenue...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041879/BLAZE-appoints-new-Chief-Revenue-Officer.jpg?id=OA3097634&p=facebook",
+          "caption": "BLAZE Appoints Brad Cross Chief Revenue Officer to Bring AI-Powered Retail to Enterprise Operators",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Technology veteran with proven >10x SaaS growth and deep cannabis expertise joins to scale BLAZE's Retail Operating System across North America Brad Cross joins BLAZE from cannabis dispensary platform Sweed, where he served as CRO, leading U.S. commercial strategy. He brings over two decades of experience scaling SaaS revenue organizations across e-commerce, loyalty, payments, and retail technology. Previously, Brad drove 12x revenue growth in three and a half years as Global VP of Sales at Adthena, and 14x growth over the same period as CRO of fintech and payments platform Upflow, after beginning his career building enterprise POS and e-commerce systems at SmartFocus. \"Brad knows regulated retail technology from the inside, and he knows how to grow a company fast without losing sight of the customer,\" said Chris Violas, CEO of BLAZE. \"As operators consolidate and expand into new markets, they need a technology partner that scales with them and keeps up with rapidly shifting consumer behavior. Brad is the right leader to bring BLAZE's results to more MSOs and MDOs.\" Brad's appointment accelerates BLAZE's push into enterprise retail and AI-driven operations. Launched in September, BLAZE MCP connects existing AI engines like Claude and ChatGPT directly to the BLAZE platform, enabling more than 250 actions across point-of-sale, e-commerce, and marketing. \"We're entering an era where AI doesn't just report on the business; it runs it,\" said Brad. \"BLAZE's POS with MCP enables operators to act instantaneously in natural language from the AI tools they already use—meaning fewer clicks, faster decisions, and the ability to run 50 stores as efficiently as five while keeping humans in the loop. My job is to put that advantage into the hands of MSOs and MDOs navigating immense financial and competitive pressure.\" About BLAZE&nbsp;BLAZE provides an all-in-one Retail Operating System for regulated retailers across the U.S. and Canada, unifying POS, e-commerce, payments, delivery, loyalty, and analytics with natural-language orchestration via BLAZE MCP. Learn more at blaze.me.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has BLAZE introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Technology veteran with proven >10x SaaS growth and deep cannabis expertise joins to scale BLAZE's Retail Operating System across North America"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Brad Cross joins BLAZE from cannabis dispensary platform Sweed, where he served as CRO, leading U.S. commercial strategy. He brings over two decades of experience scaling SaaS revenue organizations across e-commerce, loyalty, payments, and retail technology. Previously, Brad drove 12x revenue growth in three and a half years as Global VP of Sales at Adthena, and 14x growth over the same period as CRO of fintech and payments platform Upflow, after beginning his career building enterprise POS and e-commerce systems at SmartFocus."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BLAZE Appoints Brad Cross Chief Revenue Officer to Bring AI-Powered Retail to Enterprise Operators",
+            "item": "https://cryptocasinomedia.com/press-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-569116",
+    "slug": "blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-en-2026",
+    "title": "BLAZE Appoints Brad Cross Chief Revenue Officer to Bring AI-Powered Retail to Enterprise Operators",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "BLAZE",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/blaze-appoints-brad-cross-chief-revenue-officer-to-bring-ai-powered-retail-to-enterprise-operators-302948772.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041879/BLAZE-appoints-new-Chief-Revenue-Officer.jpg?id=OA3097634&p=facebook",
+    "excerpt": "BLAZE, the all-in-one retail operating system for regulated retail operators, today announced the appointment of Brad Cross as Chief Revenue...",
+    "lede": "Technology veteran with proven >10x SaaS growth and deep cannabis expertise joins to scale BLAZE's Retail Operating System across North America",
+    "body": [
+      "Technology veteran with proven >10x SaaS growth and deep cannabis expertise joins to scale BLAZE's Retail Operating System across North America",
+      "Brad Cross joins BLAZE from cannabis dispensary platform Sweed, where he served as CRO, leading U.S. commercial strategy. He brings over two decades of experience scaling SaaS revenue organizations across e-commerce, loyalty, payments, and retail technology. Previously, Brad drove 12x revenue growth in three and a half years as Global VP of Sales at Adthena, and 14x growth over the same period as CRO of fintech and payments platform Upflow, after beginning his career building enterprise POS and e-commerce systems at SmartFocus.",
+      "\"Brad knows regulated retail technology from the inside, and he knows how to grow a company fast without losing sight of the customer,\" said Chris Violas, CEO of BLAZE. \"As operators consolidate and expand into new markets, they need a technology partner that scales with them and keeps up with rapidly shifting consumer behavior. Brad is the right leader to bring BLAZE's results to more MSOs and MDOs.\"",
+      "Brad's appointment accelerates BLAZE's push into enterprise retail and AI-driven operations. Launched in September, BLAZE MCP connects existing AI engines like Claude and ChatGPT directly to the BLAZE platform, enabling more than 250 actions across point-of-sale, e-commerce, and marketing.",
+      "\"We're entering an era where AI doesn't just report on the business; it runs it,\" said Brad. \"BLAZE's POS with MCP enables operators to act instantaneously in natural language from the AI tools they already use—meaning fewer clicks, faster decisions, and the ability to run 50 stores as efficiently as five while keeping humans in the loop. My job is to put that advantage into the hands of MSOs and MDOs navigating immense financial and competitive pressure.\"",
+      "About BLAZE&nbsp;BLAZE provides an all-in-one Retail Operating System for regulated retailers across the U.S. and Canada, unifying POS, e-commerce, payments, delivery, loyalty, and analytics with natural-language orchestration via BLAZE MCP. Learn more at blaze.me."
+    ]
+  }
+}

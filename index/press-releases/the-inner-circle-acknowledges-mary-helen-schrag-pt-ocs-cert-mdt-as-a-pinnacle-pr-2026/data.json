@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026/data.json",
+  "title": "The Inner Circle Acknowledges Mary Helen Schrag, PT, OCS, Cert. MDT, as a Pinnacle Professional of The Year — CryptoCasinoMedia",
+  "description": "Prominently featured in The Inner Circle, Mary Helen Schrag, PT, OCS, Cert. MDT is recognized as a Pinnacle Professional of The Year for her...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2042294/Mary-Helen-Schrag-PT-OCS-Cert-MDT-Photo.jpg?id=OA3098813&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Inner Circle Acknowledges Mary Helen Schrag, PT, OCS, Cert. MDT, as a Pinnacle Professional of The Year",
+        "description": "Prominently featured in The Inner Circle, Mary Helen Schrag, PT, OCS, Cert. MDT is recognized as a Pinnacle Professional of The Year for her...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2042294/Mary-Helen-Schrag-PT-OCS-Cert-MDT-Photo.jpg?id=OA3098813&p=facebook",
+          "caption": "The Inner Circle Acknowledges Mary Helen Schrag, PT, OCS, Cert. MDT, as a Pinnacle Professional of The Year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Mary Helen Schrag, PT, OCS, Cert. MDT, has built an extraordinary career in physical therapy, healthcare leadership, and public service, earning recognition for her commitment to patient care, innovation, and community advancement. As founder and chairman of the board of Physical Therapy Specialists, she has dedicated more than three decades to improving rehabilitation services and expanding access to high quality healthcare throughout Southern Missouri and the Ozarks. Mrs. Schrag is widely respected for her expertise in orthopedic rehabilitation, Mechanical Diagnosis and Therapy, healthcare leadership, entrepreneurship, education, and community health initiatives. Through her clinical knowledge and innovative approach, she has helped countless patients regain mobility and improve their quality of life while advancing the profession of physical therapy across Missouri. She earned a Bachelor of Arts in Biology and Psychology with a minor in Chemistry from Drury University in 1982 and a Bachelor of Science in Physical Therapy from the University of Missouri Columbia in 1984. She later achieved certification as an Orthopedic Clinical Specialist through the American Board of Physical Therapy Specialties and became a certified Mechanical Diagnosis and Therapy Manual Therapist through the McKenzie Institute USA. At just 30 years old, Mrs. Schrag founded Physical Therapy Specialists and successfully led the organization for more than 35 years. Under her leadership, the practice grew into a respected rehabilitation provider employing a team of physical therapists and athletic trainers while coordinating occupational and speech therapy services. In July 2025, she converted the clinic to an Employee Stock Ownership Plan, allowing 100 percent ownership among employees who had served the organization for five years or longer. Prior to establishing her private practice, Mrs. Schrag began her career at 23 years old as Director of Physical Therapy at Ozarks Medical Center, where she created and developed the hospital's physical therapy and rehabilitation departments. Beyond her clinical accomplishments, Mrs. Schrag has demonstrated exceptional leadership in education, healthcare, and community development. She served as President of the Missouri State Board of Education and as President of the Missouri State University Board of Governors. Over a remarkable 30 years of service, she contributed to numerous statewide boards and commissions under seven Missouri governors, demonstrating a longstanding commitment to public service and statewide leadership. Her service has also included the American Cancer Society National Cabinet, Central Bank of the Ozarks Board of Directors, Isabel's House, Make A Wish Foundation, Southern Ozarks Alliance for Rural Development, and several workforce and community development initiatives.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has The introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mary Helen Schrag, PT, OCS, Cert. MDT, has built an extraordinary career in physical therapy, healthcare leadership, and public service, earning recognition for her commitment to patient care, innovation, and community advancement. As founder and chairman of the board of Physical Therapy Specialists, she has dedicated more than three decades to improving rehabilitation services and expanding access to high quality healthcare throughout Southern Missouri and the Ozarks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mrs. Schrag is widely respected for her expertise in orthopedic rehabilitation, Mechanical Diagnosis and Therapy, healthcare leadership, entrepreneurship, education, and community health initiatives. Through her clinical knowledge and innovative approach, she has helped countless patients regain mobility and improve their quality of life while advancing the profession of physical therapy across Missouri."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Inner Circle Acknowledges Mary Helen Schrag, PT, OCS, Cert. MDT, as a Pinnacle Professional of The Year",
+            "item": "https://cryptocasinomedia.com/press-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7097764",
+    "slug": "the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-pr-2026",
+    "title": "The Inner Circle Acknowledges Mary Helen Schrag, PT, OCS, Cert. MDT, as a Pinnacle Professional of The Year",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "The",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-mary-helen-schrag-pt-ocs-cert-mdt-as-a-pinnacle-professional-of-the-year-302949595.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2042294/Mary-Helen-Schrag-PT-OCS-Cert-MDT-Photo.jpg?id=OA3098813&p=facebook",
+    "excerpt": "Prominently featured in The Inner Circle, Mary Helen Schrag, PT, OCS, Cert. MDT is recognized as a Pinnacle Professional of The Year for her...",
+    "lede": "Mary Helen Schrag, PT, OCS, Cert. MDT, has built an extraordinary career in physical therapy, healthcare leadership, and public service, earning recognition for her commitment to patient care, innovation, and community advancement. As founder and chairman of the board of Physical Therapy Specialists, she has dedicated more than three decades to improving rehabilitation services and expanding access to high quality healthcare throughout Southern Missouri and the Ozarks.",
+    "body": [
+      "Mary Helen Schrag, PT, OCS, Cert. MDT, has built an extraordinary career in physical therapy, healthcare leadership, and public service, earning recognition for her commitment to patient care, innovation, and community advancement. As founder and chairman of the board of Physical Therapy Specialists, she has dedicated more than three decades to improving rehabilitation services and expanding access to high quality healthcare throughout Southern Missouri and the Ozarks.",
+      "Mrs. Schrag is widely respected for her expertise in orthopedic rehabilitation, Mechanical Diagnosis and Therapy, healthcare leadership, entrepreneurship, education, and community health initiatives. Through her clinical knowledge and innovative approach, she has helped countless patients regain mobility and improve their quality of life while advancing the profession of physical therapy across Missouri.",
+      "She earned a Bachelor of Arts in Biology and Psychology with a minor in Chemistry from Drury University in 1982 and a Bachelor of Science in Physical Therapy from the University of Missouri Columbia in 1984. She later achieved certification as an Orthopedic Clinical Specialist through the American Board of Physical Therapy Specialties and became a certified Mechanical Diagnosis and Therapy Manual Therapist through the McKenzie Institute USA.",
+      "At just 30 years old, Mrs. Schrag founded Physical Therapy Specialists and successfully led the organization for more than 35 years. Under her leadership, the practice grew into a respected rehabilitation provider employing a team of physical therapists and athletic trainers while coordinating occupational and speech therapy services. In July 2025, she converted the clinic to an Employee Stock Ownership Plan, allowing 100 percent ownership among employees who had served the organization for five years or longer.",
+      "Prior to establishing her private practice, Mrs. Schrag began her career at 23 years old as Director of Physical Therapy at Ozarks Medical Center, where she created and developed the hospital's physical therapy and rehabilitation departments.",
+      "Beyond her clinical accomplishments, Mrs. Schrag has demonstrated exceptional leadership in education, healthcare, and community development. She served as President of the Missouri State Board of Education and as President of the Missouri State University Board of Governors. Over a remarkable 30 years of service, she contributed to numerous statewide boards and commissions under seven Missouri governors, demonstrating a longstanding commitment to public service and statewide leadership. Her service has also included the American Cancer Society National Cabinet, Central Bank of the Ozarks Board of Directors, Isabel's House, Make A Wish Foundation, Southern Ozarks Alliance for Rural Development, and several workforce and community development initiatives."
+    ]
+  }
+}

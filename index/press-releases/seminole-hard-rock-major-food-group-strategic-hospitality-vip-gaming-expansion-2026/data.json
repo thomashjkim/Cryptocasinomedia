@@ -1,0 +1,180 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/data.json",
+  "title": "Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges — CryptoCasinoMedia",
+  "description": "Seminole Hard Rock Hotel & Casino has expanded its partnership with Major Food Group, unveiling bespoke high-limit VIP gaming salons and world-class culinary destinations across its flagship Florida resort.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges",
+        "description": "Seminole Hard Rock Hotel & Casino has expanded its partnership with Major Food Group, unveiling bespoke high-limit VIP gaming salons and world-class culinary destinations across its flagship Florida resort.",
+        "datePublished": "2026-11-04T13:45:00Z",
+        "dateModified": "2026-11-04T13:45:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026.jpg?v=3",
+          "caption": "Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Seminole Hard Rock, Major Food Group, VIP Gaming Lounges, Tribal Gaming, Luxury Hospitality, Florida Gaming",
+        "articleBody": "HOLLYWOOD, Fla., Nov. 4, 2026 /PRNewswire/ — Seminole Hard Rock Hotel & Casino Hollywood today announced a groundbreaking hospitality and gaming expansion with Major Food Group, creators of globally celebrated restaurants including CARBONE, The Grill, and Sadelle's. The expanded affiliation brings new custom-designed VIP private gaming salons directly integrated with private dining rooms, allowing high-limit baccarat, blackjack, and roulette patrons to enjoy world-class culinary service without leaving their private gaming suites. \"Our vision has always been to set the global standard for casino resort luxury,\" said Jim Allen, Chairman of Hard Rock International and CEO of Seminole Gaming. \"Partnering with Mario Carbone, Rich Torrisi, and Jeff Zalaznick allows us to combine Florida's premier gaming destination with the most sought-after culinary experiences in the world.\" The expansion comes as Seminole Hard Rock continues to report record gaming volumes across its South Florida properties following the successful rollout of full in-person craps, roulette, and retail sports betting under the historic Seminole Tribal Gaming Compact. Construction on the dedicated VIP salons is scheduled to begin in early 2027, featuring bespoke architectural finishes, private high-limit cage cashiers, and dedicated sommelier service.",
+        "dateline": "HOLLYWOOD, Fla., Nov. 4, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Seminole Hard Rock introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seminole Hard Rock Hotel & Casino Hollywood and globally renowned hospitality company Major Food Group (MFG) today announced an expansive long-term strategic partnership to develop exclusive VIP gaming salons and luxury hospitality destinations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The expanded affiliation brings new custom-designed VIP private gaming salons directly integrated with private dining rooms, allowing high-limit baccarat, blackjack, and roulette patrons to enjoy world-class culinary service without leaving their private gaming suites."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges",
+            "item": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-187-seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026",
+    "slug": "seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026",
+    "title": "Seminole Hard Rock Hotel & Casino and Major Food Group Announce Strategic Partnership to Expand Luxury VIP Gaming Lounges",
+    "publishedAt": "2026-11-04T13:45:00Z",
+    "modifiedAt": "2026-11-04T13:45:00Z",
+    "dateline": "HOLLYWOOD, Fla., Nov. 4, 2026 /PRNewswire/",
+    "company": "Seminole Hard Rock",
+    "sourceName": "PR Newswire / Seminole Hard Rock Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/seminole-hard-rock-and-major-food-group-announce-strategic-hospitality-and-vip-gaming-expansion-302928925.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Seminole Hard Rock",
+      "Major Food Group",
+      "VIP Gaming Lounges",
+      "Tribal Gaming",
+      "Luxury Hospitality",
+      "Florida Gaming"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/seminole-hard-rock-major-food-group-strategic-hospitality-vip-gaming-expansion-2026.jpg?v=3",
+    "excerpt": "Seminole Hard Rock Hotel & Casino has expanded its partnership with Major Food Group, unveiling bespoke high-limit VIP gaming salons and world-class culinary destinations across its flagship Florida resort.",
+    "lede": "Seminole Hard Rock Hotel & Casino Hollywood and globally renowned hospitality company Major Food Group (MFG) today announced an expansive long-term strategic partnership to develop exclusive VIP gaming salons and luxury hospitality destinations.",
+    "body": [
+      "HOLLYWOOD, Fla., Nov. 4, 2026 /PRNewswire/ — Seminole Hard Rock Hotel & Casino Hollywood today announced a groundbreaking hospitality and gaming expansion with Major Food Group, creators of globally celebrated restaurants including CARBONE, The Grill, and Sadelle's.",
+      "The expanded affiliation brings new custom-designed VIP private gaming salons directly integrated with private dining rooms, allowing high-limit baccarat, blackjack, and roulette patrons to enjoy world-class culinary service without leaving their private gaming suites.",
+      "\"Our vision has always been to set the global standard for casino resort luxury,\" said Jim Allen, Chairman of Hard Rock International and CEO of Seminole Gaming. \"Partnering with Mario Carbone, Rich Torrisi, and Jeff Zalaznick allows us to combine Florida's premier gaming destination with the most sought-after culinary experiences in the world.\"",
+      "The expansion comes as Seminole Hard Rock continues to report record gaming volumes across its South Florida properties following the successful rollout of full in-person craps, roulette, and retail sports betting under the historic Seminole Tribal Gaming Compact.",
+      "Construction on the dedicated VIP salons is scheduled to begin in early 2027, featuring bespoke architectural finishes, private high-limit cage cashiers, and dedicated sommelier service."
+    ]
+  }
+}

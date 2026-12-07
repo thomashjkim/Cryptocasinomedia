@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026/data.json",
+  "title": "TIOmarkets Expands Mobile Trading App with Depth of Market and Advanced Trade Management Tools — CryptoCasinoMedia",
+  "description": "TIOmarkets has expanded its mobile trading app for iOS and Android with Depth of Market (DOM), enhanced order controls, bulk position...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2018850/TIOmarkets-Trading-App.jpg?id=OA3035100&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TIOmarkets Expands Mobile Trading App with Depth of Market and Advanced Trade Management Tools",
+        "description": "TIOmarkets has expanded its mobile trading app for iOS and Android with Depth of Market (DOM), enhanced order controls, bulk position...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2018850/TIOmarkets-Trading-App.jpg?id=OA3035100&p=facebook",
+          "caption": "TIOmarkets Expands Mobile Trading App with Depth of Market and Advanced Trade Management Tools",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The TIOmarkets mobile trading app combines market analysis, advanced order controls, bulk position actions, economic events, funding and account management in one app. DOM provides an order-book view for supported symbols directly from the trade ticket. Standard DOM shows bid and ask prices and volume across multiple price levels, while Price DOM offers a price-focused view. Users can tap a displayed price to help set a Limit or Stop order. The updated trade ticket also shows trade size, required margin, free margin and order value alongside Take Profit, Stop Loss and scheduled-order controls. Bulk-position functionality helps clients manage several open trades. Users can close all positions or select groups by performance, direction, symbol or individual position. Integrated TradingView charting offers multiple timeframes, technical indicators and drawing tools. The redesigned Economic Calendar adds impact levels, event descriptions, actual, previous and forecast figures, historical releases and available charts. Clients can register or log in, create and access trading accounts, upload verification documents, review balances, deposit funds, submit withdrawal requests and access support without leaving the app. Supported markets include forex, indices, commodities and stock CFDs, depending on the client's account and location.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has TIOmarkets introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The TIOmarkets mobile trading app combines market analysis, advanced order controls, bulk position actions, economic events, funding and account management in one app."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DOM provides an order-book view for supported symbols directly from the trade ticket. Standard DOM shows bid and ask prices and volume across multiple price levels, while Price DOM offers a price-focused view. Users can tap a displayed price to help set a Limit or Stop order."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TIOmarkets Expands Mobile Trading App with Depth of Market and Advanced Trade Management Tools",
+            "item": "https://cryptocasinomedia.com/press-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6219088",
+    "slug": "tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-ma-2026",
+    "title": "TIOmarkets Expands Mobile Trading App with Depth of Market and Advanced Trade Management Tools",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "TIOmarkets",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tiomarkets-expands-mobile-trading-app-with-depth-of-market-and-advanced-trade-management-tools-302923782.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2018850/TIOmarkets-Trading-App.jpg?id=OA3035100&p=facebook",
+    "excerpt": "TIOmarkets has expanded its mobile trading app for iOS and Android with Depth of Market (DOM), enhanced order controls, bulk position...",
+    "lede": "The TIOmarkets mobile trading app combines market analysis, advanced order controls, bulk position actions, economic events, funding and account management in one app.",
+    "body": [
+      "The TIOmarkets mobile trading app combines market analysis, advanced order controls, bulk position actions, economic events, funding and account management in one app.",
+      "DOM provides an order-book view for supported symbols directly from the trade ticket. Standard DOM shows bid and ask prices and volume across multiple price levels, while Price DOM offers a price-focused view. Users can tap a displayed price to help set a Limit or Stop order.",
+      "The updated trade ticket also shows trade size, required margin, free margin and order value alongside Take Profit, Stop Loss and scheduled-order controls.",
+      "Bulk-position functionality helps clients manage several open trades. Users can close all positions or select groups by performance, direction, symbol or individual position.",
+      "Integrated TradingView charting offers multiple timeframes, technical indicators and drawing tools. The redesigned Economic Calendar adds impact levels, event descriptions, actual, previous and forecast figures, historical releases and available charts.",
+      "Clients can register or log in, create and access trading accounts, upload verification documents, review balances, deposit funds, submit withdrawal requests and access support without leaving the app. Supported markets include forex, indices, commodities and stock CFDs, depending on the client's account and location."
+    ]
+  }
+}

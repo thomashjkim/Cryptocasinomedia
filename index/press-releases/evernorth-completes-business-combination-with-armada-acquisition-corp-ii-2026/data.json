@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026/data.json",
+  "title": "Evernorth Completes Business Combination with Armada Acquisition Corp. II — CryptoCasinoMedia",
+  "description": "Evernorth Holdings, Inc., (Nasdaq: XRPN), a digital asset treasury company building institutional access to the XRP economy at scale, today...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1977128/Evernorth-Logo.jpg?id=OA2998684&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evernorth Completes Business Combination with Armada Acquisition Corp. II",
+        "description": "Evernorth Holdings, Inc., (Nasdaq: XRPN), a digital asset treasury company building institutional access to the XRP economy at scale, today...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1977128/Evernorth-Logo.jpg?id=OA2998684&p=facebook",
+          "caption": "Evernorth Completes Business Combination with Armada Acquisition Corp. II",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Evernorth's common stock is expected to begin trading on the Nasdaq Stock Market under the ticker symbol XRPN on October 12, 2026. \"In setting out to build Evernorth, our goal was to create something unique: an actively managed XRP treasury purpose-built to support the growth of the ecosystem with the transparency and governance that public markets demand,\" said Asheesh Birla, Founder and Chief Executive Officer of Evernorth.&nbsp;\"Completing this transaction today marks a significant milestone of bringing this company to market. We'll be deploying capital across the XRP economy, supporting the infrastructure and use cases that expand XRP's utility, and pursuing strategies designed to grow XRP per share over time.\" Since its inception, Evernorth has been steadfast in building the foundation for its public-market strategy. At closing, the company holds approximately 473 million XRP and has raised approximately&nbsp;$300 million in gross cash proceeds, before transaction expenses. Evernorth has secured capital from a global group of institutional and digital asset investors, including Arrington Capital, SBI Group, Ripple, Pantera Capital, Kraken and GSR, among others. As institutional on-chain finance evolves, tokenized assets, on-chain credit markets and settlement infrastructure will require capital to scale. Evernorth intends to be a source of that capital, actively deploying capital across the XRP economy while operating with the reporting, governance and disclosure standards of a Nasdaq-listed company. \"Our conviction in XRP has always been rooted in the belief that the ecosystem would continue to mature, attracting serious builders and capital,\" added Michael Arrington, founder of Arrington Capital.&nbsp;\"Our support for Evernorth is a natural extension of that thesis. It brings scaled capital, active participation and the standards of a public company, playing a critical role in the institutional development of this infrastructure.\" Evernorth expects to ring the Nasdaq closing bell on October 14, 2026, bringing together company leadership, investors and members of the XRP ecosystem to celebrate its public-market debut.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Evernorth introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evernorth's common stock is expected to begin trading on the Nasdaq Stock Market under the ticker symbol XRPN on October 12, 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"In setting out to build Evernorth, our goal was to create something unique: an actively managed XRP treasury purpose-built to support the growth of the ecosystem with the transparency and governance that public markets demand,\" said Asheesh Birla, Founder and Chief Executive Officer of Evernorth.&nbsp;\"Completing this transaction today marks a significant milestone of bringing this company to market. We'll be deploying capital across the XRP economy, supporting the infrastructure and use cases that expand XRP's utility, and pursuing strategies designed to grow XRP per share over time.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evernorth Completes Business Combination with Armada Acquisition Corp. II",
+            "item": "https://cryptocasinomedia.com/press-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5517443",
+    "slug": "evernorth-completes-business-combination-with-armada-acquisition-corp-ii-2026",
+    "title": "Evernorth Completes Business Combination with Armada Acquisition Corp. II",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Evernorth",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/evernorth-completes-business-combination-with-armada-acquisition-corp-ii-302903875.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1977128/Evernorth-Logo.jpg?id=OA2998684&p=facebook",
+    "excerpt": "Evernorth Holdings, Inc., (Nasdaq: XRPN), a digital asset treasury company building institutional access to the XRP economy at scale, today...",
+    "lede": "Evernorth's common stock is expected to begin trading on the Nasdaq Stock Market under the ticker symbol XRPN on October 12, 2026.",
+    "body": [
+      "Evernorth's common stock is expected to begin trading on the Nasdaq Stock Market under the ticker symbol XRPN on October 12, 2026.",
+      "\"In setting out to build Evernorth, our goal was to create something unique: an actively managed XRP treasury purpose-built to support the growth of the ecosystem with the transparency and governance that public markets demand,\" said Asheesh Birla, Founder and Chief Executive Officer of Evernorth.&nbsp;\"Completing this transaction today marks a significant milestone of bringing this company to market. We'll be deploying capital across the XRP economy, supporting the infrastructure and use cases that expand XRP's utility, and pursuing strategies designed to grow XRP per share over time.\"",
+      "Since its inception, Evernorth has been steadfast in building the foundation for its public-market strategy. At closing, the company holds approximately 473 million XRP and has raised approximately&nbsp;$300 million in gross cash proceeds, before transaction expenses. Evernorth has secured capital from a global group of institutional and digital asset investors, including Arrington Capital, SBI Group, Ripple, Pantera Capital, Kraken and GSR, among others.",
+      "As institutional on-chain finance evolves, tokenized assets, on-chain credit markets and settlement infrastructure will require capital to scale. Evernorth intends to be a source of that capital, actively deploying capital across the XRP economy while operating with the reporting, governance and disclosure standards of a Nasdaq-listed company.",
+      "\"Our conviction in XRP has always been rooted in the belief that the ecosystem would continue to mature, attracting serious builders and capital,\" added Michael Arrington, founder of Arrington Capital.&nbsp;\"Our support for Evernorth is a natural extension of that thesis. It brings scaled capital, active participation and the standards of a public company, playing a critical role in the institutional development of this infrastructure.\"",
+      "Evernorth expects to ring the Nasdaq closing bell on October 14, 2026, bringing together company leadership, investors and members of the XRP ecosystem to celebrate its public-market debut."
+    ]
+  }
+}

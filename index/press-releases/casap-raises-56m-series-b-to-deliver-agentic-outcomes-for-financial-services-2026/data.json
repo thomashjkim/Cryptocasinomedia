@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026/data.json",
+  "title": "Casap Raises $56M Series B to Deliver Agentic Outcomes for Financial Services — CryptoCasinoMedia",
+  "description": "Casap, the AI agent platform for financial services, today announced a $56 million Series B funding round led by Base10 Partners, with...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2022237/PRN-Casap-Logo-Master.jpg?id=OA3043498&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Casap Raises $56M Series B to Deliver Agentic Outcomes for Financial Services",
+        "description": "Casap, the AI agent platform for financial services, today announced a $56 million Series B funding round led by Base10 Partners, with...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2022237/PRN-Casap-Logo-Master.jpg?id=OA3043498&p=facebook",
+          "caption": "Casap Raises $56M Series B to Deliver Agentic Outcomes for Financial Services",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "During that time, Casap has grown revenue 10X, more than double its original target. Driven by customer demand, Casap has now expanded beyond fraud and disputes to automate other high-stakes operations across financial services. Casap will use the funding to advance its AI platform and help financial institutions achieve outcomes that were previously too expensive, complex, or time-consuming to deliver at scale. Beyond efficiency: a new standard of outcomes for financial servicesFor decades, the quality of service a financial institution could deliver was constrained by resources, cost, and scale. Resolving a disputed transaction, investigating suspected fraud, or helping a consumer facing financial hardship requires specialized expertise, judgment, and the ability to act across fragmented systems. Historically, only the largest institutions could attempt that capability at scale. Agentic AI changes what's possible. Casap's platform deploys specialized AI agents that investigate, make decisions, and take action across the systems financial institutions already use. The agents apply the institution's own policies and procedures, work across existing systems, and bring people in when a decision needs human judgment. Every decision is supported by evidence and a clear record of the actions taken, making outcomes explainable and auditable. Casap combines this technology with deep financial services expertise and forward-deployed teams that work directly alongside institutions to redesign complex operations and bring agents into production. \"We started with disputes because it was one of the hardest problems in financial services,\" said Shanthi Shanmugam, CEO and Co-Founder of Casap. \"But our ambition was always bigger than disputes. We wanted to prove that AI could do more than make work more efficient. It could fundamentally change the outcomes for financial institutions. Today we're cutting fraud losses in half while resolving disputes in days instead of months. Now our customers are asking us to bring that same transformation to the rest of their operations.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Casap introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During that time, Casap has grown revenue 10X, more than double its original target. Driven by customer demand, Casap has now expanded beyond fraud and disputes to automate other high-stakes operations across financial services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Casap will use the funding to advance its AI platform and help financial institutions achieve outcomes that were previously too expensive, complex, or time-consuming to deliver at scale."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Casap Raises $56M Series B to Deliver Agentic Outcomes for Financial Services",
+            "item": "https://cryptocasinomedia.com/press-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2275702",
+    "slug": "casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-2026",
+    "title": "Casap Raises $56M Series B to Deliver Agentic Outcomes for Financial Services",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Casap",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/casap-raises-56m-series-b-to-deliver-agentic-outcomes-for-financial-services-302921778.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2022237/PRN-Casap-Logo-Master.jpg?id=OA3043498&p=facebook",
+    "excerpt": "Casap, the AI agent platform for financial services, today announced a $56 million Series B funding round led by Base10 Partners, with...",
+    "lede": "During that time, Casap has grown revenue 10X, more than double its original target. Driven by customer demand, Casap has now expanded beyond fraud and disputes to automate other high-stakes operations across financial services.",
+    "body": [
+      "During that time, Casap has grown revenue 10X, more than double its original target. Driven by customer demand, Casap has now expanded beyond fraud and disputes to automate other high-stakes operations across financial services.",
+      "Casap will use the funding to advance its AI platform and help financial institutions achieve outcomes that were previously too expensive, complex, or time-consuming to deliver at scale.",
+      "Beyond efficiency: a new standard of outcomes for financial servicesFor decades, the quality of service a financial institution could deliver was constrained by resources, cost, and scale. Resolving a disputed transaction, investigating suspected fraud, or helping a consumer facing financial hardship requires specialized expertise, judgment, and the ability to act across fragmented systems. Historically, only the largest institutions could attempt that capability at scale. Agentic AI changes what's possible.",
+      "Casap's platform deploys specialized AI agents that investigate, make decisions, and take action across the systems financial institutions already use. The agents apply the institution's own policies and procedures, work across existing systems, and bring people in when a decision needs human judgment. Every decision is supported by evidence and a clear record of the actions taken, making outcomes explainable and auditable.",
+      "Casap combines this technology with deep financial services expertise and forward-deployed teams that work directly alongside institutions to redesign complex operations and bring agents into production.",
+      "\"We started with disputes because it was one of the hardest problems in financial services,\" said Shanthi Shanmugam, CEO and Co-Founder of Casap. \"But our ambition was always bigger than disputes. We wanted to prove that AI could do more than make work more efficient. It could fundamentally change the outcomes for financial institutions. Today we're cutting fraud losses in half while resolving disputes in days instead of months. Now our customers are asking us to bring that same transformation to the rest of their operations.\""
+    ]
+  }
+}

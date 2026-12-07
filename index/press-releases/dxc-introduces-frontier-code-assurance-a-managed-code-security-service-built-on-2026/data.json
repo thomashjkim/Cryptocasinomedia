@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026/data.json",
+  "title": "DXC Introduces Frontier Code Assurance, a Managed Code Security Service Built on Claude Mythos — CryptoCasinoMedia",
+  "description": "DXC Technology (NYSE: DXC), a leading enterprise technology and innovation partner, today launched DXC Frontier Code Assurance, a cybersecurity...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041865/DXC-Technology-Company-DXC-Introduces-Frontier-Code-Assurance-a.jpg?id=OA3097621&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DXC Introduces Frontier Code Assurance, a Managed Code Security Service Built on Claude Mythos",
+        "description": "DXC Technology (NYSE: DXC), a leading enterprise technology and innovation partner, today launched DXC Frontier Code Assurance, a cybersecurity...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041865/DXC-Technology-Company-DXC-Introduces-Frontier-Code-Assurance-a.jpg?id=OA3097621&p=facebook",
+          "caption": "DXC Introduces Frontier Code Assurance, a Managed Code Security Service Built on Claude Mythos",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "\"Through our&nbsp;Anthropic partnership, DXC is able to combine our existing cyber incident detection, rapid response, and recovery management with a new capability to run Claude Mythos for cyber vulnerability, discovery, and detection,\" said Raul Fernandez, CEO, DXC Technology. \"With thousands of security professionals globally, DXC is very well positioned to assist our customers in this rapidly emerging, critical capability. The Frontier Code Assurance offering is available now. Email [email protected] for additional information and next steps.\" Frontier Code Assurance can find flaws traditional scanners miss, validated by DXC cybersecurity specialists and ranked by business impact, and delivers a prioritized remediation roadmap with auditable evidence at every step. From there, DXC helps customers remediate and patch. As AI accelerates the discovery of vulnerabilities, the bottleneck has shifted from finding flaws to prioritizing and executing the remediation path. Frontier Code Assurance is built for that challenge. Claude Mythos finds the potential vulnerabilities;&nbsp;DXC specialists decide what to do about it. Organizations can start with a single application and expand over time or fold the service into ongoing security operations. DXC is a Global Premier partner in the Claude Partner Network and Frontier Code Assurance builds on the companies' multi-year global alliance, announced in June 2026, to bring advanced AI capabilities into mission-critical enterprise environments. The new offering is a part of DXC's global Cybersecurity practice that runs 12 Security Operations Centers across 40+ countries with thousands of cybersecurity professionals. DXC Technology (NYSE: DXC) is a leading enterprise technology and innovation partner delivering software, services and solutions to global enterprises and public sector organizations, helping them harness AI to drive outcomes at a time of exponential change with speed. With deep expertise in Managed Infrastructure Services, Application Modernization and Industry-Specific Software Solutions, DXC modernizes and operates some of the world's most complex technology estates. Learn more at dxc.com. DXC Technology (NYSE: DXC), socio líder en tecnología e innovación empresarial, ha lanzado hoy DXC Frontier Code Assurance, un servicio de...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has DXC introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Through our&nbsp;Anthropic partnership, DXC is able to combine our existing cyber incident detection, rapid response, and recovery management with a new capability to run Claude Mythos for cyber vulnerability, discovery, and detection,\" said Raul Fernandez, CEO, DXC Technology. \"With thousands of security professionals globally, DXC is very well positioned to assist our customers in this rapidly emerging, critical capability. The Frontier Code Assurance offering is available now. Email [email protected] for additional information and next steps.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Frontier Code Assurance can find flaws traditional scanners miss, validated by DXC cybersecurity specialists and ranked by business impact, and delivers a prioritized remediation roadmap with auditable evidence at every step. From there, DXC helps customers remediate and patch."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DXC Introduces Frontier Code Assurance, a Managed Code Security Service Built on Claude Mythos",
+            "item": "https://cryptocasinomedia.com/press-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1184669",
+    "slug": "dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-2026",
+    "title": "DXC Introduces Frontier Code Assurance, a Managed Code Security Service Built on Claude Mythos",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "DXC",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-claude-mythos-302948765.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041865/DXC-Technology-Company-DXC-Introduces-Frontier-Code-Assurance-a.jpg?id=OA3097621&p=facebook",
+    "excerpt": "DXC Technology (NYSE: DXC), a leading enterprise technology and innovation partner, today launched DXC Frontier Code Assurance, a cybersecurity...",
+    "lede": "\"Through our&nbsp;Anthropic partnership, DXC is able to combine our existing cyber incident detection, rapid response, and recovery management with a new capability to run Claude Mythos for cyber vulnerability, discovery, and detection,\" said Raul Fernandez, CEO, DXC Technology. \"With thousands of security professionals globally, DXC is very well positioned to assist our customers in this rapidly emerging, critical capability. The Frontier Code Assurance offering is available now. Email [email protected] for additional information and next steps.\"",
+    "body": [
+      "\"Through our&nbsp;Anthropic partnership, DXC is able to combine our existing cyber incident detection, rapid response, and recovery management with a new capability to run Claude Mythos for cyber vulnerability, discovery, and detection,\" said Raul Fernandez, CEO, DXC Technology. \"With thousands of security professionals globally, DXC is very well positioned to assist our customers in this rapidly emerging, critical capability. The Frontier Code Assurance offering is available now. Email [email protected] for additional information and next steps.\"",
+      "Frontier Code Assurance can find flaws traditional scanners miss, validated by DXC cybersecurity specialists and ranked by business impact, and delivers a prioritized remediation roadmap with auditable evidence at every step. From there, DXC helps customers remediate and patch.",
+      "As AI accelerates the discovery of vulnerabilities, the bottleneck has shifted from finding flaws to prioritizing and executing the remediation path. Frontier Code Assurance is built for that challenge. Claude Mythos finds the potential vulnerabilities;&nbsp;DXC specialists decide what to do about it. Organizations can start with a single application and expand over time or fold the service into ongoing security operations.",
+      "DXC is a Global Premier partner in the Claude Partner Network and Frontier Code Assurance builds on the companies' multi-year global alliance, announced in June 2026, to bring advanced AI capabilities into mission-critical enterprise environments. The new offering is a part of DXC's global Cybersecurity practice that runs 12 Security Operations Centers across 40+ countries with thousands of cybersecurity professionals.",
+      "DXC Technology (NYSE: DXC) is a leading enterprise technology and innovation partner delivering software, services and solutions to global enterprises and public sector organizations, helping them harness AI to drive outcomes at a time of exponential change with speed. With deep expertise in Managed Infrastructure Services, Application Modernization and Industry-Specific Software Solutions, DXC modernizes and operates some of the world's most complex technology estates. Learn more at dxc.com.",
+      "DXC Technology (NYSE: DXC), socio líder en tecnología e innovación empresarial, ha lanzado hoy DXC Frontier Code Assurance, un servicio de..."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026/data.json",
+  "title": "Avalara Launches 1099 E-File For Workday, a Workday Design Approved Integration — CryptoCasinoMedia",
+  "description": "Avalara, Inc., the agentic AI leader in global tax and compliance, today announced it has launched Avalara 1099 E-File For Workday, a new...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1861864/Avalara-Logo.jpg?id=OA3074341&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Avalara Launches 1099 E-File For Workday, a Workday Design Approved Integration",
+        "description": "Avalara, Inc., the agentic AI leader in global tax and compliance, today announced it has launched Avalara 1099 E-File For Workday, a new...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1861864/Avalara-Logo.jpg?id=OA3074341&p=facebook",
+          "caption": "Avalara Launches 1099 E-File For Workday, a Workday Design Approved Integration",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Delivered on Workday Extend, Avalara 1099 Built on Workday validates vendor TINs and addresses, transmits Form 1099-NEC and 1099-MISC filings to the IRS and participating state agencies through Avalara's 1099 engine, delivers recipient copies electronically or by mail, and writes confirmation and delivery status back into Workday. \"Companies shouldn't have to export sensitive vendor and tax data into separate portals and spreadsheets just to get 1099s out the door,\" said Queenie Lee, GM of 1099 Reporting at Avalara. \"By building natively with Workday Extend, we're letting finance teams validate, file, and track their 1099s entirely within Workday.\" More information on Avalara 1099 E-File For Workday can be found on the Workday Marketplace, which provides easy access to solutions built by Workday and its partners. Additional details are also available at avalara.com/1099. Avalara is the agentic AI leader in global tax and compliance. For more than two decades, Avalara's trusted tax content, deep compliance expertise, proprietary data, and technology have helped customers succeed on a global scale. Avalara now pairs that foundation with agentic AI to help businesses execute complex compliance work while keeping people in control. Avalara processes more than 54 billion AvaTax API calls annually and supports millions of businesses worldwide. For more information, visit Avalara.com&nbsp; Avalara, Inc., the agentic AI leader in global tax and compliance, announced that The Lab Depot, a distributor and retailer of laboratory supplies... Avalara, Inc., the agentic AI leader in global tax and compliance, today announced the launch of Avalara Intelligent Tax Classification (AITC), an...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Avalara introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Delivered on Workday Extend, Avalara 1099 Built on Workday validates vendor TINs and addresses, transmits Form 1099-NEC and 1099-MISC filings to the IRS and participating state agencies through Avalara's 1099 engine, delivers recipient copies electronically or by mail, and writes confirmation and delivery status back into Workday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Companies shouldn't have to export sensitive vendor and tax data into separate portals and spreadsheets just to get 1099s out the door,\" said Queenie Lee, GM of 1099 Reporting at Avalara. \"By building natively with Workday Extend, we're letting finance teams validate, file, and track their 1099s entirely within Workday.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Avalara Launches 1099 E-File For Workday, a Workday Design Approved Integration",
+            "item": "https://cryptocasinomedia.com/press-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4812554",
+    "slug": "avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-2026",
+    "title": "Avalara Launches 1099 E-File For Workday, a Workday Design Approved Integration",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Avalara",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/avalara-launches-1099-e-file-for-workday-a-workday-design-approved-integration-302937290.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1861864/Avalara-Logo.jpg?id=OA3074341&p=facebook",
+    "excerpt": "Avalara, Inc., the agentic AI leader in global tax and compliance, today announced it has launched Avalara 1099 E-File For Workday, a new...",
+    "lede": "Delivered on Workday Extend, Avalara 1099 Built on Workday validates vendor TINs and addresses, transmits Form 1099-NEC and 1099-MISC filings to the IRS and participating state agencies through Avalara's 1099 engine, delivers recipient copies electronically or by mail, and writes confirmation and delivery status back into Workday.",
+    "body": [
+      "Delivered on Workday Extend, Avalara 1099 Built on Workday validates vendor TINs and addresses, transmits Form 1099-NEC and 1099-MISC filings to the IRS and participating state agencies through Avalara's 1099 engine, delivers recipient copies electronically or by mail, and writes confirmation and delivery status back into Workday.",
+      "\"Companies shouldn't have to export sensitive vendor and tax data into separate portals and spreadsheets just to get 1099s out the door,\" said Queenie Lee, GM of 1099 Reporting at Avalara. \"By building natively with Workday Extend, we're letting finance teams validate, file, and track their 1099s entirely within Workday.\"",
+      "More information on Avalara 1099 E-File For Workday can be found on the Workday Marketplace, which provides easy access to solutions built by Workday and its partners. Additional details are also available at avalara.com/1099.",
+      "Avalara is the agentic AI leader in global tax and compliance. For more than two decades, Avalara's trusted tax content, deep compliance expertise, proprietary data, and technology have helped customers succeed on a global scale. Avalara now pairs that foundation with agentic AI to help businesses execute complex compliance work while keeping people in control. Avalara processes more than 54 billion AvaTax API calls annually and supports millions of businesses worldwide. For more information, visit Avalara.com&nbsp;",
+      "Avalara, Inc., the agentic AI leader in global tax and compliance, announced that The Lab Depot, a distributor and retailer of laboratory supplies...",
+      "Avalara, Inc., the agentic AI leader in global tax and compliance, today announced the launch of Avalara Intelligent Tax Classification (AITC), an..."
+    ]
+  }
+}

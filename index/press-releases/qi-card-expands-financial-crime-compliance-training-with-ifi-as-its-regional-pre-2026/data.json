@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026/data.json",
+  "title": "Qi Card Expands Financial Crime Compliance Training with IFI as Its Regional Presence Grows — CryptoCasinoMedia",
+  "description": "The Institute for Financial Integrity (IFI) is pleased to announce that Qi Card, one of Iraq's leading electronic payment companies, is...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1522503/Institute-for-Financial-Integrity-Logo.jpg?id=OA3054028&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Qi Card Expands Financial Crime Compliance Training with IFI as Its Regional Presence Grows",
+        "description": "The Institute for Financial Integrity (IFI) is pleased to announce that Qi Card, one of Iraq's leading electronic payment companies, is...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1522503/Institute-for-Financial-Integrity-Logo.jpg?id=OA3054028&p=facebook",
+          "caption": "Qi Card Expands Financial Crime Compliance Training with IFI as Its Regional Presence Grows",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Qi Card has embarked on a comprehensive, multi-year compliance transformation program spanning April 2025 through December 2027. The initiative focuses on strengthening corporate governance, AML/CFT controls, sanctions compliance, transaction monitoring, risk management, and institutional compliance capabilities, with the objective of further aligning the organization with international regulatory expectations and global financial integrity standards. Continuous professional development and specialized training, supported by IFI's DOLFIN platform, form an integral part of this broader transformation. Qi Card's evolving training requirements illustrate the importance of compliance education that can scale. \"Our compliance transformation represents a long-term strategic commitment to strengthening financial integrity, regulatory compliance, and institutional governance across Qi Card and its regional operations,\" said Dureid Saad, Head of Compliance at Qi Card. \"Developing the knowledge and capabilities of our employees is fundamental to achieving these objectives. Our collaboration with IFI supports this commitment by providing structured, internationally oriented compliance education across the organization.\" IFI's work with Qi Card has evolved across three key areas: \"Qi Card's evolving training requirements illustrate the importance of compliance education that can scale with a growing financial services business,\" said Natalie Pulsifer, Senior Director of Client Services at IFI. \"IFI's work with Qi Card has progressed from foundational learning to customized courses and expanded regional access, helping deliver relevant training as the organization's needs and geographic reach continue to develop.\" As financial institutions expand into new markets, scalable and targeted compliance education can help organizations equip employees with the knowledge needed to navigate shifting financial crime risks and regulatory expectations.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Qi Card introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Qi Card has embarked on a comprehensive, multi-year compliance transformation program spanning April 2025 through December 2027. The initiative focuses on strengthening corporate governance, AML/CFT controls, sanctions compliance, transaction monitoring, risk management, and institutional compliance capabilities, with the objective of further aligning the organization with international regulatory expectations and global financial integrity standards. Continuous professional development and specialized training, supported by IFI's DOLFIN platform, form an integral part of this broader transformation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Qi Card's evolving training requirements illustrate the importance of compliance education that can scale."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Qi Card Expands Financial Crime Compliance Training with IFI as Its Regional Presence Grows",
+            "item": "https://cryptocasinomedia.com/press-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-207463",
+    "slug": "qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-pre-2026",
+    "title": "Qi Card Expands Financial Crime Compliance Training with IFI as Its Regional Presence Grows",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Qi Card",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/qi-card-expands-financial-crime-compliance-training-with-ifi-as-its-regional-presence-grows-302927298.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1522503/Institute-for-Financial-Integrity-Logo.jpg?id=OA3054028&p=facebook",
+    "excerpt": "The Institute for Financial Integrity (IFI) is pleased to announce that Qi Card, one of Iraq's leading electronic payment companies, is...",
+    "lede": "Qi Card has embarked on a comprehensive, multi-year compliance transformation program spanning April 2025 through December 2027. The initiative focuses on strengthening corporate governance, AML/CFT controls, sanctions compliance, transaction monitoring, risk management, and institutional compliance capabilities, with the objective of further aligning the organization with international regulatory expectations and global financial integrity standards. Continuous professional development and specialized training, supported by IFI's DOLFIN platform, form an integral part of this broader transformation.",
+    "body": [
+      "Qi Card has embarked on a comprehensive, multi-year compliance transformation program spanning April 2025 through December 2027. The initiative focuses on strengthening corporate governance, AML/CFT controls, sanctions compliance, transaction monitoring, risk management, and institutional compliance capabilities, with the objective of further aligning the organization with international regulatory expectations and global financial integrity standards. Continuous professional development and specialized training, supported by IFI's DOLFIN platform, form an integral part of this broader transformation.",
+      "Qi Card's evolving training requirements illustrate the importance of compliance education that can scale.",
+      "\"Our compliance transformation represents a long-term strategic commitment to strengthening financial integrity, regulatory compliance, and institutional governance across Qi Card and its regional operations,\" said Dureid Saad, Head of Compliance at Qi Card. \"Developing the knowledge and capabilities of our employees is fundamental to achieving these objectives. Our collaboration with IFI supports this commitment by providing structured, internationally oriented compliance education across the organization.\"",
+      "IFI's work with Qi Card has evolved across three key areas:",
+      "\"Qi Card's evolving training requirements illustrate the importance of compliance education that can scale with a growing financial services business,\" said Natalie Pulsifer, Senior Director of Client Services at IFI. \"IFI's work with Qi Card has progressed from foundational learning to customized courses and expanded regional access, helping deliver relevant training as the organization's needs and geographic reach continue to develop.\"",
+      "As financial institutions expand into new markets, scalable and targeted compliance education can help organizations equip employees with the knowledge needed to navigate shifting financial crime risks and regulatory expectations."
+    ]
+  }
+}

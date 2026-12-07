@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-november-software-release-screenshield-security-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-november-software-release-screenshield-security-2026/data.json",
+  "title": "ACR Poker Rolls Out November Software Update Introducing ScreenShield Security and Upgraded Tournament Ecosystem — CryptoCasinoMedia",
+  "description": "ACR Poker has deployed its comprehensive November software update, making ScreenShield anti-screen-scraping security active by default across all tables while introducing re-entry balance tracking and streamlined tournament navigation.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-november-software-release-screenshield-security-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-november-software-release-screenshield-security-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Rolls Out November Software Update Introducing ScreenShield Security and Upgraded Tournament Ecosystem",
+        "description": "ACR Poker has deployed its comprehensive November software update, making ScreenShield anti-screen-scraping security active by default across all tables while introducing re-entry balance tracking and streamlined tournament navigation.",
+        "datePublished": "2026-11-05T13:56:00Z",
+        "dateModified": "2026-11-05T13:56:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-november-software-release-screenshield-security-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-november-software-release-screenshield-security-2026.jpg?v=3",
+          "caption": "ACR Poker Rolls Out November Software Update Introducing ScreenShield Security and Upgraded Tournament Ecosystem",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "ACR Poker, Online Gaming Security, ScreenShield, Crypto Poker, Game Integrity, Tournament Software",
+        "articleBody": "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/ — ACR Poker has officially launched its November software release, bringing major security enhancements and player experience upgrades to its global gaming network. Headlining the technical update is ScreenShield, an advanced anti-scraping security feature that is now enabled by default for all players. ScreenShield prevents malicious background software and OCR screen-readers from capturing hole cards and table dynamics, preserving competitive fairness. \"We are continuously refining our software architecture to ensure players enjoy the most secure and intuitive online poker environment available,\" stated an ACR Poker spokesperson. \"Protecting table game integrity while enhancing gameplay fluidity is core to our development roadmap.\" The update also introduces a new re-entry balance tracker that aggregates rebuy histories across multi-flight tournaments, automated bet-slider customizations, and upgraded multi-table tiling performance for high-volume players. With crypto deposits and payouts operating seamlessly via Bitcoin, Ethereum, and major stablecoins, ACR Poker continues to expand its flagship tournament guarantees heading into the winter championship schedule.",
+        "dateline": "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ACR Poker introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ACR Poker, one of the world's largest online poker and crypto gaming operators, today announced the release of its November client upgrade, reinforcing table integrity and user personalization across its global platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Headlining the technical update is ScreenShield, an advanced anti-scraping security feature that is now enabled by default for all players. ScreenShield prevents malicious background software and OCR screen-readers from capturing hole cards and table dynamics, preserving competitive fairness."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Rolls Out November Software Update Introducing ScreenShield Security and Upgraded Tournament Ecosystem",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-november-software-release-screenshield-security-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-192-acr-poker-november-software-release-screenshield-security-2026",
+    "slug": "acr-poker-november-software-release-screenshield-security-2026",
+    "title": "ACR Poker Rolls Out November Software Update Introducing ScreenShield Security and Upgraded Tournament Ecosystem",
+    "publishedAt": "2026-11-05T13:56:00Z",
+    "modifiedAt": "2026-11-05T13:56:00Z",
+    "dateline": "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/",
+    "company": "ACR Poker",
+    "sourceName": "PR Newswire / ACR Poker Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screenshield-by-default-302930242.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "ACR Poker",
+      "Online Gaming Security",
+      "ScreenShield",
+      "Crypto Poker",
+      "Game Integrity",
+      "Tournament Software"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-november-software-release-screenshield-security-2026.jpg?v=3",
+    "excerpt": "ACR Poker has deployed its comprehensive November software update, making ScreenShield anti-screen-scraping security active by default across all tables while introducing re-entry balance tracking and streamlined tournament navigation.",
+    "lede": "ACR Poker, one of the world's largest online poker and crypto gaming operators, today announced the release of its November client upgrade, reinforcing table integrity and user personalization across its global platform.",
+    "body": [
+      "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/ — ACR Poker has officially launched its November software release, bringing major security enhancements and player experience upgrades to its global gaming network.",
+      "Headlining the technical update is ScreenShield, an advanced anti-scraping security feature that is now enabled by default for all players. ScreenShield prevents malicious background software and OCR screen-readers from capturing hole cards and table dynamics, preserving competitive fairness.",
+      "\"We are continuously refining our software architecture to ensure players enjoy the most secure and intuitive online poker environment available,\" stated an ACR Poker spokesperson. \"Protecting table game integrity while enhancing gameplay fluidity is core to our development roadmap.\"",
+      "The update also introduces a new re-entry balance tracker that aggregates rebuy histories across multi-flight tournaments, automated bet-slider customizations, and upgraded multi-table tiling performance for high-volume players.",
+      "With crypto deposits and payouts operating seamlessly via Bitcoin, Ethereum, and major stablecoins, ACR Poker continues to expand its flagship tournament guarantees heading into the winter championship schedule."
+    ]
+  }
+}

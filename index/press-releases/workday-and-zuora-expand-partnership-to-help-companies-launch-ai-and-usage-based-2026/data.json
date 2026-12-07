@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026/data.json",
+  "title": "Workday and Zuora Expand Partnership to Help Companies Launch AI and Usage-Based Pricing Without Sacrificing Accuracy or Financial Control — CryptoCasinoMedia",
+  "description": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, and Zuora Inc., the leading monetization platform and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3073794&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Workday and Zuora Expand Partnership to Help Companies Launch AI and Usage-Based Pricing Without Sacrificing Accuracy or Financial Control",
+        "description": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, and Zuora Inc., the leading monetization platform and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3073794&p=facebook",
+          "caption": "Workday and Zuora Expand Partnership to Help Companies Launch AI and Usage-Based Pricing Without Sacrificing Accuracy or Financial Control",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "AI is changing how companies charge for what they sell. As they move beyond simple subscriptions to usage-based, AI-driven, and hybrid pricing, finance teams need an easier, more connected way to manage billing and revenue. Too often, the systems that track what customers buy and use are separate from the systems that keep the company's official financial records. That creates more manual work for finance teams to track charges and report revenue accurately, making it harder for companies to test new pricing models and see which ones drive profitable growth. Building on their existing partnership that feeds Zuora billing and revenue data into Workday's general ledger, Workday and Zuora are making it even easier for companies to bring billing and accounting together by connecting Zuora Billing and Zuora Revenue with Workday Financial Management and&nbsp;Workday Accounting Center. As a result, finance teams can get a single, trusted view of customer charges, usage, and revenue alongside their financial records, so no one has to piece it together by hand. \"New technology changes how companies charge customers,\" said Max Wessel, senior vice president of product, Workday. \"Cloud made monthly subscriptions common. Now, AI agents are driving a shift toward paying for what you use. Together with Zuora, we're helping companies adapt without making billing and accounting more complicated.\" \"Pricing has become a competitive advantage, but every new model can mean more work and more risk for finance. Together with Workday, we're removing that tradeoff. Organizations can access a connected approach that helps them launch new revenue models while keeping finance accurate and in control,\" said Todd McElhatton, chief operating and financial officer, Zuora. \"We've also seen this combination work firsthand: we've chosen Workday to support our financial operations, and Workday uses Zuora for revenue recognition.\" The Zuora Monetization Suite for Workday is available now to Workday Financial Management customers. Customers can choose Zuora Billing, Zuora Revenue, or both, depending on their business needs. For more information, register for Workday Rising EMEA, taking place November 17–19 in Barcelona, Spain, and visit Zuora at Booth 324 at Fira Gran Via.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Workday and Zuora Expand introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI is changing how companies charge for what they sell. As they move beyond simple subscriptions to usage-based, AI-driven, and hybrid pricing, finance teams need an easier, more connected way to manage billing and revenue. Too often, the systems that track what customers buy and use are separate from the systems that keep the company's official financial records. That creates more manual work for finance teams to track charges and report revenue accurately, making it harder for companies to test new pricing models and see which ones drive profitable growth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Building on their existing partnership that feeds Zuora billing and revenue data into Workday's general ledger, Workday and Zuora are making it even easier for companies to bring billing and accounting together by connecting Zuora Billing and Zuora Revenue with Workday Financial Management and&nbsp;Workday Accounting Center. As a result, finance teams can get a single, trusted view of customer charges, usage, and revenue alongside their financial records, so no one has to piece it together by hand."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Workday and Zuora Expand Partnership to Help Companies Launch AI and Usage-Based Pricing Without Sacrificing Accuracy or Financial Control",
+            "item": "https://cryptocasinomedia.com/press-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-129411",
+    "slug": "workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-2026",
+    "title": "Workday and Zuora Expand Partnership to Help Companies Launch AI and Usage-Based Pricing Without Sacrificing Accuracy or Financial Control",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Workday and Zuora Expand",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/workday-and-zuora-expand-partnership-to-help-companies-launch-ai-and-usage-based-pricing-without-sacrificing-accuracy-or-financial-control-302937907.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3073794&p=facebook",
+    "excerpt": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, and Zuora Inc., the leading monetization platform and...",
+    "lede": "AI is changing how companies charge for what they sell. As they move beyond simple subscriptions to usage-based, AI-driven, and hybrid pricing, finance teams need an easier, more connected way to manage billing and revenue. Too often, the systems that track what customers buy and use are separate from the systems that keep the company's official financial records. That creates more manual work for finance teams to track charges and report revenue accurately, making it harder for companies to test new pricing models and see which ones drive profitable growth.",
+    "body": [
+      "AI is changing how companies charge for what they sell. As they move beyond simple subscriptions to usage-based, AI-driven, and hybrid pricing, finance teams need an easier, more connected way to manage billing and revenue. Too often, the systems that track what customers buy and use are separate from the systems that keep the company's official financial records. That creates more manual work for finance teams to track charges and report revenue accurately, making it harder for companies to test new pricing models and see which ones drive profitable growth.",
+      "Building on their existing partnership that feeds Zuora billing and revenue data into Workday's general ledger, Workday and Zuora are making it even easier for companies to bring billing and accounting together by connecting Zuora Billing and Zuora Revenue with Workday Financial Management and&nbsp;Workday Accounting Center. As a result, finance teams can get a single, trusted view of customer charges, usage, and revenue alongside their financial records, so no one has to piece it together by hand.",
+      "\"New technology changes how companies charge customers,\" said Max Wessel, senior vice president of product, Workday. \"Cloud made monthly subscriptions common. Now, AI agents are driving a shift toward paying for what you use. Together with Zuora, we're helping companies adapt without making billing and accounting more complicated.\"",
+      "\"Pricing has become a competitive advantage, but every new model can mean more work and more risk for finance. Together with Workday, we're removing that tradeoff. Organizations can access a connected approach that helps them launch new revenue models while keeping finance accurate and in control,\" said Todd McElhatton, chief operating and financial officer, Zuora. \"We've also seen this combination work firsthand: we've chosen Workday to support our financial operations, and Workday uses Zuora for revenue recognition.\"",
+      "The Zuora Monetization Suite for Workday is available now to Workday Financial Management customers. Customers can choose Zuora Billing, Zuora Revenue, or both, depending on their business needs.",
+      "For more information, register for Workday Rising EMEA, taking place November 17–19 in Barcelona, Spain, and visit Zuora at Booth 324 at Fira Gran Via."
+    ]
+  }
+}

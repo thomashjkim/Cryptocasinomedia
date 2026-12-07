@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026/data.json",
+  "title": "FEDERAL COURT ALLOWS J-M MANUFACTURING'S RACKETEERING CLAIMS T0 PROCEED AGAINST ASBESTOS LAW FIRM SIMMONS HANLY CONROY — CryptoCasinoMedia",
+  "description": "J-M Manufacturing Company, Inc. (\"J-MM\"), also known as JM Eagle, the leading plastic pipe manufacturer in the world, announced today that a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2030204/JM-Eagle-Logo-RGB.jpg?id=OA3065362&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FEDERAL COURT ALLOWS J-M MANUFACTURING'S RACKETEERING CLAIMS T0 PROCEED AGAINST ASBESTOS LAW FIRM SIMMONS HANLY CONROY",
+        "description": "J-M Manufacturing Company, Inc. (\"J-MM\"), also known as JM Eagle, the leading plastic pipe manufacturer in the world, announced today that a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2030204/JM-Eagle-Logo-RGB.jpg?id=OA3065362&p=facebook",
+          "caption": "FEDERAL COURT ALLOWS J-M MANUFACTURING'S RACKETEERING CLAIMS T0 PROCEED AGAINST ASBESTOS LAW FIRM SIMMONS HANLY CONROY",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "In a 55-page opinion issued November 6, 2026, Judge Robert W. Gettleman of the U.S. District Court for the Northern District of Illinois denied the defendants' motion to dismiss J-MM's claims under the Racketeer Influenced and Corrupt Organizations Act (RICO). The court also denied the defendants' motion to strike under California's anti-SLAPP statute and their request for attorneys' fees. J-MM alleges that Simmons Hanly, using Sokolove as a source of referrals, pursued asbestos claims against the company through fabricated exposure narratives, scripted product-identification testimony, and concealed bankruptcy-trust claims in order to extract settlements. The court described the action as alleging \"an extensive scheme devised by lawyers and firms to defraud plaintiff through serial lawsuits based on false testimony and concealed information.\" The court rejected the defendants' argument that litigation activity can never constitute racketeering. It held that the First Amendment-based Noerr-Pennington doctrine does not require dismissal at this stage, because J-MM's allegations, if proven, would fall within the exception for sham lawsuits and intentional misrepresentations. The court also declined to dismiss the RICO claims as untimely. \"The court has allowed our racketeering claims against Simmons Hanly, its leadership, its lawyers and its referral partner, Sokolove Law, to move forward,\" said Lisa Carteen, General Counsel of J-MM. \"It recognized that litigation conduct is not automatically immune from federal racketeering law when it is part of a scheme built on false testimony and concealed evidence. J-MM has always defended asbestos claims on their merits, and we look forward to proving our claims. Our fight is about restoring integrity to asbestos litigation, so that compensation goes to the people who were truly harmed.\" \"This is an important ruling for any company that has faced serial sham claims under the cover of litigation,\" said Ashwin J. Ram of Buchalter LLP, counsel for J-MM. \"The court rejected the argument that a law firm's litigation conduct can never be racketeering activity and declined to dismiss the case on First Amendment petitioning grounds. The case now moves into discovery, where J-MM will be able to examine how these claims were generated, investigated, and brought.\" The court dismissed J-MM's state-law claims without prejudice under California's litigation privilege. The RICO claims, which provide for treble damages and attorneys' fees, will proceed against all named defendants, who must answer the complaint by December 7, 2026.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FEDERAL introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a 55-page opinion issued November 6, 2026, Judge Robert W. Gettleman of the U.S. District Court for the Northern District of Illinois denied the defendants' motion to dismiss J-MM's claims under the Racketeer Influenced and Corrupt Organizations Act (RICO). The court also denied the defendants' motion to strike under California's anti-SLAPP statute and their request for attorneys' fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "J-MM alleges that Simmons Hanly, using Sokolove as a source of referrals, pursued asbestos claims against the company through fabricated exposure narratives, scripted product-identification testimony, and concealed bankruptcy-trust claims in order to extract settlements. The court described the action as alleging \"an extensive scheme devised by lawyers and firms to defraud plaintiff through serial lawsuits based on false testimony and concealed information.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FEDERAL COURT ALLOWS J-M MANUFACTURING'S RACKETEERING CLAIMS T0 PROCEED AGAINST ASBESTOS LAW FIRM SIMMONS HANLY CONROY",
+            "item": "https://cryptocasinomedia.com/press-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7555959",
+    "slug": "federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-a-2026",
+    "title": "FEDERAL COURT ALLOWS J-M MANUFACTURING'S RACKETEERING CLAIMS T0 PROCEED AGAINST ASBESTOS LAW FIRM SIMMONS HANLY CONROY",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FEDERAL",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/federal-court-allows-j-m-manufacturings-racketeering-claims-t0-proceed-against-asbestos-law-firm-simmons-hanly-conroy-302932831.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2030204/JM-Eagle-Logo-RGB.jpg?id=OA3065362&p=facebook",
+    "excerpt": "J-M Manufacturing Company, Inc. (\"J-MM\"), also known as JM Eagle, the leading plastic pipe manufacturer in the world, announced today that a...",
+    "lede": "In a 55-page opinion issued November 6, 2026, Judge Robert W. Gettleman of the U.S. District Court for the Northern District of Illinois denied the defendants' motion to dismiss J-MM's claims under the Racketeer Influenced and Corrupt Organizations Act (RICO). The court also denied the defendants' motion to strike under California's anti-SLAPP statute and their request for attorneys' fees.",
+    "body": [
+      "In a 55-page opinion issued November 6, 2026, Judge Robert W. Gettleman of the U.S. District Court for the Northern District of Illinois denied the defendants' motion to dismiss J-MM's claims under the Racketeer Influenced and Corrupt Organizations Act (RICO). The court also denied the defendants' motion to strike under California's anti-SLAPP statute and their request for attorneys' fees.",
+      "J-MM alleges that Simmons Hanly, using Sokolove as a source of referrals, pursued asbestos claims against the company through fabricated exposure narratives, scripted product-identification testimony, and concealed bankruptcy-trust claims in order to extract settlements. The court described the action as alleging \"an extensive scheme devised by lawyers and firms to defraud plaintiff through serial lawsuits based on false testimony and concealed information.\"",
+      "The court rejected the defendants' argument that litigation activity can never constitute racketeering. It held that the First Amendment-based Noerr-Pennington doctrine does not require dismissal at this stage, because J-MM's allegations, if proven, would fall within the exception for sham lawsuits and intentional misrepresentations. The court also declined to dismiss the RICO claims as untimely.",
+      "\"The court has allowed our racketeering claims against Simmons Hanly, its leadership, its lawyers and its referral partner, Sokolove Law, to move forward,\" said Lisa Carteen, General Counsel of J-MM. \"It recognized that litigation conduct is not automatically immune from federal racketeering law when it is part of a scheme built on false testimony and concealed evidence. J-MM has always defended asbestos claims on their merits, and we look forward to proving our claims. Our fight is about restoring integrity to asbestos litigation, so that compensation goes to the people who were truly harmed.\"",
+      "\"This is an important ruling for any company that has faced serial sham claims under the cover of litigation,\" said Ashwin J. Ram of Buchalter LLP, counsel for J-MM. \"The court rejected the argument that a law firm's litigation conduct can never be racketeering activity and declined to dismiss the case on First Amendment petitioning grounds. The case now moves into discovery, where J-MM will be able to examine how these claims were generated, investigated, and brought.\"",
+      "The court dismissed J-MM's state-law claims without prejudice under California's litigation privilege. The RICO claims, which provide for treble damages and attorneys' fees, will proceed against all named defendants, who must answer the complaint by December 7, 2026."
+    ]
+  }
+}

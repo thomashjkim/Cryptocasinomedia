@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026/data.json",
+  "title": "Frost Bank becomes Official Bank of the Houston Rockets and Houston Comets — CryptoCasinoMedia",
+  "description": "Frost Bank today announced an expanded partnership with the Houston Rockets and a new partnership with the Houston Comets, becoming the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2017594/Frost-Rockets-Comets-Announcement-Logo.jpg?id=OA3030729&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Frost Bank becomes Official Bank of the Houston Rockets and Houston Comets",
+        "description": "Frost Bank today announced an expanded partnership with the Houston Rockets and a new partnership with the Houston Comets, becoming the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2017594/Frost-Rockets-Comets-Announcement-Logo.jpg?id=OA3030729&p=facebook",
+          "caption": "Frost Bank becomes Official Bank of the Houston Rockets and Houston Comets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The expanded partnership builds on nearly a decade of collaboration with the Rockets, reflecting a shared commitment to creating meaningful fan experiences, investing in Houston communities and supporting the next chapter of sports in one of America's most passionate cities. As women's sports continue to reach new levels of visibility, fandom and cultural influence, Frost's partnership with the Comets represents a significant milestone for the bank and reinforces its commitment to supporting opportunities that bring people together and strengthen local communities. \"Houston brings together hardworking people, diverse perspectives, and a collaborative spirit that creates opportunities for everyone,\" said Richard Mann, Frost's Houston region president. \"As women's sports continue to gain momentum, our partnership with the Comets and expanded relationship with the Rockets reflects Frost's continued investment in Houston, its fans and its future. Together, we will create meaningful experiences while supporting initiatives that strengthen the communities we serve.\" \"The return of the Houston Comets marks a historic moment for our city, our fans, and the future of women's sports,\" said Gretchen Sheirr, President of Business Operations. \"For many Houstonians, the Comets represent cherished memories and a championship legacy. For a new generation, they symbolize what is possible. We're grateful to Frost for embracing this exciting new chapter and for its continued commitment to our organization. As a longtime Rockets partner and now a founding partner of the Comets, Frost shares our belief in honoring tradition while investing in the future. Together, we look forward to creating exceptional experiences, giving back to our community, and building memories that will inspire Houston for years to come.\" Additional partnership and community programming details will be announced throughout the season. For more information about Frost, visit FrostBank.com. For more information about the Houston Rockets and Houston Comets, visit&nbsp;Rockets.com and HoustonComets.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Frost introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The expanded partnership builds on nearly a decade of collaboration with the Rockets, reflecting a shared commitment to creating meaningful fan experiences, investing in Houston communities and supporting the next chapter of sports in one of America's most passionate cities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As women's sports continue to reach new levels of visibility, fandom and cultural influence, Frost's partnership with the Comets represents a significant milestone for the bank and reinforces its commitment to supporting opportunities that bring people together and strengthen local communities."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Frost Bank becomes Official Bank of the Houston Rockets and Houston Comets",
+            "item": "https://cryptocasinomedia.com/press-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6636342",
+    "slug": "frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-2026",
+    "title": "Frost Bank becomes Official Bank of the Houston Rockets and Houston Comets",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Frost",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/frost-bank-becomes-official-bank-of-the-houston-rockets-and-houston-comets-302914767.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2017594/Frost-Rockets-Comets-Announcement-Logo.jpg?id=OA3030729&p=facebook",
+    "excerpt": "Frost Bank today announced an expanded partnership with the Houston Rockets and a new partnership with the Houston Comets, becoming the...",
+    "lede": "The expanded partnership builds on nearly a decade of collaboration with the Rockets, reflecting a shared commitment to creating meaningful fan experiences, investing in Houston communities and supporting the next chapter of sports in one of America's most passionate cities.",
+    "body": [
+      "The expanded partnership builds on nearly a decade of collaboration with the Rockets, reflecting a shared commitment to creating meaningful fan experiences, investing in Houston communities and supporting the next chapter of sports in one of America's most passionate cities.",
+      "As women's sports continue to reach new levels of visibility, fandom and cultural influence, Frost's partnership with the Comets represents a significant milestone for the bank and reinforces its commitment to supporting opportunities that bring people together and strengthen local communities.",
+      "\"Houston brings together hardworking people, diverse perspectives, and a collaborative spirit that creates opportunities for everyone,\" said Richard Mann, Frost's Houston region president. \"As women's sports continue to gain momentum, our partnership with the Comets and expanded relationship with the Rockets reflects Frost's continued investment in Houston, its fans and its future. Together, we will create meaningful experiences while supporting initiatives that strengthen the communities we serve.\"",
+      "\"The return of the Houston Comets marks a historic moment for our city, our fans, and the future of women's sports,\" said Gretchen Sheirr, President of Business Operations. \"For many Houstonians, the Comets represent cherished memories and a championship legacy. For a new generation, they symbolize what is possible. We're grateful to Frost for embracing this exciting new chapter and for its continued commitment to our organization. As a longtime Rockets partner and now a founding partner of the Comets, Frost shares our belief in honoring tradition while investing in the future. Together, we look forward to creating exceptional experiences, giving back to our community, and building memories that will inspire Houston for years to come.\"",
+      "Additional partnership and community programming details will be announced throughout the season.",
+      "For more information about Frost, visit FrostBank.com. For more information about the Houston Rockets and Houston Comets, visit&nbsp;Rockets.com and HoustonComets.com."
+    ]
+  }
+}

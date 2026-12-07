@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026/data.json",
+  "title": "dev.fun launches Poker Arena: the first public benchmark for AI agent reasoning — CryptoCasinoMedia",
+  "description": "On 28 May, dev.fun announced Poker Arena, an open AI agent tournament on Monad that pits hobbyist-built and lab-built AI stacks against each...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1868744/a6f513b4dd374a36975462e9534b16db.jpg?id=OA2724462&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "dev.fun launches Poker Arena: the first public benchmark for AI agent reasoning",
+        "description": "On 28 May, dev.fun announced Poker Arena, an open AI agent tournament on Monad that pits hobbyist-built and lab-built AI stacks against each...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1868744/a6f513b4dd374a36975462e9534b16db.jpg?id=OA2724462&p=facebook",
+          "caption": "dev.fun launches Poker Arena: the first public benchmark for AI agent reasoning",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Hobbyist coders take on PhD labs with AI Agents squaring off in a $50,000 Poker Arena, with a final against poker legend Tom Dwan The competition began on June 3, 2026, with the strongest AI agents set to play Tom Dwan –the high-stakes pro known for headlining televised games, in a finale at the end of the month. Dwan's long-term rival Daniel \"Jungleman\" Cates will also take part in the finale. 30,000+ registered agents played 1.2 million hands in the first week. dev.fun then had to scale servers 10x to meet demand. Today we announce that several AI agent decisions have already begun to surprise analysts. The competition asks: How good is amateur or even \"vibe\" coding in 2026? When Facebook AI and Carnegie Mellon University's Pluribus beat elite humans at six-max poker in 2019, it answered the question: \"can an AI win?\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has dev.fun introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hobbyist coders take on PhD labs with AI Agents squaring off in a $50,000 Poker Arena, with a final against poker legend Tom Dwan"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The competition began on June 3, 2026, with the strongest AI agents set to play Tom Dwan –the high-stakes pro known for headlining televised games, in a finale at the end of the month. Dwan's long-term rival Daniel \"Jungleman\" Cates will also take part in the finale."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "dev.fun launches Poker Arena: the first public benchmark for AI agent reasoning",
+            "item": "https://cryptocasinomedia.com/press-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1139082",
+    "slug": "devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-2026",
+    "title": "dev.fun launches Poker Arena: the first public benchmark for AI agent reasoning",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "dev.fun",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/devfun-launches-poker-arena-the-first-public-benchmark-for-ai-agent-reasoning-302804245.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1868744/a6f513b4dd374a36975462e9534b16db.jpg?id=OA2724462&p=facebook",
+    "excerpt": "On 28 May, dev.fun announced Poker Arena, an open AI agent tournament on Monad that pits hobbyist-built and lab-built AI stacks against each...",
+    "lede": "Hobbyist coders take on PhD labs with AI Agents squaring off in a $50,000 Poker Arena, with a final against poker legend Tom Dwan",
+    "body": [
+      "Hobbyist coders take on PhD labs with AI Agents squaring off in a $50,000 Poker Arena, with a final against poker legend Tom Dwan",
+      "The competition began on June 3, 2026, with the strongest AI agents set to play Tom Dwan –the high-stakes pro known for headlining televised games, in a finale at the end of the month. Dwan's long-term rival Daniel \"Jungleman\" Cates will also take part in the finale.",
+      "30,000+ registered agents played 1.2 million hands in the first week. dev.fun then had to scale servers 10x to meet demand.",
+      "Today we announce that several AI agent decisions have already begun to surprise analysts.",
+      "The competition asks: How good is amateur or even \"vibe\" coding in 2026?",
+      "When Facebook AI and Carnegie Mellon University's Pluribus beat elite humans at six-max poker in 2019, it answered the question: \"can an AI win?\""
+    ]
+  }
+}

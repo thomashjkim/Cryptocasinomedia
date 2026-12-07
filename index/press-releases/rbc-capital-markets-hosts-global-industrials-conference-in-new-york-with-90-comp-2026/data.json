@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026/data.json",
+  "title": "RBC Capital Markets Hosts Global Industrials Conference in New York with 90+ Companies — CryptoCasinoMedia",
+  "description": "RBC Capital Markets concluded its Global Industrials Conference, bringing together senior management teams from more than 90 companies and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS789525/RBC-Capital-Markets-RBC-Capital-Markets-Hosts-Global-Industrials.jpg?id=OA3091194&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "RBC Capital Markets Hosts Global Industrials Conference in New York with 90+ Companies",
+        "description": "RBC Capital Markets concluded its Global Industrials Conference, bringing together senior management teams from more than 90 companies and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS789525/RBC-Capital-Markets-RBC-Capital-Markets-Hosts-Global-Industrials.jpg?id=OA3091194&p=facebook",
+          "caption": "RBC Capital Markets Hosts Global Industrials Conference in New York with 90+ Companies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "\"It was great to see more than 90 companies and hundreds of institutional investors come together in person for this year's Global Industrials conference. The breadth of discussions reflects strong industrial end markets in data center and energy infrastructure, space and commercial aerospace engines. The themes that emerged across both days point to durable secular tailwinds that we believe can support a normalization in investor sentiment.\"— Mark Odendahl, Global Co-Head of Research, RBC Capital Markets \"Robust fundamentals and multi-year secular trends can support a normalization in investor sentiment and positioning, despite the ongoing challenges of tariff and inflation uncertainty, supply chain disruption and geopolitical risk.\"— RBC Capital Markets Global Industrials Research Team \"North American trucking is experiencing an unusual dynamic as freight demand remains subdued while capacity continues to tighten. Volume recovery remains elusive but green shoots are emerging.\"— Walter Spracklin, Co-Head of Global Industrials Research, RBC Capital Markets \"Honeywell emphasized its leading position as a pure-play automation company with durable secular tailwinds in physical AI, global energy investment and datacenter buildout, supported by nearly $19 billion in backlog and datacenter orders up 100% year-over-year.\"— RBC Capital Markets Global Industrials Research Team \"GM is increasingly differentiating itself from traditional OEMs. 2027 consensus EBIT looks de-risked, and its Super Cruise and OnStar software business could be transformational over time.\"— Tom Narayan, Analyst, Global Autos and Mobility, RBC Capital Markets About RBCRoyal Bank of Canada is a global financial institution with a purpose-driven, principles-led approach to delivering leading performance. Our success comes from the 105,000+ employees who leverage their imaginations and insights to bring our vision, values and strategy to life so we can help our clients thrive and communities prosper. As Canada's biggest bank and one of the largest in the world, based on market capitalization, we have a diversified business model with a focus on innovation and providing exceptional experiences to our more than 19 million clients in Canada, the U.S. and 27 other countries. Learn more at&nbsp;rbc.com.‎",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has RBC introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"It was great to see more than 90 companies and hundreds of institutional investors come together in person for this year's Global Industrials conference. The breadth of discussions reflects strong industrial end markets in data center and energy infrastructure, space and commercial aerospace engines. The themes that emerged across both days point to durable secular tailwinds that we believe can support a normalization in investor sentiment.\"— Mark Odendahl, Global Co-Head of Research, RBC Capital Markets"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Robust fundamentals and multi-year secular trends can support a normalization in investor sentiment and positioning, despite the ongoing challenges of tariff and inflation uncertainty, supply chain disruption and geopolitical risk.\"— RBC Capital Markets Global Industrials Research Team"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "RBC Capital Markets Hosts Global Industrials Conference in New York with 90+ Companies",
+            "item": "https://cryptocasinomedia.com/press-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5871034",
+    "slug": "rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-comp-2026",
+    "title": "RBC Capital Markets Hosts Global Industrials Conference in New York with 90+ Companies",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "RBC",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/rbc-capital-markets-hosts-global-industrials-conference-in-new-york-with-90-companies-302945154.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS789525/RBC-Capital-Markets-RBC-Capital-Markets-Hosts-Global-Industrials.jpg?id=OA3091194&p=facebook",
+    "excerpt": "RBC Capital Markets concluded its Global Industrials Conference, bringing together senior management teams from more than 90 companies and...",
+    "lede": "\"It was great to see more than 90 companies and hundreds of institutional investors come together in person for this year's Global Industrials conference. The breadth of discussions reflects strong industrial end markets in data center and energy infrastructure, space and commercial aerospace engines. The themes that emerged across both days point to durable secular tailwinds that we believe can support a normalization in investor sentiment.\"— Mark Odendahl, Global Co-Head of Research, RBC Capital Markets",
+    "body": [
+      "\"It was great to see more than 90 companies and hundreds of institutional investors come together in person for this year's Global Industrials conference. The breadth of discussions reflects strong industrial end markets in data center and energy infrastructure, space and commercial aerospace engines. The themes that emerged across both days point to durable secular tailwinds that we believe can support a normalization in investor sentiment.\"— Mark Odendahl, Global Co-Head of Research, RBC Capital Markets",
+      "\"Robust fundamentals and multi-year secular trends can support a normalization in investor sentiment and positioning, despite the ongoing challenges of tariff and inflation uncertainty, supply chain disruption and geopolitical risk.\"— RBC Capital Markets Global Industrials Research Team",
+      "\"North American trucking is experiencing an unusual dynamic as freight demand remains subdued while capacity continues to tighten. Volume recovery remains elusive but green shoots are emerging.\"— Walter Spracklin, Co-Head of Global Industrials Research, RBC Capital Markets",
+      "\"Honeywell emphasized its leading position as a pure-play automation company with durable secular tailwinds in physical AI, global energy investment and datacenter buildout, supported by nearly $19 billion in backlog and datacenter orders up 100% year-over-year.\"— RBC Capital Markets Global Industrials Research Team",
+      "\"GM is increasingly differentiating itself from traditional OEMs. 2027 consensus EBIT looks de-risked, and its Super Cruise and OnStar software business could be transformational over time.\"— Tom Narayan, Analyst, Global Autos and Mobility, RBC Capital Markets",
+      "About RBCRoyal Bank of Canada is a global financial institution with a purpose-driven, principles-led approach to delivering leading performance. Our success comes from the 105,000+ employees who leverage their imaginations and insights to bring our vision, values and strategy to life so we can help our clients thrive and communities prosper. As Canada's biggest bank and one of the largest in the world, based on market capitalization, we have a diversified business model with a focus on innovation and providing exceptional experiences to our more than 19 million clients in Canada, the U.S. and 27 other countries. Learn more at&nbsp;rbc.com.‎"
+    ]
+  }
+}

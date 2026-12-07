@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/data.json",
+  "title": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions — CryptoCasinoMedia",
+  "description": "Roobet taps into North America's gaming boom with 'Roobet Social,' a newly developed sweepstakes offering built for compliant player engagement.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/ccm_078.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions",
+        "description": "Roobet taps into North America's gaming boom with 'Roobet Social,' a newly developed sweepstakes offering built for compliant player engagement.",
+        "datePublished": "2026-06-04T09:00:00Z",
+        "dateModified": "2026-06-04T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/ccm_078.jpg?v=3",
+          "caption": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Casino, US Market, Roobet",
+        "articleBody": "Global iGaming operator Roobet has officially announced its expansion into the rapidly growing US sweepstakes market with the launch of 'Roobet Social'. The platform introduces a legal, non-gambling alternative for crypto-curious players in the United States. Roobet Social operates under a dual-currency system, allowing users to play with free-to-play virtual gold coins or utilize sweepstakes coins redeemable for real digital assets and cash prizes. This legal structure enables Roobet to establish a formal footprint across more than 40 US states where traditional online casino gaming remains heavily restricted. “Sweepstakes and social casinos are currently the most powerful customer acquisition vehicles in North America,” stated Matt Duea, Co-founder of Roobet. “Roobet Social bridges our signature gaming experience with a fully compliant framework tailored to American regulations.” The sweepstakes market has experienced exponential growth over the past year, attracting interest from major international operators seeking alternative regulatory pathways in the United States. Roobet's enterprise model utilizes Web3 wallet integrations to facilitate quick rewards distribution under sweepstakes laws. The launch of Roobet Social will be supported by a nationwide promotional campaign featuring high-profile digital creators and gaming influencers to drive immediate community adoption.",
+        "dateline": "AUSTIN, USA, Jun. 4, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Roobet",
+            "sameAs": "https://en.wikipedia.org/wiki/Roobet"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global iGaming operator Roobet has officially announced its expansion into the rapidly growing US sweepstakes market with the launch of 'Roobet Social'. The platform introduces a legal, non-gambling alternative for crypto-curious players in the United States."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Roobet Social operates under a dual-currency system, allowing users to play with free-to-play virtual gold coins or utilize sweepstakes coins redeemable for real digital assets and cash prizes. This legal structure enables Roobet to establish a formal footprint across more than 40 US states where traditional online casino gaming remains heavily restricted."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions",
+            "item": "https://cryptocasinomedia.com/press-releases/roobet-enters-sweepstakes-market-social-casino-app-launch/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-59",
+    "slug": "roobet-enters-sweepstakes-market-social-casino-app-launch",
+    "title": "Roobet Launches Social Sweepstakes Platform to Target Expanding US Jurisdictions",
+    "publishedAt": "2026-06-04T09:00:00Z",
+    "modifiedAt": "2026-06-04T09:00:00Z",
+    "dateline": "AUSTIN, USA, Jun. 4, 2026",
+    "company": "Roobet",
+    "sourceName": "Roobet",
+    "sourceUrl": "https://roobet.com/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Casino",
+      "US Market",
+      "Roobet"
+    ],
+    "region": "USA",
+    "imageUrl": "https://cryptocasinomedia.com/images/ccm_078.jpg?v=3",
+    "excerpt": "Roobet taps into North America's gaming boom with 'Roobet Social,' a newly developed sweepstakes offering built for compliant player engagement.",
+    "lede": "Global iGaming operator Roobet has officially announced its expansion into the rapidly growing US sweepstakes market with the launch of 'Roobet Social'. The platform introduces a legal, non-gambling alternative for crypto-curious players in the United States.",
+    "body": [
+      "Global iGaming operator Roobet has officially announced its expansion into the rapidly growing US sweepstakes market with the launch of 'Roobet Social'. The platform introduces a legal, non-gambling alternative for crypto-curious players in the United States.",
+      "Roobet Social operates under a dual-currency system, allowing users to play with free-to-play virtual gold coins or utilize sweepstakes coins redeemable for real digital assets and cash prizes. This legal structure enables Roobet to establish a formal footprint across more than 40 US states where traditional online casino gaming remains heavily restricted.",
+      "“Sweepstakes and social casinos are currently the most powerful customer acquisition vehicles in North America,” stated Matt Duea, Co-founder of Roobet. “Roobet Social bridges our signature gaming experience with a fully compliant framework tailored to American regulations.”",
+      "The sweepstakes market has experienced exponential growth over the past year, attracting interest from major international operators seeking alternative regulatory pathways in the United States. Roobet's enterprise model utilizes Web3 wallet integrations to facilitate quick rewards distribution under sweepstakes laws.",
+      "The launch of Roobet Social will be supported by a nationwide promotional campaign featuring high-profile digital creators and gaming influencers to drive immediate community adoption."
+    ]
+  }
+}

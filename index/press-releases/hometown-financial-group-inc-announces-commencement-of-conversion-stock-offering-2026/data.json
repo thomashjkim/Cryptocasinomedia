@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026/data.json",
+  "title": "HOMETOWN FINANCIAL GROUP, INC. ANNOUNCES COMMENCEMENT OF CONVERSION STOCK OFFERING; RECEIPT OF REGULATORY APPROVALS — CryptoCasinoMedia",
+  "description": "Hometown Financial Group, Inc. (\"Hometown Financial Group\"), the proposed holding company for TruNorth Bank (the \"Bank\"), announced that it is...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1678183/Hometown-Financial-Group-Logo.jpg?id=OA3094360&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HOMETOWN FINANCIAL GROUP, INC. ANNOUNCES COMMENCEMENT OF CONVERSION STOCK OFFERING; RECEIPT OF REGULATORY APPROVALS",
+        "description": "Hometown Financial Group, Inc. (\"Hometown Financial Group\"), the proposed holding company for TruNorth Bank (the \"Bank\"), announced that it is...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1678183/Hometown-Financial-Group-Logo.jpg?id=OA3094360&p=facebook",
+          "caption": "HOMETOWN FINANCIAL GROUP, INC. ANNOUNCES COMMENCEMENT OF CONVERSION STOCK OFFERING; RECEIPT OF REGULATORY APPROVALS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Hometown Financial Group and the MHC have received all requisite regulatory approvals and authorizations to commence the stock offering. Additionally, the corporators of the MHC have approved the conversion and stock offering and the establishment and funding of a charitable foundation with shares of Hometown Financial Group common stock. Hometown Financial Group is offering for sale up to 69,000,000 shares of its common stock (subject to increase to up to 79,350,000 shares) at a purchase price of $10.00 per share. The shares will be offered for sale in a subscription offering to eligible depositors of the Bank, the Bank's employee stock ownership plan, and employees, directors, trustees and corporators of the Bank and the MHC. Any shares of common stock not subscribed for in the subscription offering may be offered for sale in a community offering, with a preference first given to natural persons residing in Essex, Hampden, Hampshire, Middlesex, Norfolk, Plymouth, Suffolk and Worcester Counties in Massachusetts, the Northeastern Connecticut Planning Region of Connecticut, and Rockingham County in New Hampshire, and then to the general public. Hometown Financial Group may also offer shares of common stock not subscribed for in the subscription offering and community offering, if any, in a syndicated community offering and/or firm commitment underwritten offering. All questions concerning the conversion and stock offering or requests for stock offering materials should be directed to the Stock Information Center at (800) 945-8598. The Stock Information Center will be open Monday through Friday between 10:00 a.m. and 4:00 p.m., Eastern time, beginning on November 23, 2026. The Stock Information Center will be closed on bank holidays. Hometown Financial Group must sell at least 51,000,000 shares of its common stock in the stock offering to complete the conversion and stock offering. Completion of the conversion and stock offering is also subject to the receipt of final regulatory approvals and the satisfaction of other customary closing conditions. Keefe Bruyette & Woods, Inc., A Stifel Company, is acting as the sole marketing agent for the offering. Luse Gorman, PC is serving as legal counsel to Hometown Financial Group, the MHC and the Bank. Kilpatrick Townsend & Stockton LLP is serving as legal counsel to Keefe Bruyette & Woods, Inc.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has HOMETOWN introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hometown Financial Group and the MHC have received all requisite regulatory approvals and authorizations to commence the stock offering. Additionally, the corporators of the MHC have approved the conversion and stock offering and the establishment and funding of a charitable foundation with shares of Hometown Financial Group common stock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hometown Financial Group is offering for sale up to 69,000,000 shares of its common stock (subject to increase to up to 79,350,000 shares) at a purchase price of $10.00 per share. The shares will be offered for sale in a subscription offering to eligible depositors of the Bank, the Bank's employee stock ownership plan, and employees, directors, trustees and corporators of the Bank and the MHC. Any shares of common stock not subscribed for in the subscription offering may be offered for sale in a community offering, with a preference first given to natural persons residing in Essex, Hampden, Hampshire, Middlesex, Norfolk, Plymouth, Suffolk and Worcester Counties in Massachusetts, the Northeastern Connecticut Planning Region of Connecticut, and Rockingham County in New Hampshire, and then to the general public. Hometown Financial Group may also offer shares of common stock not subscribed for in the subscription offering and community offering, if any, in a syndicated community offering and/or firm commitment underwritten offering."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HOMETOWN FINANCIAL GROUP, INC. ANNOUNCES COMMENCEMENT OF CONVERSION STOCK OFFERING; RECEIPT OF REGULATORY APPROVALS",
+            "item": "https://cryptocasinomedia.com/press-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3317951",
+    "slug": "hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-2026",
+    "title": "HOMETOWN FINANCIAL GROUP, INC. ANNOUNCES COMMENCEMENT OF CONVERSION STOCK OFFERING; RECEIPT OF REGULATORY APPROVALS",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "HOMETOWN",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hometown-financial-group-inc-announces-commencement-of-conversion-stock-offering-receipt-of-regulatory-approvals-302947162.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1678183/Hometown-Financial-Group-Logo.jpg?id=OA3094360&p=facebook",
+    "excerpt": "Hometown Financial Group, Inc. (\"Hometown Financial Group\"), the proposed holding company for TruNorth Bank (the \"Bank\"), announced that it is...",
+    "lede": "Hometown Financial Group and the MHC have received all requisite regulatory approvals and authorizations to commence the stock offering. Additionally, the corporators of the MHC have approved the conversion and stock offering and the establishment and funding of a charitable foundation with shares of Hometown Financial Group common stock.",
+    "body": [
+      "Hometown Financial Group and the MHC have received all requisite regulatory approvals and authorizations to commence the stock offering. Additionally, the corporators of the MHC have approved the conversion and stock offering and the establishment and funding of a charitable foundation with shares of Hometown Financial Group common stock.",
+      "Hometown Financial Group is offering for sale up to 69,000,000 shares of its common stock (subject to increase to up to 79,350,000 shares) at a purchase price of $10.00 per share. The shares will be offered for sale in a subscription offering to eligible depositors of the Bank, the Bank's employee stock ownership plan, and employees, directors, trustees and corporators of the Bank and the MHC. Any shares of common stock not subscribed for in the subscription offering may be offered for sale in a community offering, with a preference first given to natural persons residing in Essex, Hampden, Hampshire, Middlesex, Norfolk, Plymouth, Suffolk and Worcester Counties in Massachusetts, the Northeastern Connecticut Planning Region of Connecticut, and Rockingham County in New Hampshire, and then to the general public. Hometown Financial Group may also offer shares of common stock not subscribed for in the subscription offering and community offering, if any, in a syndicated community offering and/or firm commitment underwritten offering.",
+      "All questions concerning the conversion and stock offering or requests for stock offering materials should be directed to the Stock Information Center at (800) 945-8598. The Stock Information Center will be open Monday through Friday between 10:00 a.m. and 4:00 p.m., Eastern time, beginning on November 23, 2026. The Stock Information Center will be closed on bank holidays.",
+      "Hometown Financial Group must sell at least 51,000,000 shares of its common stock in the stock offering to complete the conversion and stock offering. Completion of the conversion and stock offering is also subject to the receipt of final regulatory approvals and the satisfaction of other customary closing conditions.",
+      "Keefe Bruyette & Woods, Inc., A Stifel Company, is acting as the sole marketing agent for the offering.",
+      "Luse Gorman, PC is serving as legal counsel to Hometown Financial Group, the MHC and the Bank. Kilpatrick Townsend & Stockton LLP is serving as legal counsel to Keefe Bruyette & Woods, Inc."
+    ]
+  }
+}

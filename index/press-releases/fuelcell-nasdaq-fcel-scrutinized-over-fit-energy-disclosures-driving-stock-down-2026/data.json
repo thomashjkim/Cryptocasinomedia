@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026/data.json",
+  "title": "FuelCell (NASDAQ: FCEL) Scrutinized Over Fit Energy Disclosures Driving Stock Down 15% -- HBSS — CryptoCasinoMedia",
+  "description": "National trial law firm Hagens Berman alerts investors in FuelCell Energy, Inc. (NASDAQ: FCEL) that a securities class action has been filed,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1117217/Hagens-Berman-Sobol-Shapiro-LLP-Logo.jpg?id=OA2967726&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FuelCell (NASDAQ: FCEL) Scrutinized Over Fit Energy Disclosures Driving Stock Down 15% -- HBSS",
+        "description": "National trial law firm Hagens Berman alerts investors in FuelCell Energy, Inc. (NASDAQ: FCEL) that a securities class action has been filed,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1117217/Hagens-Berman-Sobol-Shapiro-LLP-Logo.jpg?id=OA2967726&p=facebook",
+          "caption": "FuelCell (NASDAQ: FCEL) Scrutinized Over Fit Energy Disclosures Driving Stock Down 15% -- HBSS",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "If you purchased or acquired FuelCell securities during the Class Period and suffered significant financial losses, submit your losses now.&nbsp; What is the FuelCell Securities Class Action About? The lawsuit focuses on whether FuelCell Energy and certain top executives—including CEO Jason B. Few and CFO Michael S. Bishop—violated the Securities Exchange Act of 1934 by making materially false and misleading statements regarding the company's manufacturing capacity, production economics, and a major commercial agreement. Specifically, the action alleges that throughout the Class Period, defendants touted a high-profile Capital Equipment Purchase Agreement (CEPA) announced on June 24, 2026, under which FuelCell agreed to supply carbonate fuel cell block systems for up to 380 megawatts (MW) of clean, baseload on-site power for data centers to Fit Energy USA LP (beginning with an initial 30 MW phase). Concurrently, FuelCell capitalized on the market enthusiasm by completing a massive underwritten public offering of over 12 million shares of common stock at $21 per share, raising roughly $245.5 million in net proceeds. However, the complaint alleges that defendants failed to disclose critical operational realities to investors: The truth emerged before the market opened on September 2, 2026, when FuelCell reported its fiscal third-quarter 2026 financial results. The company revealed a staggering net loss of $45.3 million and a massive jump in gross losses—driven by $17 million in charges recorded for Phase 0 of the Fit Energy CEPA because current product costs and overhead exceeded contract pricing.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FuelCell introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you purchased or acquired FuelCell securities during the Class Period and suffered significant financial losses, submit your losses now.&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The lawsuit focuses on whether FuelCell Energy and certain top executives—including CEO Jason B. Few and CFO Michael S. Bishop—violated the Securities Exchange Act of 1934 by making materially false and misleading statements regarding the company's manufacturing capacity, production economics, and a major commercial agreement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FuelCell (NASDAQ: FCEL) Scrutinized Over Fit Energy Disclosures Driving Stock Down 15% -- HBSS",
+            "item": "https://cryptocasinomedia.com/press-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1794681",
+    "slug": "fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-2026",
+    "title": "FuelCell (NASDAQ: FCEL) Scrutinized Over Fit Energy Disclosures Driving Stock Down 15% -- HBSS",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FuelCell",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/fuelcell-nasdaq-fcel-scrutinized-over-fit-energy-disclosures-driving-stock-down-15----hbss-302888311.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1117217/Hagens-Berman-Sobol-Shapiro-LLP-Logo.jpg?id=OA2967726&p=facebook",
+    "excerpt": "National trial law firm Hagens Berman alerts investors in FuelCell Energy, Inc. (NASDAQ: FCEL) that a securities class action has been filed,...",
+    "lede": "If you purchased or acquired FuelCell securities during the Class Period and suffered significant financial losses, submit your losses now.&nbsp;",
+    "body": [
+      "If you purchased or acquired FuelCell securities during the Class Period and suffered significant financial losses, submit your losses now.&nbsp;",
+      "What is the FuelCell Securities Class Action About?",
+      "The lawsuit focuses on whether FuelCell Energy and certain top executives—including CEO Jason B. Few and CFO Michael S. Bishop—violated the Securities Exchange Act of 1934 by making materially false and misleading statements regarding the company's manufacturing capacity, production economics, and a major commercial agreement.",
+      "Specifically, the action alleges that throughout the Class Period, defendants touted a high-profile Capital Equipment Purchase Agreement (CEPA) announced on June 24, 2026, under which FuelCell agreed to supply carbonate fuel cell block systems for up to 380 megawatts (MW) of clean, baseload on-site power for data centers to Fit Energy USA LP (beginning with an initial 30 MW phase). Concurrently, FuelCell capitalized on the market enthusiasm by completing a massive underwritten public offering of over 12 million shares of common stock at $21 per share, raising roughly $245.5 million in net proceeds.",
+      "However, the complaint alleges that defendants failed to disclose critical operational realities to investors:",
+      "The truth emerged before the market opened on September 2, 2026, when FuelCell reported its fiscal third-quarter 2026 financial results. The company revealed a staggering net loss of $45.3 million and a massive jump in gross losses—driven by $17 million in charges recorded for Phase 0 of the Fit Energy CEPA because current product costs and overhead exceeded contract pricing."
+    ]
+  }
+}

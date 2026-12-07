@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026/data.json",
+  "title": "The Banco de España and GFTN put Madrid at the heart of a new Europe-Latin America financial partnership — CryptoCasinoMedia",
+  "description": "The Banco de España and the Global Finance & Technology Network (GFTN) today signed a Memorandum of Understanding (MoU) to jointly develop...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039834/20261119074006EST_image_1.jpg?id=OA3091761&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Banco de España and GFTN put Madrid at the heart of a new Europe-Latin America financial partnership",
+        "description": "The Banco de España and the Global Finance & Technology Network (GFTN) today signed a Memorandum of Understanding (MoU) to jointly develop...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039834/20261119074006EST_image_1.jpg?id=OA3091761&p=facebook",
+          "caption": "The Banco de España and GFTN put Madrid at the heart of a new Europe-Latin America financial partnership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "New summit in Madrid, scheduled for 18–20 October 2027, will bring together central banks, policymakers, financial institutions, investors and technology leaders to advance cross-border investment, payment connectivity and financial resilience. Scheduled for 18-20 October 2027 in Madrid, the inaugural Summit is expected to convene approximately 2,000 policymakers, central bankers, financial institutions, investors and technology leaders to unlock investment, strengthen economic resilience and build more interoperable financial systems at a time of profound change in the global economic order. Under the theme \"The Madrid Link: Rewiring Finance Between Europe and Latin America\", the Summit will bring together central banks, financial regulators, policymakers, institutional investors, banks, fintech companies and technology leaders to examine how established economic relationships can be translated into new opportunities for financial connectivity, innovation and growth. The initiative comes as governments and financial institutions confront a changing geoeconomic landscape. Trade realignments, geopolitical uncertainty, technological competition and growing concerns over financial sovereignty are prompting countries to reassess the infrastructure through which capital, payments and investment move across borders. Against this backdrop, Spain is uniquely positioned as a financial and investment gateway between Europe and Latin America, with longstanding banking relationships, institutional networks and commercial ties. Spain's strategic role in connecting Europe and Latin America",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New summit in Madrid, scheduled for 18–20 October 2027, will bring together central banks, policymakers, financial institutions, investors and technology leaders to advance cross-border investment, payment connectivity and financial resilience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scheduled for 18-20 October 2027 in Madrid, the inaugural Summit is expected to convene approximately 2,000 policymakers, central bankers, financial institutions, investors and technology leaders to unlock investment, strengthen economic resilience and build more interoperable financial systems at a time of profound change in the global economic order."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Banco de España and GFTN put Madrid at the heart of a new Europe-Latin America financial partnership",
+            "item": "https://cryptocasinomedia.com/press-releases/the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6398376",
+    "slug": "the-banco-de-españa-and-gftn-put-madrid-at-the-heart-of-a-new-europe-latin-ameri-2026",
+    "title": "The Banco de España and GFTN put Madrid at the heart of a new Europe-Latin America financial partnership",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-banco-de-espana-and-gftn-put-madrid-at-the-heart-of-a-new-europelatin-america-financial-partnership-302945493.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039834/20261119074006EST_image_1.jpg?id=OA3091761&p=facebook",
+    "excerpt": "The Banco de España and the Global Finance & Technology Network (GFTN) today signed a Memorandum of Understanding (MoU) to jointly develop...",
+    "lede": "New summit in Madrid, scheduled for 18–20 October 2027, will bring together central banks, policymakers, financial institutions, investors and technology leaders to advance cross-border investment, payment connectivity and financial resilience.",
+    "body": [
+      "New summit in Madrid, scheduled for 18–20 October 2027, will bring together central banks, policymakers, financial institutions, investors and technology leaders to advance cross-border investment, payment connectivity and financial resilience.",
+      "Scheduled for 18-20 October 2027 in Madrid, the inaugural Summit is expected to convene approximately 2,000 policymakers, central bankers, financial institutions, investors and technology leaders to unlock investment, strengthen economic resilience and build more interoperable financial systems at a time of profound change in the global economic order.",
+      "Under the theme \"The Madrid Link: Rewiring Finance Between Europe and Latin America\", the Summit will bring together central banks, financial regulators, policymakers, institutional investors, banks, fintech companies and technology leaders to examine how established economic relationships can be translated into new opportunities for financial connectivity, innovation and growth.",
+      "The initiative comes as governments and financial institutions confront a changing geoeconomic landscape. Trade realignments, geopolitical uncertainty, technological competition and growing concerns over financial sovereignty are prompting countries to reassess the infrastructure through which capital, payments and investment move across borders.",
+      "Against this backdrop, Spain is uniquely positioned as a financial and investment gateway between Europe and Latin America, with longstanding banking relationships, institutional networks and commercial ties.",
+      "Spain's strategic role in connecting Europe and Latin America"
+    ]
+  }
+}

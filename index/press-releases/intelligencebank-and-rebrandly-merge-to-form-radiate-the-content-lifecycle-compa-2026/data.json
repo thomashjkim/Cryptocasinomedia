@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026/data.json",
+  "title": "IntelligenceBank and Rebrandly Merge to Form Radiate, the Content Lifecycle Company for the AI Era — CryptoCasinoMedia",
+  "description": "Rebrandly, the link management platform, and IntelligenceBank, the digital asset management and content compliance platform, today announced...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038392/Five-Elms-Capital-256px-Radiate-Lockup-Horizontal-Cobalt.jpg?id=OA3086661&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IntelligenceBank and Rebrandly Merge to Form Radiate, the Content Lifecycle Company for the AI Era",
+        "description": "Rebrandly, the link management platform, and IntelligenceBank, the digital asset management and content compliance platform, today announced...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038392/Five-Elms-Capital-256px-Radiate-Lockup-Horizontal-Cobalt.jpg?id=OA3086661&p=facebook",
+          "caption": "IntelligenceBank and Rebrandly Merge to Form Radiate, the Content Lifecycle Company for the AI Era",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Backed by Five Elms Capital, the combination connects content creation, governance and compliance with distribution, link tracking and attribution in one integrated system Maria Thomas, CEO of Rebrandly, becomes CEO of Radiate and IntelligenceBank. Tessa Court, founder and outgoing CEO of IntelligenceBank, will serve as an advisor to the combined business. Both brands and products will continue to be sold independently, with deep product integrations between them and innovation focused on content lifecycle management and monitoring. AI has changed the economics of content. Marketers can now create and release assets at unprecedented speed, and competitive pressure means they are expected to. Yet creation, management, approval, distribution, iteration and attribution typically live in separate tools owned by separate teams, with no shared record of what was made, where it went or what it achieved. That fragmentation drives up overhead and wastes ad spend. After consolidating its workflow, IntelligenceBank customer Tabcorp cut asset turnaround from up to seven days to 20 minutes. Radiate addresses this by connecting both halves of the content lifecycle: Together, marketing and compliance teams can answer a question that has long required spreadsheets and guesswork: which piece of content, sent through which channel, drove which result, and was it on-brand and compliant the entire time it was live?",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has IntelligenceBank introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Backed by Five Elms Capital, the combination connects content creation, governance and compliance with distribution, link tracking and attribution in one integrated system"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Maria Thomas, CEO of Rebrandly, becomes CEO of Radiate and IntelligenceBank. Tessa Court, founder and outgoing CEO of IntelligenceBank, will serve as an advisor to the combined business."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IntelligenceBank and Rebrandly Merge to Form Radiate, the Content Lifecycle Company for the AI Era",
+            "item": "https://cryptocasinomedia.com/press-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9245260",
+    "slug": "intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-compa-2026",
+    "title": "IntelligenceBank and Rebrandly Merge to Form Radiate, the Content Lifecycle Company for the AI Era",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "IntelligenceBank",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/intelligencebank-and-rebrandly-merge-to-form-radiate-the-content-lifecycle-company-for-the-ai-era-302943126.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038392/Five-Elms-Capital-256px-Radiate-Lockup-Horizontal-Cobalt.jpg?id=OA3086661&p=facebook",
+    "excerpt": "Rebrandly, the link management platform, and IntelligenceBank, the digital asset management and content compliance platform, today announced...",
+    "lede": "Backed by Five Elms Capital, the combination connects content creation, governance and compliance with distribution, link tracking and attribution in one integrated system",
+    "body": [
+      "Backed by Five Elms Capital, the combination connects content creation, governance and compliance with distribution, link tracking and attribution in one integrated system",
+      "Maria Thomas, CEO of Rebrandly, becomes CEO of Radiate and IntelligenceBank. Tessa Court, founder and outgoing CEO of IntelligenceBank, will serve as an advisor to the combined business.",
+      "Both brands and products will continue to be sold independently, with deep product integrations between them and innovation focused on content lifecycle management and monitoring.",
+      "AI has changed the economics of content. Marketers can now create and release assets at unprecedented speed, and competitive pressure means they are expected to. Yet creation, management, approval, distribution, iteration and attribution typically live in separate tools owned by separate teams, with no shared record of what was made, where it went or what it achieved. That fragmentation drives up overhead and wastes ad spend. After consolidating its workflow, IntelligenceBank customer Tabcorp cut asset turnaround from up to seven days to 20 minutes.",
+      "Radiate addresses this by connecting both halves of the content lifecycle:",
+      "Together, marketing and compliance teams can answer a question that has long required spreadsheets and guesswork: which piece of content, sent through which channel, drove which result, and was it on-brand and compliant the entire time it was live?"
+    ]
+  }
+}

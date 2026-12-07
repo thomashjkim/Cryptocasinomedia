@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026/data.json",
+  "title": "Abbott reaches agreement with Department of Justice to resolve claims relating to 2022 infant formula recall — CryptoCasinoMedia",
+  "description": "Abbott (NYSE: ABT) has reached an agreement to resolve the previously disclosed investigation and lawsuit brought by the United States...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/2761216/Abbott_New_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Abbott reaches agreement with Department of Justice to resolve claims relating to 2022 infant formula recall",
+        "description": "Abbott (NYSE: ABT) has reached an agreement to resolve the previously disclosed investigation and lawsuit brought by the United States...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/2761216/Abbott_New_Logo.jpg?p=facebook",
+          "caption": "Abbott reaches agreement with Department of Justice to resolve claims relating to 2022 infant formula recall",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Abbott will pay a total of $385 million to resolve the claims. The settlement does not represent any finding of fault or liability. Additionally, as the government has previously indicated, it has closed its criminal investigation regarding this matter. Importantly, no unopened, distributed Abbott infant formulas have ever tested positive for Cronobacter sakazakii. Consistent with this, the FDA confirmed in early March 2022 that the unopened product from the homes of the infants under investigation at the time of the 2022 recall tested negative for Cronobacter sakazakii. The CDC later concluded there was no definitive link between the Sturgis facility and the clinical cases under investigation at that time. Read more details below in Frequently Asked Questions. Nothing matters more than the safety and quality of Abbott's products. We make infant formula with the same care we would for our own families and are deeply committed to earning and maintaining caregivers' trust. As we move forward, Abbott remains focused on serving the families who depend on us every day. What is Cronobacter, and where is it commonly found? Were the lots of the products consumed by these infants tested for Cronobacter sakazakii?&nbsp;Yes, they were tested. No unopened, distributed Abbott infant formulas have ever tested positive for Cronobacter sakazakii or Salmonella Newport.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Abbott introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Abbott will pay a total of $385 million to resolve the claims. The settlement does not represent any finding of fault or liability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Additionally, as the government has previously indicated, it has closed its criminal investigation regarding this matter."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Abbott reaches agreement with Department of Justice to resolve claims relating to 2022 infant formula recall",
+            "item": "https://cryptocasinomedia.com/press-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6239353",
+    "slug": "abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-t-2026",
+    "title": "Abbott reaches agreement with Department of Justice to resolve claims relating to 2022 infant formula recall",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Abbott",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/abbott-reaches-agreement-with-department-of-justice-to-resolve-claims-relating-to-2022-infant-formula-recall-302877834.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/2761216/Abbott_New_Logo.jpg?p=facebook",
+    "excerpt": "Abbott (NYSE: ABT) has reached an agreement to resolve the previously disclosed investigation and lawsuit brought by the United States...",
+    "lede": "Abbott will pay a total of $385 million to resolve the claims. The settlement does not represent any finding of fault or liability.",
+    "body": [
+      "Abbott will pay a total of $385 million to resolve the claims. The settlement does not represent any finding of fault or liability.",
+      "Additionally, as the government has previously indicated, it has closed its criminal investigation regarding this matter.",
+      "Importantly, no unopened, distributed Abbott infant formulas have ever tested positive for Cronobacter sakazakii. Consistent with this, the FDA confirmed in early March 2022 that the unopened product from the homes of the infants under investigation at the time of the 2022 recall tested negative for Cronobacter sakazakii. The CDC later concluded there was no definitive link between the Sturgis facility and the clinical cases under investigation at that time. Read more details below in Frequently Asked Questions.",
+      "Nothing matters more than the safety and quality of Abbott's products. We make infant formula with the same care we would for our own families and are deeply committed to earning and maintaining caregivers' trust. As we move forward, Abbott remains focused on serving the families who depend on us every day.",
+      "What is Cronobacter, and where is it commonly found?",
+      "Were the lots of the products consumed by these infants tested for Cronobacter sakazakii?&nbsp;Yes, they were tested. No unopened, distributed Abbott infant formulas have ever tested positive for Cronobacter sakazakii or Salmonella Newport."
+    ]
+  }
+}

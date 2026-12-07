@@ -1,0 +1,75 @@
+{
+  "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/",
+  "jsonUrl": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/data.json",
+  "title": "Global Gaming Regulatory Desk — International Compliance Coverage Desk | CryptoCasinoMedia",
+  "description": "The Global Gaming Regulatory Desk monitors policy transitions, licensing overhauls, and international interactive gaming enforcement across Europe, La...",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/#webpage",
+        "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/",
+        "name": "Global Gaming Regulatory Desk — International Compliance Coverage Desk | CryptoCasinoMedia",
+        "description": "The Global Gaming Regulatory Desk monitors policy transitions, licensing overhauls, and international interactive gaming enforcement across Europe, La...",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/#webpage",
+        "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/",
+        "name": "Global Gaming Regulatory Desk — International Compliance Coverage Desk | CryptoCasinoMedia",
+        "description": "The Global Gaming Regulatory Desk monitors policy transitions, licensing overhauls, and international interactive gaming enforcement across Europe, La...",
+        "mainEntity": {
+          "@type": "Organization",
+          "name": "Global Gaming Regulatory Desk",
+          "description": "The Global Gaming Regulatory Desk monitors policy transitions, licensing overhauls, and international interactive gaming enforcement across Europe, Latin America, the Middle East, and Asia-Pacific.",
+          "url": "https://cryptocasinomedia.com/authors/global-gaming-regulatory-desk/",
+          "parentOrganization": {
+            "@id": "https://cryptocasinomedia.com/#organization"
+          }
+        }
+      }
+    ]
+  }
+}

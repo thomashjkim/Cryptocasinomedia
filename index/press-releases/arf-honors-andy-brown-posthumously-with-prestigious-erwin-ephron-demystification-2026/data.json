@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026/data.json",
+  "title": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award — CryptoCasinoMedia",
+  "description": "The Advertising Research Foundation (ARF) has posthumously honored Andy Brown, former chairman and chief executive at Kantar Media, with its...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award",
+        "description": "The Advertising Research Foundation (ARF) has posthumously honored Andy Brown, former chairman and chief executive at Kantar Media, with its...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775&p=facebook",
+          "caption": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Industry leader recognized for his lasting impact on media measurement and collaboration Throughout his distinguished career, Brown helped guide the media research industry through decades of transformation. His longstanding involvement with the Worldwide Readership Research Symposium (WRRS), later the Print and Digital Research Forum (PDRF), which he cosponsored on behalf of Kantar Media, reflected his commitment to advancing measurement practices and fostering dialogue among industry leaders. Beyond his professional accomplishments, Brown was widely admired for his intellectual curiosity, generosity and ability to unite people across competing organizations and disciplines.&nbsp;Following his passing, the ARF hosted a memorial in New York City in July, drawing tributes from measurement competitors, agencies, broadcasters and digital platforms alike. \"Andy believed that even in an industry filled with competing interests and differing perspectives, we could find common ground and work toward meaningful solutions,\" said Scott McDonald, President and CEO of the ARF. \"His greatest legacy is the community he helped build and the spirit of collaboration he inspired.\" Named for pioneering advertising thinker Erwin Ephron, the award recognizes individuals who challenge conventional wisdom, simplify complex ideas and advance the scientific practice of advertising and marketing. Brown is the award's 13th recipient, joining distinguished industry leaders including Howard Shimmel, Helen Katz, Artie Bulgrin, and inaugural recipient Bill Harvey.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ARF introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Industry leader recognized for his lasting impact on media measurement and collaboration"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Throughout his distinguished career, Brown helped guide the media research industry through decades of transformation. His longstanding involvement with the Worldwide Readership Research Symposium (WRRS), later the Print and Digital Research Forum (PDRF), which he cosponsored on behalf of Kantar Media, reflected his commitment to advancing measurement practices and fostering dialogue among industry leaders."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award",
+            "item": "https://cryptocasinomedia.com/press-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8386007",
+    "slug": "arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-2026",
+    "title": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ARF",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-award-302938648.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775&p=facebook",
+    "excerpt": "The Advertising Research Foundation (ARF) has posthumously honored Andy Brown, former chairman and chief executive at Kantar Media, with its...",
+    "lede": "Industry leader recognized for his lasting impact on media measurement and collaboration",
+    "body": [
+      "Industry leader recognized for his lasting impact on media measurement and collaboration",
+      "Throughout his distinguished career, Brown helped guide the media research industry through decades of transformation. His longstanding involvement with the Worldwide Readership Research Symposium (WRRS), later the Print and Digital Research Forum (PDRF), which he cosponsored on behalf of Kantar Media, reflected his commitment to advancing measurement practices and fostering dialogue among industry leaders.",
+      "Beyond his professional accomplishments, Brown was widely admired for his intellectual curiosity, generosity and ability to unite people across competing organizations and disciplines.&nbsp;Following his passing, the ARF hosted a memorial in New York City in July, drawing tributes from measurement competitors, agencies, broadcasters and digital platforms alike.",
+      "\"Andy believed that even in an industry filled with competing interests and differing perspectives, we could find common ground and work toward meaningful solutions,\" said Scott McDonald, President and CEO of the ARF. \"His greatest legacy is the community he helped build and the spirit of collaboration he inspired.\"",
+      "Named for pioneering advertising thinker Erwin Ephron, the award recognizes individuals who challenge conventional wisdom, simplify complex ideas and advance the scientific practice of advertising and marketing.",
+      "Brown is the award's 13th recipient, joining distinguished industry leaders including Howard Shimmel, Helen Katz, Artie Bulgrin, and inaugural recipient Bill Harvey."
+    ]
+  }
+}

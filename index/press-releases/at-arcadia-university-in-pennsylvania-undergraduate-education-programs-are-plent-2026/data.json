@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026/data.json",
+  "title": "At Arcadia University in Pennsylvania, Undergraduate Education Programs Are Plentiful — CryptoCasinoMedia",
+  "description": "Arcadia University, a top-ranked, private university in Greater Philadelphia with a long history of graduating teachers with high career...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS613503/Arcadia-University-Logo.jpg?id=OA3097088&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "At Arcadia University in Pennsylvania, Undergraduate Education Programs Are Plentiful",
+        "description": "Arcadia University, a top-ranked, private university in Greater Philadelphia with a long history of graduating teachers with high career...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS613503/Arcadia-University-Logo.jpg?id=OA3097088&p=facebook",
+          "caption": "At Arcadia University in Pennsylvania, Undergraduate Education Programs Are Plentiful",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Arcadia's School of Education offers a variety of undergraduate education programs, including in-person, online, accelerated, and flexible pathways for students to get their degree and teaching certification. Most undergraduate Education majors at Arcadia earn a Bachelor of Arts (BA) in PreK-4 Education&nbsp;through the full-time, in-person program. Arcadia also offers: \"The need for highly skilled, compassionate, and innovative educators has never been greater,\" said Dr. Peggy Hickman, chair of the School of Education. \"As schools face a critical teacher shortage, Arcadia University is committed to preparing the next generation of teachers to meet this challenge and make a lasting impact on students, schools, and communities.\" Roughly half of Pennsylvania's local education agencies reported vacancies in the 2024-25 school year totaling more than 3,300, according to the Pennsylvania Department of Education. Moreover, high attrition rates (up to 9% for teachers with five or fewer years of experience) further demonstrate the dire need for new teachers. Arcadia's strong partnerships with local schools and organizations, including the Philadelphia School District, mean students have a variety of fieldwork and student teaching opportunities; these experiences often lead to full-time employment post-graduation. A full 100 percent of School of Education graduates from the undergraduate Class of 2025 were employed or continuing their education within nine months of graduating.1&nbsp;Arcadia Education alumni in the Philadelphia School District and beyond are also recipients of several prestigious education awards, including the Lindback Award for Distinguished Teaching, the Lindback Award for Principal Leadership, and the Presidential Award for Excellence in Mathematics and Science Teaching. \"What sets Arcadia University apart is its commitment, in partnership with Lindley Academy Charter School, to preparing teachers who fully understand and embrace the realities and rewards of education in the city,\" said Dr. Margery Covello, CEO of Lindley Academy Charter School in Philadelphia, which employs Arcadia Education students and graduates. \"We are grateful for this partnership and proud that it has brought exceptional Arcadia University graduates onto our faculty.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has At introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arcadia's School of Education offers a variety of undergraduate education programs, including in-person, online, accelerated, and flexible pathways for students to get their degree and teaching certification."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most undergraduate Education majors at Arcadia earn a Bachelor of Arts (BA) in PreK-4 Education&nbsp;through the full-time, in-person program. Arcadia also offers:"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "At Arcadia University in Pennsylvania, Undergraduate Education Programs Are Plentiful",
+            "item": "https://cryptocasinomedia.com/press-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1902238",
+    "slug": "at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plent-2026",
+    "title": "At Arcadia University in Pennsylvania, Undergraduate Education Programs Are Plentiful",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "At",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/at-arcadia-university-in-pennsylvania-undergraduate-education-programs-are-plentiful-302948641.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS613503/Arcadia-University-Logo.jpg?id=OA3097088&p=facebook",
+    "excerpt": "Arcadia University, a top-ranked, private university in Greater Philadelphia with a long history of graduating teachers with high career...",
+    "lede": "Arcadia's School of Education offers a variety of undergraduate education programs, including in-person, online, accelerated, and flexible pathways for students to get their degree and teaching certification.",
+    "body": [
+      "Arcadia's School of Education offers a variety of undergraduate education programs, including in-person, online, accelerated, and flexible pathways for students to get their degree and teaching certification.",
+      "Most undergraduate Education majors at Arcadia earn a Bachelor of Arts (BA) in PreK-4 Education&nbsp;through the full-time, in-person program. Arcadia also offers:",
+      "\"The need for highly skilled, compassionate, and innovative educators has never been greater,\" said Dr. Peggy Hickman, chair of the School of Education. \"As schools face a critical teacher shortage, Arcadia University is committed to preparing the next generation of teachers to meet this challenge and make a lasting impact on students, schools, and communities.\"",
+      "Roughly half of Pennsylvania's local education agencies reported vacancies in the 2024-25 school year totaling more than 3,300, according to the Pennsylvania Department of Education. Moreover, high attrition rates (up to 9% for teachers with five or fewer years of experience) further demonstrate the dire need for new teachers.",
+      "Arcadia's strong partnerships with local schools and organizations, including the Philadelphia School District, mean students have a variety of fieldwork and student teaching opportunities; these experiences often lead to full-time employment post-graduation. A full 100 percent of School of Education graduates from the undergraduate Class of 2025 were employed or continuing their education within nine months of graduating.1&nbsp;Arcadia Education alumni in the Philadelphia School District and beyond are also recipients of several prestigious education awards, including the Lindback Award for Distinguished Teaching, the Lindback Award for Principal Leadership, and the Presidential Award for Excellence in Mathematics and Science Teaching.",
+      "\"What sets Arcadia University apart is its commitment, in partnership with Lindley Academy Charter School, to preparing teachers who fully understand and embrace the realities and rewards of education in the city,\" said Dr. Margery Covello, CEO of Lindley Academy Charter School in Philadelphia, which employs Arcadia Education students and graduates. \"We are grateful for this partnership and proud that it has brought exceptional Arcadia University graduates onto our faculty.\""
+    ]
+  }
+}

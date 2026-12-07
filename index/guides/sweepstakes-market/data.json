@@ -1,0 +1,99 @@
+{
+  "url": "https://cryptocasinomedia.com/guides/sweepstakes-market/",
+  "jsonUrl": "https://cryptocasinomedia.com/guides/sweepstakes-market/data.json",
+  "title": "Sweepstakes Casinos: Market Size & Legal Framework 2026 — CryptoCasinoMedia",
+  "description": "Understanding the $4B US sweepstakes model, Gold Coins/Sweeps Coins mechanics, and state-by-state legality.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/guides/sweepstakes-market/#webpage",
+        "url": "https://cryptocasinomedia.com/guides/sweepstakes-market/",
+        "name": "Sweepstakes Casinos: Market Size & Legal Framework 2026 — CryptoCasinoMedia",
+        "description": "Understanding the $4B US sweepstakes model, Gold Coins/Sweeps Coins mechanics, and state-by-state legality.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Sweepstakes Casinos: Market Size & Legal Framework 2026",
+        "description": "Understanding the $4B US sweepstakes model, Gold Coins/Sweeps Coins mechanics, and state-by-state legality.",
+        "url": "https://cryptocasinomedia.com/guides/sweepstakes-market/",
+        "datePublished": "2026-05-01",
+        "author": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia",
+          "url": "https://cryptocasinomedia.com/"
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://cryptocasinomedia.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://cryptocasinomedia.com/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Sweepstakes Casinos: Market Size & Legal Framework 2026",
+              "item": "https://cryptocasinomedia.com/guides/sweepstakes-market/"
+            }
+          ]
+        },
+        "mainEntityOfPage": "https://cryptocasinomedia.com/guides/sweepstakes-market/#webpage"
+      }
+    ]
+  }
+}

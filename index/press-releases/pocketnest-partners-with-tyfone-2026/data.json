@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pocketnest-partners-with-tyfone-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pocketnest-partners-with-tyfone-2026/data.json",
+  "title": "Pocketnest Partners with Tyfone — CryptoCasinoMedia",
+  "description": "Pocketnest, the embedded financial wellness platform helping financial institutions deliver whole-financial-life guidance at scale, today...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1304467/Pocketnest.jpg?id=OA3045210&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pocketnest-partners-with-tyfone-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Pocketnest Partners with Tyfone",
+        "description": "Pocketnest, the embedded financial wellness platform helping financial institutions deliver whole-financial-life guidance at scale, today...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pocketnest-partners-with-tyfone-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1304467/Pocketnest.jpg?id=OA3045210&p=facebook",
+          "caption": "Pocketnest Partners with Tyfone",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "\"Our mission is to help credit unions deliver best-in-class digital experiences. By partnering with Pocketnest, we're making it incredibly easy for our clients to bring personalized financial wellness directly into the banking experience without the complexity of a custom integration,\" said Siva Narendra, CEO, Tyfone. With the integration already built, Tyfone clients can simply enable Pocketnest, eliminating lengthy implementation projects and accelerating time to value. ELGA Credit Union, serving more than 117,000 members at 21 branches throughout Michigan and Florida and managing more than $2.4 billion in assets, is the first to launch Pocketnest via the Tyfone integration. \"We're big fans of Pocketnest, especially after seeing such positive traction within the first year of our partnership,\" said Zach Eychaner, vice president, digital experience, ELGA Credit Union. \"Making Pocketnest available directly within our Tyfone digital banking platform removes friction and makes it even easier for members to take action on their financial goals. It's a natural extension of the digital experience our members expect.\" The embedded financial guidance platform combines a whole-life planning model, behavioral science, and institution-controlled delivery to deliver members customized recommendations, educational guidance, goal tracking, and dynamic to-do lists that evolve as their financial lives change. Pocketnest helps members navigate everything from budgeting and debt to savings, retirement, and estate planning. Pocketnest also equips financial institutions with actionable insights that uncover cross-sell revenue opportunities, identify member needs, support more personalized engagement strategies, and increase member financial wellness.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Pocketnest introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our mission is to help credit unions deliver best-in-class digital experiences. By partnering with Pocketnest, we're making it incredibly easy for our clients to bring personalized financial wellness directly into the banking experience without the complexity of a custom integration,\" said Siva Narendra, CEO, Tyfone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the integration already built, Tyfone clients can simply enable Pocketnest, eliminating lengthy implementation projects and accelerating time to value."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Pocketnest Partners with Tyfone",
+            "item": "https://cryptocasinomedia.com/press-releases/pocketnest-partners-with-tyfone-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8025422",
+    "slug": "pocketnest-partners-with-tyfone-2026",
+    "title": "Pocketnest Partners with Tyfone",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Pocketnest",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/pocketnest-partners-with-tyfone-302923010.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1304467/Pocketnest.jpg?id=OA3045210&p=facebook",
+    "excerpt": "Pocketnest, the embedded financial wellness platform helping financial institutions deliver whole-financial-life guidance at scale, today...",
+    "lede": "\"Our mission is to help credit unions deliver best-in-class digital experiences. By partnering with Pocketnest, we're making it incredibly easy for our clients to bring personalized financial wellness directly into the banking experience without the complexity of a custom integration,\" said Siva Narendra, CEO, Tyfone.",
+    "body": [
+      "\"Our mission is to help credit unions deliver best-in-class digital experiences. By partnering with Pocketnest, we're making it incredibly easy for our clients to bring personalized financial wellness directly into the banking experience without the complexity of a custom integration,\" said Siva Narendra, CEO, Tyfone.",
+      "With the integration already built, Tyfone clients can simply enable Pocketnest, eliminating lengthy implementation projects and accelerating time to value.",
+      "ELGA Credit Union, serving more than 117,000 members at 21 branches throughout Michigan and Florida and managing more than $2.4 billion in assets, is the first to launch Pocketnest via the Tyfone integration.",
+      "\"We're big fans of Pocketnest, especially after seeing such positive traction within the first year of our partnership,\" said Zach Eychaner, vice president, digital experience, ELGA Credit Union. \"Making Pocketnest available directly within our Tyfone digital banking platform removes friction and makes it even easier for members to take action on their financial goals. It's a natural extension of the digital experience our members expect.\"",
+      "The embedded financial guidance platform combines a whole-life planning model, behavioral science, and institution-controlled delivery to deliver members customized recommendations, educational guidance, goal tracking, and dynamic to-do lists that evolve as their financial lives change. Pocketnest helps members navigate everything from budgeting and debt to savings, retirement, and estate planning.",
+      "Pocketnest also equips financial institutions with actionable insights that uncover cross-sell revenue opportunities, identify member needs, support more personalized engagement strategies, and increase member financial wellness."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026/data.json",
+  "title": "McKool Smith Principal Robert Manley Inducted Into the International Academy of Trial Lawyers — CryptoCasinoMedia",
+  "description": "McKool Smith Principal Robert Manley has been inducted as a Fellow of the International Academy of Trial Lawyers (IATL), an invitation-only...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS684066/McKool-Smith-Robert-Manley-Principal.jpg?id=OA2955625&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "McKool Smith Principal Robert Manley Inducted Into the International Academy of Trial Lawyers",
+        "description": "McKool Smith Principal Robert Manley has been inducted as a Fellow of the International Academy of Trial Lawyers (IATL), an invitation-only...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS684066/McKool-Smith-Robert-Manley-Principal.jpg?id=OA2955625&p=facebook",
+          "caption": "McKool Smith Principal Robert Manley Inducted Into the International Academy of Trial Lawyers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Founded in 1954, the Academy limits its membership to 500 active trial lawyers in the United States, along with more than 150 Fellows from 30 other countries. Fellowship is extended by invitation only, and only after a vetting process that includes both peer and judicial review, to lawyers who have distinguished themselves by their skill in the courtroom and by careers marked by professionalism and integrity. Robert is also a Fellow of the American College of Trial Lawyers, into which he was inducted in 2025. Robert has over 33 years of experience trying high-stakes, high-profile cases across the nation. His courtroom achievements include several defense and plaintiff verdicts, as well as a VerdictSearch&nbsp;\"Top 100 Verdict.\" Most recently, he helped lead the McKool Smith team that secured a $1.4 billion settlement for the State of Texas against Meta Platforms/Facebook. The settlement was announced on July 30, 2024, and is the largest settlement ever obtained from an action brought by a single state. Robert also served as lead trial lawyer for the plaintiffs in a will contest dispute that made the front page of The Wall Street Journal. He has successfully tried a wide range of cases, including securities fraud, fiduciary duty, investor fraud, trade secret, commercial matters, and insurance coverage disputes. That record has earned Robert recognition across major legal directories, including Lawdragon, Benchmark Litigation, and Chambers USA, which rates him a Band 1 trial lawyer in Texas. Robert has spent much of his career training the next generation of trial lawyers as the Program Director of the Dallas Trial Program for the National Institute of Trial Advocacy. Robert lives in Dallas with his college sweetheart, Dana Bradford Manley. He is an alumnus of the University of Tulsa, Southern Methodist University School of Law, the Institute for European Studies in Vienna, and the Pushkin Institute in Moscow.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has McKool introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Founded in 1954, the Academy limits its membership to 500 active trial lawyers in the United States, along with more than 150 Fellows from 30 other countries. Fellowship is extended by invitation only, and only after a vetting process that includes both peer and judicial review, to lawyers who have distinguished themselves by their skill in the courtroom and by careers marked by professionalism and integrity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Robert is also a Fellow of the American College of Trial Lawyers, into which he was inducted in 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "McKool Smith Principal Robert Manley Inducted Into the International Academy of Trial Lawyers",
+            "item": "https://cryptocasinomedia.com/press-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-266579",
+    "slug": "mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-2026",
+    "title": "McKool Smith Principal Robert Manley Inducted Into the International Academy of Trial Lawyers",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "McKool",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mckool-smith-principal-robert-manley-inducted-into-the-international-academy-of-trial-lawyers-302882233.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS684066/McKool-Smith-Robert-Manley-Principal.jpg?id=OA2955625&p=facebook",
+    "excerpt": "McKool Smith Principal Robert Manley has been inducted as a Fellow of the International Academy of Trial Lawyers (IATL), an invitation-only...",
+    "lede": "Founded in 1954, the Academy limits its membership to 500 active trial lawyers in the United States, along with more than 150 Fellows from 30 other countries. Fellowship is extended by invitation only, and only after a vetting process that includes both peer and judicial review, to lawyers who have distinguished themselves by their skill in the courtroom and by careers marked by professionalism and integrity.",
+    "body": [
+      "Founded in 1954, the Academy limits its membership to 500 active trial lawyers in the United States, along with more than 150 Fellows from 30 other countries. Fellowship is extended by invitation only, and only after a vetting process that includes both peer and judicial review, to lawyers who have distinguished themselves by their skill in the courtroom and by careers marked by professionalism and integrity.",
+      "Robert is also a Fellow of the American College of Trial Lawyers, into which he was inducted in 2025.",
+      "Robert has over 33 years of experience trying high-stakes, high-profile cases across the nation. His courtroom achievements include several defense and plaintiff verdicts, as well as a VerdictSearch&nbsp;\"Top 100 Verdict.\" Most recently, he helped lead the McKool Smith team that secured a $1.4 billion settlement for the State of Texas against Meta Platforms/Facebook. The settlement was announced on July 30, 2024, and is the largest settlement ever obtained from an action brought by a single state.",
+      "Robert also served as lead trial lawyer for the plaintiffs in a will contest dispute that made the front page of The Wall Street Journal. He has successfully tried a wide range of cases, including securities fraud, fiduciary duty, investor fraud, trade secret, commercial matters, and insurance coverage disputes. That record has earned Robert recognition across major legal directories, including Lawdragon, Benchmark Litigation, and Chambers USA, which rates him a Band 1 trial lawyer in Texas.",
+      "Robert has spent much of his career training the next generation of trial lawyers as the Program Director of the Dallas Trial Program for the National Institute of Trial Advocacy.",
+      "Robert lives in Dallas with his college sweetheart, Dana Bradford Manley. He is an alumnus of the University of Tulsa, Southern Methodist University School of Law, the Institute for European Studies in Vienna, and the Pushkin Institute in Moscow."
+    ]
+  }
+}

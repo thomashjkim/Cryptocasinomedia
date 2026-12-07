@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/data.json",
+  "title": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY — CryptoCasinoMedia",
+  "description": "PhilWeb Corporation (PSE: WEB), one of the country's most established gaming technology and service providers, today announced the official...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1976698/20260826223738EDT_image_1.jpg?id=OA2915353",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY",
+        "description": "PhilWeb Corporation (PSE: WEB), one of the country's most established gaming technology and service providers, today announced the official...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1976698/20260826223738EDT_image_1.jpg?id=OA2915353",
+          "caption": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Powered by PhilWeb's comprehensive Online Gaming Platform (OGP) solution, OKADA PLAY integrates a full suite of gaming content, scalable platform technology, and robust customer service infrastructure. The platform is delivered within a strictly regulated framework, ensuring compliant and efficient participation in the Philippine digital gaming ecosystem.&nbsp; The commercial rollout of OKADA PLAY marks a critical milestone in Okada Manila's broader digital transformation strategy. By successfully converging its land-based luxury gaming experience with digital channels, the initiative is designed to drive omnichannel customer engagement and unlock new, scalable revenue streams beyond the physical property. \"The official launch of OKADA PLAY demonstrates our capability to execute and deploy end-to-end digital infrastructure for the industry's most recognized luxury brands,\" said Mr. Brian Ng, President of PhilWeb Corporation. \"We are proud to provide the robust, scalable platform that enables Tiger Resort to extend the premium Okada Manila experience to a growing nationwide audience of digital players.\"&nbsp;&nbsp; \"This launch marks an important step in Okada Manila's digital expansion as we bring our gaming experience to a wider audience across the Philippines through OKADA PLAY,\" said Mr. Nobuki Sato, President and Chief Operating Officer of Okada Manila. \"OKADA PLAY complements our land-based operations and our existing online platform, while PhilWeb's technology and operational expertise help us deliver a trusted online gaming experience associated with the Okada Manila brand.\" This milestone further solidifies PhilWeb's track record of deploying integrated technology platform and content solutions for leading regulated operators in the Philippine market, reinforcing the Company's strategic position at the center of the industry's digital evolution. About Tiger Resort, Leisure and Entertainment, Inc.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has PhilWeb introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Powered by PhilWeb's comprehensive Online Gaming Platform (OGP) solution, OKADA PLAY integrates a full suite of gaming content, scalable platform technology, and robust customer service infrastructure. The platform is delivered within a strictly regulated framework, ensuring compliant and efficient participation in the Philippine digital gaming ecosystem.&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The commercial rollout of OKADA PLAY marks a critical milestone in Okada Manila's broader digital transformation strategy. By successfully converging its land-based luxury gaming experience with digital channels, the initiative is designed to drive omnichannel customer engagement and unlock new, scalable revenue streams beyond the physical property."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY",
+            "item": "https://cryptocasinomedia.com/press-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9726366",
+    "slug": "philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-2026",
+    "title": "PhilWeb Corporation and Tiger Resort, Leisure and Entertainment, Inc. Announce the Official Commercial Launch of OKADA PLAY",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "PhilWeb",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/philweb-corporation-and-tiger-resort-leisure-and-entertainment-inc-announce-the-official-commercial-launch-of-okada-play-302770582.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1976698/20260826223738EDT_image_1.jpg?id=OA2915353",
+    "excerpt": "PhilWeb Corporation (PSE: WEB), one of the country's most established gaming technology and service providers, today announced the official...",
+    "lede": "Powered by PhilWeb's comprehensive Online Gaming Platform (OGP) solution, OKADA PLAY integrates a full suite of gaming content, scalable platform technology, and robust customer service infrastructure. The platform is delivered within a strictly regulated framework, ensuring compliant and efficient participation in the Philippine digital gaming ecosystem.&nbsp;",
+    "body": [
+      "Powered by PhilWeb's comprehensive Online Gaming Platform (OGP) solution, OKADA PLAY integrates a full suite of gaming content, scalable platform technology, and robust customer service infrastructure. The platform is delivered within a strictly regulated framework, ensuring compliant and efficient participation in the Philippine digital gaming ecosystem.&nbsp;",
+      "The commercial rollout of OKADA PLAY marks a critical milestone in Okada Manila's broader digital transformation strategy. By successfully converging its land-based luxury gaming experience with digital channels, the initiative is designed to drive omnichannel customer engagement and unlock new, scalable revenue streams beyond the physical property.",
+      "\"The official launch of OKADA PLAY demonstrates our capability to execute and deploy end-to-end digital infrastructure for the industry's most recognized luxury brands,\" said Mr. Brian Ng, President of PhilWeb Corporation. \"We are proud to provide the robust, scalable platform that enables Tiger Resort to extend the premium Okada Manila experience to a growing nationwide audience of digital players.\"&nbsp;&nbsp;",
+      "\"This launch marks an important step in Okada Manila's digital expansion as we bring our gaming experience to a wider audience across the Philippines through OKADA PLAY,\" said Mr. Nobuki Sato, President and Chief Operating Officer of Okada Manila. \"OKADA PLAY complements our land-based operations and our existing online platform, while PhilWeb's technology and operational expertise help us deliver a trusted online gaming experience associated with the Okada Manila brand.\"",
+      "This milestone further solidifies PhilWeb's track record of deploying integrated technology platform and content solutions for leading regulated operators in the Philippine market, reinforcing the Company's strategic position at the center of the industry's digital evolution.",
+      "About Tiger Resort, Leisure and Entertainment, Inc."
+    ]
+  }
+}

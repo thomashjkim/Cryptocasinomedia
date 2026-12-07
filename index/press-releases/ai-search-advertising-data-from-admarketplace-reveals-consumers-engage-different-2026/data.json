@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026/data.json",
+  "title": "AI Search Advertising Data from adMarketplace Reveals Consumers Engage Differently Across Multiple AI Experiences — CryptoCasinoMedia",
+  "description": "adMarketplace, the independent marketplace for AI search advertising, today released findings that reveal how consumers express commercial...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS225837/adMarketplace-Logo-v1.jpg?id=OA3086354&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AI Search Advertising Data from adMarketplace Reveals Consumers Engage Differently Across Multiple AI Experiences",
+        "description": "adMarketplace, the independent marketplace for AI search advertising, today released findings that reveal how consumers express commercial...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS225837/adMarketplace-Logo-v1.jpg?id=OA3086354&p=facebook",
+          "caption": "AI Search Advertising Data from adMarketplace Reveals Consumers Engage Differently Across Multiple AI Experiences",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Full year results from adMarketplace's AI Discovery launch show conversion rates up 156%, with search behavior and product interests varying across browsers, comparison engines, and Buy Now Pay Later shopping apps Since launching its AI Discovery alpha in October 2025, adMarketplace has identified more than 30% of the AI-chat queries as commercially viable for advertising, demonstrating the scale of the opportunity within AI conversations. \"Conversational search is exploding and the conversations are becoming more commercial,\" said Adam J. Epstein, Co-CEO of adMarketplace. \"Keyword search was the most valuable advertising engine and now conversations give context and intent that develops with every turn. This expands where advertisers can engage with people making purchase decisions and how publishers can create more compelling search experiences.\" The findings draw on a year of live campaigns across adMarketplace's independent marketplace, providing insight into conversational intent and advertiser performance across diverse AI search experiences. These findings come as remedies in the U.S. v. Google's search antitrust case create an opening for greater competition in search advertising. Together with changing consumer behavior, these market dynamics are giving search publishers more choice in how they differentiate their user experiences, and advertisers more places to compete for consumer intent. \"We look forward to the opportunity to compete for roughly $100 billion in the search advertising syndication market and distribute that value to advertisers, publishers, and ultimately users as Google's antitrust remedies open access\" Epstein added. \"Additionally, conversational search will grow the intent advertising market with more opportunities to engage with the user within a single conversation. The companies that deliver performance while protecting consumer trust will win.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has AI introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Full year results from adMarketplace's AI Discovery launch show conversion rates up 156%, with search behavior and product interests varying across browsers, comparison engines, and Buy Now Pay Later shopping apps"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since launching its AI Discovery alpha in October 2025, adMarketplace has identified more than 30% of the AI-chat queries as commercially viable for advertising, demonstrating the scale of the opportunity within AI conversations."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AI Search Advertising Data from adMarketplace Reveals Consumers Engage Differently Across Multiple AI Experiences",
+            "item": "https://cryptocasinomedia.com/press-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9271380",
+    "slug": "ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-different-2026",
+    "title": "AI Search Advertising Data from adMarketplace Reveals Consumers Engage Differently Across Multiple AI Experiences",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "AI",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ai-search-advertising-data-from-admarketplace-reveals-consumers-engage-differently-across-multiple-ai-experiences-302943205.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS225837/adMarketplace-Logo-v1.jpg?id=OA3086354&p=facebook",
+    "excerpt": "adMarketplace, the independent marketplace for AI search advertising, today released findings that reveal how consumers express commercial...",
+    "lede": "Full year results from adMarketplace's AI Discovery launch show conversion rates up 156%, with search behavior and product interests varying across browsers, comparison engines, and Buy Now Pay Later shopping apps",
+    "body": [
+      "Full year results from adMarketplace's AI Discovery launch show conversion rates up 156%, with search behavior and product interests varying across browsers, comparison engines, and Buy Now Pay Later shopping apps",
+      "Since launching its AI Discovery alpha in October 2025, adMarketplace has identified more than 30% of the AI-chat queries as commercially viable for advertising, demonstrating the scale of the opportunity within AI conversations.",
+      "\"Conversational search is exploding and the conversations are becoming more commercial,\" said Adam J. Epstein, Co-CEO of adMarketplace. \"Keyword search was the most valuable advertising engine and now conversations give context and intent that develops with every turn. This expands where advertisers can engage with people making purchase decisions and how publishers can create more compelling search experiences.\"",
+      "The findings draw on a year of live campaigns across adMarketplace's independent marketplace, providing insight into conversational intent and advertiser performance across diverse AI search experiences.",
+      "These findings come as remedies in the U.S. v. Google's search antitrust case create an opening for greater competition in search advertising. Together with changing consumer behavior, these market dynamics are giving search publishers more choice in how they differentiate their user experiences, and advertisers more places to compete for consumer intent.",
+      "\"We look forward to the opportunity to compete for roughly $100 billion in the search advertising syndication market and distribute that value to advertisers, publishers, and ultimately users as Google's antitrust remedies open access\" Epstein added. \"Additionally, conversational search will grow the intent advertising market with more opportunities to engage with the user within a single conversation. The companies that deliver performance while protecting consumer trust will win.\""
+    ]
+  }
+}

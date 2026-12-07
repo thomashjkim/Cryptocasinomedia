@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026/data.json",
+  "title": "Securitize Tokenizes Anthropic Stock Onchain on First Day of Public Trading — CryptoCasinoMedia",
+  "description": "Securitize Corp. (NYSE: SECZ), the leading platform for tokenized assets, today announced that Anthropic (Nasdaq: ANT) is available onchain...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1745764/Securitize-Logo.jpg?id=OA3092434&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Securitize Tokenizes Anthropic Stock Onchain on First Day of Public Trading",
+        "description": "Securitize Corp. (NYSE: SECZ), the leading platform for tokenized assets, today announced that Anthropic (Nasdaq: ANT) is available onchain...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1745764/Securitize-Logo.jpg?id=OA3092434&p=facebook",
+          "caption": "Securitize Tokenizes Anthropic Stock Onchain on First Day of Public Trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The addition of Anthropic, the artificial intelligence company behind Claude, demonstrates how tokenization can extend to major initial public offerings (IPOs) from the moment companies enter the public markets. Anthropic (Nasdaq: ANT) available through Securitize Stocks on Solana, alongside new additions Amgen and Fox Corp. Through Securitize Stocks, eligible investors in the United States, European Union (EU) and other permitted jurisdictions can access tokenized security entitlements backed 1:1 by underlying Anthropic shares. The tokens are issued on Solana and structured to preserve the applicable rights and economic benefits associated with the underlying shares. \"One of the most anticipated IPOs of the year is available onchain from its very first day of trading,\" said Carlos Domingo, Chairman and CEO of Securitize. \"This is a glimpse of what the future of IPOs could look like, with companies reaching a broader investor base through onchain markets alongside traditional exchanges. Tokenization shouldn't be an afterthought. It should be part of how companies think about going public from day one.\" Alongside Anthropic, Securitize is also adding Amgen (Nasdaq: AMGN) and Fox Corporation (Nasdaq: FOXA) to Securitize Stocks, bringing the platform's offering to more than 50 U.S. equities available onchain. The additions reflect the continued expansion of Securitize Stocks since its October launch, giving eligible investors access to a growing range of tokenized public equities through regulated market infrastructure. Securitize Stocks operate on Solana, with liquidity infrastructure supported by Jump Trading and transactions settling in USDC. Trading is initially available beyond traditional market hours, with plans to move toward 24/7 availability.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Securitize introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The addition of Anthropic, the artificial intelligence company behind Claude, demonstrates how tokenization can extend to major initial public offerings (IPOs) from the moment companies enter the public markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anthropic (Nasdaq: ANT) available through Securitize Stocks on Solana, alongside new additions Amgen and Fox Corp."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Securitize Tokenizes Anthropic Stock Onchain on First Day of Public Trading",
+            "item": "https://cryptocasinomedia.com/press-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-269494",
+    "slug": "securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-2026",
+    "title": "Securitize Tokenizes Anthropic Stock Onchain on First Day of Public Trading",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Securitize",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/securitize-tokenizes-anthropic-stock-onchain-on-first-day-of-public-trading-302945914.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1745764/Securitize-Logo.jpg?id=OA3092434&p=facebook",
+    "excerpt": "Securitize Corp. (NYSE: SECZ), the leading platform for tokenized assets, today announced that Anthropic (Nasdaq: ANT) is available onchain...",
+    "lede": "The addition of Anthropic, the artificial intelligence company behind Claude, demonstrates how tokenization can extend to major initial public offerings (IPOs) from the moment companies enter the public markets.",
+    "body": [
+      "The addition of Anthropic, the artificial intelligence company behind Claude, demonstrates how tokenization can extend to major initial public offerings (IPOs) from the moment companies enter the public markets.",
+      "Anthropic (Nasdaq: ANT) available through Securitize Stocks on Solana, alongside new additions Amgen and Fox Corp.",
+      "Through Securitize Stocks, eligible investors in the United States, European Union (EU) and other permitted jurisdictions can access tokenized security entitlements backed 1:1 by underlying Anthropic shares. The tokens are issued on Solana and structured to preserve the applicable rights and economic benefits associated with the underlying shares.",
+      "\"One of the most anticipated IPOs of the year is available onchain from its very first day of trading,\" said Carlos Domingo, Chairman and CEO of Securitize. \"This is a glimpse of what the future of IPOs could look like, with companies reaching a broader investor base through onchain markets alongside traditional exchanges. Tokenization shouldn't be an afterthought. It should be part of how companies think about going public from day one.\"",
+      "Alongside Anthropic, Securitize is also adding Amgen (Nasdaq: AMGN) and Fox Corporation (Nasdaq: FOXA) to Securitize Stocks, bringing the platform's offering to more than 50 U.S. equities available onchain. The additions reflect the continued expansion of Securitize Stocks since its October launch, giving eligible investors access to a growing range of tokenized public equities through regulated market infrastructure.",
+      "Securitize Stocks operate on Solana, with liquidity infrastructure supported by Jump Trading and transactions settling in USDC. Trading is initially available beyond traditional market hours, with plans to move toward 24/7 availability."
+    ]
+  }
+}

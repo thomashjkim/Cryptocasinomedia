@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026/data.json",
+  "title": "Canada Is Posting More Cybersecurity Jobs, but Fewer Offer a First Step — CryptoCasinoMedia",
+  "description": "The Canadian Cybersecurity Network has released its Q3 2026 Workforce Intelligence Report, revealing a serious contradiction in Canada's...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2032784/c490180c-4ab1-4c74-998d-8bc7129039f5.jpg?id=OA3072411&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Canada Is Posting More Cybersecurity Jobs, but Fewer Offer a First Step",
+        "description": "The Canadian Cybersecurity Network has released its Q3 2026 Workforce Intelligence Report, revealing a serious contradiction in Canada's...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2032784/c490180c-4ab1-4c74-998d-8bc7129039f5.jpg?id=OA3072411&p=facebook",
+          "caption": "Canada Is Posting More Cybersecurity Jobs, but Fewer Offer a First Step",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New CCN report finds entry level opportunities falling as skills convergence reshapes cybersecurity work Cybersecurity hiring reached 728 postings in the third quarter, rising 9.8 percent from Q2 and 64.7 percent from the same period in 2025. Yet junior and entry level roles fell from 4.1 percent of postings in Q2 to just 1.5 percent in Q3. Approximately 27 opportunities became only 11 in one quarter. \"Canada cannot solve its cybersecurity talent shortage by asking every candidate to arrive experienced,\" said François Guay, Founder and CEO of the Canadian Cybersecurity Network. \"We are increasing cybersecurity hiring while removing the first step into the profession. If businesses continue competing for experienced people without creating opportunities to develop new talent, the shortage will not be solved. It will be institutionalized.\" Several factors may be contributing to the decline. Employers are combining cybersecurity, privacy, governance, cloud, data, artificial intelligence and business responsibilities into fewer positions. AI tools are absorbing some junior tasks, while lean security teams increasingly favour candidates who can contribute immediately. This reflects a broader shift CCN describes as skills convergence.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Canada introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New CCN report finds entry level opportunities falling as skills convergence reshapes cybersecurity work"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cybersecurity hiring reached 728 postings in the third quarter, rising 9.8 percent from Q2 and 64.7 percent from the same period in 2025."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Canada Is Posting More Cybersecurity Jobs, but Fewer Offer a First Step",
+            "item": "https://cryptocasinomedia.com/press-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6366244",
+    "slug": "canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-2026",
+    "title": "Canada Is Posting More Cybersecurity Jobs, but Fewer Offer a First Step",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Canada",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/canada-is-posting-more-cybersecurity-jobs-but-fewer-offer-a-first-step-302936566.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2032784/c490180c-4ab1-4c74-998d-8bc7129039f5.jpg?id=OA3072411&p=facebook",
+    "excerpt": "The Canadian Cybersecurity Network has released its Q3 2026 Workforce Intelligence Report, revealing a serious contradiction in Canada's...",
+    "lede": "New CCN report finds entry level opportunities falling as skills convergence reshapes cybersecurity work",
+    "body": [
+      "New CCN report finds entry level opportunities falling as skills convergence reshapes cybersecurity work",
+      "Cybersecurity hiring reached 728 postings in the third quarter, rising 9.8 percent from Q2 and 64.7 percent from the same period in 2025.",
+      "Yet junior and entry level roles fell from 4.1 percent of postings in Q2 to just 1.5 percent in Q3. Approximately 27 opportunities became only 11 in one quarter.",
+      "\"Canada cannot solve its cybersecurity talent shortage by asking every candidate to arrive experienced,\" said François Guay, Founder and CEO of the Canadian Cybersecurity Network. \"We are increasing cybersecurity hiring while removing the first step into the profession. If businesses continue competing for experienced people without creating opportunities to develop new talent, the shortage will not be solved. It will be institutionalized.\"",
+      "Several factors may be contributing to the decline. Employers are combining cybersecurity, privacy, governance, cloud, data, artificial intelligence and business responsibilities into fewer positions. AI tools are absorbing some junior tasks, while lean security teams increasingly favour candidates who can contribute immediately.",
+      "This reflects a broader shift CCN describes as skills convergence."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026/data.json",
+  "title": "The MGM Resorts Foundation Awards More Than $4.6M to Local Charities — CryptoCasinoMedia",
+  "description": "More than $4.6 million is headed to nonprofit organizations in communities where MGM Resorts employees live and work. The MGM Resorts...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1971221/MGMR-Foundation.jpg?id=OA2892213&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The MGM Resorts Foundation Awards More Than $4.6M to Local Charities",
+        "description": "More than $4.6 million is headed to nonprofit organizations in communities where MGM Resorts employees live and work. The MGM Resorts...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1971221/MGMR-Foundation.jpg?id=OA2892213&p=facebook",
+          "caption": "The MGM Resorts Foundation Awards More Than $4.6M to Local Charities",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Employee involvement extends to the Foundation's Community Grant Councils, where volunteers from across the company review applications and help identify organizations that are creating meaningful impact in their local communities. This year, 87 Council members reviewed hundreds of applications across the country. \"What makes the Foundation special is that our employees are invested in this work in every sense. They contribute their own dollars, understand the needs in their communities and help ensure those dollars reach organizations making a real difference,\" said Maria Jose Gatti, Vice President of Philanthropy at MGM Resorts. \"It's a model that puts our employees, and the communities they call home, at the heart of our giving.\" This year's grant recipients range from local grassroots nonprofits to organizations making an impact across multiple MGM Resorts' communities, including: For members of the Community Grant Councils, reviewing applications offers a firsthand look at the needs and the impact within their own communities. \"Reviewing applications can be emotional because you see just how many people need support. But it's also inspiring to learn about the organizations stepping up to meet those needs. I will continue to talk about the work they do long after reading their applications.\" – Corporate Partnerships Manager and member of the Southern Nevada Community Grant Council&nbsp; \"Reading these applications gave me a deeper appreciation for the organizations quietly doing incredible work every day. It's rewarding to know our decisions help strengthen the communities we call home.\" – Human Resources Partner and member of the Greater Washington Community Grant Council",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has The introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Employee involvement extends to the Foundation's Community Grant Councils, where volunteers from across the company review applications and help identify organizations that are creating meaningful impact in their local communities. This year, 87 Council members reviewed hundreds of applications across the country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"What makes the Foundation special is that our employees are invested in this work in every sense. They contribute their own dollars, understand the needs in their communities and help ensure those dollars reach organizations making a real difference,\" said Maria Jose Gatti, Vice President of Philanthropy at MGM Resorts. \"It's a model that puts our employees, and the communities they call home, at the heart of our giving.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The MGM Resorts Foundation Awards More Than $4.6M to Local Charities",
+            "item": "https://cryptocasinomedia.com/press-releases/the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8587561",
+    "slug": "the-mgm-resorts-foundation-awards-more-than-46m-to-local-charities-2026",
+    "title": "The MGM Resorts Foundation Awards More Than $4.6M to Local Charities",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "The",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-mgm-resorts-foundation-awards-more-than-4-6m-to-local-charities-302853417.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1971221/MGMR-Foundation.jpg?id=OA2892213&p=facebook",
+    "excerpt": "More than $4.6 million is headed to nonprofit organizations in communities where MGM Resorts employees live and work. The MGM Resorts...",
+    "lede": "Employee involvement extends to the Foundation's Community Grant Councils, where volunteers from across the company review applications and help identify organizations that are creating meaningful impact in their local communities. This year, 87 Council members reviewed hundreds of applications across the country.",
+    "body": [
+      "Employee involvement extends to the Foundation's Community Grant Councils, where volunteers from across the company review applications and help identify organizations that are creating meaningful impact in their local communities. This year, 87 Council members reviewed hundreds of applications across the country.",
+      "\"What makes the Foundation special is that our employees are invested in this work in every sense. They contribute their own dollars, understand the needs in their communities and help ensure those dollars reach organizations making a real difference,\" said Maria Jose Gatti, Vice President of Philanthropy at MGM Resorts. \"It's a model that puts our employees, and the communities they call home, at the heart of our giving.\"",
+      "This year's grant recipients range from local grassroots nonprofits to organizations making an impact across multiple MGM Resorts' communities, including:",
+      "For members of the Community Grant Councils, reviewing applications offers a firsthand look at the needs and the impact within their own communities.",
+      "\"Reviewing applications can be emotional because you see just how many people need support. But it's also inspiring to learn about the organizations stepping up to meet those needs. I will continue to talk about the work they do long after reading their applications.\" – Corporate Partnerships Manager and member of the Southern Nevada Community Grant Council&nbsp;",
+      "\"Reading these applications gave me a deeper appreciation for the organizations quietly doing incredible work every day. It's rewarding to know our decisions help strengthen the communities we call home.\" – Human Resources Partner and member of the Greater Washington Community Grant Council"
+    ]
+  }
+}

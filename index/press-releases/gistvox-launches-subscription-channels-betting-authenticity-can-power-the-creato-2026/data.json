@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026/data.json",
+  "title": "Gistvox Launches Subscription Channels, Betting Authenticity Can Power the Creator Economy — CryptoCasinoMedia",
+  "description": "Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera. Today, audio-first...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Gistvox Launches Subscription Channels, Betting Authenticity Can Power the Creator Economy",
+        "description": "Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera. Today, audio-first...",
+        "datePublished": "2026-11-23T14:00:00Z",
+        "dateModified": "2026-11-23T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026.jpg?v=3",
+          "caption": "Gistvox Launches Subscription Channels, Betting Authenticity Can Power the Creator Economy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "New audio Channels let creators turn personal diaries, behind-the-scenes conversations, and candid human moments into recurring revenue—with subscriptions starting at just $1 per month. WASHINGTON, Nov. 23, 2026 /PRNewswire/ -- Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera. Today, audio-first social platform Gistvox announced the launch of Channels, giving individuals, teams, and communities a new way to share those moments through personal voice recordings, collaborative storytelling, and live audio broadcasts. Imagine following an author's spoken reflections as a novel takes shape, hearing a theater cast banter between rehearsals, or listening to athletes and coaches share their perspectives beyond the postgame interview. Channels creates a home for these experiences, allowing audiences to hear more of the people and communities they care about. Unlike traditional podcasts, which often involve planning, editing, and production, Gistvox Channels are designed for spontaneity. A passing thought, a funny exchange, a personal reflection, or an unexpected moment can become part of an ongoing audio story, shared with listeners who genuinely want to hear it. \"There's something fascinating about the moments that never make it into someone's finished work,\" said Abram Olmstead, Founder and CEO of Gistvox. \"A writer thinking out loud, a cast laughing backstage, a coach reflecting on a difficult game. There are people whose internal monologues I'd happily subscribe to. Not because they're perfectly produced, but because they're personal. That's the kind of connection we're trying to make possible.\"",
+        "dateline": "NEW YORK, Nov. 23, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Gistvox introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New audio Channels let creators turn personal diaries, behind-the-scenes conversations, and candid human moments into recurring revenue—with subscriptions starting at just $1 per month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WASHINGTON, Nov. 23, 2026 /PRNewswire/ -- Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Gistvox Launches Subscription Channels, Betting Authenticity Can Power the Creator Economy",
+            "item": "https://cryptocasinomedia.com/press-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-261-gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026",
+    "slug": "gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026",
+    "title": "Gistvox Launches Subscription Channels, Betting Authenticity Can Power the Creator Economy",
+    "publishedAt": "2026-11-23T14:00:00Z",
+    "modifiedAt": "2026-11-23T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 23, 2026 /PRNewswire/",
+    "company": "Gistvox",
+    "sourceName": "PR Newswire / Gistvox",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creator-economy-302948265.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/gistvox-launches-subscription-channels-betting-authenticity-can-power-the-creato-2026.jpg?v=3",
+    "excerpt": "Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera. Today, audio-first...",
+    "lede": "New audio Channels let creators turn personal diaries, behind-the-scenes conversations, and candid human moments into recurring revenue—with subscriptions starting at just $1 per month.",
+    "body": [
+      "New audio Channels let creators turn personal diaries, behind-the-scenes conversations, and candid human moments into recurring revenue—with subscriptions starting at just $1 per month.",
+      "WASHINGTON, Nov. 23, 2026 /PRNewswire/ -- Some of the most interesting stories are the ones that never make it into a podcast, onto a stage, or in front of a camera.",
+      "Today, audio-first social platform Gistvox announced the launch of Channels, giving individuals, teams, and communities a new way to share those moments through personal voice recordings, collaborative storytelling, and live audio broadcasts.",
+      "Imagine following an author's spoken reflections as a novel takes shape, hearing a theater cast banter between rehearsals, or listening to athletes and coaches share their perspectives beyond the postgame interview. Channels creates a home for these experiences, allowing audiences to hear more of the people and communities they care about.",
+      "Unlike traditional podcasts, which often involve planning, editing, and production, Gistvox Channels are designed for spontaneity. A passing thought, a funny exchange, a personal reflection, or an unexpected moment can become part of an ongoing audio story, shared with listeners who genuinely want to hear it.",
+      "\"There's something fascinating about the moments that never make it into someone's finished work,\" said Abram Olmstead, Founder and CEO of Gistvox. \"A writer thinking out loud, a cast laughing backstage, a coach reflecting on a difficult game. There are people whose internal monologues I'd happily subscribe to. Not because they're perfectly produced, but because they're personal. That's the kind of connection we're trying to make possible.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026/data.json",
+  "title": "Bonus Abuse Emerges as the Most Widespread Form of Online Gaming Fraud in North America — CryptoCasinoMedia",
+  "description": "LexisNexis® Risk Solutions today released the results of its first Fraud and Identity Industry Pulse: Online Gaming in North America report, an...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/491370/324390_LexisNexis_Risk_Solutions_Logo_1yHighv1.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bonus Abuse Emerges as the Most Widespread Form of Online Gaming Fraud in North America",
+        "description": "LexisNexis® Risk Solutions today released the results of its first Fraud and Identity Industry Pulse: Online Gaming in North America report, an...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/491370/324390_LexisNexis_Risk_Solutions_Logo_1yHighv1.jpg?p=facebook",
+          "caption": "Bonus Abuse Emerges as the Most Widespread Form of Online Gaming Fraud in North America",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Bonus abuse schemes, where fraudsters repeatedly exploit new-account bonuses using synthetic identities, stolen credentials and multiple accounts, are costing operators millions of dollars per year. Global contributory networks detected over 95,000 fraud events tied to a single abuse network, representing an exposure of up to $3.2 million. Fraud is most concentrated at the beginning and end of the customer journey, specifically during account creation and withdrawals which accounts for roughly 60% of total fraud exposure. While direct financial losses remain the most visible consequence, operators also report rising compliance costs, customer churn and brand damage as key areas of impact. \"Bonus abuse has become the gaming industry's version of first-party fraud,\" said Sean Britt, senior director, global gaming markets, LexisNexis Risk Solutions. \"It's organized, repeatable and difficult to detect without multi-layered intelligence. As gaming operators compete for players through incentives and faster onboarding, they must also strengthen their defenses at the point of entry.\" Despite mounting threats, the report finds that North American gaming professionals remain focused on frictionless user experiences. Eighty one percent (81%) of respondents said even moderate onboarding friction can drive customers to competitors, prompting increased investment in automated KYC processes and real-time fraud detection tools. The study also reveals that data collaboration is an underused yet powerful defense: Only one in five operators currently share fraud intelligence, though those that do report faster detection, fewer false positives and improved customer trust. As online gaming operators continue to navigate the dual pressures of delivering seamless player experiences while combating increasingly sophisticated fraud networks, the industry's path forward will depend on smarter, more collaborative defenses. The findings from the report make clear that bonus abuse is not just a financial risk but a structural challenge that demands coordinated action, advanced intelligence and a renewed focus on trust.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bonus introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bonus abuse schemes, where fraudsters repeatedly exploit new-account bonuses using synthetic identities, stolen credentials and multiple accounts, are costing operators millions of dollars per year. Global contributory networks detected over 95,000 fraud events tied to a single abuse network, representing an exposure of up to $3.2 million."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fraud is most concentrated at the beginning and end of the customer journey, specifically during account creation and withdrawals which accounts for roughly 60% of total fraud exposure. While direct financial losses remain the most visible consequence, operators also report rising compliance costs, customer churn and brand damage as key areas of impact."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bonus Abuse Emerges as the Most Widespread Form of Online Gaming Fraud in North America",
+            "item": "https://cryptocasinomedia.com/press-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6640326",
+    "slug": "bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-2026",
+    "title": "Bonus Abuse Emerges as the Most Widespread Form of Online Gaming Fraud in North America",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bonus",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bonus-abuse-emerges-as-the-most-widespread-form-of-online-gaming-fraud-in-north-america-302705393.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/491370/324390_LexisNexis_Risk_Solutions_Logo_1yHighv1.jpg?p=facebook",
+    "excerpt": "LexisNexis® Risk Solutions today released the results of its first Fraud and Identity Industry Pulse: Online Gaming in North America report, an...",
+    "lede": "Bonus abuse schemes, where fraudsters repeatedly exploit new-account bonuses using synthetic identities, stolen credentials and multiple accounts, are costing operators millions of dollars per year. Global contributory networks detected over 95,000 fraud events tied to a single abuse network, representing an exposure of up to $3.2 million.",
+    "body": [
+      "Bonus abuse schemes, where fraudsters repeatedly exploit new-account bonuses using synthetic identities, stolen credentials and multiple accounts, are costing operators millions of dollars per year. Global contributory networks detected over 95,000 fraud events tied to a single abuse network, representing an exposure of up to $3.2 million.",
+      "Fraud is most concentrated at the beginning and end of the customer journey, specifically during account creation and withdrawals which accounts for roughly 60% of total fraud exposure. While direct financial losses remain the most visible consequence, operators also report rising compliance costs, customer churn and brand damage as key areas of impact.",
+      "\"Bonus abuse has become the gaming industry's version of first-party fraud,\" said Sean Britt, senior director, global gaming markets, LexisNexis Risk Solutions. \"It's organized, repeatable and difficult to detect without multi-layered intelligence. As gaming operators compete for players through incentives and faster onboarding, they must also strengthen their defenses at the point of entry.\"",
+      "Despite mounting threats, the report finds that North American gaming professionals remain focused on frictionless user experiences. Eighty one percent (81%) of respondents said even moderate onboarding friction can drive customers to competitors, prompting increased investment in automated KYC processes and real-time fraud detection tools.",
+      "The study also reveals that data collaboration is an underused yet powerful defense: Only one in five operators currently share fraud intelligence, though those that do report faster detection, fewer false positives and improved customer trust.",
+      "As online gaming operators continue to navigate the dual pressures of delivering seamless player experiences while combating increasingly sophisticated fraud networks, the industry's path forward will depend on smarter, more collaborative defenses. The findings from the report make clear that bonus abuse is not just a financial risk but a structural challenge that demands coordinated action, advanced intelligence and a renewed focus on trust."
+    ]
+  }
+}

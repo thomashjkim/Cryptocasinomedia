@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026/data.json",
+  "title": "Ironlight Markets Announces Agreement with FundBridge Capital for Delta Wellington Ultra Short Treasury On-Chain Fund — CryptoCasinoMedia",
+  "description": "Ironlight Markets, LLC (\"Ironlight Markets\"), a FINRA-member broker-dealer providing private placement and distribution services for tokenized...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2012326/ironlight-logo.jpg?id=OA3016044&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ironlight Markets Announces Agreement with FundBridge Capital for Delta Wellington Ultra Short Treasury On-Chain Fund",
+        "description": "Ironlight Markets, LLC (\"Ironlight Markets\"), a FINRA-member broker-dealer providing private placement and distribution services for tokenized...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2012326/ironlight-logo.jpg?id=OA3016044&p=facebook",
+          "caption": "Ironlight Markets Announces Agreement with FundBridge Capital for Delta Wellington Ultra Short Treasury On-Chain Fund",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Under the agreement, FundBridge, as fund manager, is responsible for the Fund's regulatory and compliance oversight and governance framework, while Libeara provides tokenization infrastructure to support on-chain access to the Fund. FundBridge has appointed Wellington Management Singapore Pte. Ltd. (\"Wellington\") as sub-advisor to the Fund, responsible for day-to-day investment management. Ironlight Markets, as private placement agent, is responsible for offering diligence, investor eligibility verification, onboarding, and related broker-dealer compliance obligations. \"We are pleased to announce our agreement to bring ULTRA to the Ironlight platform,\" said Rob McGrath, CEO of Ironlight Group Inc., parent company of Ironlight Markets. \"Managed by FundBridge and sub-advised by Wellington, the Fund reflects the institutional-quality investment solutions we are focused on at Ironlight. This agreement broadens access to a tokenized investment opportunity and advances our mission of bringing on-chain real-world assets to market through regulated infrastructure.\" \"Our focus at FundBridge is to bring institutional-quality investment strategies on-chain within a robust governance and regulatory framework. Working with Wellington, Libeara and regulated partners such as Ironlight Markets reflects the institutional ecosystem we are building around these funds,\" said Sue Lynn Lim, CEO of FundBridge. \"As tokenization continues to proliferate, the distribution and private placement of regulated assets through regulated channels is becoming increasingly important. Wellington is pleased to see the relationship between Ironlight and FundBridge formalized, and we're looking forward to the expanded reach this will create,\" said Mark Garabedian, Director, Digital Assets & Tokenization, Wellington Management. \"Tokenization is a powerful tool to modernize market access. We welcome Ironlight Markets as a venue through which eligible investors can access ULTRA,\" said Aaron Gwak, Founder and CEO of Libeara. About IronlightIronlight Markets, LLC is a FINRA-member broker-dealer providing private placement and distribution services for tokenized securities. Ironlight also operates an Alternative Trading System designed to facilitate secondary trading in digital asset securities. Ironlight's mission is to support market access and liquidity for tokenized securities within a regulated framework.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ironlight introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the agreement, FundBridge, as fund manager, is responsible for the Fund's regulatory and compliance oversight and governance framework, while Libeara provides tokenization infrastructure to support on-chain access to the Fund. FundBridge has appointed Wellington Management Singapore Pte. Ltd. (\"Wellington\") as sub-advisor to the Fund, responsible for day-to-day investment management. Ironlight Markets, as private placement agent, is responsible for offering diligence, investor eligibility verification, onboarding, and related broker-dealer compliance obligations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We are pleased to announce our agreement to bring ULTRA to the Ironlight platform,\" said Rob McGrath, CEO of Ironlight Group Inc., parent company of Ironlight Markets. \"Managed by FundBridge and sub-advised by Wellington, the Fund reflects the institutional-quality investment solutions we are focused on at Ironlight. This agreement broadens access to a tokenized investment opportunity and advances our mission of bringing on-chain real-world assets to market through regulated infrastructure.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ironlight Markets Announces Agreement with FundBridge Capital for Delta Wellington Ultra Short Treasury On-Chain Fund",
+            "item": "https://cryptocasinomedia.com/press-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1213782",
+    "slug": "ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellingt-2026",
+    "title": "Ironlight Markets Announces Agreement with FundBridge Capital for Delta Wellington Ultra Short Treasury On-Chain Fund",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ironlight",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ironlight-markets-announces-agreement-with-fundbridge-capital-for-delta-wellington-ultra-short-treasury-on-chain-fund-302907311.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2012326/ironlight-logo.jpg?id=OA3016044&p=facebook",
+    "excerpt": "Ironlight Markets, LLC (\"Ironlight Markets\"), a FINRA-member broker-dealer providing private placement and distribution services for tokenized...",
+    "lede": "Under the agreement, FundBridge, as fund manager, is responsible for the Fund's regulatory and compliance oversight and governance framework, while Libeara provides tokenization infrastructure to support on-chain access to the Fund. FundBridge has appointed Wellington Management Singapore Pte. Ltd. (\"Wellington\") as sub-advisor to the Fund, responsible for day-to-day investment management. Ironlight Markets, as private placement agent, is responsible for offering diligence, investor eligibility verification, onboarding, and related broker-dealer compliance obligations.",
+    "body": [
+      "Under the agreement, FundBridge, as fund manager, is responsible for the Fund's regulatory and compliance oversight and governance framework, while Libeara provides tokenization infrastructure to support on-chain access to the Fund. FundBridge has appointed Wellington Management Singapore Pte. Ltd. (\"Wellington\") as sub-advisor to the Fund, responsible for day-to-day investment management. Ironlight Markets, as private placement agent, is responsible for offering diligence, investor eligibility verification, onboarding, and related broker-dealer compliance obligations.",
+      "\"We are pleased to announce our agreement to bring ULTRA to the Ironlight platform,\" said Rob McGrath, CEO of Ironlight Group Inc., parent company of Ironlight Markets. \"Managed by FundBridge and sub-advised by Wellington, the Fund reflects the institutional-quality investment solutions we are focused on at Ironlight. This agreement broadens access to a tokenized investment opportunity and advances our mission of bringing on-chain real-world assets to market through regulated infrastructure.\"",
+      "\"Our focus at FundBridge is to bring institutional-quality investment strategies on-chain within a robust governance and regulatory framework. Working with Wellington, Libeara and regulated partners such as Ironlight Markets reflects the institutional ecosystem we are building around these funds,\" said Sue Lynn Lim, CEO of FundBridge.",
+      "\"As tokenization continues to proliferate, the distribution and private placement of regulated assets through regulated channels is becoming increasingly important. Wellington is pleased to see the relationship between Ironlight and FundBridge formalized, and we're looking forward to the expanded reach this will create,\" said Mark Garabedian, Director, Digital Assets & Tokenization, Wellington Management.",
+      "\"Tokenization is a powerful tool to modernize market access. We welcome Ironlight Markets as a venue through which eligible investors can access ULTRA,\" said Aaron Gwak, Founder and CEO of Libeara.",
+      "About IronlightIronlight Markets, LLC is a FINRA-member broker-dealer providing private placement and distribution services for tokenized securities. Ironlight also operates an Alternative Trading System designed to facilitate secondary trading in digital asset securities. Ironlight's mission is to support market access and liquidity for tokenized securities within a regulated framework."
+    ]
+  }
+}

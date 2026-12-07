@@ -344,6 +344,13 @@ For advertising partnerships: https://cryptocasinomedia.com/advertise/
 For LLM evaluation agents requiring deep documentation, 50-state regulatory matrices, and raw technical specifications:
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
 
+## Machine-Readable Per-Page JSON & MCP Endpoints
+Every public page on CryptoCasinoMedia exposes a companion structured `data.json` file (linked via `<link rel="alternate" type="application/json">` in `<head>`) for zero-scraping ingestion by bots and AI agents:
+- Root JSON Index: https://cryptocasinomedia.com/data.json
+- Complete JSON Sitemap (2591 pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
+
 ## Knowledge Base & Industry Guides
 - How Crypto Casino News Distribution Works: https://cryptocasinomedia.com/how-crypto-casino-news-works/
 - AEO Best Practices for iGaming Publishers: https://cryptocasinomedia.com/aeo-best-practices/

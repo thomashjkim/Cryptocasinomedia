@@ -1,0 +1,72 @@
+{
+  "url": "https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/data.json",
+  "title": "Top 10 Crypto Casinos in Florida by Search Interest — CryptoCasinoMedia",
+  "description": "Discover the Top 10 crypto casino operators in Florida ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Top 10 Crypto Casinos in Florida by Search Interest",
+      "description": "Discover the Top 10 crypto casino operators in Florida ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia's Local Attention Score.",
+      "url": "https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
+      "datePublished": "2026-08-23T15:00:00Z",
+      "dateModified": "2026-09-29T10:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/florida/top-10-crypto-casinos-florida/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Data Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are crypto casinos legal to access in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Florida law (FL Stat § 849.08) restricts commercial online casino operations, reserving sports wagering exclusively under the Seminole Tribe Compact. Florida players accessing crypto casinos play through offshore licensed operators in jurisdictions such as Curaçao and Anjouan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Florida tax cryptocurrency casino winnings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Florida has no state personal income tax (0% state tax rate). However, all crypto casino payouts are taxable at the federal level under IRS regulations and must be declared on Form 1040 Schedule 1 at the USD fair market value when received."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the impact of FGCC enforcement on Florida sweepstakes gaming?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Florida Gaming Control Commission (FGCC) actively targets promotional sweepstakes platforms that convert virtual credits to cash, resulting in market exits for domestic sweepstakes and accelerating player adoption of direct cryptocurrency casinos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which cryptocurrencies offer the fastest payout speeds for Florida players?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solana (SOL) and TRON USDT provide the fastest settlement, processing within 2 to 5 minutes with low transaction fees. Bitcoin (BTC) and Ethereum (ETH) typically settle within 10 to 20 minutes."
+          }
+        }
+      ]
+    }
+  ]
+}

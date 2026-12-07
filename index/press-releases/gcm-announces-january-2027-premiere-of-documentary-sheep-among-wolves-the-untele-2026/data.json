@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026/data.json",
+  "title": "GCM Announces January 2027 Premiere of Documentary \"SHEEP AMONG WOLVES: The Untelevised Revolution\" — CryptoCasinoMedia",
+  "description": "In one of the world's most contested regions, a Palestinian disciple agrees to speak on camera while his persecutors still threaten his life....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038943/Global-Catalytic-Ministries-Retro-style-poster.jpg?id=OA3089010",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GCM Announces January 2027 Premiere of Documentary \"SHEEP AMONG WOLVES: The Untelevised Revolution\"",
+        "description": "In one of the world's most contested regions, a Palestinian disciple agrees to speak on camera while his persecutors still threaten his life....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038943/Global-Catalytic-Ministries-Retro-style-poster.jpg?id=OA3089010",
+          "caption": "GCM Announces January 2027 Premiere of Documentary \"SHEEP AMONG WOLVES: The Untelevised Revolution\"",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Siku is the internationally recognized artist and theologian behind The Manga Bible. His work inspired Jonathan Roumie, who portrays Jesus in The Chosen&nbsp;and interviewed him for an Amazon special. Yet he is troubled by the Church's response to global chaos. \"I started wondering whether I'd become really good at doing church… without necessarily doing God's business,\"&nbsp;Siku says. He fears the Church has lost its salt. His search reaches audiences after recent U.S. elections, with America involved in the war between Iran and Israel. Anxieties about AI, power outages, inflation and job insecurity carry uncertainty into daily life. Are we on the brink of WW3? The questions driving Siku's journey have become the questions facing his audience. By December 2023, more than 1.5 million combined views had been reported for the first two films. Volume II revealed Global Catalytic Ministries' Iranian disciples and leaders within an underground movement largely led by women, described in the film as the world's fastest-growing Church. Volume I asked, \"What is your price?\"&nbsp;Volume II warned, \"Converts run when the fire comes. Disciples don't.\"&nbsp;Now director Mike Patino invites Siku beyond Iran to discover what that conviction looks like when the fire reaches closer to home, and why joy survives where following Jesus costs so much. The journey takes him through Britain, Egypt, Syria, Israel and Mecca, with two filming locations withheld for security. Each encounter brings the question of trust into another part of ordinary life.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has GCM introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Siku is the internationally recognized artist and theologian behind The Manga Bible. His work inspired Jonathan Roumie, who portrays Jesus in The Chosen&nbsp;and interviewed him for an Amazon special. Yet he is troubled by the Church's response to global chaos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"I started wondering whether I'd become really good at doing church… without necessarily doing God's business,\"&nbsp;Siku says. He fears the Church has lost its salt."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GCM Announces January 2027 Premiere of Documentary \"SHEEP AMONG WOLVES: The Untelevised Revolution\"",
+            "item": "https://cryptocasinomedia.com/press-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2025275",
+    "slug": "gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untele-2026",
+    "title": "GCM Announces January 2027 Premiere of Documentary \"SHEEP AMONG WOLVES: The Untelevised Revolution\"",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "GCM",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/gcm-announces-january-2027-premiere-of-documentary-sheep-among-wolves-the-untelevised-revolution-302944933.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038943/Global-Catalytic-Ministries-Retro-style-poster.jpg?id=OA3089010",
+    "excerpt": "In one of the world's most contested regions, a Palestinian disciple agrees to speak on camera while his persecutors still threaten his life....",
+    "lede": "Siku is the internationally recognized artist and theologian behind The Manga Bible. His work inspired Jonathan Roumie, who portrays Jesus in The Chosen&nbsp;and interviewed him for an Amazon special. Yet he is troubled by the Church's response to global chaos.",
+    "body": [
+      "Siku is the internationally recognized artist and theologian behind The Manga Bible. His work inspired Jonathan Roumie, who portrays Jesus in The Chosen&nbsp;and interviewed him for an Amazon special. Yet he is troubled by the Church's response to global chaos.",
+      "\"I started wondering whether I'd become really good at doing church… without necessarily doing God's business,\"&nbsp;Siku says. He fears the Church has lost its salt.",
+      "His search reaches audiences after recent U.S. elections, with America involved in the war between Iran and Israel. Anxieties about AI, power outages, inflation and job insecurity carry uncertainty into daily life. Are we on the brink of WW3? The questions driving Siku's journey have become the questions facing his audience.",
+      "By December 2023, more than 1.5 million combined views had been reported for the first two films. Volume II revealed Global Catalytic Ministries' Iranian disciples and leaders within an underground movement largely led by women, described in the film as the world's fastest-growing Church.",
+      "Volume I asked, \"What is your price?\"&nbsp;Volume II warned, \"Converts run when the fire comes. Disciples don't.\"&nbsp;Now director Mike Patino invites Siku beyond Iran to discover what that conviction looks like when the fire reaches closer to home, and why joy survives where following Jesus costs so much.",
+      "The journey takes him through Britain, Egypt, Syria, Israel and Mecca, with two filming locations withheld for security. Each encounter brings the question of trust into another part of ordinary life."
+    ]
+  }
+}

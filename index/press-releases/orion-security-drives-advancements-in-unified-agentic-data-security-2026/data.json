@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/orion-security-drives-advancements-in-unified-agentic-data-security-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/orion-security-drives-advancements-in-unified-agentic-data-security-2026/data.json",
+  "title": "ORION Security Drives Advancements in Unified, Agentic Data Security — CryptoCasinoMedia",
+  "description": "ORION Security, the only unified, agentic data security platform, today shared new capabilities that bring data security posture management...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1962848/Orion-Logo-1-1.jpg?id=OA3082227&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/orion-security-drives-advancements-in-unified-agentic-data-security-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ORION Security Drives Advancements in Unified, Agentic Data Security",
+        "description": "ORION Security, the only unified, agentic data security platform, today shared new capabilities that bring data security posture management...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/orion-security-drives-advancements-in-unified-agentic-data-security-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1962848/Orion-Logo-1-1.jpg?id=OA3082227&p=facebook",
+          "caption": "ORION Security Drives Advancements in Unified, Agentic Data Security",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Latest release integrates posture context with data loss prevention to consolidate enterprise data security. ORION Security protects sensitive data across every surface where it moves, from endpoints, browsers, and email to SaaS applications, AI tools, and agents from OpenAI, Anthropic,and Microsoft. Behind that coverage its proprietary AI analysis engine connects ORION Security LLM-based classification with lineage, identity, business context, and details from posture tools, giving security teams one complete picture of their data as it passes between people, applications, and automated processes. Rather than matching content against rules and policies written in advance, the ORION platform learns how the business works. Like a team of 100 experienced DLP analysts, it weighs what the data is and the intent behind each movement, then acts on a verdict, from a warning to a block, with no months of policy work up front. Deterministic policies can be used to complement ORION intelligence for the explicit controls organizations need to enforce, and both run in real time, so people keep working and security teams keep pace with the speed of data. \"Knowing what a file contains is only half the answer. The other half is understanding why it is moving, who is moving it, and the potential risk of where it is moving,\" said Jonathan Kreiner, co-founder and CTO of ORION Security. \"A file can move from a cloud store to a laptop to an AI assistant in seconds, and a growing share of moving data is made by agents, not people. That is why we brought classification, identity, and lineage together in one place. It lets us follow the data and take informed action to protect it.\" ORION Security already works with more than 60 tools across identity, device management, cloud, SaaS, collaboration, code, and AI, from CrowdStrike Falcon and Sentra, to Microsoft Purview and Claude. Recent advances deepen those connections: Sentra classifications inform investigations and policies, while ORION classifications flow back into Microsoft Purview as sensitivity labels. ORION Security puts mature posture programs to work by carrying existing classifications into protection policies, while adding its own data classifications as data moves to address potential coverage gaps as the business changes. ORION Security coverage continues to expand, now supporting more ways data may leave a device, including additional sharing methods such as Apple AirDrop and command-line uploads. Identity context through JumpCloud ties device activity to the people behind it, and analysts can see the exact reason why a file is labeled \"sensitive\" so verdicts are even easier to verify and trust.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ORION introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Latest release integrates posture context with data loss prevention to consolidate enterprise data security."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ORION Security protects sensitive data across every surface where it moves, from endpoints, browsers, and email to SaaS applications, AI tools, and agents from OpenAI, Anthropic,and Microsoft. Behind that coverage its proprietary AI analysis engine connects ORION Security LLM-based classification with lineage, identity, business context, and details from posture tools, giving security teams one complete picture of their data as it passes between people, applications, and automated processes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ORION Security Drives Advancements in Unified, Agentic Data Security",
+            "item": "https://cryptocasinomedia.com/press-releases/orion-security-drives-advancements-in-unified-agentic-data-security-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2962720",
+    "slug": "orion-security-drives-advancements-in-unified-agentic-data-security-2026",
+    "title": "ORION Security Drives Advancements in Unified, Agentic Data Security",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ORION",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/orion-security-drives-advancements-in-unified-agentic-data-security-302941557.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1962848/Orion-Logo-1-1.jpg?id=OA3082227&p=facebook",
+    "excerpt": "ORION Security, the only unified, agentic data security platform, today shared new capabilities that bring data security posture management...",
+    "lede": "Latest release integrates posture context with data loss prevention to consolidate enterprise data security.",
+    "body": [
+      "Latest release integrates posture context with data loss prevention to consolidate enterprise data security.",
+      "ORION Security protects sensitive data across every surface where it moves, from endpoints, browsers, and email to SaaS applications, AI tools, and agents from OpenAI, Anthropic,and Microsoft. Behind that coverage its proprietary AI analysis engine connects ORION Security LLM-based classification with lineage, identity, business context, and details from posture tools, giving security teams one complete picture of their data as it passes between people, applications, and automated processes.",
+      "Rather than matching content against rules and policies written in advance, the ORION platform learns how the business works. Like a team of 100 experienced DLP analysts, it weighs what the data is and the intent behind each movement, then acts on a verdict, from a warning to a block, with no months of policy work up front. Deterministic policies can be used to complement ORION intelligence for the explicit controls organizations need to enforce, and both run in real time, so people keep working and security teams keep pace with the speed of data.",
+      "\"Knowing what a file contains is only half the answer. The other half is understanding why it is moving, who is moving it, and the potential risk of where it is moving,\" said Jonathan Kreiner, co-founder and CTO of ORION Security. \"A file can move from a cloud store to a laptop to an AI assistant in seconds, and a growing share of moving data is made by agents, not people. That is why we brought classification, identity, and lineage together in one place. It lets us follow the data and take informed action to protect it.\"",
+      "ORION Security already works with more than 60 tools across identity, device management, cloud, SaaS, collaboration, code, and AI, from CrowdStrike Falcon and Sentra, to Microsoft Purview and Claude. Recent advances deepen those connections: Sentra classifications inform investigations and policies, while ORION classifications flow back into Microsoft Purview as sensitivity labels. ORION Security puts mature posture programs to work by carrying existing classifications into protection policies, while adding its own data classifications as data moves to address potential coverage gaps as the business changes.",
+      "ORION Security coverage continues to expand, now supporting more ways data may leave a device, including additional sharing methods such as Apple AirDrop and command-line uploads. Identity context through JumpCloud ties device activity to the people behind it, and analysts can see the exact reason why a file is labeled \"sensitive\" so verdicts are even easier to verify and trust."
+    ]
+  }
+}

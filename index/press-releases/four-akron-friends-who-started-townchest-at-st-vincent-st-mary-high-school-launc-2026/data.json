@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026/data.json",
+  "title": "Four Akron Friends Who Started Townchest® at St. Vincent-St. Mary High School Launch an Award-Winning Nationwide Marketplace That Turns Everyday Shopping Into School Funding — CryptoCasinoMedia",
+  "description": "Townchest®, the \"Shopping for Good\" marketplace, today announced its nationwide launch. Akron natives Fiona Gaffney, Christian Wierzbicki, Nick...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041448/IMG_8032.jpg?id=OA3096327&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Four Akron Friends Who Started Townchest® at St. Vincent-St. Mary High School Launch an Award-Winning Nationwide Marketplace That Turns Everyday Shopping Into School Funding",
+        "description": "Townchest®, the \"Shopping for Good\" marketplace, today announced its nationwide launch. Akron natives Fiona Gaffney, Christian Wierzbicki, Nick...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041448/IMG_8032.jpg?id=OA3096327&p=facebook",
+          "caption": "Four Akron Friends Who Started Townchest® at St. Vincent-St. Mary High School Launch an Award-Winning Nationwide Marketplace That Turns Everyday Shopping Into School Funding",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Free school storefronts send 50% of Townchest's profits from each purchase to the school the shopper picks \"We grew up watching our schools and teams scramble for every dollar,\" said Christian Wierzbicki, co-founder of Townchest. \"We wanted a way for a community to support its school without anyone having to sell anything. You buy what you were going to buy anyway, and your school gets paid.\" Townchest already supports more than 135,000 school storefronts and is expanding to additional educational and nonprofit organizations nationwide. Award-winning technologyIn 2026, Townchest received the Mirakl Agents of Change Award at the Mirakl Summit in New York City, where fellow honorees included Ulta Beauty, Best Buy and Cotopaxi. Townchest runs on the Mirakl Dropship Platform, which lets it onboard vendors quickly and push one consistent catalog to thousands of school storefronts. \"For us, impact looks like empowering our customers to support their local schools and communities,\" said Fiona Gaffney, co-founder and Director of Product Development at Townchest. \"It's a simple concept: raise funds year-round without fundraising,\" said Alan Gaffney, CEO of Townchest. \"Everyday shopping and holiday shopping on Townchest can both benefit local schools and communities.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Four introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free school storefronts send 50% of Townchest's profits from each purchase to the school the shopper picks"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We grew up watching our schools and teams scramble for every dollar,\" said Christian Wierzbicki, co-founder of Townchest. \"We wanted a way for a community to support its school without anyone having to sell anything. You buy what you were going to buy anyway, and your school gets paid.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Four Akron Friends Who Started Townchest® at St. Vincent-St. Mary High School Launch an Award-Winning Nationwide Marketplace That Turns Everyday Shopping Into School Funding",
+            "item": "https://cryptocasinomedia.com/press-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9790515",
+    "slug": "four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launc-2026",
+    "title": "Four Akron Friends Who Started Townchest® at St. Vincent-St. Mary High School Launch an Award-Winning Nationwide Marketplace That Turns Everyday Shopping Into School Funding",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Four",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/four-akron-friends-who-started-townchest-at-st-vincent-st-mary-high-school-launch-an-award-winning-nationwide-marketplace-that-turns-everyday-shopping-into-school-funding-302948320.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041448/IMG_8032.jpg?id=OA3096327&p=facebook",
+    "excerpt": "Townchest®, the \"Shopping for Good\" marketplace, today announced its nationwide launch. Akron natives Fiona Gaffney, Christian Wierzbicki, Nick...",
+    "lede": "Free school storefronts send 50% of Townchest's profits from each purchase to the school the shopper picks",
+    "body": [
+      "Free school storefronts send 50% of Townchest's profits from each purchase to the school the shopper picks",
+      "\"We grew up watching our schools and teams scramble for every dollar,\" said Christian Wierzbicki, co-founder of Townchest. \"We wanted a way for a community to support its school without anyone having to sell anything. You buy what you were going to buy anyway, and your school gets paid.\"",
+      "Townchest already supports more than 135,000 school storefronts and is expanding to additional educational and nonprofit organizations nationwide.",
+      "Award-winning technologyIn 2026, Townchest received the Mirakl Agents of Change Award at the Mirakl Summit in New York City, where fellow honorees included Ulta Beauty, Best Buy and Cotopaxi. Townchest runs on the Mirakl Dropship Platform, which lets it onboard vendors quickly and push one consistent catalog to thousands of school storefronts.",
+      "\"For us, impact looks like empowering our customers to support their local schools and communities,\" said Fiona Gaffney, co-founder and Director of Product Development at Townchest.",
+      "\"It's a simple concept: raise funds year-round without fundraising,\" said Alan Gaffney, CEO of Townchest. \"Everyday shopping and holiday shopping on Townchest can both benefit local schools and communities.\""
+    ]
+  }
+}

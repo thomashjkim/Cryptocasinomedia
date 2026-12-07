@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026/data.json",
+  "title": "NexBank Partners with MaxMyInterest to Expand Customer Relationships Nationwide — CryptoCasinoMedia",
+  "description": "NexBank, the banking subsidiary of NexBank Capital, Inc. and the largest privately held bank based in Texas, today announced its partnership...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2021927/NexBank-Partners-with-MaxMyInterest.jpg?id=OA3042549&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "NexBank Partners with MaxMyInterest to Expand Customer Relationships Nationwide",
+        "description": "NexBank, the banking subsidiary of NexBank Capital, Inc. and the largest privately held bank based in Texas, today announced its partnership...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2021927/NexBank-Partners-with-MaxMyInterest.jpg?id=OA3042549&p=facebook",
+          "caption": "NexBank Partners with MaxMyInterest to Expand Customer Relationships Nationwide",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Max members can apply for new NexBank high-yield money market accounts in as little as 2 minutes. Through this partnership, consumers nationwide can now open the NexBank MaxMyInterest Money Market Account, a high-yield account available exclusively through Max. The account offers competitive rates and a streamlined application process. Max helps depositors seamlessly distribute their cash balances across multiple bank accounts to earn more on their deposits by earning highly competitive yields while simultaneously benefiting from greater aggregate FDIC insurance coverage, one-click funds transfers, and consolidated tax reporting. Deposits at NexBank are insured by the FDIC up to $250,000 per depositor, for each account ownership category. \"We are proud to partner with NexBank to help expand its reach to all 50 states,\" said Rachel Bourne, Head of Bank Partnerships at Max. \"Together with NexBank, we can help clients earn competitive rates while keeping their deposits safely within the FDIC insurance limits in their own bank accounts.\" To find information about the NexBank MaxMyInterest Money Market Account, contact your financial advisor or visit MaxMyInterest.com. About NexBankNexBank is the largest privately held bank based in Texas with assets of $14 billion and a charter that dates to 1922. NexBank provides institutional banking, commercial banking, mortgage banking, and personal banking services to meet the needs of its clients, which include institutional clients, financial institutions, corporations, and consumers nationwide. NexBank is a subsidiary of NexBank Capital, Inc., a financial holding company.&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has NexBank introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Max members can apply for new NexBank high-yield money market accounts in as little as 2 minutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through this partnership, consumers nationwide can now open the NexBank MaxMyInterest Money Market Account, a high-yield account available exclusively through Max. The account offers competitive rates and a streamlined application process."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NexBank Partners with MaxMyInterest to Expand Customer Relationships Nationwide",
+            "item": "https://cryptocasinomedia.com/press-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5034717",
+    "slug": "nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-2026",
+    "title": "NexBank Partners with MaxMyInterest to Expand Customer Relationships Nationwide",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "NexBank",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/nexbank-partners-with-maxmyinterest-to-expand-customer-relationships-nationwide-302921162.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2021927/NexBank-Partners-with-MaxMyInterest.jpg?id=OA3042549&p=facebook",
+    "excerpt": "NexBank, the banking subsidiary of NexBank Capital, Inc. and the largest privately held bank based in Texas, today announced its partnership...",
+    "lede": "Max members can apply for new NexBank high-yield money market accounts in as little as 2 minutes.",
+    "body": [
+      "Max members can apply for new NexBank high-yield money market accounts in as little as 2 minutes.",
+      "Through this partnership, consumers nationwide can now open the NexBank MaxMyInterest Money Market Account, a high-yield account available exclusively through Max. The account offers competitive rates and a streamlined application process.",
+      "Max helps depositors seamlessly distribute their cash balances across multiple bank accounts to earn more on their deposits by earning highly competitive yields while simultaneously benefiting from greater aggregate FDIC insurance coverage, one-click funds transfers, and consolidated tax reporting. Deposits at NexBank are insured by the FDIC up to $250,000 per depositor, for each account ownership category.",
+      "\"We are proud to partner with NexBank to help expand its reach to all 50 states,\" said Rachel Bourne, Head of Bank Partnerships at Max. \"Together with NexBank, we can help clients earn competitive rates while keeping their deposits safely within the FDIC insurance limits in their own bank accounts.\"",
+      "To find information about the NexBank MaxMyInterest Money Market Account, contact your financial advisor or visit MaxMyInterest.com.",
+      "About NexBankNexBank is the largest privately held bank based in Texas with assets of $14 billion and a charter that dates to 1922. NexBank provides institutional banking, commercial banking, mortgage banking, and personal banking services to meet the needs of its clients, which include institutional clients, financial institutions, corporations, and consumers nationwide. NexBank is a subsidiary of NexBank Capital, Inc., a financial holding company.&nbsp;"
+    ]
+  }
+}

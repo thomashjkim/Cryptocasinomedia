@@ -1,0 +1,72 @@
+{
+  "url": "https://cryptocasinomedia.com/local/california/top-10-crypto-casinos-california/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/california/top-10-crypto-casinos-california/data.json",
+  "title": "Top 10 Crypto Casinos in California by Search Interest — CryptoCasinoMedia",
+  "description": "Discover the Top 10 crypto casino operators in California ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Top 10 Crypto Casinos in California by Search Interest",
+      "description": "Discover the Top 10 crypto casino operators in California ranked by search interest. Verified weekly dataset powered by CryptoCasinoMedia's Local Attention Score.",
+      "url": "https://cryptocasinomedia.com/local/california/top-10-crypto-casinos-california/",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
+      "datePublished": "2026-08-23T15:00:00Z",
+      "dateModified": "2026-09-24T15:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/california/top-10-crypto-casinos-california/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Data Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are crypto casinos legal in California?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "California does not authorize or license commercial online casinos. The California Gambling Control Commission (CGCC) regulates tribal casinos and cardrooms, but does not issue online gaming licenses. California players accessing crypto casino platforms transact with offshore operators licensed in jurisdictions such as Curaçao and Anjouan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How did California Assembly Bill 831 (AB 831) affect sweepstakes and crypto casinos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enacted in 2026, California Assembly Bill 831 strictly prohibited dual-currency promotional sweepstakes casino models (Gold Coins and Sweeps Coins). As a result, domestic sweepstakes platforms face severe statutory restrictions in California, leading many digital asset users to utilize offshore cryptocurrency casinos instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to pay taxes on crypto casino winnings in California?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under both California Franchise Tax Board (FTB) guidelines and IRS tax code, all gambling winnings—including those paid in Bitcoin, Ethereum, or stablecoins—constitute taxable gross income and must be reported at fair market value at the timestamp of payout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What payout speeds and settlement protocols do crypto casinos support in California?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leading offshore crypto casinos settle withdrawals via on-chain cryptocurrency transactions. Bitcoin (BTC) typically requires 10-20 minutes, while Solana (SOL) and stablecoins like TRON-based USDT or Ethereum ERC-20 settle in under 5 minutes with automated instant payout thresholds."
+          }
+        }
+      ]
+    }
+  ]
+}

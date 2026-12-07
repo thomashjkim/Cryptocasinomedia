@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/data.json",
+  "title": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders — CryptoCasinoMedia",
+  "description": "Veridian Credit Union has earned a 5-Star rating in the new Bankrate Star Rating for mortgage lenders. The consumer financial services company...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+        "description": "Veridian Credit Union has earned a 5-Star rating in the new Bankrate Star Rating for mortgage lenders. The consumer financial services company...",
+        "datePublished": "2026-12-05T14:00:00Z",
+        "dateModified": "2026-12-05T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026.jpg?v=3",
+          "caption": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "Veridian is among 169 of nearly 2,000 mortgage lenders nationwide to earn Bankrate's highest rating WATERLOO, Iowa, Dec. 4, 2026 /PRNewswire/ -- Veridian Credit Union has earned a 5-Star rating&nbsp;in the new Bankrate Star Rating&nbsp;for mortgage lenders. The consumer financial services company and personal finance website launched the new rating system to help consumers see \"what a lender charges and how it treats borrowers before you sign.\" Bankrate evaluated nearly 2,000 mortgage lenders nationwide based on pricing and consumer performance. Only 169 earned a 5-Star overall&nbsp;rating, the highest distinction available. \"Homebuyers deserve to know they're getting a competitive rate from a lender they can trust,\" said Kara VanWert, Veridian's chief lending officer. \"We're honored to receive Bankrate's highest rating because it reflects our work to make homeownership more affordable and offer the support homebuyers need to make financial decisions with confidence.\" To earn five stars, lenders must beat the market's typical rate on nine out of every 10 loans, measured against a fixed national standard, and have no Consumer Financial Protection Bureau complaints on file. Bankrate Star Ratings are independent, and lenders cannot pay for or influence their scores. \"A 5-Star rating is an impressive achievement of excellence,\" said Brendan Chair, Bankrate's chief commercial officer. \"Only 169 lenders out of the nearly 2,000 entities we reviewed received this distinction.\"",
+        "dateline": "NEW YORK, Dec. 05, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veridian is among 169 of nearly 2,000 mortgage lenders nationwide to earn Bankrate's highest rating"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WATERLOO, Iowa, Dec. 4, 2026 /PRNewswire/ -- Veridian Credit Union has earned a 5-Star rating&nbsp;in the new Bankrate Star Rating&nbsp;for mortgage lenders. The consumer financial services company and personal finance website launched the new rating system to help consumers see \"what a lender charges and how it treats borrowers before you sign.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+            "item": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-299-veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026",
+    "slug": "veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026",
+    "title": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+    "publishedAt": "2026-12-05T14:00:00Z",
+    "modifiedAt": "2026-12-05T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 05, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026.jpg?v=3",
+    "excerpt": "Veridian Credit Union has earned a 5-Star rating in the new Bankrate Star Rating for mortgage lenders. The consumer financial services company...",
+    "lede": "Veridian is among 169 of nearly 2,000 mortgage lenders nationwide to earn Bankrate's highest rating",
+    "body": [
+      "Veridian is among 169 of nearly 2,000 mortgage lenders nationwide to earn Bankrate's highest rating",
+      "WATERLOO, Iowa, Dec. 4, 2026 /PRNewswire/ -- Veridian Credit Union has earned a 5-Star rating&nbsp;in the new Bankrate Star Rating&nbsp;for mortgage lenders. The consumer financial services company and personal finance website launched the new rating system to help consumers see \"what a lender charges and how it treats borrowers before you sign.\"",
+      "Bankrate evaluated nearly 2,000 mortgage lenders nationwide based on pricing and consumer performance. Only 169 earned a 5-Star overall&nbsp;rating, the highest distinction available.",
+      "\"Homebuyers deserve to know they're getting a competitive rate from a lender they can trust,\" said Kara VanWert, Veridian's chief lending officer. \"We're honored to receive Bankrate's highest rating because it reflects our work to make homeownership more affordable and offer the support homebuyers need to make financial decisions with confidence.\"",
+      "To earn five stars, lenders must beat the market's typical rate on nine out of every 10 loans, measured against a fixed national standard, and have no Consumer Financial Protection Bureau complaints on file. Bankrate Star Ratings are independent, and lenders cannot pay for or influence their scores.",
+      "\"A 5-Star rating is an impressive achievement of excellence,\" said Brendan Chair, Bankrate's chief commercial officer. \"Only 169 lenders out of the nearly 2,000 entities we reviewed received this distinction.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/corteva-and-inari-reach-settlement-agreement-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/corteva-and-inari-reach-settlement-agreement-2026/data.json",
+  "title": "Corteva and Inari Reach Settlement Agreement — CryptoCasinoMedia",
+  "description": "Corteva, Inc. (NYSE: CTVA) and Inari, the SEEDesign™ company, announced they have reached a confidential settlement agreement to resolve the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1169031/Corteva-Logo.jpg?id=OA2972733&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/corteva-and-inari-reach-settlement-agreement-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Corteva and Inari Reach Settlement Agreement",
+        "description": "Corteva, Inc. (NYSE: CTVA) and Inari, the SEEDesign™ company, announced they have reached a confidential settlement agreement to resolve the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/corteva-and-inari-reach-settlement-agreement-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1169031/Corteva-Logo.jpg?id=OA2972733&p=facebook",
+          "caption": "Corteva and Inari Reach Settlement Agreement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Global patent and plant variety protection systems that protect agricultural innovation help promote continued investment, competition and collaboration in the development of improved seed products that benefit farmers. Patent depositories and their procedures on access to biological material serve an important function as part of these systems. The rulings in this case reinforce applicable rights with respect to seed deposits. Corteva and Inari agree that it is important to abide by applicable patent and other laws and contracts relating to deposited materials.&nbsp; The case is Corteva Agriscience LLC, Pioneer Hi-Bred International, Inc., and Agrigenetics, Inc. v. Inari Agriculture, Inc. and Inari Agriculture NV, C.A. No. 23-1059 (JFM). Corteva, Inc. (NYSE: CTVA) is a global pure-play agriculture company that combines industry-leading innovation, high-touch customer engagement and operational execution to profitably deliver solutions for the world's most pressing agriculture challenges. Corteva generates advantaged market preference through its unique distribution strategy, together with its balanced and globally diverse mix of seed, crop protection, and digital products and services. With some of the most recognized brands in agriculture and a technology pipeline well positioned to drive growth, the company is committed to maximizing productivity for farmers, while working with stakeholders throughout the food system as it fulfills its promise to enrich the lives of those who produce and those who consume, ensuring progress for generations to come. More information can be found at www.corteva.com. Corteva, Inc. (NYSE: CTVA) announced today that Vylor Inc., a Delaware corporation and its wholly owned subsidiary (\"Vylor\"), has extended the... Corteva (NYSE: CTVA) today announced that the U.S. Securities and Exchange Commission has declared effective Vylor's Registration Statement on Form...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Corteva introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Global patent and plant variety protection systems that protect agricultural innovation help promote continued investment, competition and collaboration in the development of improved seed products that benefit farmers. Patent depositories and their procedures on access to biological material serve an important function as part of these systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rulings in this case reinforce applicable rights with respect to seed deposits. Corteva and Inari agree that it is important to abide by applicable patent and other laws and contracts relating to deposited materials.&nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Corteva and Inari Reach Settlement Agreement",
+            "item": "https://cryptocasinomedia.com/press-releases/corteva-and-inari-reach-settlement-agreement-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-960219",
+    "slug": "corteva-and-inari-reach-settlement-agreement-2026",
+    "title": "Corteva and Inari Reach Settlement Agreement",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Corteva",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/corteva-and-inari-reach-settlement-agreement-302891705.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1169031/Corteva-Logo.jpg?id=OA2972733&p=facebook",
+    "excerpt": "Corteva, Inc. (NYSE: CTVA) and Inari, the SEEDesign™ company, announced they have reached a confidential settlement agreement to resolve the...",
+    "lede": "Global patent and plant variety protection systems that protect agricultural innovation help promote continued investment, competition and collaboration in the development of improved seed products that benefit farmers. Patent depositories and their procedures on access to biological material serve an important function as part of these systems.",
+    "body": [
+      "Global patent and plant variety protection systems that protect agricultural innovation help promote continued investment, competition and collaboration in the development of improved seed products that benefit farmers. Patent depositories and their procedures on access to biological material serve an important function as part of these systems.",
+      "The rulings in this case reinforce applicable rights with respect to seed deposits. Corteva and Inari agree that it is important to abide by applicable patent and other laws and contracts relating to deposited materials.&nbsp;",
+      "The case is Corteva Agriscience LLC, Pioneer Hi-Bred International, Inc., and Agrigenetics, Inc. v. Inari Agriculture, Inc. and Inari Agriculture NV, C.A. No. 23-1059 (JFM).",
+      "Corteva, Inc. (NYSE: CTVA) is a global pure-play agriculture company that combines industry-leading innovation, high-touch customer engagement and operational execution to profitably deliver solutions for the world's most pressing agriculture challenges. Corteva generates advantaged market preference through its unique distribution strategy, together with its balanced and globally diverse mix of seed, crop protection, and digital products and services. With some of the most recognized brands in agriculture and a technology pipeline well positioned to drive growth, the company is committed to maximizing productivity for farmers, while working with stakeholders throughout the food system as it fulfills its promise to enrich the lives of those who produce and those who consume, ensuring progress for generations to come. More information can be found at www.corteva.com.",
+      "Corteva, Inc. (NYSE: CTVA) announced today that Vylor Inc., a Delaware corporation and its wholly owned subsidiary (\"Vylor\"), has extended the...",
+      "Corteva (NYSE: CTVA) today announced that the U.S. Securities and Exchange Commission has declared effective Vylor's Registration Statement on Form..."
+    ]
+  }
+}

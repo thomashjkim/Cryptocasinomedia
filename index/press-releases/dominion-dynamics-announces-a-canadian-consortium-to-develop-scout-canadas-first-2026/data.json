@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026/data.json",
+  "title": "Dominion Dynamics announces a Canadian consortium to develop Scout, Canada's first Autonomous Collaborative Platform — CryptoCasinoMedia",
+  "description": "Dominion Dynamics has brought together an initial group of Canadian companies to support Dominion Scout, an Autonomous Collaborative Platform...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2040246/Dominion-Dynamics-Dominion-Dynamics-announces-a-Canadian-consort.jpg?id=OA3092832&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dominion Dynamics announces a Canadian consortium to develop Scout, Canada's first Autonomous Collaborative Platform",
+        "description": "Dominion Dynamics has brought together an initial group of Canadian companies to support Dominion Scout, an Autonomous Collaborative Platform...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2040246/Dominion-Dynamics-Dominion-Dynamics-announces-a-Canadian-consort.jpg?id=OA3092832&p=facebook",
+          "caption": "Dominion Dynamics announces a Canadian consortium to develop Scout, Canada's first Autonomous Collaborative Platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Led by Dominion, 12 companies will form a Canadian-centred supply chain to advance autonomous aerospace in Canada \"The next generation of military aircraft will evolve at the speed of software. Canada has a chance to build that generation here,\" said Eliot Pence, founder and CEO of Dominion Dynamics. \"That's why we're bringing Canadian aerospace companies together around Scout. We want to give Canada's Air Force a capability it can keep adapting at home and give Canadian companies a stake in an industry the rest of the world is racing to build.\" The first round of development partners includes RTX's Pratt & Whitney Canada, Telesat, Thales Canada, Top Aces, ITPS Canada, PV Labs, SRC Can, Altitude Aerospace, Groupe DCM, HSB Solutions, North Aircraft Industries, and RAMPF Composite Solutions. The Canadian consortium brings together expertise in aircraft structures and composites, landing gear, avionics and flight controls, engines, sensors and secure communications. Its capabilities also offer flight testing, training, maintenance and long-term fleet management. Anchoring Scout's supply chain around Canadian suppliers puts domestic expertise at the centre of Scout's development, connects domestic suppliers to a rapidly growing defence market, and makes the thousands of jobs in these sectors more resilient. Specialized suppliers from NATO countries will also complement the Canadian industrial base. \"We're developing Scout with homegrown talent who know how to build aircraft, test them and keep them flying. Their expertise is shaping Scout's design from day one,\" said Benoit Breault, Senior Vice President of Aerospace Engineering at Dominion Dynamics. \"Canadian capability is at the heart of Scout and its supply chain.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Dominion introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Led by Dominion, 12 companies will form a Canadian-centred supply chain to advance autonomous aerospace in Canada"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"The next generation of military aircraft will evolve at the speed of software. Canada has a chance to build that generation here,\" said Eliot Pence, founder and CEO of Dominion Dynamics. \"That's why we're bringing Canadian aerospace companies together around Scout. We want to give Canada's Air Force a capability it can keep adapting at home and give Canadian companies a stake in an industry the rest of the world is racing to build.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dominion Dynamics announces a Canadian consortium to develop Scout, Canada's first Autonomous Collaborative Platform",
+            "item": "https://cryptocasinomedia.com/press-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9872441",
+    "slug": "dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-2026",
+    "title": "Dominion Dynamics announces a Canadian consortium to develop Scout, Canada's first Autonomous Collaborative Platform",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Dominion",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/dominion-dynamics-announces-a-canadian-consortium-to-develop-scout-canadas-first-autonomous-collaborative-platform-302946489.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2040246/Dominion-Dynamics-Dominion-Dynamics-announces-a-Canadian-consort.jpg?id=OA3092832&p=facebook",
+    "excerpt": "Dominion Dynamics has brought together an initial group of Canadian companies to support Dominion Scout, an Autonomous Collaborative Platform...",
+    "lede": "Led by Dominion, 12 companies will form a Canadian-centred supply chain to advance autonomous aerospace in Canada",
+    "body": [
+      "Led by Dominion, 12 companies will form a Canadian-centred supply chain to advance autonomous aerospace in Canada",
+      "\"The next generation of military aircraft will evolve at the speed of software. Canada has a chance to build that generation here,\" said Eliot Pence, founder and CEO of Dominion Dynamics. \"That's why we're bringing Canadian aerospace companies together around Scout. We want to give Canada's Air Force a capability it can keep adapting at home and give Canadian companies a stake in an industry the rest of the world is racing to build.\"",
+      "The first round of development partners includes RTX's Pratt & Whitney Canada, Telesat, Thales Canada, Top Aces, ITPS Canada, PV Labs, SRC Can, Altitude Aerospace, Groupe DCM, HSB Solutions, North Aircraft Industries, and RAMPF Composite Solutions.",
+      "The Canadian consortium brings together expertise in aircraft structures and composites, landing gear, avionics and flight controls, engines, sensors and secure communications. Its capabilities also offer flight testing, training, maintenance and long-term fleet management.",
+      "Anchoring Scout's supply chain around Canadian suppliers puts domestic expertise at the centre of Scout's development, connects domestic suppliers to a rapidly growing defence market, and makes the thousands of jobs in these sectors more resilient. Specialized suppliers from NATO countries will also complement the Canadian industrial base.",
+      "\"We're developing Scout with homegrown talent who know how to build aircraft, test them and keep them flying. Their expertise is shaping Scout's design from day one,\" said Benoit Breault, Senior Vice President of Aerospace Engineering at Dominion Dynamics. \"Canadian capability is at the heart of Scout and its supply chain.\""
+    ]
+  }
+}

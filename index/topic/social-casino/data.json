@@ -1,0 +1,45 @@
+{
+  "url": "https://cryptocasinomedia.com/topic/social-casino/",
+  "jsonUrl": "https://cryptocasinomedia.com/topic/social-casino/data.json",
+  "title": "Social Casino News & Regulatory Analysis — CryptoCasinoMedia",
+  "description": "Latest B2B news, regulatory updates, market trends, and analysis on Social Casino in the crypto casino and iGaming industry.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/topic/social-casino/#webpage",
+        "url": "https://cryptocasinomedia.com/topic/social-casino/",
+        "name": "Social Casino News & Regulatory Analysis — CryptoCasinoMedia",
+        "description": "Latest B2B news, regulatory updates, market trends, and analysis on Social Casino in the crypto casino and iGaming industry.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Topics",
+            "item": "https://cryptocasinomedia.com/topic/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Social Casino",
+            "item": "https://cryptocasinomedia.com/topic/social-casino/"
+          }
+        ]
+      }
+    ]
+  }
+}

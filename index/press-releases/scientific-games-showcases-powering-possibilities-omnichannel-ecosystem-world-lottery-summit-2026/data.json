@@ -1,0 +1,174 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026/data.json",
+  "title": "Scientific Games Showcases \"Powering Possibilities\" Omnichannel Ecosystem at World Lottery Summit 2026 in Sydney — CryptoCasinoMedia",
+  "description": "Scientific Games unveiled its unified 'Powering Possibilities' omnichannel showcase at the World Lottery Summit 2026 in Sydney, demonstrating breakthrough instant game technology, digital CRM solutions, and retail cashier integrations.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/scientific-games-powering-possibilities-world-lottery-summit-sydney-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Scientific Games Showcases \"Powering Possibilities\" Omnichannel Ecosystem at World Lottery Summit 2026 in Sydney",
+        "description": "Scientific Games unveiled its unified 'Powering Possibilities' omnichannel showcase at the World Lottery Summit 2026 in Sydney, demonstrating breakthrough instant game technology, digital CRM solutions, and retail cashier integrations.",
+        "datePublished": "2026-11-09T12:00:00Z",
+        "dateModified": "2026-11-09T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/scientific-games-powering-possibilities-world-lottery-summit-sydney-2026.jpg?v=3",
+          "caption": "Scientific Games Showcases \"Powering Possibilities\" Omnichannel Ecosystem at World Lottery Summit 2026 in Sydney",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Press Releases",
+        "genre": "Submitted Press Release",
+        "keywords": "Scientific Games, World Lottery Summit, Digital Lottery, iLottery, Omnichannel Gaming, Retail Terminals, Responsible Gaming",
+        "articleBody": "SYDNEY, Nov. 9, 2026 /PRNewswire/ — At the biennial World Lottery Summit 2026 held at the International Convention Centre in Sydney, Scientific Games officially launched its global showcase designed to bring every touchpoint of the modern lottery player journey to life. The company's \"Powering Possibilities\" pavilion highlights innovations across five core dimensions: premier game design, connected retail environments, advanced digital solutions, bespoke licensed brand properties, and player health protections. Attendees experienced live demonstrations of next-generation physical-digital crossover formats, including proprietary Pop N' Paks™ packaging, multi-jurisdiction progressive jackpot systems, and frictionless self-service ticketing kiosks powered by real-time analytics engines. The showcase also features high-profile licensed entertainment franchises spanning MONOPOLY™, UNO™, and Frida Kahlo, alongside Scientific Games' enhanced \"Healthy Play\" responsible gaming framework integrated across digital cashier workflows. \"Our team is honored to present our vision for the future of global lottery entertainment in Sydney,\" said Dan Flynn, newly appointed Chief Executive Officer of Scientific Games. \"By connecting world-class game content with seamless omnichannel retail and mobile architectures, we empower government-sponsored lotteries to maximize funding for critical community causes.\"",
+        "dateline": "SYDNEY, Nov. 9, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Scientific Games introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scientific Games today unveiled its comprehensive \"Powering Possibilities\" showcase at the prestigious World Lottery Summit (WLS) 2026 in Sydney, Australia, highlighting the industry's most advanced digital and retail lottery technology ecosystem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company's \"Powering Possibilities\" pavilion highlights innovations across five core dimensions: premier game design, connected retail environments, advanced digital solutions, bespoke licensed brand properties, and player health protections."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Scientific Games Showcases \"Powering Possibilities\" Omnichannel Ecosystem at World Lottery Summit 2026 in Sydney",
+            "item": "https://cryptocasinomedia.com/press-releases/scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-205-scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026",
+    "slug": "scientific-games-showcases-powering-possibilities-omnichannel-ecosystem-world-lottery-summit-2026",
+    "title": "Scientific Games Showcases \"Powering Possibilities\" Omnichannel Ecosystem at World Lottery Summit 2026 in Sydney",
+    "publishedAt": "2026-11-09T12:00:00Z",
+    "modifiedAt": "2026-11-09T12:00:00Z",
+    "dateline": "SYDNEY, Nov. 9, 2026 /PRNewswire/",
+    "company": "Scientific Games",
+    "sourceName": "PR Newswire / Scientific Games Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/scientific-games-brings-the-player-journey-to-life-at-world-lottery-summit-2026-302927014.html",
+    "primaryCategory": "press-releases",
+    "topics": [
+      "Scientific Games",
+      "World Lottery Summit",
+      "Digital Lottery",
+      "iLottery",
+      "Omnichannel Gaming",
+      "Retail Terminals",
+      "Responsible Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/scientific-games-powering-possibilities-world-lottery-summit-sydney-2026.jpg?v=3",
+    "excerpt": "Scientific Games unveiled its unified 'Powering Possibilities' omnichannel showcase at the World Lottery Summit 2026 in Sydney, demonstrating breakthrough instant game technology, digital CRM solutions, and retail cashier integrations.",
+    "lede": "Scientific Games today unveiled its comprehensive \"Powering Possibilities\" showcase at the prestigious World Lottery Summit (WLS) 2026 in Sydney, Australia, highlighting the industry's most advanced digital and retail lottery technology ecosystem.",
+    "body": [
+      "SYDNEY, Nov. 9, 2026 /PRNewswire/ — At the biennial World Lottery Summit 2026 held at the International Convention Centre in Sydney, Scientific Games officially launched its global showcase designed to bring every touchpoint of the modern lottery player journey to life.",
+      "The company's \"Powering Possibilities\" pavilion highlights innovations across five core dimensions: premier game design, connected retail environments, advanced digital solutions, bespoke licensed brand properties, and player health protections.",
+      "Attendees experienced live demonstrations of next-generation physical-digital crossover formats, including proprietary Pop N' Paks™ packaging, multi-jurisdiction progressive jackpot systems, and frictionless self-service ticketing kiosks powered by real-time analytics engines.",
+      "The showcase also features high-profile licensed entertainment franchises spanning MONOPOLY™, UNO™, and Frida Kahlo, alongside Scientific Games' enhanced \"Healthy Play\" responsible gaming framework integrated across digital cashier workflows.",
+      "\"Our team is honored to present our vision for the future of global lottery entertainment in Sydney,\" said Dan Flynn, newly appointed Chief Executive Officer of Scientific Games. \"By connecting world-class game content with seamless omnichannel retail and mobile architectures, we empower government-sponsored lotteries to maximize funding for critical community causes.\""
+    ]
+  }
+}

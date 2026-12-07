@@ -1,0 +1,181 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026/data.json",
+  "title": "Hyperscale Data Discloses 211.4 Bitcoin Holdings in Treasury Reserves as Liquid Capital Reaches $50.6 Million — CryptoCasinoMedia",
+  "description": "Hyperscale Data, Inc. (NYSE American: GPUS) announced that as of November 1, 2026, it held 211.4639 Bitcoin valued at $16.5 million alongside $34.1 million in cash, achieving $50.6 million in total liquid treasury reserves.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hyperscale Data Discloses 211.4 Bitcoin Holdings in Treasury Reserves as Liquid Capital Reaches $50.6 Million",
+        "description": "Hyperscale Data, Inc. (NYSE American: GPUS) announced that as of November 1, 2026, it held 211.4639 Bitcoin valued at $16.5 million alongside $34.1 million in cash, achieving $50.6 million in total liquid treasury reserves.",
+        "datePublished": "2026-11-03T11:30:00Z",
+        "dateModified": "2026-11-03T11:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026.jpg?v=3",
+          "caption": "Hyperscale Data Discloses 211.4 Bitcoin Holdings in Treasury Reserves as Liquid Capital Reaches $50.6 Million",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Bitcoin Treasury, AI Infrastructure, Digital Assets, Institutional Liquidity, Crypto Reserves, Mining Operations",
+        "articleBody": "LAS VEGAS, Nov. 3, 2026 /PRNewswire/ — Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center and digital infrastructure company, today announced that, as of November 1, 2026, it held 211.4639 Bitcoin representing an aggregate market value of approximately $16.5 million based on the Bitcoin closing price of $78,248. Additionally, the Company confirmed total cash and restricted cash holdings of $34.1 million, bringing overall treasury resources to $50.6 million. The enterprise continues to execute a disciplined capital allocation framework designed to expand mission-critical IT infrastructure while maintaining high-liquidity digital reserves. Management noted that holding unencumbered Bitcoin provides balance-sheet flexibility as computing facilities scale up power capacity for enterprise artificial intelligence and specialized blockchain compute tenants. \"Hyperscale Data is making remarkable progress toward energizing the initial 10 megawatts of critical IT capacity at our Michigan AI data center, with energization targeted for December 2026. This represents an important milestone toward delivering on our recently announced master services agreement,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"Our operational focus remains on flawless execution, responsible capital management, and building durable long-term enterprise value for our stockholders.\" The company's digital infrastructure division operates through its wholly owned subsidiary Sentinum, Inc., which owns and manages enterprise data centers offering high-density colocation, hosting, and dedicated compute power for emerging AI ecosystems and high-throughput computational workloads. Concurrently, Ault Capital Group, Inc. (\"ACG\"), another wholly owned subsidiary, functions as a hybrid private equity firm and operating holding entity that acquires, finances, and actively manages strategic operating businesses across financial services, digital assets, industrial technology, defense engineering, and institutional hospitality. Hyperscale Data recommended that shareholders, institutional analysts, and market participants review its periodic filings submitted to the U.S. Securities and Exchange Commission (SEC) via EDGAR, as well as official company disclosures published within the investor relations portal at hyperscaledata.com.",
+        "dateline": "LAS VEGAS, Nov. 3, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hyperscale Data, Inc. introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hyperscale Data, Inc. (NYSE American: GPUS) has officially disclosed that it holds 211.4639 Bitcoin representing approximately $16.5 million in digital asset reserves alongside $34.1 million in cash, bringing its total treasury liquidity to $50.6 million as it energizes its Michigan data center."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The enterprise continues to execute a disciplined capital allocation framework designed to expand mission-critical IT infrastructure while maintaining high-liquidity digital reserves. Management noted that holding unencumbered Bitcoin provides balance-sheet flexibility as computing facilities scale up power capacity for enterprise artificial intelligence and specialized blockchain compute tenants."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hyperscale Data Discloses 211.4 Bitcoin Holdings in Treasury Reserves as Liquid Capital Reaches $50.6 Million",
+            "item": "https://cryptocasinomedia.com/press-releases/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-178-hyperscale-data-discloses-211-bitcoin-treasury-reserves-50m-cash-2026",
+    "slug": "hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026",
+    "title": "Hyperscale Data Discloses 211.4 Bitcoin Holdings in Treasury Reserves as Liquid Capital Reaches $50.6 Million",
+    "publishedAt": "2026-11-03T11:30:00Z",
+    "modifiedAt": "2026-11-03T11:30:00Z",
+    "dateline": "LAS VEGAS, Nov. 3, 2026 /PRNewswire/",
+    "company": "Hyperscale Data, Inc.",
+    "sourceName": "PR Newswire / Hyperscale Data Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hyperscale-data-held-approximately-50-6-million-of-bitcoin-cash-and-restricted-cash-as-of-november-1--2026--302927361.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Bitcoin Treasury",
+      "AI Infrastructure",
+      "Digital Assets",
+      "Institutional Liquidity",
+      "Crypto Reserves",
+      "Mining Operations"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/hyperscale-data-discloses-211-bitcoin-treasury-reserves-cash-totals-50-million-2026.jpg?v=3",
+    "excerpt": "Hyperscale Data, Inc. (NYSE American: GPUS) announced that as of November 1, 2026, it held 211.4639 Bitcoin valued at $16.5 million alongside $34.1 million in cash, achieving $50.6 million in total liquid treasury reserves.",
+    "lede": "Hyperscale Data, Inc. (NYSE American: GPUS) has officially disclosed that it holds 211.4639 Bitcoin representing approximately $16.5 million in digital asset reserves alongside $34.1 million in cash, bringing its total treasury liquidity to $50.6 million as it energizes its Michigan data center.",
+    "body": [
+      "LAS VEGAS, Nov. 3, 2026 /PRNewswire/ — Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center and digital infrastructure company, today announced that, as of November 1, 2026, it held 211.4639 Bitcoin representing an aggregate market value of approximately $16.5 million based on the Bitcoin closing price of $78,248. Additionally, the Company confirmed total cash and restricted cash holdings of $34.1 million, bringing overall treasury resources to $50.6 million.",
+      "The enterprise continues to execute a disciplined capital allocation framework designed to expand mission-critical IT infrastructure while maintaining high-liquidity digital reserves. Management noted that holding unencumbered Bitcoin provides balance-sheet flexibility as computing facilities scale up power capacity for enterprise artificial intelligence and specialized blockchain compute tenants.",
+      "\"Hyperscale Data is making remarkable progress toward energizing the initial 10 megawatts of critical IT capacity at our Michigan AI data center, with energization targeted for December 2026. This represents an important milestone toward delivering on our recently announced master services agreement,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"Our operational focus remains on flawless execution, responsible capital management, and building durable long-term enterprise value for our stockholders.\"",
+      "The company's digital infrastructure division operates through its wholly owned subsidiary Sentinum, Inc., which owns and manages enterprise data centers offering high-density colocation, hosting, and dedicated compute power for emerging AI ecosystems and high-throughput computational workloads.",
+      "Concurrently, Ault Capital Group, Inc. (\"ACG\"), another wholly owned subsidiary, functions as a hybrid private equity firm and operating holding entity that acquires, finances, and actively manages strategic operating businesses across financial services, digital assets, industrial technology, defense engineering, and institutional hospitality.",
+      "Hyperscale Data recommended that shareholders, institutional analysts, and market participants review its periodic filings submitted to the U.S. Securities and Exchange Commission (SEC) via EDGAR, as well as official company disclosures published within the investor relations portal at hyperscaledata.com."
+    ]
+  }
+}

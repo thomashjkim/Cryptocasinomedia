@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026/data.json",
+  "title": "Accion Opportunity Fund and Ripple celebrate the first graduating class of the Digital Leap Forward Accelerator — CryptoCasinoMedia",
+  "description": "Accion Opportunity Fund (AOF), a leading national nonprofit lender and advocate for underserved small businesses in the United States, and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1693303/Accion-Opportunity-Fund-Logo.jpg?id=OA2898078&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Accion Opportunity Fund and Ripple celebrate the first graduating class of the Digital Leap Forward Accelerator",
+        "description": "Accion Opportunity Fund (AOF), a leading national nonprofit lender and advocate for underserved small businesses in the United States, and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1693303/Accion-Opportunity-Fund-Logo.jpg?id=OA2898078&p=facebook",
+          "caption": "Accion Opportunity Fund and Ripple celebrate the first graduating class of the Digital Leap Forward Accelerator",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Fifty small business owners completed the eight-week program, representing more than 18 industries across 20 states. All fifty graduated. Each received a $10,000 grant, funded by Ripple, to invest in their business — a total of $500,000 committed directly to small business owners across the country. \"Our mission extends far beyond access to capital,\" said Luz Urrutia, President and Chief Executive Officer of Accion Opportunity Fund. \"Capital opens the door. Knowledge, resources, and community help businesses thrive. That's what this accelerator was built to do, and these fifty graduates proved it, showing what's possible when small business owners have both the funding and the know-how to put new tools to work.\" &nbsp; Over eight weeks, participants worked through expert-led sessions on digital marketing, AI and technology integration, financial planning, payments, automation, inventory management, human resources, and operations. Each graduate also completed a personalized digital assessment and roadmap to guide their next steps and joined a peer community of fellow small business owners navigating the same challenges. Graduates can continue working with AOF through free business advising beyond the program. The program is part of a broader partnership between AOF and Ripple, which includes a $15 million contribution to Accion Opportunity Fund — the first contribution AOF has accepted in stablecoin, made in Ripple's RLUSD — supporting lending, research, and digital education for small business owners across the United States. \"At Ripple, we believe the technology transforming global finance can also open doors for small business owners in the United States,\" said Jonathan Perri, Director of Social Impact at Ripple. \"Contributing to Accion Opportunity Fund in RLUSD puts that belief into practice, using digital assets to help real businesses grow. We're proud to support this cohort of graduates and inspired by what they've already accomplished.\" The accelerator responds to a clear need. According to AOF's national research, 79% of underserved small business owners say up-to-date digital tools are highly important to their business. Rather than lagging in their willingness to adopt technology, many are ahead in their sense of urgency — what they often lack is access to the right tools and the knowledge to use them effectively. The Digital Leap Forward Accelerator was built to close that gap.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Accion introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fifty small business owners completed the eight-week program, representing more than 18 industries across 20 states. All fifty graduated. Each received a $10,000 grant, funded by Ripple, to invest in their business — a total of $500,000 committed directly to small business owners across the country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our mission extends far beyond access to capital,\" said Luz Urrutia, President and Chief Executive Officer of Accion Opportunity Fund. \"Capital opens the door. Knowledge, resources, and community help businesses thrive. That's what this accelerator was built to do, and these fifty graduates proved it, showing what's possible when small business owners have both the funding and the know-how to put new tools to work.\" &nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Accion Opportunity Fund and Ripple celebrate the first graduating class of the Digital Leap Forward Accelerator",
+            "item": "https://cryptocasinomedia.com/press-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6024851",
+    "slug": "accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-d-2026",
+    "title": "Accion Opportunity Fund and Ripple celebrate the first graduating class of the Digital Leap Forward Accelerator",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Accion",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/accion-opportunity-fund-and-ripple-celebrate-the-first-graduating-class-of-the-digital-leap-forward-accelerator-302855647.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1693303/Accion-Opportunity-Fund-Logo.jpg?id=OA2898078&p=facebook",
+    "excerpt": "Accion Opportunity Fund (AOF), a leading national nonprofit lender and advocate for underserved small businesses in the United States, and...",
+    "lede": "Fifty small business owners completed the eight-week program, representing more than 18 industries across 20 states. All fifty graduated. Each received a $10,000 grant, funded by Ripple, to invest in their business — a total of $500,000 committed directly to small business owners across the country.",
+    "body": [
+      "Fifty small business owners completed the eight-week program, representing more than 18 industries across 20 states. All fifty graduated. Each received a $10,000 grant, funded by Ripple, to invest in their business — a total of $500,000 committed directly to small business owners across the country.",
+      "\"Our mission extends far beyond access to capital,\" said Luz Urrutia, President and Chief Executive Officer of Accion Opportunity Fund. \"Capital opens the door. Knowledge, resources, and community help businesses thrive. That's what this accelerator was built to do, and these fifty graduates proved it, showing what's possible when small business owners have both the funding and the know-how to put new tools to work.\" &nbsp;",
+      "Over eight weeks, participants worked through expert-led sessions on digital marketing, AI and technology integration, financial planning, payments, automation, inventory management, human resources, and operations. Each graduate also completed a personalized digital assessment and roadmap to guide their next steps and joined a peer community of fellow small business owners navigating the same challenges. Graduates can continue working with AOF through free business advising beyond the program.",
+      "The program is part of a broader partnership between AOF and Ripple, which includes a $15 million contribution to Accion Opportunity Fund — the first contribution AOF has accepted in stablecoin, made in Ripple's RLUSD — supporting lending, research, and digital education for small business owners across the United States.",
+      "\"At Ripple, we believe the technology transforming global finance can also open doors for small business owners in the United States,\" said Jonathan Perri, Director of Social Impact at Ripple. \"Contributing to Accion Opportunity Fund in RLUSD puts that belief into practice, using digital assets to help real businesses grow. We're proud to support this cohort of graduates and inspired by what they've already accomplished.\"",
+      "The accelerator responds to a clear need. According to AOF's national research, 79% of underserved small business owners say up-to-date digital tools are highly important to their business. Rather than lagging in their willingness to adopt technology, many are ahead in their sense of urgency — what they often lack is access to the right tools and the knowledge to use them effectively. The Digital Leap Forward Accelerator was built to close that gap."
+    ]
+  }
+}

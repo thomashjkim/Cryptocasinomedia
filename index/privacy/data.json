@@ -1,0 +1,56 @@
+{
+  "url": "https://cryptocasinomedia.com/privacy/",
+  "jsonUrl": "https://cryptocasinomedia.com/privacy/data.json",
+  "title": "Privacy Policy — CryptoCasinoMedia",
+  "description": "Learn how CryptoCasinoMedia collects, uses, and protects your personal and B2B contact data.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/privacy/#webpage",
+        "url": "https://cryptocasinomedia.com/privacy/",
+        "name": "Privacy Policy — CryptoCasinoMedia",
+        "description": "Learn how CryptoCasinoMedia collects, uses, and protects your personal and B2B contact data.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      }
+    ]
+  }
+}

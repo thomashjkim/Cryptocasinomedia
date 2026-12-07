@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/data.json",
+  "title": "Ondo Intelligent Portfolios se expande a Solana — CryptoCasinoMedia",
+  "description": "Ondo Intelligent Portfolios, las carteras de inversión gestionadas profesionalmente y presentadas como tokens únicos en la cadena, ya están...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3047587&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ondo Intelligent Portfolios se expande a Solana",
+        "description": "Ondo Intelligent Portfolios, las carteras de inversión gestionadas profesionalmente y presentadas como tokens únicos en la cadena, ya están...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3047587&p=facebook",
+          "caption": "Ondo Intelligent Portfolios se expande a Solana",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Tras alcanzar más de 40 millones de dólares en valor total bloqueado (TVL) en las primeras cuatro semanas, los siete Ondo Intelligent Portfolios ya están disponibles para los inversores que cumplan los requisitos, a través de monederos y aplicaciones de Solana Ondo Intelligent Portfolios democratiza el acceso a estrategias de inversión seleccionadas por profesionales, ofreciéndolas en cadena a prácticamente cualquier inversor apto que cuente con conexión a internet y una cartera digital. Desde su lanzamiento, estas carteras han superado los 40 millones de dólares en valor total bloqueado (TVL) en Ethereum y BNB Chain, situándose entre los productos de carteras tokenizadas más grandes en la cadena de bloques. Con esta expansión a Solana, Ondo Intelligent Portfolios llega a una red en la que Ondo ya cuenta con más de 500 millones de dólares en TVL a través de activos tokenizados. Actualmente hay siete carteras en funcionamiento, que abarcan la generación de ingresos, el crecimiento y la exposición temática, con más previstas: Tres de los siete se basan en estrategias de cartera desarrolladas por BlackRock, la mayor gestora de activos del mundo, para su uso por parte de Ondo. Los cuatro restantes son carteras en cadena diseñadas por Ondo, estructuradas en torno a algunas de las temáticas más seguidas del mercado, que van desde las grandes empresas tecnológicas y la inteligencia artificial hasta la generación de ingresos específicos. Las acciones tokenizadas están cobrando impulso en Solana Solana se ha convertido en uno de los espacios más importantes para las acciones tokenizadas, con más de 1,6 millones de direcciones que poseen este tipo de activos. En Solana, los inversores pueden operar con acciones y ETF tokenizados las 24 horas del día, a bajo coste y utilizando las mismas carteras y aplicaciones que ya emplean para el resto de sus actividades en la cadena.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Solana",
+            "sameAs": "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tras alcanzar más de 40 millones de dólares en valor total bloqueado (TVL) en las primeras cuatro semanas, los siete Ondo Intelligent Portfolios ya están disponibles para los inversores que cumplan los requisitos, a través de monederos y aplicaciones de Solana"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ondo Intelligent Portfolios democratiza el acceso a estrategias de inversión seleccionadas por profesionales, ofreciéndolas en cadena a prácticamente cualquier inversor apto que cuente con conexión a internet y una cartera digital. Desde su lanzamiento, estas carteras han superado los 40 millones de dólares en valor total bloqueado (TVL) en Ethereum y BNB Chain, situándose entre los productos de carteras tokenizadas más grandes en la cadena de bloques. Con esta expansión a Solana, Ondo Intelligent Portfolios llega a una red en la que Ondo ya cuenta con más de 500 millones de dólares en TVL a través de activos tokenizados."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ondo Intelligent Portfolios se expande a Solana",
+            "item": "https://cryptocasinomedia.com/press-releases/ondo-intelligent-portfolios-se-expande-a-solana-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4414167",
+    "slug": "ondo-intelligent-portfolios-se-expande-a-solana-2026",
+    "title": "Ondo Intelligent Portfolios se expande a Solana",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ondo",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ondo-intelligent-portfolios-se-expande-a-solana-302924871.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3047587&p=facebook",
+    "excerpt": "Ondo Intelligent Portfolios, las carteras de inversión gestionadas profesionalmente y presentadas como tokens únicos en la cadena, ya están...",
+    "lede": "Tras alcanzar más de 40 millones de dólares en valor total bloqueado (TVL) en las primeras cuatro semanas, los siete Ondo Intelligent Portfolios ya están disponibles para los inversores que cumplan los requisitos, a través de monederos y aplicaciones de Solana",
+    "body": [
+      "Tras alcanzar más de 40 millones de dólares en valor total bloqueado (TVL) en las primeras cuatro semanas, los siete Ondo Intelligent Portfolios ya están disponibles para los inversores que cumplan los requisitos, a través de monederos y aplicaciones de Solana",
+      "Ondo Intelligent Portfolios democratiza el acceso a estrategias de inversión seleccionadas por profesionales, ofreciéndolas en cadena a prácticamente cualquier inversor apto que cuente con conexión a internet y una cartera digital. Desde su lanzamiento, estas carteras han superado los 40 millones de dólares en valor total bloqueado (TVL) en Ethereum y BNB Chain, situándose entre los productos de carteras tokenizadas más grandes en la cadena de bloques. Con esta expansión a Solana, Ondo Intelligent Portfolios llega a una red en la que Ondo ya cuenta con más de 500 millones de dólares en TVL a través de activos tokenizados.",
+      "Actualmente hay siete carteras en funcionamiento, que abarcan la generación de ingresos, el crecimiento y la exposición temática, con más previstas:",
+      "Tres de los siete se basan en estrategias de cartera desarrolladas por BlackRock, la mayor gestora de activos del mundo, para su uso por parte de Ondo. Los cuatro restantes son carteras en cadena diseñadas por Ondo, estructuradas en torno a algunas de las temáticas más seguidas del mercado, que van desde las grandes empresas tecnológicas y la inteligencia artificial hasta la generación de ingresos específicos.",
+      "Las acciones tokenizadas están cobrando impulso en Solana",
+      "Solana se ha convertido en uno de los espacios más importantes para las acciones tokenizadas, con más de 1,6 millones de direcciones que poseen este tipo de activos. En Solana, los inversores pueden operar con acciones y ETF tokenizados las 24 horas del día, a bajo coste y utilizando las mismas carteras y aplicaciones que ya emplean para el resto de sus actividades en la cadena."
+    ]
+  }
+}

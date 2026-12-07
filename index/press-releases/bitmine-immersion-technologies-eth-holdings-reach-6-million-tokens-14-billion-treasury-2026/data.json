@@ -1,0 +1,181 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026/data.json",
+  "title": "Bitmine Immersion Technologies ETH Holdings Reach 6.06 Million Tokens with $14.5 Billion in Crypto Treasury Reserves — CryptoCasinoMedia",
+  "description": "Bitmine Immersion Technologies, Inc. (NYSE: BMNR) announced that its Ethereum holdings have expanded to 6,060,506 ETH, bringing total crypto and marketable reserves to $14.5 billion as Chairman Tom Lee shared market resilience insights.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bitmine Immersion Technologies ETH Holdings Reach 6.06 Million Tokens with $14.5 Billion in Crypto Treasury Reserves",
+        "description": "Bitmine Immersion Technologies, Inc. (NYSE: BMNR) announced that its Ethereum holdings have expanded to 6,060,506 ETH, bringing total crypto and marketable reserves to $14.5 billion as Chairman Tom Lee shared market resilience insights.",
+        "datePublished": "2026-11-03T13:00:00Z",
+        "dateModified": "2026-11-03T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026.jpg?v=3",
+          "caption": "Bitmine Immersion Technologies ETH Holdings Reach 6.06 Million Tokens with $14.5 Billion in Crypto Treasury Reserves",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Ethereum, Crypto Treasury, Tom Lee, Binance Exploits, Proof of Reserves, Institutional Crypto",
+        "articleBody": "NORWALK, Conn., Nov. 2, 2026 /PRNewswire/ — Bitmine Immersion Technologies, Inc. (NYSE: BMNR), a prominent Bitcoin and Ethereum Network infrastructure enterprise focused on long-term digital asset accumulation, today announced that its total treasury holdings across crypto, cash, marketable securities, and strategic investments reached $14.5 billion. As of November 1, 2026 at 4:00 p.m. ET, the Company's crypto balance sheet is anchored by 6,060,506 ETH valued at $2,261 per ETH (per Coinbase: NASDAQ: COIN), 216 Bitcoin (BTC), a $180 million strategic stake in Beast Industries, an $82 million stake in Eightco Holdings (NASDAQ: ORBS), and $498 million in unencumbered cash and cash equivalents. Bitmine's Ethereum holdings now represent 4.9% of the total circulating ETH supply. \"Late last week, Binance was compromised resulting in the theft of $6.3 billion of customer funds by state-sponsored actors identified by the FBI. While this is a serious breach of centralized exchange infrastructure, the remarkably muted crypto market price reaction demonstrates extraordinary structural resilience compared to previous historical theft cycles,\" stated Thomas \"Tom\" Lee, Chairman of Bitmine. Lee noted that during prior major security incidents, such as the February 2025 ByBit exploit where $1.5 billion was taken, ETH prices plummeted 8% intraday and 20% over seven days. By contrast, following the disclosure of the Binance exploit, ETH dropped only 4%, reflecting deep institutional liquidity support and robust on-chain settlement buffers. Chairman Lee outlined six core pillars underpinning modern crypto resilience: deeper institutional cold-storage dispersion, automated cryptographic proof-of-reserves protocols, expanding decentralized spot liquidity, resilient layer-2 settlement velocity, and the decoupling of on-chain asset value from centralized exchange custodial vulnerabilities. \"Taken together, this confirms that the digital asset industry is fundamentally more mature, capitalized, and capable of absorbing severe exogenous shocks without systemic solvency contagion across broader Web3 transactional infrastructure,\" concluded Lee.",
+        "dateline": "NORWALK, Conn., Nov. 3, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Ethereum",
+            "sameAs": "https://en.wikipedia.org/wiki/Ethereum"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bitmine Immersion Technologies, Inc. introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bitmine Immersion Technologies, Inc. (NYSE: BMNR) has officially revealed that its corporate digital asset treasury now holds 6,060,506 Ethereum tokens valued at $13.7 billion alongside 216 Bitcoin and marketable securities, bringing total corporate liquid holdings to $14.5 billion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of November 1, 2026 at 4:00 p.m. ET, the Company's crypto balance sheet is anchored by 6,060,506 ETH valued at $2,261 per ETH (per Coinbase: NASDAQ: COIN), 216 Bitcoin (BTC), a $180 million strategic stake in Beast Industries, an $82 million stake in Eightco Holdings (NASDAQ: ORBS), and $498 million in unencumbered cash and cash equivalents. Bitmine's Ethereum holdings now represent 4.9% of the total circulating ETH supply."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bitmine Immersion Technologies ETH Holdings Reach 6.06 Million Tokens with $14.5 Billion in Crypto Treasury Reserves",
+            "item": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-180-bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026",
+    "slug": "bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026",
+    "title": "Bitmine Immersion Technologies ETH Holdings Reach 6.06 Million Tokens with $14.5 Billion in Crypto Treasury Reserves",
+    "publishedAt": "2026-11-03T13:00:00Z",
+    "modifiedAt": "2026-11-03T13:00:00Z",
+    "dateline": "NORWALK, Conn., Nov. 3, 2026 /PRNewswire/",
+    "company": "Bitmine Immersion Technologies, Inc.",
+    "sourceName": "PR Newswire / Bitmine Immersion Technologies",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-06-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-14-5-billion-302926341.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Ethereum",
+      "Crypto Treasury",
+      "Tom Lee",
+      "Binance Exploits",
+      "Proof of Reserves",
+      "Institutional Crypto"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-eth-holdings-reach-6-million-tokens-14-billion-treasury-2026.jpg?v=3",
+    "excerpt": "Bitmine Immersion Technologies, Inc. (NYSE: BMNR) announced that its Ethereum holdings have expanded to 6,060,506 ETH, bringing total crypto and marketable reserves to $14.5 billion as Chairman Tom Lee shared market resilience insights.",
+    "lede": "Bitmine Immersion Technologies, Inc. (NYSE: BMNR) has officially revealed that its corporate digital asset treasury now holds 6,060,506 Ethereum tokens valued at $13.7 billion alongside 216 Bitcoin and marketable securities, bringing total corporate liquid holdings to $14.5 billion.",
+    "body": [
+      "NORWALK, Conn., Nov. 2, 2026 /PRNewswire/ — Bitmine Immersion Technologies, Inc. (NYSE: BMNR), a prominent Bitcoin and Ethereum Network infrastructure enterprise focused on long-term digital asset accumulation, today announced that its total treasury holdings across crypto, cash, marketable securities, and strategic investments reached $14.5 billion.",
+      "As of November 1, 2026 at 4:00 p.m. ET, the Company's crypto balance sheet is anchored by 6,060,506 ETH valued at $2,261 per ETH (per Coinbase: NASDAQ: COIN), 216 Bitcoin (BTC), a $180 million strategic stake in Beast Industries, an $82 million stake in Eightco Holdings (NASDAQ: ORBS), and $498 million in unencumbered cash and cash equivalents. Bitmine's Ethereum holdings now represent 4.9% of the total circulating ETH supply.",
+      "\"Late last week, Binance was compromised resulting in the theft of $6.3 billion of customer funds by state-sponsored actors identified by the FBI. While this is a serious breach of centralized exchange infrastructure, the remarkably muted crypto market price reaction demonstrates extraordinary structural resilience compared to previous historical theft cycles,\" stated Thomas \"Tom\" Lee, Chairman of Bitmine.",
+      "Lee noted that during prior major security incidents, such as the February 2025 ByBit exploit where $1.5 billion was taken, ETH prices plummeted 8% intraday and 20% over seven days. By contrast, following the disclosure of the Binance exploit, ETH dropped only 4%, reflecting deep institutional liquidity support and robust on-chain settlement buffers.",
+      "Chairman Lee outlined six core pillars underpinning modern crypto resilience: deeper institutional cold-storage dispersion, automated cryptographic proof-of-reserves protocols, expanding decentralized spot liquidity, resilient layer-2 settlement velocity, and the decoupling of on-chain asset value from centralized exchange custodial vulnerabilities.",
+      "\"Taken together, this confirms that the digital asset industry is fundamentally more mature, capitalized, and capable of absorbing severe exogenous shocks without systemic solvency contagion across broader Web3 transactional infrastructure,\" concluded Lee."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026/data.json",
+  "title": "Voyageurs National Park Named 2026 International Dark Sky Place of the Year — CryptoCasinoMedia",
+  "description": "Voyageurs Conservancy, the park's official nonprofit partner, is honored to announce that Voyageurs Conservancy and Voyageurs National Park has...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1704371/Voyageurs-Conservancy-Logo.jpg?id=OA3073565&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Voyageurs National Park Named 2026 International Dark Sky Place of the Year",
+        "description": "Voyageurs Conservancy, the park's official nonprofit partner, is honored to announce that Voyageurs Conservancy and Voyageurs National Park has...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1704371/Voyageurs-Conservancy-Logo.jpg?id=OA3073565&p=facebook",
+          "caption": "Voyageurs National Park Named 2026 International Dark Sky Place of the Year",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Through extensive Park After Dark programming, hybrid nationwide classroom initiatives and signature events like Boreal Stargazing Week, Voyageurs Conservancy connects thousands of students and community members from Minnesota and across the country to the wonder of the night sky each year. Voyageurs National Park protects 218,000 acres of interconnected lakes, ancient rock formations, and boreal forest. With more than a third of the park covered by water, its remote waterways offer expansive views of night skies, where visitors can marvel at meteor showers, the Milky Way and, when conditions align, the northern lights. Certified as an International Dark Sky Park in 2020, Voyageurs remains largely undisturbed by light pollution. Together with the neighboring Boundary Waters Canoe Area Wilderness&nbsp;and Quetico Provincial Park, it forms one of the world's largest Dark Sky Regions. Voyageurs Conservancy partners with the National Park Service (NPS) on a Dark Sky Initiative that connects people to the wonders of the night sky. Summer Park After Dark programs offer telescope viewing under the stars, while the Virtual Dark Sky Classroom brings Voyageurs' skies anywhere. The annual Voyageurs Star Party features free astronomy events, canoe outings and guided constellation tours. Each winter, Boreal Stargazing Week brings communities across Minnesota together for free in-person and virtual events, from stargazing and snowshoe hikes to conversations with astronomers. \"This international recognition celebrates our extraordinary partnership with the NPS to protect and share Voyageurs National Park's night skies, preserve its Dark Sky Park certification and reputation as one of the best places in the United States to experience truly dark skies,\" said Christina Hausman Rhode, executive director, Voyageurs Conservancy. \"Protecting these pristine night skies safeguards the park's natural resources for future generations, benefits wildlife, preserves cultural heritage, and creates unforgettable, bucket-list experiences for visitors. I'd like to thank our many volunteers, donors, staff, and regional partners like Starry Skies North and local gateway businesses who make our Dark Sky education and outreach programs possible.\" The public will be invited to join Voyageurs Conservancy in celebrating this honor through a series of special events planned for 2027. Additional details will be announced in the coming months. Learn more about Voyageurs' award-winning dark skies, efforts to protect them, park programming, events and more at www.voyageurs.org/darkskies.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Voyageurs introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through extensive Park After Dark programming, hybrid nationwide classroom initiatives and signature events like Boreal Stargazing Week, Voyageurs Conservancy connects thousands of students and community members from Minnesota and across the country to the wonder of the night sky each year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Voyageurs National Park protects 218,000 acres of interconnected lakes, ancient rock formations, and boreal forest. With more than a third of the park covered by water, its remote waterways offer expansive views of night skies, where visitors can marvel at meteor showers, the Milky Way and, when conditions align, the northern lights. Certified as an International Dark Sky Park in 2020, Voyageurs remains largely undisturbed by light pollution. Together with the neighboring Boundary Waters Canoe Area Wilderness&nbsp;and Quetico Provincial Park, it forms one of the world's largest Dark Sky Regions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Voyageurs National Park Named 2026 International Dark Sky Place of the Year",
+            "item": "https://cryptocasinomedia.com/press-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-69846",
+    "slug": "voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-2026",
+    "title": "Voyageurs National Park Named 2026 International Dark Sky Place of the Year",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Voyageurs",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/voyageurs-national-park-named-2026-international-dark-sky-place-of-the-year-302936971.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1704371/Voyageurs-Conservancy-Logo.jpg?id=OA3073565&p=facebook",
+    "excerpt": "Voyageurs Conservancy, the park's official nonprofit partner, is honored to announce that Voyageurs Conservancy and Voyageurs National Park has...",
+    "lede": "Through extensive Park After Dark programming, hybrid nationwide classroom initiatives and signature events like Boreal Stargazing Week, Voyageurs Conservancy connects thousands of students and community members from Minnesota and across the country to the wonder of the night sky each year.",
+    "body": [
+      "Through extensive Park After Dark programming, hybrid nationwide classroom initiatives and signature events like Boreal Stargazing Week, Voyageurs Conservancy connects thousands of students and community members from Minnesota and across the country to the wonder of the night sky each year.",
+      "Voyageurs National Park protects 218,000 acres of interconnected lakes, ancient rock formations, and boreal forest. With more than a third of the park covered by water, its remote waterways offer expansive views of night skies, where visitors can marvel at meteor showers, the Milky Way and, when conditions align, the northern lights. Certified as an International Dark Sky Park in 2020, Voyageurs remains largely undisturbed by light pollution. Together with the neighboring Boundary Waters Canoe Area Wilderness&nbsp;and Quetico Provincial Park, it forms one of the world's largest Dark Sky Regions.",
+      "Voyageurs Conservancy partners with the National Park Service (NPS) on a Dark Sky Initiative that connects people to the wonders of the night sky. Summer Park After Dark programs offer telescope viewing under the stars, while the Virtual Dark Sky Classroom brings Voyageurs' skies anywhere. The annual Voyageurs Star Party features free astronomy events, canoe outings and guided constellation tours. Each winter, Boreal Stargazing Week brings communities across Minnesota together for free in-person and virtual events, from stargazing and snowshoe hikes to conversations with astronomers.",
+      "\"This international recognition celebrates our extraordinary partnership with the NPS to protect and share Voyageurs National Park's night skies, preserve its Dark Sky Park certification and reputation as one of the best places in the United States to experience truly dark skies,\" said Christina Hausman Rhode, executive director, Voyageurs Conservancy. \"Protecting these pristine night skies safeguards the park's natural resources for future generations, benefits wildlife, preserves cultural heritage, and creates unforgettable, bucket-list experiences for visitors. I'd like to thank our many volunteers, donors, staff, and regional partners like Starry Skies North and local gateway businesses who make our Dark Sky education and outreach programs possible.\"",
+      "The public will be invited to join Voyageurs Conservancy in celebrating this honor through a series of special events planned for 2027. Additional details will be announced in the coming months.",
+      "Learn more about Voyageurs' award-winning dark skies, efforts to protect them, park programming, events and more at www.voyageurs.org/darkskies."
+    ]
+  }
+}

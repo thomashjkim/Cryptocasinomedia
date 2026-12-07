@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026/data.json",
+  "title": "Whistleblower Law Collaborative Client Successfully Blows Whistle On Redi-Bag USA and its CEO For Alleged Customs Fraud Scheme Involving Chinese-Made Retail Carrier Bags — CryptoCasinoMedia",
+  "description": "Whistleblower Law Collaborative LLC (WLC) is pleased to announce that the United States has settled a False Claims Act case alleging customs...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1056950/Whistleblower-Law-Collaborative-logo.jpg?id=OA2769003&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Whistleblower Law Collaborative Client Successfully Blows Whistle On Redi-Bag USA and its CEO For Alleged Customs Fraud Scheme Involving Chinese-Made Retail Carrier Bags",
+        "description": "Whistleblower Law Collaborative LLC (WLC) is pleased to announce that the United States has settled a False Claims Act case alleging customs...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1056950/Whistleblower-Law-Collaborative-logo.jpg?id=OA2769003&p=facebook",
+          "caption": "Whistleblower Law Collaborative Client Successfully Blows Whistle On Redi-Bag USA and its CEO For Alleged Customs Fraud Scheme Involving Chinese-Made Retail Carrier Bags",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "As part of that settlement, New York Packaging II LLC, Redi-Bag USA, and Jeffrey Rabiea agreed to pay $7.3 million to resolve allegations that they violated the False Claims Act by misrepresenting the country of origin on bulk importations of polyethylene retail carrier bags (PRCBs) made in China. The defendants evaded paying millions of dollars in anti-dumping duties by falsely reporting to U.S. Customs that the merchandise was made in Hong Kong instead of China. The $7.3 payment also resolves allegations that Mr. Rabiea and his companies covered up and removed \"Made in China\" markings on shipments of Chinese-made merchandise and also cancelled other bulk shipments of PRCBs after learning those shipments would be inspected by U.S. Customs officials. Government Emphasizes Need to Protect Border Integrity by Pursuing Businesses That Unlawfully Evade Customs Duties In announcing the successful conclusion of the Redi-Bag USA case, senior government officials cited the need to protect U.S. workers and businesses from unfair and unlawful evasion of customs duties. Antidumping duties help protect American taxpayers, workers, and businesses…our Office will continue to vigorously investigate and pursue allegations that businesses are evading those duties through unlawful conduct. With this settlement, we are protecting the integrity of our nation's borders and holding those who attempt to evade customs duties accountable…. We continue to work closely with our partners to safeguard fair trade and support lawful commerce.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Whistleblower introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As part of that settlement, New York Packaging II LLC, Redi-Bag USA, and Jeffrey Rabiea agreed to pay $7.3 million to resolve allegations that they violated the False Claims Act by misrepresenting the country of origin on bulk importations of polyethylene retail carrier bags (PRCBs) made in China. The defendants evaded paying millions of dollars in anti-dumping duties by falsely reporting to U.S. Customs that the merchandise was made in Hong Kong instead of China."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $7.3 payment also resolves allegations that Mr. Rabiea and his companies covered up and removed \"Made in China\" markings on shipments of Chinese-made merchandise and also cancelled other bulk shipments of PRCBs after learning those shipments would be inspected by U.S. Customs officials."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Whistleblower Law Collaborative Client Successfully Blows Whistle On Redi-Bag USA and its CEO For Alleged Customs Fraud Scheme Involving Chinese-Made Retail Carrier Bags",
+            "item": "https://cryptocasinomedia.com/press-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4102207",
+    "slug": "whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-us-2026",
+    "title": "Whistleblower Law Collaborative Client Successfully Blows Whistle On Redi-Bag USA and its CEO For Alleged Customs Fraud Scheme Involving Chinese-Made Retail Carrier Bags",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Whistleblower",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/whistleblower-law-collaborative-client-successfully-blows-whistle-on-redi-bag-usa-and-its-ceo-for-alleged-customs-fraud-scheme-involving-chinese-made-retail-carrier-bags-302828690.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1056950/Whistleblower-Law-Collaborative-logo.jpg?id=OA2769003&p=facebook",
+    "excerpt": "Whistleblower Law Collaborative LLC (WLC) is pleased to announce that the United States has settled a False Claims Act case alleging customs...",
+    "lede": "As part of that settlement, New York Packaging II LLC, Redi-Bag USA, and Jeffrey Rabiea agreed to pay $7.3 million to resolve allegations that they violated the False Claims Act by misrepresenting the country of origin on bulk importations of polyethylene retail carrier bags (PRCBs) made in China. The defendants evaded paying millions of dollars in anti-dumping duties by falsely reporting to U.S. Customs that the merchandise was made in Hong Kong instead of China.",
+    "body": [
+      "As part of that settlement, New York Packaging II LLC, Redi-Bag USA, and Jeffrey Rabiea agreed to pay $7.3 million to resolve allegations that they violated the False Claims Act by misrepresenting the country of origin on bulk importations of polyethylene retail carrier bags (PRCBs) made in China. The defendants evaded paying millions of dollars in anti-dumping duties by falsely reporting to U.S. Customs that the merchandise was made in Hong Kong instead of China.",
+      "The $7.3 payment also resolves allegations that Mr. Rabiea and his companies covered up and removed \"Made in China\" markings on shipments of Chinese-made merchandise and also cancelled other bulk shipments of PRCBs after learning those shipments would be inspected by U.S. Customs officials.",
+      "Government Emphasizes Need to Protect Border Integrity by Pursuing Businesses That Unlawfully Evade Customs Duties",
+      "In announcing the successful conclusion of the Redi-Bag USA case, senior government officials cited the need to protect U.S. workers and businesses from unfair and unlawful evasion of customs duties.",
+      "Antidumping duties help protect American taxpayers, workers, and businesses…our Office will continue to vigorously investigate and pursue allegations that businesses are evading those duties through unlawful conduct.",
+      "With this settlement, we are protecting the integrity of our nation's borders and holding those who attempt to evade customs duties accountable…. We continue to work closely with our partners to safeguard fair trade and support lawful commerce."
+    ]
+  }
+}

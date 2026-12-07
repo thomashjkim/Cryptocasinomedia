@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026/data.json",
+  "title": "Blockchain.com Launches API-Powered Institutional Trading to Accelerate Deep Liquidity Across Digital Asset Cashiers — CryptoCasinoMedia",
+  "description": "Blockchain.com has unveiled direct 24/7 API-powered institutional trading, granting hedge funds, financial operators, and enterprise treasuries programmatic access to deep principal liquidity across major cryptocurrencies and stablecoins.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blockchain.com Launches API-Powered Institutional Trading to Accelerate Deep Liquidity Across Digital Asset Cashiers",
+        "description": "Blockchain.com has unveiled direct 24/7 API-powered institutional trading, granting hedge funds, financial operators, and enterprise treasuries programmatic access to deep principal liquidity across major cryptocurrencies and stablecoins.",
+        "datePublished": "2026-11-05T14:00:00Z",
+        "dateModified": "2026-11-05T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026.jpg?v=3",
+          "caption": "Blockchain.com Launches API-Powered Institutional Trading to Accelerate Deep Liquidity Across Digital Asset Cashiers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Blockchain.com, Institutional Liquidity, API Trading, Digital Assets, Stablecoin Settlement, OTC Trading Desk",
+        "articleBody": "LONDON, Nov. 5, 2026 /PRNewswire/ — Blockchain.com, an industry pioneer in digital asset infrastructure serving over 1,500 institutional clients, has expanded its Prime Brokerage suite with the launch of direct API Trading. The new offering delivers continuous, 24/7 electronic connectivity to Blockchain.com's deep principal liquidity pool through a unified API gateway. Institutional desks can trade across major cryptocurrencies, altcoins, and stablecoins with zero operational latency. \"Institutional participation in digital assets is reaching unprecedented technical maturity, and market infrastructure must evolve in tandem,\" stated Marc Sischka, Global Head of OTC Trading at Blockchain.com. \"Our clients require direct access to deep liquidity and competitive pricing without manual intervention.\" Clients integrating the API benefit from firm, executable two-way quotes and customized post-trade settlement schedules. The API complements Blockchain.com's voice and chat OTC desks, allowing automated algos and trading operations to interface directly with core balance sheet liquidity. The launch further cements Blockchain.com's institutional presence, providing corporate treasuries and digital enterprise cashiers with resilient execution across shifting market conditions.",
+        "dateline": "LONDON, Nov. 5, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Blockchain.com introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blockchain.com, one of the world's most trusted cryptocurrency platforms, today announced the launch of API Trading, expanding institutional access to its established OTC liquidity desk through high-speed, programmatic execution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new offering delivers continuous, 24/7 electronic connectivity to Blockchain.com's deep principal liquidity pool through a unified API gateway. Institutional desks can trade across major cryptocurrencies, altcoins, and stablecoins with zero operational latency."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blockchain.com Launches API-Powered Institutional Trading to Accelerate Deep Liquidity Across Digital Asset Cashiers",
+            "item": "https://cryptocasinomedia.com/press-releases/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-191-blockchaincom-launches-api-powered-institutional-trading-liquidity-2026",
+    "slug": "blockchaincom-launches-api-powered-institutional-trading-liquidity-2026",
+    "title": "Blockchain.com Launches API-Powered Institutional Trading to Accelerate Deep Liquidity Across Digital Asset Cashiers",
+    "publishedAt": "2026-11-05T14:00:00Z",
+    "modifiedAt": "2026-11-05T14:00:00Z",
+    "dateline": "LONDON, Nov. 5, 2026 /PRNewswire/",
+    "company": "Blockchain.com",
+    "sourceName": "PR Newswire / Blockchain.com Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/blockchaincom-launches-api-powered-trading-expanding-direct-institutional-access-to-deep-crypto-market-liquidity-302930792.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Blockchain.com",
+      "Institutional Liquidity",
+      "API Trading",
+      "Digital Assets",
+      "Stablecoin Settlement",
+      "OTC Trading Desk"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/blockchaincom-launches-api-powered-institutional-trading-liquidity-2026.jpg?v=3",
+    "excerpt": "Blockchain.com has unveiled direct 24/7 API-powered institutional trading, granting hedge funds, financial operators, and enterprise treasuries programmatic access to deep principal liquidity across major cryptocurrencies and stablecoins.",
+    "lede": "Blockchain.com, one of the world's most trusted cryptocurrency platforms, today announced the launch of API Trading, expanding institutional access to its established OTC liquidity desk through high-speed, programmatic execution.",
+    "body": [
+      "LONDON, Nov. 5, 2026 /PRNewswire/ — Blockchain.com, an industry pioneer in digital asset infrastructure serving over 1,500 institutional clients, has expanded its Prime Brokerage suite with the launch of direct API Trading.",
+      "The new offering delivers continuous, 24/7 electronic connectivity to Blockchain.com's deep principal liquidity pool through a unified API gateway. Institutional desks can trade across major cryptocurrencies, altcoins, and stablecoins with zero operational latency.",
+      "\"Institutional participation in digital assets is reaching unprecedented technical maturity, and market infrastructure must evolve in tandem,\" stated Marc Sischka, Global Head of OTC Trading at Blockchain.com. \"Our clients require direct access to deep liquidity and competitive pricing without manual intervention.\"",
+      "Clients integrating the API benefit from firm, executable two-way quotes and customized post-trade settlement schedules. The API complements Blockchain.com's voice and chat OTC desks, allowing automated algos and trading operations to interface directly with core balance sheet liquidity.",
+      "The launch further cements Blockchain.com's institutional presence, providing corporate treasuries and digital enterprise cashiers with resilient execution across shifting market conditions."
+    ]
+  }
+}

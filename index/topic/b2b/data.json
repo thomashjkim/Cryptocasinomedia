@@ -1,0 +1,45 @@
+{
+  "url": "https://cryptocasinomedia.com/topic/b2b/",
+  "jsonUrl": "https://cryptocasinomedia.com/topic/b2b/data.json",
+  "title": "B2B News & Regulatory Analysis — CryptoCasinoMedia",
+  "description": "Latest B2B news, regulatory updates, market trends, and analysis on B2B in the crypto casino and iGaming industry.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/topic/b2b/#webpage",
+        "url": "https://cryptocasinomedia.com/topic/b2b/",
+        "name": "B2B News & Regulatory Analysis — CryptoCasinoMedia",
+        "description": "Latest B2B news, regulatory updates, market trends, and analysis on B2B in the crypto casino and iGaming industry.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Topics",
+            "item": "https://cryptocasinomedia.com/topic/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "B2B",
+            "item": "https://cryptocasinomedia.com/topic/b2b/"
+          }
+        ]
+      }
+    ]
+  }
+}

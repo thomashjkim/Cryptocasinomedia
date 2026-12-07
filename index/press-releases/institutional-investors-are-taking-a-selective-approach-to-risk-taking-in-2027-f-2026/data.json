@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026/data.json",
+  "title": "Institutional Investors are taking a selective approach to risk taking in 2027, finds Natixis Investment Managers — CryptoCasinoMedia",
+  "description": "Institutional investors face a complicated picture heading into 2027, as they contend with persistent inflation, mounting fiscal pressures and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039770/RC193-1026-Insitutional-Outlook-PR-Graphics-F3.jpg?id=OA3091632&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Institutional Investors are taking a selective approach to risk taking in 2027, finds Natixis Investment Managers",
+        "description": "Institutional investors face a complicated picture heading into 2027, as they contend with persistent inflation, mounting fiscal pressures and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039770/RC193-1026-Insitutional-Outlook-PR-Graphics-F3.jpg?id=OA3091632&p=facebook",
+          "caption": "Institutional Investors are taking a selective approach to risk taking in 2027, finds Natixis Investment Managers",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "In its annual report launched today, Natixis Investment Managers surveyed 515 institutional investors globally, who collectively manage $42.7T in assets, to understand their outlook on the economy, markets and portfolio strategy for 2027. The overall sentiment is an outlook that doesn't avoid risk, but favours a selective approach to risk taking instead. Their strategy for the year ahead is being shaped by three key considerations: an uncertain macroeconomic outlook, increased risk in markets, and a measured approach to portfolio construction, with an emphasis on alternatives, particularly infrastructure, as over half (56%) are looking to increase their exposure in the sector. With government borrowing costs hitting record highs across some of the world's largest economies, 45% rank government debt and the potential for fiscal crisis as the biggest economic threat. Geopolitical shock (37%) and greater geopolitical fragmentation (37%) come in joint second, while inflation (55%) and interest rates (49%) pose the biggest portfolio risks. Overall, 69% say a realignment of the global security order will force them to re-evaluate their investment thesis for certain countries, as almost two-thirds (66%) believe the global economy is splitting into two spheres: East and West. Against this backdrop, institutions are taking a selective approach to portfolio construction, with 2027 allocation plans pointing to diversification away from the US, a preference for quality in fixed income and a deeper push into private assets:",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Institutional introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In its annual report launched today, Natixis Investment Managers surveyed 515 institutional investors globally, who collectively manage $42.7T in assets, to understand their outlook on the economy, markets and portfolio strategy for 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The overall sentiment is an outlook that doesn't avoid risk, but favours a selective approach to risk taking instead. Their strategy for the year ahead is being shaped by three key considerations: an uncertain macroeconomic outlook, increased risk in markets, and a measured approach to portfolio construction, with an emphasis on alternatives, particularly infrastructure, as over half (56%) are looking to increase their exposure in the sector."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Institutional Investors are taking a selective approach to risk taking in 2027, finds Natixis Investment Managers",
+            "item": "https://cryptocasinomedia.com/press-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9089102",
+    "slug": "institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-f-2026",
+    "title": "Institutional Investors are taking a selective approach to risk taking in 2027, finds Natixis Investment Managers",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Institutional",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027-finds-natixis-investment-managers-302945361.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039770/RC193-1026-Insitutional-Outlook-PR-Graphics-F3.jpg?id=OA3091632&p=facebook",
+    "excerpt": "Institutional investors face a complicated picture heading into 2027, as they contend with persistent inflation, mounting fiscal pressures and...",
+    "lede": "In its annual report launched today, Natixis Investment Managers surveyed 515 institutional investors globally, who collectively manage $42.7T in assets, to understand their outlook on the economy, markets and portfolio strategy for 2027.",
+    "body": [
+      "In its annual report launched today, Natixis Investment Managers surveyed 515 institutional investors globally, who collectively manage $42.7T in assets, to understand their outlook on the economy, markets and portfolio strategy for 2027.",
+      "The overall sentiment is an outlook that doesn't avoid risk, but favours a selective approach to risk taking instead. Their strategy for the year ahead is being shaped by three key considerations: an uncertain macroeconomic outlook, increased risk in markets, and a measured approach to portfolio construction, with an emphasis on alternatives, particularly infrastructure, as over half (56%) are looking to increase their exposure in the sector.",
+      "With government borrowing costs hitting record highs across some of the world's largest economies, 45% rank government debt and the potential for fiscal crisis as the biggest economic threat.",
+      "Geopolitical shock (37%) and greater geopolitical fragmentation (37%) come in joint second, while inflation (55%) and interest rates (49%) pose the biggest portfolio risks.",
+      "Overall, 69% say a realignment of the global security order will force them to re-evaluate their investment thesis for certain countries, as almost two-thirds (66%) believe the global economy is splitting into two spheres: East and West.",
+      "Against this backdrop, institutions are taking a selective approach to portfolio construction, with 2027 allocation plans pointing to diversification away from the US, a preference for quality in fixed income and a deeper push into private assets:"
+    ]
+  }
+}

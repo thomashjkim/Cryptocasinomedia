@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026/data.json",
+  "title": "Keeper Security Recognized in 2026 Gartner® Magic Quadrant™ for Privileged Access Management — CryptoCasinoMedia",
+  "description": "Keeper Security, the leading zero-trust and zero-knowledge identity security platform, today announces that it has been recognized in the 2026...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1864138/Keeper-logo-full-color-002.jpg?id=OA3039569&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Keeper Security Recognized in 2026 Gartner® Magic Quadrant™ for Privileged Access Management",
+        "description": "Keeper Security, the leading zero-trust and zero-knowledge identity security platform, today announces that it has been recognized in the 2026...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1864138/Keeper-logo-full-color-002.jpg?id=OA3039569&p=facebook",
+          "caption": "Keeper Security Recognized in 2026 Gartner® Magic Quadrant™ for Privileged Access Management",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Product Innovation Addressing Modern Identity Threats Keeper's recent product innovations directly address the identity-based threats that are reshaping enterprise security. The company released KeeperDB for passwordless database management and launched Universal Secrets Sync to push secrets directly to cloud-native vaults, extending secrets governance across modern infrastructure. KeeperAI now extends behavioral threat detection across privileged session protocols to detect anomalous agentic AI activity and trigger automated session responses, treating AI agents as privileged users with full audit and policy enforcement. \"The difference between what we built and legacy PAM platforms shows up immediately during deployment because the foundational architecture is entirely different,\" said Craig Lurey, CTO and Co-founder of Keeper Security. \"When you try to add remote access management or secrets governance to a system that was originally designed to be on-prem, then lifted and shifted to the cloud, you're always fighting the original design. We made different choices from the beginning, building KeeperPAM as cloud-native and identity-agnostic from the start. This unique architecture matters when you're trying to govern humans, machines and AI agents concurrently.\" As organizations deploy AI agents across their infrastructure, every agent introduces a new identity, attack surface and compliance obligation. The market is moving faster than legacy platforms can adapt. Keeper's recognition reflects a fundamental shift in what identity governance means: it now spans passwords, secrets, machines and AI agents, with each requiring the same audit trails, policy enforcement and session visibility. This means security teams need a platform built for this reality from the beginning, not one retrofitted to address it after the fact. To Keeper, the recognition by Gartner is part of a broader pattern of market validation in 2026. This growth is reinforced by industry awards, including the Cybersecurity Excellence Awards, which recognized Keeper for Innovation and Zero Trust leadership. \"Keeper hasn't just adapted to the changing security landscape; we have designed our identity security platform specifically for it,\" said Darren Guccione, CEO and Co-founder of Keeper Security. \"By delivering a unified platform that secures everything from humans to AI agents, we are solving visibility, access and governance problems that legacy systems cannot. Our commitment to industry innovation is exactly why we continue to be recognized on Gartner reports.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Keeper introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Product Innovation Addressing Modern Identity Threats"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keeper's recent product innovations directly address the identity-based threats that are reshaping enterprise security. The company released KeeperDB for passwordless database management and launched Universal Secrets Sync to push secrets directly to cloud-native vaults, extending secrets governance across modern infrastructure. KeeperAI now extends behavioral threat detection across privileged session protocols to detect anomalous agentic AI activity and trigger automated session responses, treating AI agents as privileged users with full audit and policy enforcement."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Keeper Security Recognized in 2026 Gartner® Magic Quadrant™ for Privileged Access Management",
+            "item": "https://cryptocasinomedia.com/press-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-666494",
+    "slug": "keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-2026",
+    "title": "Keeper Security Recognized in 2026 Gartner® Magic Quadrant™ for Privileged Access Management",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Keeper",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/keeper-security-recognized-in-2026-gartner-magic-quadrant-for-privileged-access-management-302919633.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1864138/Keeper-logo-full-color-002.jpg?id=OA3039569&p=facebook",
+    "excerpt": "Keeper Security, the leading zero-trust and zero-knowledge identity security platform, today announces that it has been recognized in the 2026...",
+    "lede": "Product Innovation Addressing Modern Identity Threats",
+    "body": [
+      "Product Innovation Addressing Modern Identity Threats",
+      "Keeper's recent product innovations directly address the identity-based threats that are reshaping enterprise security. The company released KeeperDB for passwordless database management and launched Universal Secrets Sync to push secrets directly to cloud-native vaults, extending secrets governance across modern infrastructure. KeeperAI now extends behavioral threat detection across privileged session protocols to detect anomalous agentic AI activity and trigger automated session responses, treating AI agents as privileged users with full audit and policy enforcement.",
+      "\"The difference between what we built and legacy PAM platforms shows up immediately during deployment because the foundational architecture is entirely different,\" said Craig Lurey, CTO and Co-founder of Keeper Security. \"When you try to add remote access management or secrets governance to a system that was originally designed to be on-prem, then lifted and shifted to the cloud, you're always fighting the original design. We made different choices from the beginning, building KeeperPAM as cloud-native and identity-agnostic from the start. This unique architecture matters when you're trying to govern humans, machines and AI agents concurrently.\"",
+      "As organizations deploy AI agents across their infrastructure, every agent introduces a new identity, attack surface and compliance obligation. The market is moving faster than legacy platforms can adapt. Keeper's recognition reflects a fundamental shift in what identity governance means: it now spans passwords, secrets, machines and AI agents, with each requiring the same audit trails, policy enforcement and session visibility. This means security teams need a platform built for this reality from the beginning, not one retrofitted to address it after the fact.",
+      "To Keeper, the recognition by Gartner is part of a broader pattern of market validation in 2026. This growth is reinforced by industry awards, including the Cybersecurity Excellence Awards, which recognized Keeper for Innovation and Zero Trust leadership.",
+      "\"Keeper hasn't just adapted to the changing security landscape; we have designed our identity security platform specifically for it,\" said Darren Guccione, CEO and Co-founder of Keeper Security. \"By delivering a unified platform that secures everything from humans to AI agents, we are solving visibility, access and governance problems that legacy systems cannot. Our commitment to industry innovation is exactly why we continue to be recognized on Gartner reports.\""
+    ]
+  }
+}

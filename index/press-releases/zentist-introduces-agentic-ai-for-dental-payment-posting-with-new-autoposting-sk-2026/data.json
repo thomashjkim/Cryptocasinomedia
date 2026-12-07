@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026/data.json",
+  "title": "Zentist Introduces Agentic AI for Dental Payment Posting with New Autoposting Skills — CryptoCasinoMedia",
+  "description": "Zentist, an agentic AI company transforming dental revenue cycle management (RCM), today announced the introduction of agentic AI for insurance...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1985159/Zentist-Logo.jpg?id=OA3097863&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Zentist Introduces Agentic AI for Dental Payment Posting with New Autoposting Skills",
+        "description": "Zentist, an agentic AI company transforming dental revenue cycle management (RCM), today announced the introduction of agentic AI for insurance...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1985159/Zentist-Logo.jpg?id=OA3097863&p=facebook",
+          "caption": "Zentist Introduces Agentic AI for Dental Payment Posting with New Autoposting Skills",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Dental practices and groups can teach AI posting agents their rules, manage how insurance payments are posted, and apply Skills across their organization or individual practices. Remit AI's agentic posting technology reads insurance remittances and autonomously posts payments into dental practice management systems. Its agents follow customer-defined Skills: instructions that determine how different payments, adjustments, and exceptions should be handled. With Autoposting Skills, dental groups can see the rules guiding these actions, change existing Skills, and teach the agents new ones. A Skill is a simple instruction: when a claim or procedure meets specific conditions, follow a defined posting rule. For example, a dental group can set different instructions based on denial categories, procedure codes, payers, or Claim Adjustment Reason Codes (CARCs). Skills can apply across an entire organization or to selected practices, allowing groups to account for differences in office-level posting policies. Payment posting is one of the most rule-dependent processes in dental billing. How a denied procedure, contractual adjustment, or patient responsibility is handled can depend on the payer, plan, procedure, and office policy. These rules often live in internal documents or in the experience of billing teams. Autoposting Skills gives dental groups a way to translate those rules into instructions their AI agents can follow consistently. \"Dental groups told us they wanted to understand why a payment was posted a certain way and change the rules themselves when their policies changed,\" said Ato Kasymov, CEO of Zentist. \"AI agents should follow the rules of the organization they serve, not force every organization to. Applied Skills can also be traced through autoposting history and claim views, helping billing teams understand which rule guided a posting decision.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Zentist introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dental practices and groups can teach AI posting agents their rules, manage how insurance payments are posted, and apply Skills across their organization or individual practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Remit AI's agentic posting technology reads insurance remittances and autonomously posts payments into dental practice management systems. Its agents follow customer-defined Skills: instructions that determine how different payments, adjustments, and exceptions should be handled. With Autoposting Skills, dental groups can see the rules guiding these actions, change existing Skills, and teach the agents new ones."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Zentist Introduces Agentic AI for Dental Payment Posting with New Autoposting Skills",
+            "item": "https://cryptocasinomedia.com/press-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2661494",
+    "slug": "zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-sk-2026",
+    "title": "Zentist Introduces Agentic AI for Dental Payment Posting with New Autoposting Skills",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Zentist",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/zentist-introduces-agentic-ai-for-dental-payment-posting-with-new-autoposting-skills-302949021.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1985159/Zentist-Logo.jpg?id=OA3097863&p=facebook",
+    "excerpt": "Zentist, an agentic AI company transforming dental revenue cycle management (RCM), today announced the introduction of agentic AI for insurance...",
+    "lede": "Dental practices and groups can teach AI posting agents their rules, manage how insurance payments are posted, and apply Skills across their organization or individual practices.",
+    "body": [
+      "Dental practices and groups can teach AI posting agents their rules, manage how insurance payments are posted, and apply Skills across their organization or individual practices.",
+      "Remit AI's agentic posting technology reads insurance remittances and autonomously posts payments into dental practice management systems. Its agents follow customer-defined Skills: instructions that determine how different payments, adjustments, and exceptions should be handled. With Autoposting Skills, dental groups can see the rules guiding these actions, change existing Skills, and teach the agents new ones.",
+      "A Skill is a simple instruction: when a claim or procedure meets specific conditions, follow a defined posting rule. For example, a dental group can set different instructions based on denial categories, procedure codes, payers, or Claim Adjustment Reason Codes (CARCs). Skills can apply across an entire organization or to selected practices, allowing groups to account for differences in office-level posting policies.",
+      "Payment posting is one of the most rule-dependent processes in dental billing. How a denied procedure, contractual adjustment, or patient responsibility is handled can depend on the payer, plan, procedure, and office policy. These rules often live in internal documents or in the experience of billing teams. Autoposting Skills gives dental groups a way to translate those rules into instructions their AI agents can follow consistently.",
+      "\"Dental groups told us they wanted to understand why a payment was posted a certain way and change the rules themselves when their policies changed,\" said Ato Kasymov, CEO of Zentist. \"AI agents should follow the rules of the organization they serve, not force every organization to.",
+      "Applied Skills can also be traced through autoposting history and claim views, helping billing teams understand which rule guided a posting decision."
+    ]
+  }
+}

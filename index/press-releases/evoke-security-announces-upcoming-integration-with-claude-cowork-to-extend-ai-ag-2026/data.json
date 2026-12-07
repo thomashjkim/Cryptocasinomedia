@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026/data.json",
+  "title": "Evoke Security Announces Upcoming Integration with Claude Cowork to Extend AI Agent Detection and Response — CryptoCasinoMedia",
+  "description": "Evoke Security, the agent detection and response platform for the agentic workforce, today announced an upcoming integration with Claude Cowork...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3052303&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Evoke Security Announces Upcoming Integration with Claude Cowork to Extend AI Agent Detection and Response",
+        "description": "Evoke Security, the agent detection and response platform for the agentic workforce, today announced an upcoming integration with Claude Cowork...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3052303&p=facebook",
+          "caption": "Evoke Security Announces Upcoming Integration with Claude Cowork to Extend AI Agent Detection and Response",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Employees now hand AI agents real work: reading files, calling tools, and handling sensitive data on their behalf. As that work moves to the cloud, it moves away from the endpoint, where security teams have spent a decade building visibility. An agent can complete a legitimate task and take an unexpected action along the way. Without the full record of what the agent did, security teams can't tell routine agent work from the opening move of an incident. \"Agents are part of today's workforce, and they're being misused and going rogue every day,\" said Jason Rebholz, Co-Founder and CEO of Evoke Security. \"The challenge isn't knowing an agent ran. It's understanding what that agent did and what new risks it created. In incident response, the first question is always 'what happened?' If an agent did its work somewhere you can't see, you can't answer that question. Extending our Claude Cowork coverage deeper into the virtual environment closes that gap.\" Existing security tooling wasn't built for how agents operate. Without agent-specific detection and response capabilities, security teams can struggle to distinguish normal agent operations from risky behavior. Evoke's platform monitors the full agent trajectory with a detection-in-depth approach, identifying risky behavior and steering the agent to a safer path or blocking unauthorized actions. The integration builds on Evoke's mission to secure the agentic workforce: discovering the agents running across the organization, understanding their exposure, and detecting and responding to the agent activity that matters. Evoke's recent Rogue Agent Assessment&nbsp;shows how these risks surface in real environments today. The integration with Claude Cowork is planned for a future release. Organizations interested in learning more about Evoke's AI agent detection and response capabilities can visit evokesecurity.com. About Evoke SecurityEvoke Security is the agent detection and response platform built to secure the agentic workforce. Founded by incident response veterans, Evoke enables security teams to continuously inventory, threat model, and monitor AI agents, stopping risky agent behavior in real time. Evoke treats agents as the next operating system for business, surfacing risky configurations and analyzing agent actions so organizations can adopt agents without compounding security debt.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Evoke introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Employees now hand AI agents real work: reading files, calling tools, and handling sensitive data on their behalf. As that work moves to the cloud, it moves away from the endpoint, where security teams have spent a decade building visibility. An agent can complete a legitimate task and take an unexpected action along the way. Without the full record of what the agent did, security teams can't tell routine agent work from the opening move of an incident."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Agents are part of today's workforce, and they're being misused and going rogue every day,\" said Jason Rebholz, Co-Founder and CEO of Evoke Security. \"The challenge isn't knowing an agent ran. It's understanding what that agent did and what new risks it created. In incident response, the first question is always 'what happened?' If an agent did its work somewhere you can't see, you can't answer that question. Extending our Claude Cowork coverage deeper into the virtual environment closes that gap.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Evoke Security Announces Upcoming Integration with Claude Cowork to Extend AI Agent Detection and Response",
+            "item": "https://cryptocasinomedia.com/press-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6620845",
+    "slug": "evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-ag-2026",
+    "title": "Evoke Security Announces Upcoming Integration with Claude Cowork to Extend AI Agent Detection and Response",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Evoke",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/evoke-security-announces-upcoming-integration-with-claude-cowork-to-extend-ai-agent-detection-and-response-302926427.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3052303&p=facebook",
+    "excerpt": "Evoke Security, the agent detection and response platform for the agentic workforce, today announced an upcoming integration with Claude Cowork...",
+    "lede": "Employees now hand AI agents real work: reading files, calling tools, and handling sensitive data on their behalf. As that work moves to the cloud, it moves away from the endpoint, where security teams have spent a decade building visibility. An agent can complete a legitimate task and take an unexpected action along the way. Without the full record of what the agent did, security teams can't tell routine agent work from the opening move of an incident.",
+    "body": [
+      "Employees now hand AI agents real work: reading files, calling tools, and handling sensitive data on their behalf. As that work moves to the cloud, it moves away from the endpoint, where security teams have spent a decade building visibility. An agent can complete a legitimate task and take an unexpected action along the way. Without the full record of what the agent did, security teams can't tell routine agent work from the opening move of an incident.",
+      "\"Agents are part of today's workforce, and they're being misused and going rogue every day,\" said Jason Rebholz, Co-Founder and CEO of Evoke Security. \"The challenge isn't knowing an agent ran. It's understanding what that agent did and what new risks it created. In incident response, the first question is always 'what happened?' If an agent did its work somewhere you can't see, you can't answer that question. Extending our Claude Cowork coverage deeper into the virtual environment closes that gap.\"",
+      "Existing security tooling wasn't built for how agents operate. Without agent-specific detection and response capabilities, security teams can struggle to distinguish normal agent operations from risky behavior. Evoke's platform monitors the full agent trajectory with a detection-in-depth approach, identifying risky behavior and steering the agent to a safer path or blocking unauthorized actions.",
+      "The integration builds on Evoke's mission to secure the agentic workforce: discovering the agents running across the organization, understanding their exposure, and detecting and responding to the agent activity that matters. Evoke's recent Rogue Agent Assessment&nbsp;shows how these risks surface in real environments today.",
+      "The integration with Claude Cowork is planned for a future release. Organizations interested in learning more about Evoke's AI agent detection and response capabilities can visit evokesecurity.com.",
+      "About Evoke SecurityEvoke Security is the agent detection and response platform built to secure the agentic workforce. Founded by incident response veterans, Evoke enables security teams to continuously inventory, threat model, and monitor AI agents, stopping risky agent behavior in real time. Evoke treats agents as the next operating system for business, surfacing risky configurations and analyzing agent actions so organizations can adopt agents without compounding security debt."
+    ]
+  }
+}

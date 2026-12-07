@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026/data.json",
+  "title": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains — CryptoCasinoMedia",
+  "description": "Equity Insider News Commentary - U.S. stocks head into Thursday's session after a midweek split. The S&P 500 fell 0.23% on Wednesday to...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1718299/Equity-Insider-Logo.jpg?id=OA3091051&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains",
+        "description": "Equity Insider News Commentary - U.S. stocks head into Thursday's session after a midweek split. The S&P 500 fell 0.23% on Wednesday to...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1718299/Equity-Insider-Logo.jpg?id=OA3091051&p=facebook",
+          "caption": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Minutes from the Federal Reserve's October meeting, released Wednesday afternoon, showed that almost all officials see further rate increases as likely appropriate, according to reports on the minutes, and Governor Christopher Waller told CNBC the Fed may need a half-point increase in December. The next policy decision is scheduled for December 9, according to the Fed's meeting calendar. The Centers for Medicare & Medicaid Services&nbsp;proposed a rule on November 16, titled Comprehensive Regulations to Uncover Suspicious Healthcare (CRUSH), that targets nearly $90 billion in federal savings over the next decade across Medicare, Medicaid and the ACA marketplace, according to Becker's Hospital Review. Becker's Payer Issues reported that the proposal includes another attempt to expand the government's authority to audit Medicare Advantage insurers and recover overpayments, and that comments are due January 19, 2027. UnitedHealth Group Incorporated (NYSE: UNH)&nbsp;fell 10.21% on Wednesday as managed care stocks sold off for a second day, and UnitedHealth's decline accounted for about two-fifths of the Dow's drop, according to FXStreet. Humana Inc. (NYSE: HUM)&nbsp;fell about 13% on Wednesday. Humana&nbsp;sued over an earlier CMS Medicare Advantage audit rule in September 2023, according to Becker's Hospital Review. Lowe's Companies, Inc. (NYSE: LOW)&nbsp;reported&nbsp;net earnings of $1.7 billion and diluted earnings per share of $2.98 for the third quarter ended October 30, 2026, compared with $2.88 a year earlier. Adjusted diluted EPS rose 1.3% to $3.10, total sales increased 9.3%, comparable sales increased 1.8%, and the company updated its full-year 2026 outlook. Palo Alto Networks, Inc. (NASDAQ: PANW)&nbsp;reported&nbsp;fiscal first-quarter 2027 revenue of $3.44 billion, up 39% year over year, with Next-Generation Security ARR up 66% to $9.73 billion and remaining performance obligations up 35% to $21.0 billion. GAAP net income was $0.57 per diluted share and non-GAAP net income $1.05 per diluted share, and the company guided fiscal 2027 revenue to $14.52 billion to $14.57 billion.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Before introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Minutes from the Federal Reserve's October meeting, released Wednesday afternoon, showed that almost all officials see further rate increases as likely appropriate, according to reports on the minutes, and Governor Christopher Waller told CNBC the Fed may need a half-point increase in December. The next policy decision is scheduled for December 9, according to the Fed's meeting calendar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Centers for Medicare & Medicaid Services&nbsp;proposed a rule on November 16, titled Comprehensive Regulations to Uncover Suspicious Healthcare (CRUSH), that targets nearly $90 billion in federal savings over the next decade across Medicare, Medicaid and the ACA marketplace, according to Becker's Hospital Review. Becker's Payer Issues reported that the proposal includes another attempt to expand the government's authority to audit Medicare Advantage insurers and recover overpayments, and that comments are due January 19, 2027."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains",
+            "item": "https://cryptocasinomedia.com/press-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-781597",
+    "slug": "before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-2026",
+    "title": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Before",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains-302945591.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1718299/Equity-Insider-Logo.jpg?id=OA3091051&p=facebook",
+    "excerpt": "Equity Insider News Commentary - U.S. stocks head into Thursday's session after a midweek split. The S&P 500 fell 0.23% on Wednesday to...",
+    "lede": "Minutes from the Federal Reserve's October meeting, released Wednesday afternoon, showed that almost all officials see further rate increases as likely appropriate, according to reports on the minutes, and Governor Christopher Waller told CNBC the Fed may need a half-point increase in December. The next policy decision is scheduled for December 9, according to the Fed's meeting calendar.",
+    "body": [
+      "Minutes from the Federal Reserve's October meeting, released Wednesday afternoon, showed that almost all officials see further rate increases as likely appropriate, according to reports on the minutes, and Governor Christopher Waller told CNBC the Fed may need a half-point increase in December. The next policy decision is scheduled for December 9, according to the Fed's meeting calendar.",
+      "The Centers for Medicare & Medicaid Services&nbsp;proposed a rule on November 16, titled Comprehensive Regulations to Uncover Suspicious Healthcare (CRUSH), that targets nearly $90 billion in federal savings over the next decade across Medicare, Medicaid and the ACA marketplace, according to Becker's Hospital Review. Becker's Payer Issues reported that the proposal includes another attempt to expand the government's authority to audit Medicare Advantage insurers and recover overpayments, and that comments are due January 19, 2027.",
+      "UnitedHealth Group Incorporated (NYSE: UNH)&nbsp;fell 10.21% on Wednesday as managed care stocks sold off for a second day, and UnitedHealth's decline accounted for about two-fifths of the Dow's drop, according to FXStreet.",
+      "Humana Inc. (NYSE: HUM)&nbsp;fell about 13% on Wednesday. Humana&nbsp;sued over an earlier CMS Medicare Advantage audit rule in September 2023, according to Becker's Hospital Review.",
+      "Lowe's Companies, Inc. (NYSE: LOW)&nbsp;reported&nbsp;net earnings of $1.7 billion and diluted earnings per share of $2.98 for the third quarter ended October 30, 2026, compared with $2.88 a year earlier. Adjusted diluted EPS rose 1.3% to $3.10, total sales increased 9.3%, comparable sales increased 1.8%, and the company updated its full-year 2026 outlook.",
+      "Palo Alto Networks, Inc. (NASDAQ: PANW)&nbsp;reported&nbsp;fiscal first-quarter 2027 revenue of $3.44 billion, up 39% year over year, with Next-Generation Security ARR up 66% to $9.73 billion and remaining performance obligations up 35% to $21.0 billion. GAAP net income was $0.57 per diluted share and non-GAAP net income $1.05 per diluted share, and the company guided fiscal 2027 revenue to $14.52 billion to $14.57 billion."
+    ]
+  }
+}

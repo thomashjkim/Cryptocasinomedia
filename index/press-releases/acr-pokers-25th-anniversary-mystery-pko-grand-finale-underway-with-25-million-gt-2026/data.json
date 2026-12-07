@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/data.json",
+  "title": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD — CryptoCasinoMedia",
+  "description": "ACR Poker has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD",
+        "description": "ACR Poker has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The...",
+        "datePublished": "2026-12-03T14:00:00Z",
+        "dateModified": "2026-12-03T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026.jpg?v=3",
+          "caption": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "The $250 buy-in tournament features a $250,000 top mystery bounty. SAN JOSÉ, Costa Rica, Dec. 3, 2026 /PRNewswire/ -- ACR Poker&nbsp;has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The tournament began November 26, with starting flights continuing into the early hours of December 28. Most Day 1 flights last approximately two hours and 20 minutes. Players who advance through multiple flights can combine their eligible stacks for Day 2, when bounties become active. Day 2 begins December 28 at 1:05pm ET and continues until the final table is set. Eligible knockouts can award both a mystery prize and a share of an opponent's existing progressive bounty, if applicable. Play resumes December 29 at 2:05pm ET. The player who reveals the top mystery bounty receives $125,000 immediately, with another $125,000 added to their visible progressive bounty. As of December 1, the tournament had recorded 1,137 entries and 153 players had qualified for Day 2, including ACR Pro Rob Kuhn and former Stormer Svitlana Dryha (svetarik), a founding member of ACR Team Online. Featured Sunday flights take place December 6, 13, 20 and 27. Two $33 Mega Satellites each Sunday guarantee 100 seats apiece, totaling 800 seats across all eight satellites. Each featured flight also includes automatic pre-registration for 300 qualifying players from The Beast leaderboard.",
+        "dateline": "NEW YORK, Dec. 03, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $250 buy-in tournament features a $250,000 top mystery bounty."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSÉ, Costa Rica, Dec. 3, 2026 /PRNewswire/ -- ACR Poker&nbsp;has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The tournament began November 26, with starting flights continuing into the early hours of December 28."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-288-acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026",
+    "slug": "acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026",
+    "title": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD",
+    "publishedAt": "2026-12-03T14:00:00Z",
+    "modifiedAt": "2026-12-03T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 03, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-2-5-million-gtd-302956271.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026.jpg?v=3",
+    "excerpt": "ACR Poker has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The...",
+    "lede": "The $250 buy-in tournament features a $250,000 top mystery bounty.",
+    "body": [
+      "The $250 buy-in tournament features a $250,000 top mystery bounty.",
+      "SAN JOSÉ, Costa Rica, Dec. 3, 2026 /PRNewswire/ -- ACR Poker&nbsp;has launched its 25th Anniversary Grand Finale, a $2.5 million guaranteed Mystery PKO featuring 155 scheduled Day 1 flights. The tournament began November 26, with starting flights continuing into the early hours of December 28.",
+      "Most Day 1 flights last approximately two hours and 20 minutes. Players who advance through multiple flights can combine their eligible stacks for Day 2, when bounties become active.",
+      "Day 2 begins December 28 at 1:05pm ET and continues until the final table is set. Eligible knockouts can award both a mystery prize and a share of an opponent's existing progressive bounty, if applicable. Play resumes December 29 at 2:05pm ET. The player who reveals the top mystery bounty receives $125,000 immediately, with another $125,000 added to their visible progressive bounty.",
+      "As of December 1, the tournament had recorded 1,137 entries and 153 players had qualified for Day 2, including ACR Pro Rob Kuhn and former Stormer Svitlana Dryha (svetarik), a founding member of ACR Team Online.",
+      "Featured Sunday flights take place December 6, 13, 20 and 27. Two $33 Mega Satellites each Sunday guarantee 100 seats apiece, totaling 800 seats across all eight satellites. Each featured flight also includes automatic pre-registration for 300 qualifying players from The Beast leaderboard."
+    ]
+  }
+}

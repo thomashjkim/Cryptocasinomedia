@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026/data.json",
+  "title": "SENATOR RICHARD BLUMENTHAL (D-CT) AND REPRESENTATIVE PAUL TONKO (D-NY) TO JOIN KICK-OFF OF TRUTH AND INTEGRITY: THE MOVEMENT FOR GAMBLING REFORM — CryptoCasinoMedia",
+  "description": "U.S. Senator Richard Blumenthal (D-CT) and U.S. Representative Paul Tonko (D-NY) will join the Public Health Advocacy Institute (PHAI) and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1994128/FFOG.jpg?id=OA2964397&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SENATOR RICHARD BLUMENTHAL (D-CT) AND REPRESENTATIVE PAUL TONKO (D-NY) TO JOIN KICK-OFF OF TRUTH AND INTEGRITY: THE MOVEMENT FOR GAMBLING REFORM",
+        "description": "U.S. Senator Richard Blumenthal (D-CT) and U.S. Representative Paul Tonko (D-NY) will join the Public Health Advocacy Institute (PHAI) and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1994128/FFOG.jpg?id=OA2964397&p=facebook",
+          "caption": "SENATOR RICHARD BLUMENTHAL (D-CT) AND REPRESENTATIVE PAUL TONKO (D-NY) TO JOIN KICK-OFF OF TRUTH AND INTEGRITY: THE MOVEMENT FOR GAMBLING REFORM",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Lawmakers will join the Public Health Advocacy Institute (PHAI) and Families and Friends of Gamblers (FFOG) in Washington, D.C., on September 23, 2026, at event launching a national movement to bring accountability and comprehensive federal and state regulation to the gambling industry and its sports and technology partners The event, in the Russell Senate Office Building, will bring together lawmakers, families, and advocates calling for meaningful action to address the continued expansion of the online gambling industry and its increasingly close financial ties to professional sports leagues, college athletics, prediction markets, and technology companies. Senator Blumenthal and Representative Tonko are among the leading voices in Congress calling for stronger federal oversight of sports betting and greater consumer protections. Their participation comes as PHAI and FFOG push for action not only from lawmakers, but from the professional sports leagues and the NCAA, which have developed extensive financial ties to the gambling industry. \"We will continue to gain bipartisan support in both chambers of Congress. There is overwhelming evidence that we are in the midst of a mental-health and public-health crisis related to gambling addiction,\" said Dr. Harry Levant. \"This movement is just the beginning. It is a cry from the nation that we've had enough.\" Truth and Integrity: The Movement for Gambling Reform enjoys early support from lawmakers in states including Massachusetts, New Jersey, New York, Pennsylvania, Connecticut, Minnesota, Georgia, and Colorado. PHAI and FFOG announced Truth and Integrity: The Movement for Gambling Reform on September 15th. The movement brings together families, advocates, policymakers, and members of the public to demand greater accountability from the gambling industry and the sports and technology companies that have helped fuel its expansion.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SENATOR introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lawmakers will join the Public Health Advocacy Institute (PHAI) and Families and Friends of Gamblers (FFOG) in Washington, D.C., on September 23, 2026, at event launching a national movement to bring accountability and comprehensive federal and state regulation to the gambling industry and its sports and technology partners"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The event, in the Russell Senate Office Building, will bring together lawmakers, families, and advocates calling for meaningful action to address the continued expansion of the online gambling industry and its increasingly close financial ties to professional sports leagues, college athletics, prediction markets, and technology companies."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SENATOR RICHARD BLUMENTHAL (D-CT) AND REPRESENTATIVE PAUL TONKO (D-NY) TO JOIN KICK-OFF OF TRUTH AND INTEGRITY: THE MOVEMENT FOR GAMBLING REFORM",
+            "item": "https://cryptocasinomedia.com/press-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9028823",
+    "slug": "senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-2026",
+    "title": "SENATOR RICHARD BLUMENTHAL (D-CT) AND REPRESENTATIVE PAUL TONKO (D-NY) TO JOIN KICK-OFF OF TRUTH AND INTEGRITY: THE MOVEMENT FOR GAMBLING REFORM",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "SENATOR",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/senator-richard-blumenthal-d-ct-and-representative-paul-tonko-d-ny-to-join-kick-off-of-truth-and-integrity-the-movement-for-gambling-reform-302886514.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1994128/FFOG.jpg?id=OA2964397&p=facebook",
+    "excerpt": "U.S. Senator Richard Blumenthal (D-CT) and U.S. Representative Paul Tonko (D-NY) will join the Public Health Advocacy Institute (PHAI) and...",
+    "lede": "Lawmakers will join the Public Health Advocacy Institute (PHAI) and Families and Friends of Gamblers (FFOG) in Washington, D.C., on September 23, 2026, at event launching a national movement to bring accountability and comprehensive federal and state regulation to the gambling industry and its sports and technology partners",
+    "body": [
+      "Lawmakers will join the Public Health Advocacy Institute (PHAI) and Families and Friends of Gamblers (FFOG) in Washington, D.C., on September 23, 2026, at event launching a national movement to bring accountability and comprehensive federal and state regulation to the gambling industry and its sports and technology partners",
+      "The event, in the Russell Senate Office Building, will bring together lawmakers, families, and advocates calling for meaningful action to address the continued expansion of the online gambling industry and its increasingly close financial ties to professional sports leagues, college athletics, prediction markets, and technology companies.",
+      "Senator Blumenthal and Representative Tonko are among the leading voices in Congress calling for stronger federal oversight of sports betting and greater consumer protections. Their participation comes as PHAI and FFOG push for action not only from lawmakers, but from the professional sports leagues and the NCAA, which have developed extensive financial ties to the gambling industry.",
+      "\"We will continue to gain bipartisan support in both chambers of Congress. There is overwhelming evidence that we are in the midst of a mental-health and public-health crisis related to gambling addiction,\" said Dr. Harry Levant. \"This movement is just the beginning. It is a cry from the nation that we've had enough.\"",
+      "Truth and Integrity: The Movement for Gambling Reform enjoys early support from lawmakers in states including Massachusetts, New Jersey, New York, Pennsylvania, Connecticut, Minnesota, Georgia, and Colorado.",
+      "PHAI and FFOG announced Truth and Integrity: The Movement for Gambling Reform on September 15th. The movement brings together families, advocates, policymakers, and members of the public to demand greater accountability from the gambling industry and the sports and technology companies that have helped fuel its expansion."
+    ]
+  }
+}

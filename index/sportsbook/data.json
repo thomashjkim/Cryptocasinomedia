@@ -1,0 +1,228 @@
+{
+  "url": "https://cryptocasinomedia.com/sportsbook/",
+  "jsonUrl": "https://cryptocasinomedia.com/sportsbook/data.json",
+  "title": "Sportsbook — CryptoCasinoMedia",
+  "description": "Crypto sports betting, partnership deals, and major global sportsbook news.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/sportsbook/#collection",
+        "name": "Sportsbook — CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/sportsbook/",
+        "description": "Crypto sports betting, partnership deals, and major global sportsbook news.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "about": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Article",
+                "headline": "CartanaPoker and KaraiPoker Finish First and Third in ACR Poker's $42,975 Vault Rush",
+                "url": "https://cryptocasinomedia.com/press-releases/cartanapoker-and-karaipoker-finish-first-and-third-in-acr-pokers-42975-vault-rus-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Article",
+                "headline": "Wind Creek Bethlehem Awards Record-Breaking Bad Beat Jackpot to Poker Player",
+                "url": "https://cryptocasinomedia.com/press-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Article",
+                "headline": "ACR Poker Runs Three Sunday Flights for $500,000 Guaranteed Mini OSS Main Event",
+                "url": "https://cryptocasinomedia.com/press-releases/acr-poker-runs-three-sunday-flights-for-500000-guaranteed-mini-oss-main-event-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Article",
+                "headline": "ACR Poker's 25th Anniversary Mystery PKO Grand Finale Underway With $2.5 Million GTD",
+                "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Article",
+                "headline": "Bovada Celebrates 15 Years in Online Sports Betting and Gaming",
+                "url": "https://cryptocasinomedia.com/press-releases/bovada-celebrates-15-years-in-online-sports-betting-and-gaming-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Article",
+                "headline": "ACR Poker's $4M Mini OSS Opens With 113 Main Event Qualifying Spots",
+                "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-4m-mini-oss-opens-with-113-main-event-qualifying-spots-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Article",
+                "headline": "Chris Hunichen Wins $365,224 as ACR Poker's $20M OSS Concludes",
+                "url": "https://cryptocasinomedia.com/press-releases/chris-hunichen-wins-365224-as-acr-pokers-20m-oss-concludes-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "Article",
+                "headline": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday",
+                "url": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "Article",
+                "headline": "ACR Poker Launches $2.5 Million GTD Anniversary Grand Finale Ahead of $4 Million GTD Mini OSS",
+                "url": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-25-million-gtd-anniversary-grand-finale-ahead-of-4-million-gt-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "Article",
+                "headline": "TheMaliMauler Wins First Main Event of ACR Poker's $20M OSS",
+                "url": "https://cryptocasinomedia.com/press-releases/themalimauler-wins-first-main-event-of-acr-pokers-20m-oss-2026/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Sportsbook — CryptoCasinoMedia",
+        "description": "Crypto sports betting, partnership deals, and major global sportsbook news.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/cartanapoker-and-karaipoker-finish-first-and-third-in-acr-pokers-42975-vault-rus-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/acr-poker-runs-three-sunday-flights-for-500000-guaranteed-mini-oss-main-event-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-25th-anniversary-mystery-pko-grand-finale-underway-with-25-million-gt-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/bovada-celebrates-15-years-in-online-sports-betting-and-gaming-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-4m-mini-oss-opens-with-113-main-event-qualifying-spots-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/chris-hunichen-wins-365224-as-acr-pokers-20m-oss-concludes-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-25-million-gtd-anniversary-grand-finale-ahead-of-4-million-gt-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/themalimauler-wins-first-main-event-of-acr-pokers-20m-oss-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

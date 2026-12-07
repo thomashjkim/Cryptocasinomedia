@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/data.json",
+  "title": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues — CryptoCasinoMedia",
+  "description": "UrVenue has deepened its technical partnership with financial infrastructure platform Stripe to deliver unified digital payments across integrated resort amenities, dayclubs, and casino venues.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues",
+        "description": "UrVenue has deepened its technical partnership with financial infrastructure platform Stripe to deliver unified digital payments across integrated resort amenities, dayclubs, and casino venues.",
+        "datePublished": "2026-11-15T17:00:00Z",
+        "dateModified": "2026-11-15T17:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026.jpg?v=3",
+          "caption": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Casino Resorts, Stripe Integration, Payments, Hospitality Tech, Cashier Modernization",
+        "articleBody": "Hospitality technology pioneer UrVenue has expanded its enterprise integration with financial infrastructure platform Stripe to transform commerce at leading casino resorts worldwide. The unified architecture enables guests to book, reserve, and settle cabanas, dining, VIP bottle service, and resort experiences through frictionless mobile checkouts and saved digital wallets. Resort operators benefit from Stripe's fraud-prevention suite, instant multi-currency settlement, and automated chargeback mitigation across high-transaction poolside and nightclub venues. By harmonizing guest reservations directly with enterprise property management systems (PMS), resort cashiers achieve automated bookkeeping and enhanced operational velocity. The rollout will debut across premier Las Vegas and regional gaming properties throughout the upcoming holiday season.",
+        "dateline": "LAS VEGAS, Nov. 15, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has UrVenue introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UrVenue announced an expanded global integration with Stripe, enabling destination casino resorts to unify guest payment experiences across nightlife, pools, dining, and hospitality attractions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The unified architecture enables guests to book, reserve, and settle cabanas, dining, VIP bottle service, and resort experiences through frictionless mobile checkouts and saved digital wallets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues",
+            "item": "https://cryptocasinomedia.com/press-releases/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-235-urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026",
+    "slug": "urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026",
+    "title": "UrVenue Expands Stripe Integration to Modernize Payments Across Casino Resorts and Hospitality Venues",
+    "publishedAt": "2026-11-15T17:00:00Z",
+    "modifiedAt": "2026-11-15T17:00:00Z",
+    "dateline": "LAS VEGAS, Nov. 15, 2026 /PRNewswire/",
+    "company": "UrVenue",
+    "sourceName": "PR Newswire / UrVenue",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/urvenue-expands-stripe-integration-to-bring-modern-payment-technology-to-resorts-and-hospitality-302936484.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Casino Resorts",
+      "Stripe Integration",
+      "Payments",
+      "Hospitality Tech",
+      "Cashier Modernization"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/urvenue-expands-stripe-integration-modern-payment-resorts-hospitality-2026.jpg?v=3",
+    "excerpt": "UrVenue has deepened its technical partnership with financial infrastructure platform Stripe to deliver unified digital payments across integrated resort amenities, dayclubs, and casino venues.",
+    "lede": "UrVenue announced an expanded global integration with Stripe, enabling destination casino resorts to unify guest payment experiences across nightlife, pools, dining, and hospitality attractions.",
+    "body": [
+      "Hospitality technology pioneer UrVenue has expanded its enterprise integration with financial infrastructure platform Stripe to transform commerce at leading casino resorts worldwide.",
+      "The unified architecture enables guests to book, reserve, and settle cabanas, dining, VIP bottle service, and resort experiences through frictionless mobile checkouts and saved digital wallets.",
+      "Resort operators benefit from Stripe's fraud-prevention suite, instant multi-currency settlement, and automated chargeback mitigation across high-transaction poolside and nightclub venues.",
+      "By harmonizing guest reservations directly with enterprise property management systems (PMS), resort cashiers achieve automated bookkeeping and enhanced operational velocity.",
+      "The rollout will debut across premier Las Vegas and regional gaming properties throughout the upcoming holiday season."
+    ]
+  }
+}

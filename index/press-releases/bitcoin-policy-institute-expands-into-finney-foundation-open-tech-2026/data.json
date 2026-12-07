@@ -1,0 +1,179 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/data.json",
+  "title": "Bitcoin Policy Institute Expands into Finney Foundation to Champion Open Tech and Financial Privacy Standards — CryptoCasinoMedia",
+  "description": "The Bitcoin Policy Institute announced its strategic evolution into the Finney Foundation, honoring cryptography pioneer Hal Finney while expanding research into open protocols and digital financial privacy.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bitcoin Policy Institute Expands into Finney Foundation to Champion Open Tech and Financial Privacy Standards",
+        "description": "The Bitcoin Policy Institute announced its strategic evolution into the Finney Foundation, honoring cryptography pioneer Hal Finney while expanding research into open protocols and digital financial privacy.",
+        "datePublished": "2026-11-17T15:00:00Z",
+        "dateModified": "2026-11-17T15:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026.jpg?v=3",
+          "caption": "Bitcoin Policy Institute Expands into Finney Foundation to Champion Open Tech and Financial Privacy Standards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Press Releases",
+        "genre": "Submitted Press Release",
+        "keywords": "Bitcoin Policy, Finney Foundation, Open Tech, Privacy Rails, Digital Rights",
+        "articleBody": "Named in honor of computer scientist and early Bitcoin contributor Hal Finney, the newly established Finney Foundation will broaden its research remit beyond monetary policy into open-source computing architectures. The foundation will produce empirical research on decentralized protocol resilience, cryptographic privacy protections, and energy-grid optimization through flexible computational loads. Leadership affirmed that the organization will continue engaging policymakers on Capitol Hill and international regulatory bodies regarding self-hosted wallet rights and developer safe harbors. Fran Finney, wife of the late Hal Finney, endorsed the transition, noting Hal's lifelong dedication to technology as a tool for human empowerment and liberty. Upcoming publications will examine zero-knowledge proof applications in commercial commerce and the legal distinction between autonomous software protocols and regulated financial intermediaries.",
+        "dateline": "WASHINGTON, Nov. 17, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Finney Foundation introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Bitcoin Policy Institute, a leading non-partisan research organization dedicated to monetary innovation, announced its restructuring and rebranding as the Finney Foundation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The foundation will produce empirical research on decentralized protocol resilience, cryptographic privacy protections, and energy-grid optimization through flexible computational loads."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bitcoin Policy Institute Expands into Finney Foundation to Champion Open Tech and Financial Privacy Standards",
+            "item": "https://cryptocasinomedia.com/press-releases/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-243-bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026",
+    "slug": "bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026",
+    "title": "Bitcoin Policy Institute Expands into Finney Foundation to Champion Open Tech and Financial Privacy Standards",
+    "publishedAt": "2026-11-17T15:00:00Z",
+    "modifiedAt": "2026-11-17T15:00:00Z",
+    "dateline": "WASHINGTON, Nov. 17, 2026 /PRNewswire/",
+    "company": "Finney Foundation",
+    "sourceName": "PR Newswire / Finney Foundation",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bitcoin-policy-institute-expands-into-finney-foundation-to-lead-open-tech-policy-302941748.html",
+    "primaryCategory": "press-releases",
+    "topics": [
+      "Bitcoin Policy",
+      "Finney Foundation",
+      "Open Tech",
+      "Privacy Rails",
+      "Digital Rights"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/bitcoin-policy-institute-expands-into-finney-foundation-open-tech-2026.jpg?v=3",
+    "excerpt": "The Bitcoin Policy Institute announced its strategic evolution into the Finney Foundation, honoring cryptography pioneer Hal Finney while expanding research into open protocols and digital financial privacy.",
+    "lede": "The Bitcoin Policy Institute, a leading non-partisan research organization dedicated to monetary innovation, announced its restructuring and rebranding as the Finney Foundation.",
+    "body": [
+      "Named in honor of computer scientist and early Bitcoin contributor Hal Finney, the newly established Finney Foundation will broaden its research remit beyond monetary policy into open-source computing architectures.",
+      "The foundation will produce empirical research on decentralized protocol resilience, cryptographic privacy protections, and energy-grid optimization through flexible computational loads.",
+      "Leadership affirmed that the organization will continue engaging policymakers on Capitol Hill and international regulatory bodies regarding self-hosted wallet rights and developer safe harbors.",
+      "Fran Finney, wife of the late Hal Finney, endorsed the transition, noting Hal's lifelong dedication to technology as a tool for human empowerment and liberty.",
+      "Upcoming publications will examine zero-knowledge proof applications in commercial commerce and the legal distinction between autonomous software protocols and regulated financial intermediaries."
+    ]
+  }
+}

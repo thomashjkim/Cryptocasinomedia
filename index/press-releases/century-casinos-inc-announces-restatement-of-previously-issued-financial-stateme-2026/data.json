@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026/data.json",
+  "title": "Century Casinos, Inc. Announces Restatement of Previously Issued Financial Statements and Preliminary Third Quarter 2026 Financial Results — CryptoCasinoMedia",
+  "description": "Century Casinos, Inc. (the &quot;Company&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) (Nasdaq Capital Market®: CNTY) today announced that it will restate certain...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Century Casinos, Inc. Announces Restatement of Previously Issued Financial Statements and Preliminary Third Quarter 2026 Financial Results",
+        "description": "Century Casinos, Inc. (the &quot;Company&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) (Nasdaq Capital Market®: CNTY) today announced that it will restate certain...",
+        "datePublished": "2026-11-18T14:00:00Z",
+        "dateModified": "2026-11-18T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026.jpg?v=3",
+          "caption": "Century Casinos, Inc. Announces Restatement of Previously Issued Financial Statements and Preliminary Third Quarter 2026 Financial Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "COLORADO SPRINGS, Colo., Nov. 17, 2026 /PRNewswire/ -- Century Casinos, Inc. (the \"Company\", \"we\", \"us\", or \"our\") (Nasdaq Capital Market®: CNTY) today announced that it will restate certain previously issued financial statements. The restatement corrects an error in the Company's accounting for a minority interest in the entity that owns the real estate of the Nugget Casino Resort. The Company also provided preliminary financial results for its fiscal third quarter ended September 30, 2026. Preliminary Third Quarter 2026 Financial Results (Unaudited): Preliminary third quarter 2026 (unaudited) estimates, presented on an as-reported basis, are: The Company prepared these preliminary figures on the same basis as its previously reported results, before any restatement adjustments. The restatement may change the figures and the presentation of noncontrolling interest. The prior-period comparisons come from financial statements that the Company has concluded should no longer be relied upon, as described below. \"The third quarter represented another quarter of strong operational performance for our well-diversified portfolio, with the Company benefiting from the investments we have made in our properties and operational improvements. Further, we announced the sale of our Racing and Entertainment Centre operations in Canada, which will reduce our annual cash rent expense under the Master Lease and provide further liquidity to reinvest into our business with excess cash used to reduce our indebtedness,\" Erwin Haitzmann and Peter Hoetzinger, Co-Chief Executive Officers of Century Casinos, remarked. What happened. On November 13, 2026, the Audit Committee of the Company's Board of Directors (the \"Audit Committee\") concluded that investors should no longer rely on the Company's previously issued financial statements described below. The Audit Committee, following discussion with the Company's management, independent registered public accounting firm, Ernst &amp; Young LLP, and predecessor independent registered public accounting firm, Grant Thornton LLP, concluded that certain of the Company's previously issued financial statements should no longer be relied upon due to errors identified in the accounting for the 50% interest owned by Marnell Gaming, LLC (\"Marnell\") in Smooth Bourbon, LLC (\"Smooth Bourbon\"), a consolidated variable interest entity which owns the real estate assets underlying the Nugget Casino Resort in Reno-Sparks, Nevada (the \"Misstatement\").",
+        "dateline": "NEW YORK, Nov. 18, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Century Casinos, Inc. introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "COLORADO SPRINGS, Colo., Nov. 17, 2026 /PRNewswire/ -- Century Casinos, Inc. (the \"Company\", \"we\", \"us\", or \"our\") (Nasdaq Capital Market®: CNTY) today announced that it will restate certain previously issued financial statements. The restatement corrects an error in the Company's accounting for a minority interest in the entity that owns the real estate of the Nugget Casino Resort. The Company also provided preliminary financial results for its fiscal third quarter ended September 30, 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Preliminary third quarter 2026 (unaudited) estimates, presented on an as-reported basis, are:"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Century Casinos, Inc. Announces Restatement of Previously Issued Financial Statements and Preliminary Third Quarter 2026 Financial Results",
+            "item": "https://cryptocasinomedia.com/press-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-247-century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026",
+    "slug": "century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026",
+    "title": "Century Casinos, Inc. Announces Restatement of Previously Issued Financial Statements and Preliminary Third Quarter 2026 Financial Results",
+    "publishedAt": "2026-11-18T14:00:00Z",
+    "modifiedAt": "2026-11-18T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 18, 2026 /PRNewswire/",
+    "company": "Century Casinos, Inc.",
+    "sourceName": "PR Newswire / Century Casinos, Inc.",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/century-casinos-inc-announces-restatement-of-previously-issued-financial-statements-and-preliminary-third-quarter-2026-financial-results-302942209.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/century-casinos-inc-announces-restatement-of-previously-issued-financial-stateme-2026.jpg?v=3",
+    "excerpt": "Century Casinos, Inc. (the &quot;Company&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) (Nasdaq Capital Market®: CNTY) today announced that it will restate certain...",
+    "lede": "COLORADO SPRINGS, Colo., Nov. 17, 2026 /PRNewswire/ -- Century Casinos, Inc. (the \"Company\", \"we\", \"us\", or \"our\") (Nasdaq Capital Market®: CNTY) today announced that it will restate certain previously issued financial statements. The restatement corrects an error in the Company's accounting for a minority interest in the entity that owns the real estate of the Nugget Casino Resort. The Company also provided preliminary financial results for its fiscal third quarter ended September 30, 2026.",
+    "body": [
+      "COLORADO SPRINGS, Colo., Nov. 17, 2026 /PRNewswire/ -- Century Casinos, Inc. (the \"Company\", \"we\", \"us\", or \"our\") (Nasdaq Capital Market®: CNTY) today announced that it will restate certain previously issued financial statements. The restatement corrects an error in the Company's accounting for a minority interest in the entity that owns the real estate of the Nugget Casino Resort. The Company also provided preliminary financial results for its fiscal third quarter ended September 30, 2026.",
+      "Preliminary Third Quarter 2026 Financial Results (Unaudited):",
+      "Preliminary third quarter 2026 (unaudited) estimates, presented on an as-reported basis, are:",
+      "The Company prepared these preliminary figures on the same basis as its previously reported results, before any restatement adjustments. The restatement may change the figures and the presentation of noncontrolling interest. The prior-period comparisons come from financial statements that the Company has concluded should no longer be relied upon, as described below.",
+      "\"The third quarter represented another quarter of strong operational performance for our well-diversified portfolio, with the Company benefiting from the investments we have made in our properties and operational improvements. Further, we announced the sale of our Racing and Entertainment Centre operations in Canada, which will reduce our annual cash rent expense under the Master Lease and provide further liquidity to reinvest into our business with excess cash used to reduce our indebtedness,\" Erwin Haitzmann and Peter Hoetzinger, Co-Chief Executive Officers of Century Casinos, remarked.",
+      "What happened. On November 13, 2026, the Audit Committee of the Company's Board of Directors (the \"Audit Committee\") concluded that investors should no longer rely on the Company's previously issued financial statements described below. The Audit Committee, following discussion with the Company's management, independent registered public accounting firm, Ernst &amp; Young LLP, and predecessor independent registered public accounting firm, Grant Thornton LLP, concluded that certain of the Company's previously issued financial statements should no longer be relied upon due to errors identified in the accounting for the 50% interest owned by Marnell Gaming, LLC (\"Marnell\") in Smooth Bourbon, LLC (\"Smooth Bourbon\"), a consolidated variable interest entity which owns the real estate assets underlying the Nugget Casino Resort in Reno-Sparks, Nevada (the \"Misstatement\")."
+    ]
+  }
+}

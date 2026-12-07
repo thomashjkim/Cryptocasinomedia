@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026/data.json",
+  "title": "Before You Hand Down That Old Phone, Make Sure You're Not Giving Away Your Personal Information — CryptoCasinoMedia",
+  "description": "Mercury Insurance (NYSE/NYSE TX: MCY) is reminding consumers that an old smartphone, tablet, laptop or gaming console may contain more than a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3033712&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Before You Hand Down That Old Phone, Make Sure You're Not Giving Away Your Personal Information",
+        "description": "Mercury Insurance (NYSE/NYSE TX: MCY) is reminding consumers that an old smartphone, tablet, laptop or gaming console may contain more than a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3033712&p=facebook",
+          "caption": "Before You Hand Down That Old Phone, Make Sure You're Not Giving Away Your Personal Information",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "October is Cybersecurity Awareness Month, making it an ideal time to examine an often-overlooked security risk: the personal information left behind on devices that change hands. \"Most people think about protecting their information while they're using a device, but they don't always consider what happens to that information when they're finished with it,\" said Dustin Howard, Head of Information Security at Mercury Insurance. \"An old phone or laptop can hold years of personal information, and simply deleting a few files or applications doesn't mean that information is gone. And always factory reset your device.\" Five Steps to Take Before Passing Along Used Electronics Before resetting a device, save important photographs, contacts, documents and other files to a secure cloud account or external storage device. Verify that the backup is complete and accessible before deleting anything. Consumers should also make sure they can access their accounts and authentication methods from another device. Smartphones, tablets and computers can remain connected to email, cloud storage, banking applications, shopping accounts and subscription services. Sign out of accounts and remove the device from associated account-management settings when appropriate. Disable device-tracking and activation-lock features according to the manufacturer's instructions so the next user can properly set up the device. Deleting individual files or uninstalling applications may leave information behind. Use the manufacturer's recommended procedure to erase personal data and restore the device to its original settings. Some older devices and storage systems may require additional steps to securely remove information. When a device cannot be reliably erased, recycling it through a reputable electronics program that offers secure data destruction may be the safer choice.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Before introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "October is Cybersecurity Awareness Month, making it an ideal time to examine an often-overlooked security risk: the personal information left behind on devices that change hands."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Most people think about protecting their information while they're using a device, but they don't always consider what happens to that information when they're finished with it,\" said Dustin Howard, Head of Information Security at Mercury Insurance. \"An old phone or laptop can hold years of personal information, and simply deleting a few files or applications doesn't mean that information is gone. And always factory reset your device.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Before You Hand Down That Old Phone, Make Sure You're Not Giving Away Your Personal Information",
+            "item": "https://cryptocasinomedia.com/press-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2613578",
+    "slug": "before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-persona-2026",
+    "title": "Before You Hand Down That Old Phone, Make Sure You're Not Giving Away Your Personal Information",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Before",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/before-you-hand-down-that-old-phone-make-sure-youre-not-giving-away-your-personal-information-302916243.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3033712&p=facebook",
+    "excerpt": "Mercury Insurance (NYSE/NYSE TX: MCY) is reminding consumers that an old smartphone, tablet, laptop or gaming console may contain more than a...",
+    "lede": "October is Cybersecurity Awareness Month, making it an ideal time to examine an often-overlooked security risk: the personal information left behind on devices that change hands.",
+    "body": [
+      "October is Cybersecurity Awareness Month, making it an ideal time to examine an often-overlooked security risk: the personal information left behind on devices that change hands.",
+      "\"Most people think about protecting their information while they're using a device, but they don't always consider what happens to that information when they're finished with it,\" said Dustin Howard, Head of Information Security at Mercury Insurance. \"An old phone or laptop can hold years of personal information, and simply deleting a few files or applications doesn't mean that information is gone. And always factory reset your device.\"",
+      "Five Steps to Take Before Passing Along Used Electronics",
+      "Before resetting a device, save important photographs, contacts, documents and other files to a secure cloud account or external storage device. Verify that the backup is complete and accessible before deleting anything. Consumers should also make sure they can access their accounts and authentication methods from another device.",
+      "Smartphones, tablets and computers can remain connected to email, cloud storage, banking applications, shopping accounts and subscription services. Sign out of accounts and remove the device from associated account-management settings when appropriate. Disable device-tracking and activation-lock features according to the manufacturer's instructions so the next user can properly set up the device.",
+      "Deleting individual files or uninstalling applications may leave information behind. Use the manufacturer's recommended procedure to erase personal data and restore the device to its original settings. Some older devices and storage systems may require additional steps to securely remove information. When a device cannot be reliably erased, recycling it through a reputable electronics program that offers secure data destruction may be the safer choice."
+    ]
+  }
+}

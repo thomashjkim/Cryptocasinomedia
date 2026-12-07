@@ -2426,7 +2426,7 @@ BASE_WEBSITE_SCHEMA = {
     }
 }
 
-def build_static_page(template_content, path, title, description, body_content, schemas=[], og_image=None):
+def build_static_page(template_content, path, title, description, body_content, schemas=[], og_image=None, page_data=None):
     if path != "/" and not path.endswith("/"):
         path = f"{path}/"
     content = template_content
@@ -2449,13 +2449,18 @@ def build_static_page(template_content, path, title, description, body_content, 
     content = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{description}">', content)
     content = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="https://cryptocasinomedia.com{path}">', content)
     
+    is_private_page = path in ['/admin', '/admin/', '/amplifier', '/amplifier/', '/404.html', '/404.html/']
     if path in ['/admin', '/admin/', '/amplifier', '/amplifier/']:
         content = re.sub(r'<meta name="robots" content=".*?">', '<meta name="robots" content="noindex, nofollow">', content)
         content = re.sub(r'<meta name="googlebot" content=".*?">', '<meta name="googlebot" content="noindex, nofollow">', content)
         content = re.sub(r'<meta name="bingbot" content=".*?">', '<meta name="bingbot" content="noindex, nofollow">', content)
     
+    # Per-page machine-readable JSON alternate link (invisible in UI, for bots/AI crawlers)
+    json_url = "https://cryptocasinomedia.com/data.json" if path == "/" else f"https://cryptocasinomedia.com{path}data.json"
+    json_alternate_tag = "" if is_private_page else f'\n    <link rel="alternate" type="application/json" href="{json_url}">'
+
     # Inject og:image + Twitter Card tags + additional AEO meta tags
-    extra_meta = f"""
+    extra_meta = f"""{json_alternate_tag}
     <meta property="og:image" content="{image_url}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -2522,6 +2527,43 @@ def build_static_page(template_content, path, title, description, body_content, 
         "@context": "https://schema.org",
         "@graph": graph_elements
     }
+
+    # Write machine-readable per-page data.json for crawlers and AI agents (invisible in UI)
+    if not is_private_page:
+        rel_dir = path.strip("/")
+        json_out_dir = os.path.join(output_base_dir, rel_dir) if rel_dir else output_base_dir
+        os.makedirs(json_out_dir, exist_ok=True)
+        machine_payload = {
+            "url": f"https://cryptocasinomedia.com{path}",
+            "jsonUrl": json_url,
+            "title": title,
+            "description": description,
+            "type": og_type,
+            "image": image_url,
+            "publisher": "CryptoCasinoMedia",
+            "schema": unified_schema
+        }
+        if page_data:
+            machine_payload["article"] = {
+                "id": page_data.get("id"),
+                "slug": page_data.get("slug"),
+                "title": page_data.get("title"),
+                "publishedAt": page_data.get("publishedAt"),
+                "modifiedAt": page_data.get("modifiedAt", page_data.get("publishedAt")),
+                "dateline": page_data.get("dateline"),
+                "company": page_data.get("company"),
+                "sourceName": page_data.get("sourceName"),
+                "sourceUrl": page_data.get("sourceUrl"),
+                "primaryCategory": page_data.get("primaryCategory"),
+                "topics": page_data.get("topics", []),
+                "region": page_data.get("region", "Global"),
+                "imageUrl": image_url,
+                "excerpt": page_data.get("excerpt"),
+                "lede": page_data.get("lede"),
+                "body": page_data.get("body", [])
+            }
+        with open(os.path.join(json_out_dir, "data.json"), "w", encoding="utf-8") as jf:
+            json.dump(machine_payload, jf, indent=2, ensure_ascii=False)
     
     schema_tags = f'\n    <script type="application/ld+json">{json.dumps(unified_schema, ensure_ascii=False)}</script>'
     
@@ -2814,7 +2856,7 @@ for article in articles_sorted:
     body = renderArticlePage(slug)
     # Pass article thumbnail as og:image for rich social sharing previews
     article_og_image = buster(article.get('thumbnailUrl'))
-    html = build_static_page(template_content, path, title, description, body, [article_schema, faq_schema, breadcrumb_schema], og_image=article_og_image)
+    html = build_static_page(template_content, path, title, description, body, [article_schema, faq_schema, breadcrumb_schema], og_image=article_og_image, page_data=article)
     
     # Write to index/press-releases/[slug]/index.html
     out_dir = os.path.join(output_base_dir, "press-releases", slug)
@@ -3286,4 +3328,67 @@ with open(os.path.join(output_base_dir, "index.html"), "w", encoding="utf-8") as
     f.write(home_html)
 pages_generated += 1
 
-print(f"SUCCESS: Pre-rendering complete! Generated {pages_generated} optimized static HTML pages under {output_base_dir}!")
+# Ensure 100% of remaining static HTML pages under index/ (e.g., /local/, /topic/, /companies/, /guides/)
+# have companion machine-readable data.json, <link rel="alternate" type="application/json">, and Vercel Web Analytics init
+va_init_snippet = '    <script>\n      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };\n    </script>\n    <script defer src="/_vercel/insights/script.js"></script>'
+extra_json_generated = 0
+for root, dirs, files in os.walk(output_base_dir):
+    if "index.html" not in files:
+        continue
+    rel_dir = os.path.relpath(root, output_base_dir)
+    if rel_dir in ["admin", "amplifier"]:
+        continue
+    html_path = os.path.join(root, "index.html")
+    json_path = os.path.join(root, "data.json")
+    page_path = "/" if rel_dir == "." else f"/{rel_dir.replace(os.sep, '/')}/"
+    json_url = "https://cryptocasinomedia.com/data.json" if page_path == "/" else f"https://cryptocasinomedia.com{page_path}data.json"
+
+    with open(html_path, "r", encoding="utf-8", errors="ignore") as hf:
+        hcontent = hf.read()
+
+    modified_html = False
+    if 'rel="alternate" type="application/json"' not in hcontent:
+        alt_tag = f'    <link rel="alternate" type="application/json" href="{json_url}">\n</head>'
+        if "</head>" in hcontent:
+            hcontent = hcontent.replace("</head>", alt_tag, 1)
+            modified_html = True
+
+    if "window.va =" not in hcontent and "/_vercel/insights/script.js" in hcontent:
+        hcontent = hcontent.replace(
+            '<script defer src="/_vercel/insights/script.js"></script>',
+            '<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>\n    <script defer src="/_vercel/insights/script.js"></script>',
+            1
+        )
+        modified_html = True
+    elif "/_vercel/insights/script.js" not in hcontent and "</head>" in hcontent:
+        hcontent = hcontent.replace("</head>", f"{va_init_snippet}\n</head>", 1)
+        modified_html = True
+
+    if modified_html:
+        with open(html_path, "w", encoding="utf-8") as hf:
+            hf.write(hcontent)
+
+    if not os.path.exists(json_path):
+        t_m = re.search(r"<title>(.*?)</title>", hcontent, re.S | re.I)
+        d_m = re.search(r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']', hcontent, re.S | re.I)
+        c_m = re.search(r'<link\s+rel=["\']canonical["\']\s+href=["\'](.*?)["\']', hcontent, re.S | re.I)
+        ld_matches = re.findall(r'<script\s+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', hcontent, re.S | re.I)
+        parsed_schemas = []
+        for raw_ld in ld_matches:
+            try:
+                parsed_schemas.append(json.loads(raw_ld.strip()))
+            except Exception:
+                pass
+        payload = {
+            "url": c_m.group(1).strip() if c_m else f"https://cryptocasinomedia.com{page_path}",
+            "jsonUrl": json_url,
+            "title": t_m.group(1).strip() if t_m else "CryptoCasinoMedia",
+            "description": d_m.group(1).strip() if d_m else "",
+            "publisher": "CryptoCasinoMedia",
+            "schema": parsed_schemas[0] if len(parsed_schemas) == 1 else parsed_schemas
+        }
+        with open(json_path, "w", encoding="utf-8") as jf:
+            json.dump(payload, jf, indent=2, ensure_ascii=False)
+        extra_json_generated += 1
+
+print(f"SUCCESS: Pre-rendering complete! Generated {pages_generated} optimized static HTML pages and synced {extra_json_generated} additional per-page data.json files under {output_base_dir}!")

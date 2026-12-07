@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026/data.json",
+  "title": "LLCP rondt investering in Empower Technical Services af in samenwerking met het management — CryptoCasinoMedia",
+  "description": "LLCP, een wereldwijd opererende private-equityonderneming die zich richt op middelgrote bedrijven, heeft vandaag aangekondigd dat het zijn...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS657441/LLCP-Logo.jpg?id=OA3089566&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "LLCP rondt investering in Empower Technical Services af in samenwerking met het management",
+        "description": "LLCP, een wereldwijd opererende private-equityonderneming die zich richt op middelgrote bedrijven, heeft vandaag aangekondigd dat het zijn...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS657441/LLCP-Logo.jpg?id=OA3089566&p=facebook",
+          "caption": "LLCP rondt investering in Empower Technical Services af in samenwerking met het management",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Empower, met hoofdkantoor in Londen, is een aanbieder van installatie-, renovatie- en onderhoudsdiensten op het gebied van werktuigbouwkundige en elektrotechnische installaties in het Verenigd Koninkrijk en Ierland. De gespecialiseerde teams bedienen de watersector, het onderwijs, de gezondheidszorg en de sector voor hernieuwbare energie, waar de vraag wordt ondersteund door langlopende, publiek gefinancierde investeringen in verouderde infrastructuur. Dankzij zijn diepgaande technische expertise en duurzame klantrelaties heeft de Onderneming zich gevestigd als een partij die op gedisciplineerde wijze consolidatie realiseert in een sterk gefragmenteerde markt. Nicholas Manning, CEO van Empower, verklaarde: \"We hebben Empower opgebouwd op basis van gespecialiseerde technische expertise, sterke klantrelaties en een zorgvuldige aanpak bij de integratie van nieuwe bedrijven in de Groep. LLCP deelt onze ambitie en brengt het kapitaal, de sectorervaring en de expertise op het gebied van waardecreatie mee om onze plannen te helpen versnellen, zowel door organische groei als door overnames, met behoud van de normen en cultuur waarop onze klanten vertrouwen.\" Josh Kaufman, Head of Europe bij LLCP, verklaarde: \"Nick en zijn team hebben een onderscheidend bedrijf opgebouwd in aantrekkelijke markten met een beperkt aanbod en hebben aangetoond dat ze in hoog tempo overnames kunnen realiseren en integreren. We kijken ernaar uit hen te ondersteunen met onze ervaring in het opschalen van technische dienstverleners die door hun oprichters worden geleid, terwijl ze hun positie in deze gefragmenteerde markt verder uitbouwen.\" James Smith, Managing Director bij LLCP, voegde hieraan toe: \"We waren onder de indruk van de sterke klantrelaties en de diepgaande technische expertise van Empower. We zijn verheugd om met Nick en het managementteam samen te werken nu zij hun marktbereik vergroten, hun expertise verder verdiepen en zowel organisch als via fusies en overnames blijven groeien.\" Empower blijft onder leiding van het bestaande managementteam staan nu de Onderneming aan haar volgende groeifase begint. LLCP werd geadviseerd door Willkie Farr & Gallagher (juridisch), Alvarez & Marsal (financieel, fiscaal en bedrijfsfinanciering) en OC&C (commercieel).",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has LLCP introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Empower, met hoofdkantoor in Londen, is een aanbieder van installatie-, renovatie- en onderhoudsdiensten op het gebied van werktuigbouwkundige en elektrotechnische installaties in het Verenigd Koninkrijk en Ierland. De gespecialiseerde teams bedienen de watersector, het onderwijs, de gezondheidszorg en de sector voor hernieuwbare energie, waar de vraag wordt ondersteund door langlopende, publiek gefinancierde investeringen in verouderde infrastructuur. Dankzij zijn diepgaande technische expertise en duurzame klantrelaties heeft de Onderneming zich gevestigd als een partij die op gedisciplineerde wijze consolidatie realiseert in een sterk gefragmenteerde markt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nicholas Manning, CEO van Empower, verklaarde: \"We hebben Empower opgebouwd op basis van gespecialiseerde technische expertise, sterke klantrelaties en een zorgvuldige aanpak bij de integratie van nieuwe bedrijven in de Groep. LLCP deelt onze ambitie en brengt het kapitaal, de sectorervaring en de expertise op het gebied van waardecreatie mee om onze plannen te helpen versnellen, zowel door organische groei als door overnames, met behoud van de normen en cultuur waarop onze klanten vertrouwen.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "LLCP rondt investering in Empower Technical Services af in samenwerking met het management",
+            "item": "https://cryptocasinomedia.com/press-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5729316",
+    "slug": "llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-2026",
+    "title": "LLCP rondt investering in Empower Technical Services af in samenwerking met het management",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "LLCP",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/llcp-rondt-investering-in-empower-technical-services-af-in-samenwerking-met-het-management-302946544.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS657441/LLCP-Logo.jpg?id=OA3089566&p=facebook",
+    "excerpt": "LLCP, een wereldwijd opererende private-equityonderneming die zich richt op middelgrote bedrijven, heeft vandaag aangekondigd dat het zijn...",
+    "lede": "Empower, met hoofdkantoor in Londen, is een aanbieder van installatie-, renovatie- en onderhoudsdiensten op het gebied van werktuigbouwkundige en elektrotechnische installaties in het Verenigd Koninkrijk en Ierland. De gespecialiseerde teams bedienen de watersector, het onderwijs, de gezondheidszorg en de sector voor hernieuwbare energie, waar de vraag wordt ondersteund door langlopende, publiek gefinancierde investeringen in verouderde infrastructuur. Dankzij zijn diepgaande technische expertise en duurzame klantrelaties heeft de Onderneming zich gevestigd als een partij die op gedisciplineerde wijze consolidatie realiseert in een sterk gefragmenteerde markt.",
+    "body": [
+      "Empower, met hoofdkantoor in Londen, is een aanbieder van installatie-, renovatie- en onderhoudsdiensten op het gebied van werktuigbouwkundige en elektrotechnische installaties in het Verenigd Koninkrijk en Ierland. De gespecialiseerde teams bedienen de watersector, het onderwijs, de gezondheidszorg en de sector voor hernieuwbare energie, waar de vraag wordt ondersteund door langlopende, publiek gefinancierde investeringen in verouderde infrastructuur. Dankzij zijn diepgaande technische expertise en duurzame klantrelaties heeft de Onderneming zich gevestigd als een partij die op gedisciplineerde wijze consolidatie realiseert in een sterk gefragmenteerde markt.",
+      "Nicholas Manning, CEO van Empower, verklaarde: \"We hebben Empower opgebouwd op basis van gespecialiseerde technische expertise, sterke klantrelaties en een zorgvuldige aanpak bij de integratie van nieuwe bedrijven in de Groep. LLCP deelt onze ambitie en brengt het kapitaal, de sectorervaring en de expertise op het gebied van waardecreatie mee om onze plannen te helpen versnellen, zowel door organische groei als door overnames, met behoud van de normen en cultuur waarop onze klanten vertrouwen.\"",
+      "Josh Kaufman, Head of Europe bij LLCP, verklaarde: \"Nick en zijn team hebben een onderscheidend bedrijf opgebouwd in aantrekkelijke markten met een beperkt aanbod en hebben aangetoond dat ze in hoog tempo overnames kunnen realiseren en integreren. We kijken ernaar uit hen te ondersteunen met onze ervaring in het opschalen van technische dienstverleners die door hun oprichters worden geleid, terwijl ze hun positie in deze gefragmenteerde markt verder uitbouwen.\"",
+      "James Smith, Managing Director bij LLCP, voegde hieraan toe: \"We waren onder de indruk van de sterke klantrelaties en de diepgaande technische expertise van Empower. We zijn verheugd om met Nick en het managementteam samen te werken nu zij hun marktbereik vergroten, hun expertise verder verdiepen en zowel organisch als via fusies en overnames blijven groeien.\"",
+      "Empower blijft onder leiding van het bestaande managementteam staan nu de Onderneming aan haar volgende groeifase begint.",
+      "LLCP werd geadviseerd door Willkie Farr & Gallagher (juridisch), Alvarez & Marsal (financieel, fiscaal en bedrijfsfinanciering) en OC&C (commercieel)."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026/data.json",
+  "title": "KuCoin Goes Live on Arc at Mainnet Launch, Broadening Access to Onchain Finance — CryptoCasinoMedia",
+  "description": "KuCoin, a leading global crypto platform built on trust, today announced that it is live on Arc as a mainnet launch partner, enabling eligible...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1989534/20260915231452EDT_image_1.jpg?id=OA2951884&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KuCoin Goes Live on Arc at Mainnet Launch, Broadening Access to Onchain Finance",
+        "description": "KuCoin, a leading global crypto platform built on trust, today announced that it is live on Arc as a mainnet launch partner, enabling eligible...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1989534/20260915231452EDT_image_1.jpg?id=OA2951884&p=facebook",
+          "caption": "KuCoin Goes Live on Arc at Mainnet Launch, Broadening Access to Onchain Finance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "As real-world financial activity moves onchain, exchanges are increasingly important in connecting established markets with emerging financial networks. By supporting Arc at launch, KuCoin expands the network options available for USDC and provides a practical access point to an ecosystem built around payments, treasury management, tokenized assets and programmable finance. For users, the integration reduces the steps required to access supported applications on Arc. For businesses and institutions, it provides an additional route for funding eligible onchain workflows with USDC as the ecosystem develops. \"The next phase of blockchain adoption will be defined not only by what can be built onchain, but by how reliably users and institutions can access it,\" said BC Wong, CEO of KuCoin. \"As one of the first global exchanges to support Arc at mainnet launch, KuCoin is helping connect established digital-asset markets with emerging infrastructure for real-world financial activity. Early exchange support helps establish the accessibility, trust and market connectivity needed for traditional and onchain finance to work together at scale.\" With this launch support, KuCoin continues to expand the network options available to users and make supported onchain applications easier to access. Founded in 2017, KuCoin is a leading global crypto platform built on trust and security, serving over 45 million users across 200+ countries and regions. Known for its reliability and user-first approach, the platform combines advanced technology, deep liquidity, and strong security safeguards to deliver a seamless trading experience. KuCoin provides access to 1,500+ digital assets through a broad product suite and remains committed to building transparent, compliant, and user-centric digital asset infrastructure for the future of finance, backed by SOC 2 Type II, ISO/IEC 27001:2022, ISO/IEC 27701:2019, ISO 22301:2019 and ISO/IEC 42001:2023 certifications. In recent years, we have built a strong global compliance foundation, marked by key milestones including AUSTRAC registration in Australia, a MiCA license in Europe, and regulatory progress in other markets. Arc is an open L1 blockchain launched by Arc Network Services LLC (\"Arc LLC\") and operated by a permissioned validator set. Arc LLC provides software services only and does not offer regulated financial or advisory services. Arc has not been reviewed or approved by the New York State Department of Financial Services or any other regulatory authority.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why have fiat-pegged stablecoins become the dominant transaction method for crypto casino settlement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As real-world financial activity moves onchain, exchanges are increasingly important in connecting established markets with emerging financial networks. By supporting Arc at launch, KuCoin expands the network options available for USDC and provides a practical access point to an ecosystem built around payments, treasury management, tokenized assets and programmable finance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For users, the integration reduces the steps required to access supported applications on Arc. For businesses and institutions, it provides an additional route for funding eligible onchain workflows with USDC as the ecosystem develops."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KuCoin Goes Live on Arc at Mainnet Launch, Broadening Access to Onchain Finance",
+            "item": "https://cryptocasinomedia.com/press-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3116959",
+    "slug": "kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-2026",
+    "title": "KuCoin Goes Live on Arc at Mainnet Launch, Broadening Access to Onchain Finance",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "KuCoin",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kucoin-goes-live-on-arc-at-mainnet-launch-broadening-access-to-onchain-finance-302880364.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1989534/20260915231452EDT_image_1.jpg?id=OA2951884&p=facebook",
+    "excerpt": "KuCoin, a leading global crypto platform built on trust, today announced that it is live on Arc as a mainnet launch partner, enabling eligible...",
+    "lede": "As real-world financial activity moves onchain, exchanges are increasingly important in connecting established markets with emerging financial networks. By supporting Arc at launch, KuCoin expands the network options available for USDC and provides a practical access point to an ecosystem built around payments, treasury management, tokenized assets and programmable finance.",
+    "body": [
+      "As real-world financial activity moves onchain, exchanges are increasingly important in connecting established markets with emerging financial networks. By supporting Arc at launch, KuCoin expands the network options available for USDC and provides a practical access point to an ecosystem built around payments, treasury management, tokenized assets and programmable finance.",
+      "For users, the integration reduces the steps required to access supported applications on Arc. For businesses and institutions, it provides an additional route for funding eligible onchain workflows with USDC as the ecosystem develops.",
+      "\"The next phase of blockchain adoption will be defined not only by what can be built onchain, but by how reliably users and institutions can access it,\" said BC Wong, CEO of KuCoin. \"As one of the first global exchanges to support Arc at mainnet launch, KuCoin is helping connect established digital-asset markets with emerging infrastructure for real-world financial activity. Early exchange support helps establish the accessibility, trust and market connectivity needed for traditional and onchain finance to work together at scale.\"",
+      "With this launch support, KuCoin continues to expand the network options available to users and make supported onchain applications easier to access.",
+      "Founded in 2017, KuCoin is a leading global crypto platform built on trust and security, serving over 45 million users across 200+ countries and regions. Known for its reliability and user-first approach, the platform combines advanced technology, deep liquidity, and strong security safeguards to deliver a seamless trading experience. KuCoin provides access to 1,500+ digital assets through a broad product suite and remains committed to building transparent, compliant, and user-centric digital asset infrastructure for the future of finance, backed by SOC 2 Type II, ISO/IEC 27001:2022, ISO/IEC 27701:2019, ISO 22301:2019 and ISO/IEC 42001:2023 certifications. In recent years, we have built a strong global compliance foundation, marked by key milestones including AUSTRAC registration in Australia, a MiCA license in Europe, and regulatory progress in other markets.",
+      "Arc is an open L1 blockchain launched by Arc Network Services LLC (\"Arc LLC\") and operated by a permissioned validator set. Arc LLC provides software services only and does not offer regulated financial or advisory services. Arc has not been reviewed or approved by the New York State Department of Financial Services or any other regulatory authority."
+    ]
+  }
+}

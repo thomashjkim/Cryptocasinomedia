@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/strider-names-vassili-patrikis-chief-technology-ai-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/strider-names-vassili-patrikis-chief-technology-ai-officer-2026/data.json",
+  "title": "Strider Names Vassili Patrikis Chief Technology & AI Officer — CryptoCasinoMedia",
+  "description": "Strider Technologies, Inc. (\"Strider\"), the leading provider of strategic intelligence, today announced that Vassili Patrikis, former Chief AI...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1205817/New-Strider-Logo.jpg?id=OA3039915&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/strider-names-vassili-patrikis-chief-technology-ai-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Strider Names Vassili Patrikis Chief Technology & AI Officer",
+        "description": "Strider Technologies, Inc. (\"Strider\"), the leading provider of strategic intelligence, today announced that Vassili Patrikis, former Chief AI...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/strider-names-vassili-patrikis-chief-technology-ai-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1205817/New-Strider-Logo.jpg?id=OA3039915&p=facebook",
+          "caption": "Strider Names Vassili Patrikis Chief Technology & AI Officer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "In this role, Patrikis will lead Strider's engineering, technology, and AI strategy, overseeing the continued development and scaling of its strategic intelligence platform. He will work across the company's technology team to advance AI capabilities, accelerate product innovation, and help clients across industry, government, and academia better anticipate and respond to nation-state risk. \"Vassili has spent his career building and scaling AI and data capabilities at some of the world's leading enterprise technology companies,\" said Greg Levesque, CEO and Co-founder of Strider.&nbsp;\"As the geopolitical landscape grows more complex, organizations need intelligence that is continuous, actionable, and integrated into how they operate. AI is fundamentally transforming how that intelligence is produced and delivered, and Vassili brings the experience and leadership to help us accelerate that transformation. We're thrilled to welcome him to Strider.\" \"Strider has built a powerful foundation for turning complex global data into intelligence that companies and governments can act on,\" said Patrikis.&nbsp;\"What excites me most is the opportunity to work with a team that brings together deep expertise in technology, intelligence, and national security, with a clear sense of purpose behind its work. I look forward to building on that foundation, advancing our AI capabilities, and helping clients understand nation-state risk and make critical decisions with greater speed and confidence.\" Patrikis brings deep expertise in AI, data, and national security to Strider. He joins&nbsp;from Microsoft, where he led AI and data strategy for the company's National Security Group as the Chief AI & Data Officer. Prior to Microsoft, he was at Amazon, where he helped establish the Amazon Web Services (AWS) Data Lab program and co-led it from 2018 to 2022. He later served as the Head of Product for search science and AI/ML at Amazon.com before returning to AWS to advance AI capabilities supporting national security missions. Patrikis has held numerous technical leadership positions throughout his career, with experience spanning Accenture, Asurion, and Capital One. He brings a strong foundation in technology, data, and innovation, with expertise in artificial intelligence, machine learning, and the development and engineering of large language models. Patrikis succeeds Yvonne Bigbee, who will retire as Strider's Chief Technology Officer at the end of 2026. As one of Strider's five founding team members in 2019, Bigbee has built its technology organization, led development of its early platform, and pioneered the creation of Strider Operating System, the company's AI-native, agentic intelligence operating system. She will support Patrikis' transition through December 31 and remain an Executive Advisor in 2027. Before joining Strider, Bigbee served as CTO of Comscore.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Strider introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In this role, Patrikis will lead Strider's engineering, technology, and AI strategy, overseeing the continued development and scaling of its strategic intelligence platform. He will work across the company's technology team to advance AI capabilities, accelerate product innovation, and help clients across industry, government, and academia better anticipate and respond to nation-state risk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Vassili has spent his career building and scaling AI and data capabilities at some of the world's leading enterprise technology companies,\" said Greg Levesque, CEO and Co-founder of Strider.&nbsp;\"As the geopolitical landscape grows more complex, organizations need intelligence that is continuous, actionable, and integrated into how they operate. AI is fundamentally transforming how that intelligence is produced and delivered, and Vassili brings the experience and leadership to help us accelerate that transformation. We're thrilled to welcome him to Strider.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Strider Names Vassili Patrikis Chief Technology & AI Officer",
+            "item": "https://cryptocasinomedia.com/press-releases/strider-names-vassili-patrikis-chief-technology-ai-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9479840",
+    "slug": "strider-names-vassili-patrikis-chief-technology-ai-officer-2026",
+    "title": "Strider Names Vassili Patrikis Chief Technology & AI Officer",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Strider",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/strider-names-vassili-patrikis-chief-technology--ai-officer-302919798.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1205817/New-Strider-Logo.jpg?id=OA3039915&p=facebook",
+    "excerpt": "Strider Technologies, Inc. (\"Strider\"), the leading provider of strategic intelligence, today announced that Vassili Patrikis, former Chief AI...",
+    "lede": "In this role, Patrikis will lead Strider's engineering, technology, and AI strategy, overseeing the continued development and scaling of its strategic intelligence platform. He will work across the company's technology team to advance AI capabilities, accelerate product innovation, and help clients across industry, government, and academia better anticipate and respond to nation-state risk.",
+    "body": [
+      "In this role, Patrikis will lead Strider's engineering, technology, and AI strategy, overseeing the continued development and scaling of its strategic intelligence platform. He will work across the company's technology team to advance AI capabilities, accelerate product innovation, and help clients across industry, government, and academia better anticipate and respond to nation-state risk.",
+      "\"Vassili has spent his career building and scaling AI and data capabilities at some of the world's leading enterprise technology companies,\" said Greg Levesque, CEO and Co-founder of Strider.&nbsp;\"As the geopolitical landscape grows more complex, organizations need intelligence that is continuous, actionable, and integrated into how they operate. AI is fundamentally transforming how that intelligence is produced and delivered, and Vassili brings the experience and leadership to help us accelerate that transformation. We're thrilled to welcome him to Strider.\"",
+      "\"Strider has built a powerful foundation for turning complex global data into intelligence that companies and governments can act on,\" said Patrikis.&nbsp;\"What excites me most is the opportunity to work with a team that brings together deep expertise in technology, intelligence, and national security, with a clear sense of purpose behind its work. I look forward to building on that foundation, advancing our AI capabilities, and helping clients understand nation-state risk and make critical decisions with greater speed and confidence.\"",
+      "Patrikis brings deep expertise in AI, data, and national security to Strider. He joins&nbsp;from Microsoft, where he led AI and data strategy for the company's National Security Group as the Chief AI & Data Officer. Prior to Microsoft, he was at Amazon, where he helped establish the Amazon Web Services (AWS) Data Lab program and co-led it from 2018 to 2022. He later served as the Head of Product for search science and AI/ML at Amazon.com before returning to AWS to advance AI capabilities supporting national security missions.",
+      "Patrikis has held numerous technical leadership positions throughout his career, with experience spanning Accenture, Asurion, and Capital One. He brings a strong foundation in technology, data, and innovation, with expertise in artificial intelligence, machine learning, and the development and engineering of large language models.",
+      "Patrikis succeeds Yvonne Bigbee, who will retire as Strider's Chief Technology Officer at the end of 2026. As one of Strider's five founding team members in 2019, Bigbee has built its technology organization, led development of its early platform, and pioneered the creation of Strider Operating System, the company's AI-native, agentic intelligence operating system. She will support Patrikis' transition through December 31 and remain an Executive Advisor in 2027. Before joining Strider, Bigbee served as CTO of Comscore."
+    ]
+  }
+}

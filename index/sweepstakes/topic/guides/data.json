@@ -1,0 +1,81 @@
+{
+  "url": "https://cryptocasinomedia.com/sweepstakes/topic/guides/",
+  "jsonUrl": "https://cryptocasinomedia.com/sweepstakes/topic/guides/data.json",
+  "title": "Guides News & Press Releases — CryptoCasinoMedia",
+  "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Guides in the online gaming ecosystem.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/sweepstakes/topic/guides/#webpage",
+        "url": "https://cryptocasinomedia.com/sweepstakes/topic/guides/",
+        "name": "Guides News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Guides in the online gaming ecosystem.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Guides News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Guides in the online gaming ecosystem.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/sweepstakes-bonus-portal-launch-usa-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/sweeps-casino-reviews-top-social-gaming-apps-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/crypto-casino-releases-2026-guide-buy-cryptocurrency-safely/"
+          }
+        ]
+      }
+    ]
+  }
+}

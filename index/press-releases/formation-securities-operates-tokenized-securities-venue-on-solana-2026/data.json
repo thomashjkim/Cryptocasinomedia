@@ -1,0 +1,181 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/formation-securities-operates-tokenized-securities-venue-on-solana-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/formation-securities-operates-tokenized-securities-venue-on-solana-2026/data.json",
+  "title": "Formation Securities Notifies SEC of Intent to Operate First 24/7 Tokenized Securities Venue on Solana Blockchain — CryptoCasinoMedia",
+  "description": "Formation Securities notified the SEC of its intent to operate the first tokenized securities venue on Solana, enabling 24/7 trading, self-custody, and atomic stablecoin settlement for public equities under the SEC's Innovation Exemption.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/formation-securities-operates-tokenized-securities-venue-on-solana-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/formation-securities-operates-tokenized-securities-venue-on-solana-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Formation Securities Notifies SEC of Intent to Operate First 24/7 Tokenized Securities Venue on Solana Blockchain",
+        "description": "Formation Securities notified the SEC of its intent to operate the first tokenized securities venue on Solana, enabling 24/7 trading, self-custody, and atomic stablecoin settlement for public equities under the SEC's Innovation Exemption.",
+        "datePublished": "2026-11-10T14:00:00Z",
+        "dateModified": "2026-11-10T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/formation-securities-operates-tokenized-securities-venue-on-solana-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/formation-securities-operates-tokenized-securities-venue-on-solana-2026.jpg?v=3",
+          "caption": "Formation Securities Notifies SEC of Intent to Operate First 24/7 Tokenized Securities Venue on Solana Blockchain",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Formation Securities, Solana, Tokenized Securities, SEC Regulation, On-Chain Trading, Orca, Stablecoin Settlement",
+        "articleBody": "NEW YORK, Nov. 10, 2026 /PRNewswire/ — Formation Securities LLC today confirmed submission of official regulatory notification to the U.S. Securities and Exchange Commission under the Division of Trading and Markets' Innovation Exemption framework. The proposed tokenized securities platform will provide retail and institutional participants with continuous 24/7/365 trading access, decentralized self-custody options, and atomic stablecoin settlement directly on Solana. Initial public companies expected to be tokenized and tradable upon launch include Exodus Movement, Inc. (EXOD), Forward Industries, Inc. (FWDI), and Galaxy Digital Inc. (GLXY), with tokenized shares issued by Securitize and Superstate. Formation Securities is licensing decentralized market-making architecture from Orca, while partnering with Anchorage Digital Bank, BitGo, Fireblocks, Solflare, Alpaca, and Squads to deliver end-to-end institutional custody and investor access. \"By establishing a regulatory-compliant venue on Solana, we are modernizing equity markets to match the continuous, borderless speed of global digital commerce,\" said Pat LaVecchia, CEO of Formation Securities.",
+        "dateline": "NEW YORK, Nov. 10, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Solana",
+            "sameAs": "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Formation Securities LLC today announced it has formally notified the U.S. Securities and Exchange Commission (SEC) of its intent to operate a compliant tokenized securities venue (TSV) on the high-performance Solana blockchain, scheduled to launch in early 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proposed tokenized securities platform will provide retail and institutional participants with continuous 24/7/365 trading access, decentralized self-custody options, and atomic stablecoin settlement directly on Solana."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Formation Securities Notifies SEC of Intent to Operate First 24/7 Tokenized Securities Venue on Solana Blockchain",
+            "item": "https://cryptocasinomedia.com/press-releases/formation-securities-operates-tokenized-securities-venue-on-solana-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-209-formation-securities-operates-tokenized-securities-venue-on-solana-2026",
+    "slug": "formation-securities-operates-tokenized-securities-venue-on-solana-2026",
+    "title": "Formation Securities Notifies SEC of Intent to Operate First 24/7 Tokenized Securities Venue on Solana Blockchain",
+    "publishedAt": "2026-11-10T14:00:00Z",
+    "modifiedAt": "2026-11-10T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 10, 2026 /PRNewswire/",
+    "company": "Formation Securities LLC",
+    "sourceName": "PR Newswire / Formation Securities LLC",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/formation-securities-notifies-sec-of-intent-to-operate-first-tokenized-securities-venue-on-solana-302932902.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Formation Securities",
+      "Solana",
+      "Tokenized Securities",
+      "SEC Regulation",
+      "On-Chain Trading",
+      "Orca",
+      "Stablecoin Settlement"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/formation-securities-operates-tokenized-securities-venue-on-solana-2026.jpg?v=3",
+    "excerpt": "Formation Securities notified the SEC of its intent to operate the first tokenized securities venue on Solana, enabling 24/7 trading, self-custody, and atomic stablecoin settlement for public equities under the SEC's Innovation Exemption.",
+    "lede": "Formation Securities LLC today announced it has formally notified the U.S. Securities and Exchange Commission (SEC) of its intent to operate a compliant tokenized securities venue (TSV) on the high-performance Solana blockchain, scheduled to launch in early 2027.",
+    "body": [
+      "NEW YORK, Nov. 10, 2026 /PRNewswire/ — Formation Securities LLC today confirmed submission of official regulatory notification to the U.S. Securities and Exchange Commission under the Division of Trading and Markets' Innovation Exemption framework.",
+      "The proposed tokenized securities platform will provide retail and institutional participants with continuous 24/7/365 trading access, decentralized self-custody options, and atomic stablecoin settlement directly on Solana.",
+      "Initial public companies expected to be tokenized and tradable upon launch include Exodus Movement, Inc. (EXOD), Forward Industries, Inc. (FWDI), and Galaxy Digital Inc. (GLXY), with tokenized shares issued by Securitize and Superstate.",
+      "Formation Securities is licensing decentralized market-making architecture from Orca, while partnering with Anchorage Digital Bank, BitGo, Fireblocks, Solflare, Alpaca, and Squads to deliver end-to-end institutional custody and investor access.",
+      "\"By establishing a regulatory-compliant venue on Solana, we are modernizing equity markets to match the continuous, borderless speed of global digital commerce,\" said Pat LaVecchia, CEO of Formation Securities."
+    ]
+  }
+}

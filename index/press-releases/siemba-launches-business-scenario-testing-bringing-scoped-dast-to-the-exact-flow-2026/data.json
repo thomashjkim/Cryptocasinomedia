@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026/data.json",
+  "title": "Siemba Launches Business Scenario Testing, Bringing Scoped DAST to the Exact Flows Teams Ship — CryptoCasinoMedia",
+  "description": "Siemba, a continuous offensive security provider, today announced Business Scenario Testing, a new capability in its AI-native dynamic...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1992126/Siemba-Logo.jpg?id=OA3076811&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Siemba Launches Business Scenario Testing, Bringing Scoped DAST to the Exact Flows Teams Ship",
+        "description": "Siemba, a continuous offensive security provider, today announced Business Scenario Testing, a new capability in its AI-native dynamic...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1992126/Siemba-Logo.jpg?id=OA3076811&p=facebook",
+          "caption": "Siemba Launches Business Scenario Testing, Bringing Scoped DAST to the Exact Flows Teams Ship",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Teams describe a business flow such as checkout or invoice approval in plain English. An AI browser agent walks it in a real browser, and Siemba's DAST engine tests only the endpoints that flow touches, with no Selenium scripts to record or maintain. The capability is built for the question every release raises, \"Is the flow we just changed still safe?\"&nbsp;Teams describe the flow in plain English, an AI browser agent navigates it in a real browser, and Siemba's DAST engine tests only the endpoints that flow uses. Findings are tied to the scenario and build that produced them, and a saved scenario can be rerun on every build with consistent, comparable results. Why full scans and recorded scripts fall shortA full DAST scan crawls every reachable page and tests every endpoint it finds. That breadth has value, but it answers the wrong question after a targeted release. In a large application with hundreds of modules owned by different teams, a change to payments triggers testing of the HR portal and help center too. Crawlers follow links, so they often never reach deep flows like a refund page that only appears after an order is placed, paid and delivered. And a whole-application findings list leaves the team digging for the answer that matters to their release. The usual workaround is to record a browser session in a tool such as Selenium and upload the script to the scanner. Recorded scripts replay fixed selectors, so a renamed button, a new modal or a redesigned form breaks them. Over time the scripts go unmaintained, and scoped testing quietly stops. How Business Scenario Testing worksA scenario goes from a single sentence to a scoped, repeatable security test in four steps, with the team in control at each decision point: What automation covers, and what it does notBusiness Scenario Testing finds technical vulnerabilities, such as injection and misconfiguration, inside flows a crawler might never reach. Advanced logic-abuse flaws, such as reusing a one-time coupon or skipping a payment step, depend on application-specific rules that scanners cannot judge. Siemba covers those cases through expert-led penetration testing on the same platform. The capability complements full-application scans rather than replacing them: full scans provide breadth, and business scenarios provide depth on the flows that carry the most risk.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Siemba introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Teams describe a business flow such as checkout or invoice approval in plain English. An AI browser agent walks it in a real browser, and Siemba's DAST engine tests only the endpoints that flow touches, with no Selenium scripts to record or maintain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The capability is built for the question every release raises, \"Is the flow we just changed still safe?\"&nbsp;Teams describe the flow in plain English, an AI browser agent navigates it in a real browser, and Siemba's DAST engine tests only the endpoints that flow uses. Findings are tied to the scenario and build that produced them, and a saved scenario can be rerun on every build with consistent, comparable results."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Siemba Launches Business Scenario Testing, Bringing Scoped DAST to the Exact Flows Teams Ship",
+            "item": "https://cryptocasinomedia.com/press-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2400437",
+    "slug": "siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flow-2026",
+    "title": "Siemba Launches Business Scenario Testing, Bringing Scoped DAST to the Exact Flows Teams Ship",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Siemba",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/siemba-launches-business-scenario-testing-bringing-scoped-dast-to-the-exact-flows-teams-ship-302938818.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1992126/Siemba-Logo.jpg?id=OA3076811&p=facebook",
+    "excerpt": "Siemba, a continuous offensive security provider, today announced Business Scenario Testing, a new capability in its AI-native dynamic...",
+    "lede": "Teams describe a business flow such as checkout or invoice approval in plain English. An AI browser agent walks it in a real browser, and Siemba's DAST engine tests only the endpoints that flow touches, with no Selenium scripts to record or maintain.",
+    "body": [
+      "Teams describe a business flow such as checkout or invoice approval in plain English. An AI browser agent walks it in a real browser, and Siemba's DAST engine tests only the endpoints that flow touches, with no Selenium scripts to record or maintain.",
+      "The capability is built for the question every release raises, \"Is the flow we just changed still safe?\"&nbsp;Teams describe the flow in plain English, an AI browser agent navigates it in a real browser, and Siemba's DAST engine tests only the endpoints that flow uses. Findings are tied to the scenario and build that produced them, and a saved scenario can be rerun on every build with consistent, comparable results.",
+      "Why full scans and recorded scripts fall shortA full DAST scan crawls every reachable page and tests every endpoint it finds. That breadth has value, but it answers the wrong question after a targeted release. In a large application with hundreds of modules owned by different teams, a change to payments triggers testing of the HR portal and help center too. Crawlers follow links, so they often never reach deep flows like a refund page that only appears after an order is placed, paid and delivered. And a whole-application findings list leaves the team digging for the answer that matters to their release.",
+      "The usual workaround is to record a browser session in a tool such as Selenium and upload the script to the scanner. Recorded scripts replay fixed selectors, so a renamed button, a new modal or a redesigned form breaks them. Over time the scripts go unmaintained, and scoped testing quietly stops.",
+      "How Business Scenario Testing worksA scenario goes from a single sentence to a scoped, repeatable security test in four steps, with the team in control at each decision point:",
+      "What automation covers, and what it does notBusiness Scenario Testing finds technical vulnerabilities, such as injection and misconfiguration, inside flows a crawler might never reach. Advanced logic-abuse flaws, such as reusing a one-time coupon or skipping a payment step, depend on application-specific rules that scanners cannot judge. Siemba covers those cases through expert-led penetration testing on the same platform. The capability complements full-application scans rather than replacing them: full scans provide breadth, and business scenarios provide depth on the flows that carry the most risk."
+    ]
+  }
+}

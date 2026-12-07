@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026/data.json",
+  "title": "HOLIDAY SEASON IS RIPE FOR SCAMS. AI IS MAKING THEM HARDER TO SPOT — CryptoCasinoMedia",
+  "description": "November can be a particularly dangerous time for consumers targeted by scammers. With the holiday season approaching, people are juggling busy...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2036489/nomorobo-logo-color.jpg?id=OA3081176&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HOLIDAY SEASON IS RIPE FOR SCAMS. AI IS MAKING THEM HARDER TO SPOT",
+        "description": "November can be a particularly dangerous time for consumers targeted by scammers. With the holiday season approaching, people are juggling busy...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2036489/nomorobo-logo-color.jpg?id=OA3081176&p=facebook",
+          "caption": "HOLIDAY SEASON IS RIPE FOR SCAMS. AI IS MAKING THEM HARDER TO SPOT",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "In a warning issued during Fraud Awareness Week, Nomorobo cautions that the greatest danger of AI-enabled scams may not be fake voices or videos, but how easily scammers can gather and exploit personal information to establish credibility before a conversation even begins—making it harder for consumers to recognize who is really on the other end of the line. Holiday Season is Ripe for Scams, AI is Making them Harder to Spot \"Artificial intelligence is giving scammers the ability to manufacture trust,\" said Matt Mizenko, Managing Director of Nomorobo. \"They can make a message sound more natural, a conversation feel more personal and a voice sound remarkably familiar. Consumers need to understand that just because something sounds real doesn't mean it is real.\" In 2025, Nomorobo blocked 107 million unwanted robocalls and text messages, including 86 million unwanted robocalls and nearly 21 million unwanted texts. Nomorobo estimated that 13 million of the blocked calls were malicious attempts to steal money. More than half of unwanted texts analyzed were scams, and 90% of those scam texts used scare tactics to pressure recipients into responding. Scammers are also making calls look increasingly familiar. Seventy-four percent of robocalls analyzed by Nomorobo used area-code spoofing, making the incoming number appear to be local. Recently, the Federal Trade Commission has warned that scammers are using AI-powered voice cloning to impersonate family members, friends, business executives and others to obtain money from consumers. AI can help scammers collect, organize and connect publicly available and potentially exposed personal information, including names, relationships, locations, employment details and other facts about an individual's life. Armed with those details, a scammer can open a conversation with information that sounds familiar and credible, making it much easier to convince someone they are speaking with a legitimate person or organization.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has HOLIDAY introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a warning issued during Fraud Awareness Week, Nomorobo cautions that the greatest danger of AI-enabled scams may not be fake voices or videos, but how easily scammers can gather and exploit personal information to establish credibility before a conversation even begins—making it harder for consumers to recognize who is really on the other end of the line."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Artificial intelligence is giving scammers the ability to manufacture trust,\" said Matt Mizenko, Managing Director of Nomorobo. \"They can make a message sound more natural, a conversation feel more personal and a voice sound remarkably familiar. Consumers need to understand that just because something sounds real doesn't mean it is real.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HOLIDAY SEASON IS RIPE FOR SCAMS. AI IS MAKING THEM HARDER TO SPOT",
+            "item": "https://cryptocasinomedia.com/press-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5346072",
+    "slug": "holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-2026",
+    "title": "HOLIDAY SEASON IS RIPE FOR SCAMS. AI IS MAKING THEM HARDER TO SPOT",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "HOLIDAY",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/holiday-season-is-ripe-for-scams-ai-is-making-them-harder-to-spot-302940447.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2036489/nomorobo-logo-color.jpg?id=OA3081176&p=facebook",
+    "excerpt": "November can be a particularly dangerous time for consumers targeted by scammers. With the holiday season approaching, people are juggling busy...",
+    "lede": "In a warning issued during Fraud Awareness Week, Nomorobo cautions that the greatest danger of AI-enabled scams may not be fake voices or videos, but how easily scammers can gather and exploit personal information to establish credibility before a conversation even begins—making it harder for consumers to recognize who is really on the other end of the line.",
+    "body": [
+      "In a warning issued during Fraud Awareness Week, Nomorobo cautions that the greatest danger of AI-enabled scams may not be fake voices or videos, but how easily scammers can gather and exploit personal information to establish credibility before a conversation even begins—making it harder for consumers to recognize who is really on the other end of the line.",
+      "Holiday Season is Ripe for Scams, AI is Making them Harder to Spot",
+      "\"Artificial intelligence is giving scammers the ability to manufacture trust,\" said Matt Mizenko, Managing Director of Nomorobo. \"They can make a message sound more natural, a conversation feel more personal and a voice sound remarkably familiar. Consumers need to understand that just because something sounds real doesn't mean it is real.\"",
+      "In 2025, Nomorobo blocked 107 million unwanted robocalls and text messages, including 86 million unwanted robocalls and nearly 21 million unwanted texts. Nomorobo estimated that 13 million of the blocked calls were malicious attempts to steal money. More than half of unwanted texts analyzed were scams, and 90% of those scam texts used scare tactics to pressure recipients into responding.",
+      "Scammers are also making calls look increasingly familiar. Seventy-four percent of robocalls analyzed by Nomorobo used area-code spoofing, making the incoming number appear to be local.",
+      "Recently, the Federal Trade Commission has warned that scammers are using AI-powered voice cloning to impersonate family members, friends, business executives and others to obtain money from consumers. AI can help scammers collect, organize and connect publicly available and potentially exposed personal information, including names, relationships, locations, employment details and other facts about an individual's life. Armed with those details, a scammer can open a conversation with information that sounds familiar and credible, making it much easier to convince someone they are speaking with a legitimate person or organization."
+    ]
+  }
+}

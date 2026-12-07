@@ -1,0 +1,179 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026/data.json",
+  "title": "Coinbase and Broadridge Publish Proposed Industry Standard for Onchain Shareholder Communications — CryptoCasinoMedia",
+  "description": "Coinbase and Broadridge have unveiled a proposed open standard enabling public corporations to deliver proxy voting, investor verification, and dividend notifications directly on public blockchains.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Coinbase and Broadridge Publish Proposed Industry Standard for Onchain Shareholder Communications",
+        "description": "Coinbase and Broadridge have unveiled a proposed open standard enabling public corporations to deliver proxy voting, investor verification, and dividend notifications directly on public blockchains.",
+        "datePublished": "2026-11-16T15:00:00Z",
+        "dateModified": "2026-11-16T15:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026.jpg?v=3",
+          "caption": "Coinbase and Broadridge Publish Proposed Industry Standard for Onchain Shareholder Communications",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Industry",
+        "genre": "Submitted Press Release",
+        "keywords": "Coinbase, Broadridge, Onchain Governance, Web3 Infrastructure, Tokenization",
+        "articleBody": "Coinbase and Broadridge Financial Solutions, Inc. (NYSE: BR) have released a joint whitepaper outlining a proposed open standard for onchain shareholder identity verification and proxy voting. The protocol utilizes zero-knowledge cryptographic proofs to verify beneficial share ownership without exposing private account numbers or trading history on public ledgers. Public companies utilizing the standard can distribute regulatory disclosures, shareholder vote requests, and tokenized dividends directly to verified web3 wallet addresses. The initiative addresses growing demand from institutional issuers seeking to modernize corporate recordkeeping and reduce administrative costs associated with paper proxies. Both organizations have submitted the draft specifications to financial industry standards bodies for public review and collaborative testing.",
+        "dateline": "NEW YORK, Nov. 16, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Coinbase",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Coinbase / Broadridge Financial Solutions introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coinbase Developer Platform and global fintech leader Broadridge Financial Solutions have published an open technical framework for onchain shareholder identity and corporate governance communications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The protocol utilizes zero-knowledge cryptographic proofs to verify beneficial share ownership without exposing private account numbers or trading history on public ledgers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Industry",
+            "item": "https://cryptocasinomedia.com/industry/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Coinbase and Broadridge Publish Proposed Industry Standard for Onchain Shareholder Communications",
+            "item": "https://cryptocasinomedia.com/press-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-238-coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026",
+    "slug": "coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026",
+    "title": "Coinbase and Broadridge Publish Proposed Industry Standard for Onchain Shareholder Communications",
+    "publishedAt": "2026-11-16T15:00:00Z",
+    "modifiedAt": "2026-11-16T15:00:00Z",
+    "dateline": "NEW YORK, Nov. 16, 2026 /PRNewswire/",
+    "company": "Coinbase / Broadridge Financial Solutions",
+    "sourceName": "PR Newswire / Coinbase",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-communications-302940250.html",
+    "primaryCategory": "industry",
+    "topics": [
+      "Coinbase",
+      "Broadridge",
+      "Onchain Governance",
+      "Web3 Infrastructure",
+      "Tokenization"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/coinbase-and-broadridge-publish-proposed-standard-for-onchain-shareholder-commun-2026.jpg?v=3",
+    "excerpt": "Coinbase and Broadridge have unveiled a proposed open standard enabling public corporations to deliver proxy voting, investor verification, and dividend notifications directly on public blockchains.",
+    "lede": "Coinbase Developer Platform and global fintech leader Broadridge Financial Solutions have published an open technical framework for onchain shareholder identity and corporate governance communications.",
+    "body": [
+      "Coinbase and Broadridge Financial Solutions, Inc. (NYSE: BR) have released a joint whitepaper outlining a proposed open standard for onchain shareholder identity verification and proxy voting.",
+      "The protocol utilizes zero-knowledge cryptographic proofs to verify beneficial share ownership without exposing private account numbers or trading history on public ledgers.",
+      "Public companies utilizing the standard can distribute regulatory disclosures, shareholder vote requests, and tokenized dividends directly to verified web3 wallet addresses.",
+      "The initiative addresses growing demand from institutional issuers seeking to modernize corporate recordkeeping and reduce administrative costs associated with paper proxies.",
+      "Both organizations have submitted the draft specifications to financial industry standards bodies for public review and collaborative testing."
+    ]
+  }
+}

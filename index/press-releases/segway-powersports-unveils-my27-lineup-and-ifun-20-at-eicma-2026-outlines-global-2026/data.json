@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026/data.json",
+  "title": "Segway Powersports Unveils MY27 Lineup and iFUN 2.0 at EICMA 2026, Outlines Global Growth Plans — CryptoCasinoMedia",
+  "description": "Segway Powersports unveiled its Model Year 2027 (MY27) lineup and next-generation iFUN 2.0 connected system at EICMA 2026. Alongside upgraded...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2027164/20261104073904EST_image_1.jpg?id=OA3057759&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Segway Powersports Unveils MY27 Lineup and iFUN 2.0 at EICMA 2026, Outlines Global Growth Plans",
+        "description": "Segway Powersports unveiled its Model Year 2027 (MY27) lineup and next-generation iFUN 2.0 connected system at EICMA 2026. Alongside upgraded...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2027164/20261104073904EST_image_1.jpg?id=OA3057759&p=facebook",
+          "caption": "Segway Powersports Unveils MY27 Lineup and iFUN 2.0 at EICMA 2026, Outlines Global Growth Plans",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The MY27 AT6 Pro is a key performance model in the lineup. Powertrain and handling improvements give riders more power and greater control. Its 606cc engine, paired with a CVTech transmission, now produces 49 hp. Overall powertrain performance has improved by approximately 15%. To help riders harness that power, electronic throttle control and selectable riding modes allow them to tailor power delivery to changing terrain. Built for powerful acceleration and demanding off-road rides, the MY27 AT10 is Segway Powersports' flagship ATV. Its in-house-developed 999cc parallel-twin DOHC engine produces 97 hp and 92 N•m of torque, powering the vehicle from 0 to 100 km/h in eight seconds. Precise valve control supports strong performance at high engine speeds, while the engine's low-vibration design helps keep longer rides comfortable. The AT10 also features iFUN2.0 for a more connected riding experience. UT10 Crew Pro: All-Weather Comfort, Every Adventure The UT10 Crew Pro is Segway Powersports' flagship two-row UTV. Its fully enclosed cabin combines automotive-grade sealing with double-layer door seals to help keep dust, moisture and outside noise at bay. Inside, a heating, ventilation and air conditioning (HVAC) system keeps the cabin comfortable. Whether working outdoors or exploring trails with family and friends, drivers and passengers can enjoy a comfortable ride. Steering-wheel controls and iFUN 2.0 put vehicle functions within easy reach. Powered by a 2.0-liter turbocharged engine producing 235 hp, the SX20T is a high-performance sport side-by-side. The model's racing potential was put to the test in multiple competitions worldwide. In 2026, the SX20T made its debut at two major U.S. off-road races: King of the Hammers in February and the Mint 400 in March, finishing third in its group at the latter. In May, it placed second in the T3-N class on the SS2 stage of South America's Desafío Ruta 40, a rally known for its demanding terrain. In Europe, it secured a third-place finish in the SSV category at Portugal's Baja Portalegre 500 in October.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Segway Powersports introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The MY27 AT6 Pro is a key performance model in the lineup. Powertrain and handling improvements give riders more power and greater control. Its 606cc engine, paired with a CVTech transmission, now produces 49 hp. Overall powertrain performance has improved by approximately 15%. To help riders harness that power, electronic throttle control and selectable riding modes allow them to tailor power delivery to changing terrain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Built for powerful acceleration and demanding off-road rides, the MY27 AT10 is Segway Powersports' flagship ATV. Its in-house-developed 999cc parallel-twin DOHC engine produces 97 hp and 92 N•m of torque, powering the vehicle from 0 to 100 km/h in eight seconds. Precise valve control supports strong performance at high engine speeds, while the engine's low-vibration design helps keep longer rides comfortable. The AT10 also features iFUN2.0 for a more connected riding experience."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Segway Powersports Unveils MY27 Lineup and iFUN 2.0 at EICMA 2026, Outlines Global Growth Plans",
+            "item": "https://cryptocasinomedia.com/press-releases/segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4361982",
+    "slug": "segway-powersports-unveils-my27-lineup-and-ifun-20-at-eicma-2026-outlines-global-2026",
+    "title": "Segway Powersports Unveils MY27 Lineup and iFUN 2.0 at EICMA 2026, Outlines Global Growth Plans",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Segway Powersports",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/segway-powersports-unveils-my27-lineup-and-ifun-2-0-at-eicma-2026--outlines-global-growth-plans-302929325.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2027164/20261104073904EST_image_1.jpg?id=OA3057759&p=facebook",
+    "excerpt": "Segway Powersports unveiled its Model Year 2027 (MY27) lineup and next-generation iFUN 2.0 connected system at EICMA 2026. Alongside upgraded...",
+    "lede": "The MY27 AT6 Pro is a key performance model in the lineup. Powertrain and handling improvements give riders more power and greater control. Its 606cc engine, paired with a CVTech transmission, now produces 49 hp. Overall powertrain performance has improved by approximately 15%. To help riders harness that power, electronic throttle control and selectable riding modes allow them to tailor power delivery to changing terrain.",
+    "body": [
+      "The MY27 AT6 Pro is a key performance model in the lineup. Powertrain and handling improvements give riders more power and greater control. Its 606cc engine, paired with a CVTech transmission, now produces 49 hp. Overall powertrain performance has improved by approximately 15%. To help riders harness that power, electronic throttle control and selectable riding modes allow them to tailor power delivery to changing terrain.",
+      "Built for powerful acceleration and demanding off-road rides, the MY27 AT10 is Segway Powersports' flagship ATV. Its in-house-developed 999cc parallel-twin DOHC engine produces 97 hp and 92 N•m of torque, powering the vehicle from 0 to 100 km/h in eight seconds. Precise valve control supports strong performance at high engine speeds, while the engine's low-vibration design helps keep longer rides comfortable. The AT10 also features iFUN2.0 for a more connected riding experience.",
+      "UT10 Crew Pro: All-Weather Comfort, Every Adventure",
+      "The UT10 Crew Pro is Segway Powersports' flagship two-row UTV. Its fully enclosed cabin combines automotive-grade sealing with double-layer door seals to help keep dust, moisture and outside noise at bay. Inside, a heating, ventilation and air conditioning (HVAC) system keeps the cabin comfortable. Whether working outdoors or exploring trails with family and friends, drivers and passengers can enjoy a comfortable ride. Steering-wheel controls and iFUN 2.0 put vehicle functions within easy reach.",
+      "Powered by a 2.0-liter turbocharged engine producing 235 hp, the SX20T is a high-performance sport side-by-side. The model's racing potential was put to the test in multiple competitions worldwide.",
+      "In 2026, the SX20T made its debut at two major U.S. off-road races: King of the Hammers in February and the Mint 400 in March, finishing third in its group at the latter. In May, it placed second in the T3-N class on the SS2 stage of South America's Desafío Ruta 40, a rally known for its demanding terrain. In Europe, it secured a third-place finish in the SSV category at Portugal's Baja Portalegre 500 in October."
+    ]
+  }
+}

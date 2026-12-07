@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026/data.json",
+  "title": "AlphaPoint Introduces Approval Device to Help Protect Businesses in an Era of AI-Driven Threats — CryptoCasinoMedia",
+  "description": "AlphaPoint, a provider of institutional digital asset infrastructure since 2013, today introduced the Approval Device, a dedicated hardware...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1490382/AlphaPoint-logo1-Logo.jpg?id=OA3094258&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AlphaPoint Introduces Approval Device to Help Protect Businesses in an Era of AI-Driven Threats",
+        "description": "AlphaPoint, a provider of institutional digital asset infrastructure since 2013, today introduced the Approval Device, a dedicated hardware...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1490382/AlphaPoint-logo1-Logo.jpg?id=OA3094258&p=facebook",
+          "caption": "AlphaPoint Introduces Approval Device to Help Protect Businesses in an Era of AI-Driven Threats",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Dedicated hardware lets authorized employees review and approve sensitive requests separately from their computers, adding an independent checkpoint as attacks become harder to spot. Designed to integrate with existing systems, the Approval Device adds a hacker-resistant approval step to the workflows that matter most, such as administrative changes, payments and access to sensitive data. AI hacking makes laptops, workstations and mobile phones vulnerable, and the Approval Device helps protect administrative and security-critical workflows. Its software is written using security-first best practices and formally verified programming languages for safety and correctness, and it uses no complex operating system such as Linux, Windows or macOS, keeping its attack surface to an absolute minimum. Even if an attacker has taken over an employee's other work devices, the Approval Device clearly shows the action about to be processed. Hardware wallets protect cryptocurrency transactions the same way, and the Approval Device brings that model to traditional business workflows beyond the blockchain. An easy-to-use SDK lets human and AI programmers connect the device to the processes that matter most to your business. Once connected, it protects them from employee system compromise. AlphaPoint is providing an evaluation kit to businesses, please contact us for more information. Employee systems can perform consequential actions through business administration software, websites, and mobile applications. Multi-party approval flows offer enhanced security and continuity. During onboarding, humans and AI systems help identify what needs protection and who can approve those actions.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has AlphaPoint introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dedicated hardware lets authorized employees review and approve sensitive requests separately from their computers, adding an independent checkpoint as attacks become harder to spot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Designed to integrate with existing systems, the Approval Device adds a hacker-resistant approval step to the workflows that matter most, such as administrative changes, payments and access to sensitive data. AI hacking makes laptops, workstations and mobile phones vulnerable, and the Approval Device helps protect administrative and security-critical workflows. Its software is written using security-first best practices and formally verified programming languages for safety and correctness, and it uses no complex operating system such as Linux, Windows or macOS, keeping its attack surface to an absolute minimum."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AlphaPoint Introduces Approval Device to Help Protect Businesses in an Era of AI-Driven Threats",
+            "item": "https://cryptocasinomedia.com/press-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5276140",
+    "slug": "alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-2026",
+    "title": "AlphaPoint Introduces Approval Device to Help Protect Businesses in an Era of AI-Driven Threats",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "AlphaPoint",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/alphapoint-introduces-approval-device-to-help-protect-businesses-in-an-era-of-ai-driven-threats-302947074.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1490382/AlphaPoint-logo1-Logo.jpg?id=OA3094258&p=facebook",
+    "excerpt": "AlphaPoint, a provider of institutional digital asset infrastructure since 2013, today introduced the Approval Device, a dedicated hardware...",
+    "lede": "Dedicated hardware lets authorized employees review and approve sensitive requests separately from their computers, adding an independent checkpoint as attacks become harder to spot.",
+    "body": [
+      "Dedicated hardware lets authorized employees review and approve sensitive requests separately from their computers, adding an independent checkpoint as attacks become harder to spot.",
+      "Designed to integrate with existing systems, the Approval Device adds a hacker-resistant approval step to the workflows that matter most, such as administrative changes, payments and access to sensitive data. AI hacking makes laptops, workstations and mobile phones vulnerable, and the Approval Device helps protect administrative and security-critical workflows. Its software is written using security-first best practices and formally verified programming languages for safety and correctness, and it uses no complex operating system such as Linux, Windows or macOS, keeping its attack surface to an absolute minimum.",
+      "Even if an attacker has taken over an employee's other work devices, the Approval Device clearly shows the action about to be processed. Hardware wallets protect cryptocurrency transactions the same way, and the Approval Device brings that model to traditional business workflows beyond the blockchain.",
+      "An easy-to-use SDK lets human and AI programmers connect the device to the processes that matter most to your business. Once connected, it protects them from employee system compromise.",
+      "AlphaPoint is providing an evaluation kit to businesses, please contact us for more information.",
+      "Employee systems can perform consequential actions through business administration software, websites, and mobile applications. Multi-party approval flows offer enhanced security and continuity. During onboarding, humans and AI systems help identify what needs protection and who can approve those actions."
+    ]
+  }
+}

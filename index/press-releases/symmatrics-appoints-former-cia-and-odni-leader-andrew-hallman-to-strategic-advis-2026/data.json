@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026/data.json",
+  "title": "Symmatrics Appoints Former CIA and ODNI Leader Andrew Hallman to Strategic Advisory Board — CryptoCasinoMedia",
+  "description": "Symmatrics, the cybersecurity company pioneering one-time pad encryption at internet scale and building the new trust layer for the AI and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1972609/Symmatrics_Full-Logo-Color.jpg?id=OA3032662&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Symmatrics Appoints Former CIA and ODNI Leader Andrew Hallman to Strategic Advisory Board",
+        "description": "Symmatrics, the cybersecurity company pioneering one-time pad encryption at internet scale and building the new trust layer for the AI and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1972609/Symmatrics_Full-Logo-Color.jpg?id=OA3032662&p=facebook",
+          "caption": "Symmatrics Appoints Former CIA and ODNI Leader Andrew Hallman to Strategic Advisory Board",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Veteran intelligence executive brings decades of national security leadership to support Symmatrics' mission of securing the AI and quantum future A respected national security leader, Hallman&nbsp;brings more than three decades of intelligence and security experience, including senior leadership roles at both the Central Intelligence Agency (CIA) and the Office of the Director of National Intelligence (ODNI).&nbsp; He is currently Vice President and Strategic Account Executive for the Intelligence Community at Leidos, Inc. \"Andrew's experience leading the nation's most critical intelligence and security initiatives makes him a valuable addition to our advisory board,\" said Walter Raquet, Chairman and CEO of Symmatrics. \"As AI accelerates cyber threats and quantum computing challenges traditional encryption, Andrew's perspective will help guide our efforts to develop technologies protecting governments, enterprises, and critical infrastructure from the next generation of cyber risks.\" From 2019-2020, Hallman served as Principal Executive, Office of the Director of National Intelligence, performing the duties of Principal Deputy Director of National Intelligence, where he helped oversee the U.S. Intelligence Community and served as a principal adviser to the President on intelligence issues. From 2015-2019, Hallman stood up and led one of the Central Intelligence Agency's newest directorates, serving as the Deputy Director of CIA for Digital Innovation. \"Symmatrics' breakthrough in one-time pad encryption at scale uniquely positions the company to address the most significant security challenges of our time,\" said Hallman. \"Symmatrics approach prevents attacks by eliminating much of the attack surfaces targeted by AI and quantum and better protects sensitive networks and communications with device and user identity management. I look forward to supporting the team in safeguarding our country's organizations.\" Symmatrics is pioneering a new model for cybersecurity built around One-Time Pad Symmetric Key (OTPSK) encryption, delivering AI resistant and quantum secure protection designed to safeguard data in motion and at rest. Leveraging patented technologies and Continuously Expiring Trust™, the company is helping organizations prepare for today's AI-driven attacks and tomorrow's post-quantum security challenges. The company serves organizations across national security, defense, financial services, healthcare, critical infrastructure, and other high-risk industries.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Symmatrics introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veteran intelligence executive brings decades of national security leadership to support Symmatrics' mission of securing the AI and quantum future"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A respected national security leader, Hallman&nbsp;brings more than three decades of intelligence and security experience, including senior leadership roles at both the Central Intelligence Agency (CIA) and the Office of the Director of National Intelligence (ODNI).&nbsp; He is currently Vice President and Strategic Account Executive for the Intelligence Community at Leidos, Inc."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Symmatrics Appoints Former CIA and ODNI Leader Andrew Hallman to Strategic Advisory Board",
+            "item": "https://cryptocasinomedia.com/press-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9835512",
+    "slug": "symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advis-2026",
+    "title": "Symmatrics Appoints Former CIA and ODNI Leader Andrew Hallman to Strategic Advisory Board",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Symmatrics",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/symmatrics-appoints-former-cia-and-odni-leader-andrew-hallman-to-strategic-advisory-board-302915847.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1972609/Symmatrics_Full-Logo-Color.jpg?id=OA3032662&p=facebook",
+    "excerpt": "Symmatrics, the cybersecurity company pioneering one-time pad encryption at internet scale and building the new trust layer for the AI and...",
+    "lede": "Veteran intelligence executive brings decades of national security leadership to support Symmatrics' mission of securing the AI and quantum future",
+    "body": [
+      "Veteran intelligence executive brings decades of national security leadership to support Symmatrics' mission of securing the AI and quantum future",
+      "A respected national security leader, Hallman&nbsp;brings more than three decades of intelligence and security experience, including senior leadership roles at both the Central Intelligence Agency (CIA) and the Office of the Director of National Intelligence (ODNI).&nbsp; He is currently Vice President and Strategic Account Executive for the Intelligence Community at Leidos, Inc.",
+      "\"Andrew's experience leading the nation's most critical intelligence and security initiatives makes him a valuable addition to our advisory board,\" said Walter Raquet, Chairman and CEO of Symmatrics. \"As AI accelerates cyber threats and quantum computing challenges traditional encryption, Andrew's perspective will help guide our efforts to develop technologies protecting governments, enterprises, and critical infrastructure from the next generation of cyber risks.\"",
+      "From 2019-2020, Hallman served as Principal Executive, Office of the Director of National Intelligence, performing the duties of Principal Deputy Director of National Intelligence, where he helped oversee the U.S. Intelligence Community and served as a principal adviser to the President on intelligence issues. From 2015-2019, Hallman stood up and led one of the Central Intelligence Agency's newest directorates, serving as the Deputy Director of CIA for Digital Innovation.",
+      "\"Symmatrics' breakthrough in one-time pad encryption at scale uniquely positions the company to address the most significant security challenges of our time,\" said Hallman. \"Symmatrics approach prevents attacks by eliminating much of the attack surfaces targeted by AI and quantum and better protects sensitive networks and communications with device and user identity management. I look forward to supporting the team in safeguarding our country's organizations.\"",
+      "Symmatrics is pioneering a new model for cybersecurity built around One-Time Pad Symmetric Key (OTPSK) encryption, delivering AI resistant and quantum secure protection designed to safeguard data in motion and at rest. Leveraging patented technologies and Continuously Expiring Trust™, the company is helping organizations prepare for today's AI-driven attacks and tomorrow's post-quantum security challenges. The company serves organizations across national security, defense, financial services, healthcare, critical infrastructure, and other high-risk industries."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026/data.json",
+  "title": "FOUNDATION SOURCE NAMES MARISSA FOX-FOLEY CHIEF MARKETING OFFICER — CryptoCasinoMedia",
+  "description": "Foundation Source, the leading provider of philanthropic solutions for donors, nonprofits, institutions, and the wealth advisors who serve...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2040898/Foundation-Source-Marissa-Fox.jpg?id=OA3094719&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FOUNDATION SOURCE NAMES MARISSA FOX-FOLEY CHIEF MARKETING OFFICER",
+        "description": "Foundation Source, the leading provider of philanthropic solutions for donors, nonprofits, institutions, and the wealth advisors who serve...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2040898/Foundation-Source-Marissa-Fox.jpg?id=OA3094719&p=facebook",
+          "caption": "FOUNDATION SOURCE NAMES MARISSA FOX-FOLEY CHIEF MARKETING OFFICER",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Ms. Fox-Foley's appointment follows the recent additions&nbsp;of Manu Sood as Chief Technology Officer and Hetal Patel as Head of Product, reflecting Foundation Source's continued investment in leadership across marketing, technology and product development. The company provides philanthropic software and services spanning private foundations, donor-advised funds (DAFs) and planned giving, serving financial advisors, wealth management firms, financial institutions, donors and nonprofits. \"Our recent leadership appointments reflect the significant opportunities ahead for Foundation Source,\" said Joseph Mrak III, Chief Executive Officer of Foundation Source. \"By bringing in seasoned industry leaders across marketing, technology and product development, we're strengthening our ability to innovate, expand our capabilities and serve a growing market for philanthropic solutions. Marissa brings extensive wealth management experience and a strong track record of building brands, and she will be instrumental in bringing our solutions to a broader market.\" As Chief Marketing Officer, Ms. Fox-Foley will lead brand, marketing and communications strategy for Foundation Source's integrated PhilTech platform and services. She will play a key role in driving growth by expanding awareness of Foundation Source's enterprise-grade philanthropic solutions, including white-label offerings, and deepening relationships with wealth management firms, financial institutions, financial advisors, donors and nonprofits. Deep Experience in Wealth Management MarketingMost recently, Ms. Fox-Foley served as Chief Marketing Officer at Sanctuary Wealth, a hybrid registered investment advisor (RIA), and as Chief Marketing and Communications Officer at Choreo, LLC, where she led the firm's launch as an independent RIA, overseeing marketing and communications strategy, enterprise growth initiatives and M&A integration. Previously, she was Chief Strategy and Marketing Officer at Mass General Brigham Health, Head of Corporate and Brand Marketing at Cetera Financial Group and Executive Vice President, Advisor Marketing at LPL Financial, where she led award-winning teams supporting independent financial advisory practices across the country. She holds a BA from Harvard University and an MBA from the USC Marshall School of Business. \"There's a tremendous opportunity to help more advisors, donors and institutions understand the full range of philanthropic solutions available to them,\" said Ms. Fox-Foley. \"Foundation Source is uniquely positioned to meet that need, with a comprehensive offering that spans private foundations, donor-advised funds and planned giving. I'm excited to work with the team to elevate our market presence, accelerate growth and connect more clients and partners with PhilTech offerings that can help them achieve their charitable goals.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FOUNDATION SOURCE introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ms. Fox-Foley's appointment follows the recent additions&nbsp;of Manu Sood as Chief Technology Officer and Hetal Patel as Head of Product, reflecting Foundation Source's continued investment in leadership across marketing, technology and product development. The company provides philanthropic software and services spanning private foundations, donor-advised funds (DAFs) and planned giving, serving financial advisors, wealth management firms, financial institutions, donors and nonprofits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our recent leadership appointments reflect the significant opportunities ahead for Foundation Source,\" said Joseph Mrak III, Chief Executive Officer of Foundation Source. \"By bringing in seasoned industry leaders across marketing, technology and product development, we're strengthening our ability to innovate, expand our capabilities and serve a growing market for philanthropic solutions. Marissa brings extensive wealth management experience and a strong track record of building brands, and she will be instrumental in bringing our solutions to a broader market.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FOUNDATION SOURCE NAMES MARISSA FOX-FOLEY CHIEF MARKETING OFFICER",
+            "item": "https://cryptocasinomedia.com/press-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9467768",
+    "slug": "foundation-source-names-marissa-fox-foley-chief-marketing-officer-2026",
+    "title": "FOUNDATION SOURCE NAMES MARISSA FOX-FOLEY CHIEF MARKETING OFFICER",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FOUNDATION SOURCE",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/foundation-source-names-marissa-fox-foley-chief-marketing-officer-302947348.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2040898/Foundation-Source-Marissa-Fox.jpg?id=OA3094719&p=facebook",
+    "excerpt": "Foundation Source, the leading provider of philanthropic solutions for donors, nonprofits, institutions, and the wealth advisors who serve...",
+    "lede": "Ms. Fox-Foley's appointment follows the recent additions&nbsp;of Manu Sood as Chief Technology Officer and Hetal Patel as Head of Product, reflecting Foundation Source's continued investment in leadership across marketing, technology and product development. The company provides philanthropic software and services spanning private foundations, donor-advised funds (DAFs) and planned giving, serving financial advisors, wealth management firms, financial institutions, donors and nonprofits.",
+    "body": [
+      "Ms. Fox-Foley's appointment follows the recent additions&nbsp;of Manu Sood as Chief Technology Officer and Hetal Patel as Head of Product, reflecting Foundation Source's continued investment in leadership across marketing, technology and product development. The company provides philanthropic software and services spanning private foundations, donor-advised funds (DAFs) and planned giving, serving financial advisors, wealth management firms, financial institutions, donors and nonprofits.",
+      "\"Our recent leadership appointments reflect the significant opportunities ahead for Foundation Source,\" said Joseph Mrak III, Chief Executive Officer of Foundation Source. \"By bringing in seasoned industry leaders across marketing, technology and product development, we're strengthening our ability to innovate, expand our capabilities and serve a growing market for philanthropic solutions. Marissa brings extensive wealth management experience and a strong track record of building brands, and she will be instrumental in bringing our solutions to a broader market.\"",
+      "As Chief Marketing Officer, Ms. Fox-Foley will lead brand, marketing and communications strategy for Foundation Source's integrated PhilTech platform and services. She will play a key role in driving growth by expanding awareness of Foundation Source's enterprise-grade philanthropic solutions, including white-label offerings, and deepening relationships with wealth management firms, financial institutions, financial advisors, donors and nonprofits.",
+      "Deep Experience in Wealth Management MarketingMost recently, Ms. Fox-Foley served as Chief Marketing Officer at Sanctuary Wealth, a hybrid registered investment advisor (RIA), and as Chief Marketing and Communications Officer at Choreo, LLC, where she led the firm's launch as an independent RIA, overseeing marketing and communications strategy, enterprise growth initiatives and M&A integration.",
+      "Previously, she was Chief Strategy and Marketing Officer at Mass General Brigham Health, Head of Corporate and Brand Marketing at Cetera Financial Group and Executive Vice President, Advisor Marketing at LPL Financial, where she led award-winning teams supporting independent financial advisory practices across the country. She holds a BA from Harvard University and an MBA from the USC Marshall School of Business.",
+      "\"There's a tremendous opportunity to help more advisors, donors and institutions understand the full range of philanthropic solutions available to them,\" said Ms. Fox-Foley. \"Foundation Source is uniquely positioned to meet that need, with a comprehensive offering that spans private foundations, donor-advised funds and planned giving. I'm excited to work with the team to elevate our market presence, accelerate growth and connect more clients and partners with PhilTech offerings that can help them achieve their charitable goals.\""
+    ]
+  }
+}

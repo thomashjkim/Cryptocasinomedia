@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026/data.json",
+  "title": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience — CryptoCasinoMedia",
+  "description": "Lifestyle icon Martha Stewart is bringing her signature holiday style and personal design aesthetic to Yaamava' Resort & Casino at San Manuel...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1526862/Yaamava-Logo-Horizontal-Primary-CMYK-11937-Logo-Logo.jpg?id=OA3017622&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience",
+        "description": "Lifestyle icon Martha Stewart is bringing her signature holiday style and personal design aesthetic to Yaamava' Resort & Casino at San Manuel...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1526862/Yaamava-Logo-Horizontal-Primary-CMYK-11937-Logo-Logo.jpg?id=OA3017622&p=facebook",
+          "caption": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The celebration begins with a special invite-only tree lighting ceremony, with complimentary holiday treats available to Club Serrano members while supplies last. The evening will then feature a ticketed Legends Dinner, where Stewart will engage in an intimate conversation moderated by late-night television icon Jay Leno.&nbsp;Exclusive to Yaamava', Legends Dinner offers guests the rare opportunity to connect with sports and entertainment icons through curated prix fixe dining experiences and intimate, interactive discussions. The evening with Stewart will feature a menu she personally curated, paired with the kind of storytelling and hospitality expertise that has defined her decades-long career. Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience \"The holidays are a time for gathering, creating meaningful memories, and celebrating traditions both old and new,\" said Kenji Hall, General Manager of Yaamava' Resort & Casino at San Manuel. \"Partnering with Martha Stewart allows us to bring a truly one-of-a-kind experience to our guests, filled with beauty, wonder, and the spirit of the season in a way only Yaamava' can.\" Designed in collaboration with Stewart and showcasing pieces inspired by her personal holiday decor collection, Martha's Forest of Wonder will transform Yaamava' into a sparkling woodland retreat, immersing guests in a curated color palette of brass, cranberry, forest green, pearl white, sage green and snow. The installation spans the entire property and includes signature moments such as The Great Woodland Wreath, an oversized ethereal wreath framed by freestanding bears and trees with a dedicated guest photo opportunity; The Mushroom Grove, a glowing, moss-covered woodland scene at the high-limit table games area; Guardians of the Woodland, a pair of sentinel spiraling trees framing the high-limit slots entrance; and Martha's Sleigh Ride, an enchanted birch forest scene featuring Stewart's personal sleigh making its way through a winter landscape. Illuminated woodland creatures appear throughout the property, bringing the forest to life for guests of all ages. \"I'm thrilled to partner with Yaamava' to create a holiday experience that captures the beauty, warmth and wonder of the season,\" said Martha Stewart. \"From the festive décor to an evening shared with guests, I hope this celebration inspires cherished holiday memories.\" The collaboration brings together Stewart's signature style and the resort and casino's hospitality, creating a holiday experience guests can enjoy across the resort.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Martha introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The celebration begins with a special invite-only tree lighting ceremony, with complimentary holiday treats available to Club Serrano members while supplies last. The evening will then feature a ticketed Legends Dinner, where Stewart will engage in an intimate conversation moderated by late-night television icon Jay Leno.&nbsp;Exclusive to Yaamava', Legends Dinner offers guests the rare opportunity to connect with sports and entertainment icons through curated prix fixe dining experiences and intimate, interactive discussions. The evening with Stewart will feature a menu she personally curated, paired with the kind of storytelling and hospitality expertise that has defined her decades-long career."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience",
+            "item": "https://cryptocasinomedia.com/press-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3830351",
+    "slug": "martha-stewart-brings-her-signature-style-to-yaamava-resort-casino-with-immersiv-2026",
+    "title": "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Martha",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/martha-stewart-brings-her-signature-style-to-yaamava-resort--casino-with-immersive-holiday-experience-302908197.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1526862/Yaamava-Logo-Horizontal-Primary-CMYK-11937-Logo-Logo.jpg?id=OA3017622&p=facebook",
+    "excerpt": "Lifestyle icon Martha Stewart is bringing her signature holiday style and personal design aesthetic to Yaamava' Resort & Casino at San Manuel...",
+    "lede": "The celebration begins with a special invite-only tree lighting ceremony, with complimentary holiday treats available to Club Serrano members while supplies last. The evening will then feature a ticketed Legends Dinner, where Stewart will engage in an intimate conversation moderated by late-night television icon Jay Leno.&nbsp;Exclusive to Yaamava', Legends Dinner offers guests the rare opportunity to connect with sports and entertainment icons through curated prix fixe dining experiences and intimate, interactive discussions. The evening with Stewart will feature a menu she personally curated, paired with the kind of storytelling and hospitality expertise that has defined her decades-long career.",
+    "body": [
+      "The celebration begins with a special invite-only tree lighting ceremony, with complimentary holiday treats available to Club Serrano members while supplies last. The evening will then feature a ticketed Legends Dinner, where Stewart will engage in an intimate conversation moderated by late-night television icon Jay Leno.&nbsp;Exclusive to Yaamava', Legends Dinner offers guests the rare opportunity to connect with sports and entertainment icons through curated prix fixe dining experiences and intimate, interactive discussions. The evening with Stewart will feature a menu she personally curated, paired with the kind of storytelling and hospitality expertise that has defined her decades-long career.",
+      "Martha Stewart Brings Her Signature Style to Yaamava' Resort & Casino with Immersive Holiday Experience",
+      "\"The holidays are a time for gathering, creating meaningful memories, and celebrating traditions both old and new,\" said Kenji Hall, General Manager of Yaamava' Resort & Casino at San Manuel. \"Partnering with Martha Stewart allows us to bring a truly one-of-a-kind experience to our guests, filled with beauty, wonder, and the spirit of the season in a way only Yaamava' can.\"",
+      "Designed in collaboration with Stewart and showcasing pieces inspired by her personal holiday decor collection, Martha's Forest of Wonder will transform Yaamava' into a sparkling woodland retreat, immersing guests in a curated color palette of brass, cranberry, forest green, pearl white, sage green and snow. The installation spans the entire property and includes signature moments such as The Great Woodland Wreath, an oversized ethereal wreath framed by freestanding bears and trees with a dedicated guest photo opportunity; The Mushroom Grove, a glowing, moss-covered woodland scene at the high-limit table games area; Guardians of the Woodland, a pair of sentinel spiraling trees framing the high-limit slots entrance; and Martha's Sleigh Ride, an enchanted birch forest scene featuring Stewart's personal sleigh making its way through a winter landscape. Illuminated woodland creatures appear throughout the property, bringing the forest to life for guests of all ages.",
+      "\"I'm thrilled to partner with Yaamava' to create a holiday experience that captures the beauty, warmth and wonder of the season,\" said Martha Stewart. \"From the festive décor to an evening shared with guests, I hope this celebration inspires cherished holiday memories.\"",
+      "The collaboration brings together Stewart's signature style and the resort and casino's hospitality, creating a holiday experience guests can enjoy across the resort."
+    ]
+  }
+}

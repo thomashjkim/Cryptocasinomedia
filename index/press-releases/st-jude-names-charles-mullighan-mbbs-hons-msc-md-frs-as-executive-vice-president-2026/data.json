@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026/data.json",
+  "title": "St. Jude names Charles Mullighan, MBBS (Hons), MSc, MD, FRS, as executive vice president and Comprehensive Cancer Center director — CryptoCasinoMedia",
+  "description": "St. Jude Children's Research Hospital has named Charles Mullighan, MBBS (Hons), MSc, MD, FRS, executive vice president and director of the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041560/St-Jude-Childrens-Research-Hospital-Charles-Mullighan.jpg?id=OA3096698&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "St. Jude names Charles Mullighan, MBBS (Hons), MSc, MD, FRS, as executive vice president and Comprehensive Cancer Center director",
+        "description": "St. Jude Children's Research Hospital has named Charles Mullighan, MBBS (Hons), MSc, MD, FRS, executive vice president and director of the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041560/St-Jude-Childrens-Research-Hospital-Charles-Mullighan.jpg?id=OA3096698&p=facebook",
+          "caption": "St. Jude names Charles Mullighan, MBBS (Hons), MSc, MD, FRS, as executive vice president and Comprehensive Cancer Center director",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Mullighan will continue and build upon St. Jude Children's Research Hospital's established excellence in research and care for pediatric malignancies. As he moves to take the helm of the entire institution, Roberts reflected on how the Cancer Center has been at the forefront of developing new therapies that can treat pediatric cancer while reducing the damaging effects of many current treatments. \"Seeing his exceptional scientific acumen and skill in growing and overseeing major initiatives, I brought Dr. Mullighan onto my senior leadership team as deputy director seven years ago; what he has achieved since then has been truly impressive,\" Roberts said. \"He is not only a phenomenal scientist, but a phenomenal leader, and I am excited to see him take the helm of the St. Jude Comprehensive Cancer Center as we stand poised at the dawn of a new era for pediatric cancer research and treatment.\" Mullighan has been a researcher at St. Jude since 2004, when he joined the institution as a postdoctoral researcher in the laboratory of outgoing President and CEO James Downing, MD. Mullighan became a faculty member in the Department of Pathology in 2008. He then became co-leader of the Hematological Malignancies Program in 2011, deputy director of the Cancer Center in 2019 and senior deputy director in 2024. Mullighan is a world-renowned expert in the genetic changes that cause acute leukemia, how those changes drive leukemia, and how they can be exploited for new diagnostic and therapeutic approaches. \"When I first met Charles, he was a young physician-scientist driven to better understand pediatric leukemia,\" Downing said. \"Today, he is a world leader in leukemia genomics whose discoveries have transformed the field. As director of the St. Jude Comprehensive Cancer Center, he will bring that same drive and scientific rigor to improving outcomes for children with cancer worldwide.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has St. Jude introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mullighan will continue and build upon St. Jude Children's Research Hospital's established excellence in research and care for pediatric malignancies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As he moves to take the helm of the entire institution, Roberts reflected on how the Cancer Center has been at the forefront of developing new therapies that can treat pediatric cancer while reducing the damaging effects of many current treatments."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "St. Jude names Charles Mullighan, MBBS (Hons), MSc, MD, FRS, as executive vice president and Comprehensive Cancer Center director",
+            "item": "https://cryptocasinomedia.com/press-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1854262",
+    "slug": "st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-2026",
+    "title": "St. Jude names Charles Mullighan, MBBS (Hons), MSc, MD, FRS, as executive vice president and Comprehensive Cancer Center director",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "St. Jude",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/st-jude-names-charles-mullighan-mbbs-hons-msc-md-frs-as-executive-vice-president-and-comprehensive-cancer-center-director-302948498.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041560/St-Jude-Childrens-Research-Hospital-Charles-Mullighan.jpg?id=OA3096698&p=facebook",
+    "excerpt": "St. Jude Children's Research Hospital has named Charles Mullighan, MBBS (Hons), MSc, MD, FRS, executive vice president and director of the...",
+    "lede": "Mullighan will continue and build upon St. Jude Children's Research Hospital's established excellence in research and care for pediatric malignancies.",
+    "body": [
+      "Mullighan will continue and build upon St. Jude Children's Research Hospital's established excellence in research and care for pediatric malignancies.",
+      "As he moves to take the helm of the entire institution, Roberts reflected on how the Cancer Center has been at the forefront of developing new therapies that can treat pediatric cancer while reducing the damaging effects of many current treatments.",
+      "\"Seeing his exceptional scientific acumen and skill in growing and overseeing major initiatives, I brought Dr. Mullighan onto my senior leadership team as deputy director seven years ago; what he has achieved since then has been truly impressive,\" Roberts said. \"He is not only a phenomenal scientist, but a phenomenal leader, and I am excited to see him take the helm of the St. Jude Comprehensive Cancer Center as we stand poised at the dawn of a new era for pediatric cancer research and treatment.\"",
+      "Mullighan has been a researcher at St. Jude since 2004, when he joined the institution as a postdoctoral researcher in the laboratory of outgoing President and CEO James Downing, MD. Mullighan became a faculty member in the Department of Pathology in 2008. He then became co-leader of the Hematological Malignancies Program in 2011, deputy director of the Cancer Center in 2019 and senior deputy director in 2024.",
+      "Mullighan is a world-renowned expert in the genetic changes that cause acute leukemia, how those changes drive leukemia, and how they can be exploited for new diagnostic and therapeutic approaches.",
+      "\"When I first met Charles, he was a young physician-scientist driven to better understand pediatric leukemia,\" Downing said. \"Today, he is a world leader in leukemia genomics whose discoveries have transformed the field. As director of the St. Jude Comprehensive Cancer Center, he will bring that same drive and scientific rigor to improving outcomes for children with cancer worldwide.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026/data.json",
+  "title": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform — CryptoCasinoMedia",
+  "description": "FinBox, the Bengaluru-headquartered credit infrastructure company, has won the GXS Bank challenge at the Global FinTech Hackcelerator 2026,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2042078/FinBox-wins-at-Singapore-FinTech-Festival-2026.jpg?id=OA3098164&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform",
+        "description": "FinBox, the Bengaluru-headquartered credit infrastructure company, has won the GXS Bank challenge at the Global FinTech Hackcelerator 2026,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2042078/FinBox-wins-at-Singapore-FinTech-Festival-2026.jpg?id=OA3098164&p=facebook",
+          "caption": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Chosen from 195 applications across 52 jurisdictions, the winning solution is built on FinBox DeviceConnect and Sentinel AI, and now powers a new integrated risk platform on Sentinel AI, launched at Singapore FinTech Festival 2026 On 19 November, at the Singapore FinTech Festival (SFF), MAS and the Singapore FinTech Association (SFA) named FinBox one of three winners from 195 applications across 52 jurisdictions. Each winner received SGD 80,000. The winning solution is built on FinBox DeviceConnect and Sentinel AI. Both now sit at the core of a new integrated risk platform on Sentinel AI, which FinBox launched at SFF 2026. Sixteen finalists pitched at Demo Day on 18 November. They answered problem statements set by three Corporate Champions: GXS Bank, Julius Baer and Zurich Insurance. GXS Bank's problem statement, Adaptive Risk Modelling Systems, asked for a solution that 'unifies credit and fraud assessment into a single, continuously learning framework.'&nbsp;&nbsp; The presentation was judged by senior leaders from&nbsp;Citi, JPMorganChase, BNP Paribas Wealth Management, Finastra and 1982 Ventures. Credit risk and fraud risk draw on many of the same customer signals, yet they are often assessed in separate systems. Each system sees only part of the applicant. Risks get missed in the gap between them, and that gap widens as customer behaviour shifts and fraud tactics change.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FinBox introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chosen from 195 applications across 52 jurisdictions, the winning solution is built on FinBox DeviceConnect and Sentinel AI, and now powers a new integrated risk platform on Sentinel AI, launched at Singapore FinTech Festival 2026"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On 19 November, at the Singapore FinTech Festival (SFF), MAS and the Singapore FinTech Association (SFA) named FinBox one of three winners from 195 applications across 52 jurisdictions. Each winner received SGD 80,000."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform",
+            "item": "https://cryptocasinomedia.com/press-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-683550",
+    "slug": "finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-f-2026",
+    "title": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FinBox",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-for-unifying-credit-and-fraud-risk-in-a-single-platform-302949584.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2042078/FinBox-wins-at-Singapore-FinTech-Festival-2026.jpg?id=OA3098164&p=facebook",
+    "excerpt": "FinBox, the Bengaluru-headquartered credit infrastructure company, has won the GXS Bank challenge at the Global FinTech Hackcelerator 2026,...",
+    "lede": "Chosen from 195 applications across 52 jurisdictions, the winning solution is built on FinBox DeviceConnect and Sentinel AI, and now powers a new integrated risk platform on Sentinel AI, launched at Singapore FinTech Festival 2026",
+    "body": [
+      "Chosen from 195 applications across 52 jurisdictions, the winning solution is built on FinBox DeviceConnect and Sentinel AI, and now powers a new integrated risk platform on Sentinel AI, launched at Singapore FinTech Festival 2026",
+      "On 19 November, at the Singapore FinTech Festival (SFF), MAS and the Singapore FinTech Association (SFA) named FinBox one of three winners from 195 applications across 52 jurisdictions. Each winner received SGD 80,000.",
+      "The winning solution is built on FinBox DeviceConnect and Sentinel AI. Both now sit at the core of a new integrated risk platform on Sentinel AI, which FinBox launched at SFF 2026.",
+      "Sixteen finalists pitched at Demo Day on 18 November. They answered problem statements set by three Corporate Champions: GXS Bank, Julius Baer and Zurich Insurance. GXS Bank's problem statement, Adaptive Risk Modelling Systems, asked for a solution that 'unifies credit and fraud assessment into a single, continuously learning framework.'&nbsp;&nbsp;",
+      "The presentation was judged by senior leaders from&nbsp;Citi, JPMorganChase, BNP Paribas Wealth Management, Finastra and 1982 Ventures.",
+      "Credit risk and fraud risk draw on many of the same customer signals, yet they are often assessed in separate systems. Each system sees only part of the applicant. Risks get missed in the gap between them, and that gap widens as customer behaviour shifts and fraud tactics change."
+    ]
+  }
+}

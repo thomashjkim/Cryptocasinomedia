@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026/data.json",
+  "title": "iboss Announces AI DLP to Stop Sensitive Data Loss Across Every Destination — CryptoCasinoMedia",
+  "description": "iboss today announced AI DLP, data loss prevention that reads content in real time with AI/ML, without relying on data labels, to detect, flag...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1479296/2022-iboss-wordmark-primary-dark.jpg?id=OA3055250&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "iboss Announces AI DLP to Stop Sensitive Data Loss Across Every Destination",
+        "description": "iboss today announced AI DLP, data loss prevention that reads content in real time with AI/ML, without relying on data labels, to detect, flag...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1479296/2022-iboss-wordmark-primary-dark.jpg?id=OA3055250&p=facebook",
+          "caption": "iboss Announces AI DLP to Stop Sensitive Data Loss Across Every Destination",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "AI DLP reads content in real time with AI/ML, without relying on data labels, to detect, flag and block sensitive data that legacy regex, pattern matching and labels miss, wherever the data is going: AI platforms and tools, cloud apps and every other cloud destination. AI DLP is available in private preview in December 2026. Sensitive data leaves through a file shared to a cloud drive, a form posted to a web app, or source code pasted into AI tools. Much of it has no fixed format, so rules looking for an account number or ID string let it pass. DLP that depends on data labels has a second gap: a file that is mislabeled or never labeled falls outside the policy, and it leaks. In AI DLP, AI/ML classification and deep content inspection read what the data contains as it moves. File analysis and OCR read documents and the text inside images, and classification finds sensitive data whether it is labeled, mislabeled or not labeled at all. Where Microsoft Information Protection labels exist, AI DLP also reads and enforces them inline. Policies set by user, group and department detect, flag or block source code, customer data, PII and intellectual property in real time, with a full audit trail. The same policies cover AI platforms and tools, so teams can keep sensitive data out of AI without banning the tools. They also apply when AI agents move the data, with control over which AI services, tools and APIs agents may use, and agent activity is retained. AI DLP adds data-loss risk scoring and one-click GDPR, HIPAA, PCI-DSS and SOX reports that give auditors evidence of what was found and stopped. AI DLP runs on the iboss containerized architecture. Each customer's traffic is processed in dedicated containers with isolated SSL keys and dedicated IPs, and customer data is never co-mingled. It works alongside the iboss Secure Web Gateway, CASB, GenAI Protection and Zero Trust Network Access, with one console, one policy engine and one data lake.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has iboss introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI DLP reads content in real time with AI/ML, without relying on data labels, to detect, flag and block sensitive data that legacy regex, pattern matching and labels miss, wherever the data is going: AI platforms and tools, cloud apps and every other cloud destination. AI DLP is available in private preview in December 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sensitive data leaves through a file shared to a cloud drive, a form posted to a web app, or source code pasted into AI tools. Much of it has no fixed format, so rules looking for an account number or ID string let it pass. DLP that depends on data labels has a second gap: a file that is mislabeled or never labeled falls outside the policy, and it leaks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "iboss Announces AI DLP to Stop Sensitive Data Loss Across Every Destination",
+            "item": "https://cryptocasinomedia.com/press-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2859897",
+    "slug": "iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-2026",
+    "title": "iboss Announces AI DLP to Stop Sensitive Data Loss Across Every Destination",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "iboss",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/iboss-announces-ai-dlp-to-stop-sensitive-data-loss-across-every-destination-302928029.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1479296/2022-iboss-wordmark-primary-dark.jpg?id=OA3055250&p=facebook",
+    "excerpt": "iboss today announced AI DLP, data loss prevention that reads content in real time with AI/ML, without relying on data labels, to detect, flag...",
+    "lede": "AI DLP reads content in real time with AI/ML, without relying on data labels, to detect, flag and block sensitive data that legacy regex, pattern matching and labels miss, wherever the data is going: AI platforms and tools, cloud apps and every other cloud destination. AI DLP is available in private preview in December 2026.",
+    "body": [
+      "AI DLP reads content in real time with AI/ML, without relying on data labels, to detect, flag and block sensitive data that legacy regex, pattern matching and labels miss, wherever the data is going: AI platforms and tools, cloud apps and every other cloud destination. AI DLP is available in private preview in December 2026.",
+      "Sensitive data leaves through a file shared to a cloud drive, a form posted to a web app, or source code pasted into AI tools. Much of it has no fixed format, so rules looking for an account number or ID string let it pass. DLP that depends on data labels has a second gap: a file that is mislabeled or never labeled falls outside the policy, and it leaks.",
+      "In AI DLP, AI/ML classification and deep content inspection read what the data contains as it moves. File analysis and OCR read documents and the text inside images, and classification finds sensitive data whether it is labeled, mislabeled or not labeled at all. Where Microsoft Information Protection labels exist, AI DLP also reads and enforces them inline.",
+      "Policies set by user, group and department detect, flag or block source code, customer data, PII and intellectual property in real time, with a full audit trail. The same policies cover AI platforms and tools, so teams can keep sensitive data out of AI without banning the tools. They also apply when AI agents move the data, with control over which AI services, tools and APIs agents may use, and agent activity is retained.",
+      "AI DLP adds data-loss risk scoring and one-click GDPR, HIPAA, PCI-DSS and SOX reports that give auditors evidence of what was found and stopped.",
+      "AI DLP runs on the iboss containerized architecture. Each customer's traffic is processed in dedicated containers with isolated SSL keys and dedicated IPs, and customer data is never co-mingled. It works alongside the iboss Secure Web Gateway, CASB, GenAI Protection and Zero Trust Network Access, with one console, one policy engine and one data lake."
+    ]
+  }
+}

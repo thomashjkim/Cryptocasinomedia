@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026/data.json",
+  "title": "ABB helps scale industrial AI with world's first motor featuring built-in intelligence — CryptoCasinoMedia",
+  "description": "ABB today launched Intelleqt™, the world's first low-voltage motor with intelligence integrated at the factory, designed to deliver real-time...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2040859/ABB-Intelleqt-Motor_medium.jpg?id=OA3096801",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ABB helps scale industrial AI with world's first motor featuring built-in intelligence",
+        "description": "ABB today launched Intelleqt™, the world's first low-voltage motor with intelligence integrated at the factory, designed to deliver real-time...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2040859/ABB-Intelleqt-Motor_medium.jpg?id=OA3096801",
+          "caption": "ABB helps scale industrial AI with world's first motor featuring built-in intelligence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Intelleqt arrives as industries increasingly seek to move artificial intelligence from pilot projects into core operations, with data quality and availability remaining among the main barriers to adoption. Industrial AI can deliver measurable value, but scaling its deployment remains challenging. While 84 percent of manufacturers report benefits from artificial intelligence, only 20 percent of AI use cases have successfully scaled.1 At the same time, the equipment powering critical sectors such as data centers, water infrastructure and food production remains one of the largest untapped sources of operational intelligence. More than 300 million motor-driven systems operate worldwide, accounting for 60 percent of industrial electricity demand2. Yet most are not connected to the digital technologies used to improve reliability, efficiency and performance. As electrification, automation and industrial AI accelerate, the $18 billion global IEC and NEMA low-voltage motor market is also positioned for further expansion. \"ABB's investment in research and development is always focused on solving real customer challenges,\" said Stefan Floeck, President of ABB's IEC Low Voltage Motors division. \"The shift towards AI-driven operations is accelerating, yet most of the motors powering global industry do not generate data and remain invisible to the intelligence being built around them. ABB Intelleqt™ is a world first that opens a new chapter in motor development, transforming motors from mechanical equipment into sources of real-time intelligence.\" By turning motor data into actionable insights, ABB Intelleqt helps customers improve reliability, increase productivity and identify energy saving opportunities of 30 percent or more3. Early fault detection can reduce unplanned downtime by up to 50 percent4, helping industrial operators avoid failures costing up to $1.5 million per incident5. Factory-integrated sensing, edge computing and connectivity give customers access to these insights from day one. ABB Intelleqt is the latest example of ABB's investment in artificial intelligence and digital technologies, bringing equipment-level intelligence to one of industry's most important and widely used assets while helping customers build the data foundation for the next generation of industrial AI.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ABB introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Intelleqt arrives as industries increasingly seek to move artificial intelligence from pilot projects into core operations, with data quality and availability remaining among the main barriers to adoption. Industrial AI can deliver measurable value, but scaling its deployment remains challenging."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While 84 percent of manufacturers report benefits from artificial intelligence, only 20 percent of AI use cases have successfully scaled.1 At the same time, the equipment powering critical sectors such as data centers, water infrastructure and food production remains one of the largest untapped sources of operational intelligence."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ABB helps scale industrial AI with world's first motor featuring built-in intelligence",
+            "item": "https://cryptocasinomedia.com/press-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4146391",
+    "slug": "abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelli-2026",
+    "title": "ABB helps scale industrial AI with world's first motor featuring built-in intelligence",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ABB",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelligence-302948507.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2040859/ABB-Intelleqt-Motor_medium.jpg?id=OA3096801",
+    "excerpt": "ABB today launched Intelleqt™, the world's first low-voltage motor with intelligence integrated at the factory, designed to deliver real-time...",
+    "lede": "Intelleqt arrives as industries increasingly seek to move artificial intelligence from pilot projects into core operations, with data quality and availability remaining among the main barriers to adoption. Industrial AI can deliver measurable value, but scaling its deployment remains challenging.",
+    "body": [
+      "Intelleqt arrives as industries increasingly seek to move artificial intelligence from pilot projects into core operations, with data quality and availability remaining among the main barriers to adoption. Industrial AI can deliver measurable value, but scaling its deployment remains challenging.",
+      "While 84 percent of manufacturers report benefits from artificial intelligence, only 20 percent of AI use cases have successfully scaled.1 At the same time, the equipment powering critical sectors such as data centers, water infrastructure and food production remains one of the largest untapped sources of operational intelligence.",
+      "More than 300 million motor-driven systems operate worldwide, accounting for 60 percent of industrial electricity demand2. Yet most are not connected to the digital technologies used to improve reliability, efficiency and performance. As electrification, automation and industrial AI accelerate, the $18 billion global IEC and NEMA low-voltage motor market is also positioned for further expansion.",
+      "\"ABB's investment in research and development is always focused on solving real customer challenges,\" said Stefan Floeck, President of ABB's IEC Low Voltage Motors division. \"The shift towards AI-driven operations is accelerating, yet most of the motors powering global industry do not generate data and remain invisible to the intelligence being built around them. ABB Intelleqt™ is a world first that opens a new chapter in motor development, transforming motors from mechanical equipment into sources of real-time intelligence.\"",
+      "By turning motor data into actionable insights, ABB Intelleqt helps customers improve reliability, increase productivity and identify energy saving opportunities of 30 percent or more3. Early fault detection can reduce unplanned downtime by up to 50 percent4, helping industrial operators avoid failures costing up to $1.5 million per incident5. Factory-integrated sensing, edge computing and connectivity give customers access to these insights from day one.",
+      "ABB Intelleqt is the latest example of ABB's investment in artificial intelligence and digital technologies, bringing equipment-level intelligence to one of industry's most important and widely used assets while helping customers build the data foundation for the next generation of industrial AI."
+    ]
+  }
+}

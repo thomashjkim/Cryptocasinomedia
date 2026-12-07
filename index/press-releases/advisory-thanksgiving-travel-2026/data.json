@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/advisory-thanksgiving-travel-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/advisory-thanksgiving-travel-2026/data.json",
+  "title": "ADVISORY: Thanksgiving Travel — CryptoCasinoMedia",
+  "description": "Looking ahead to next week's Thanksgiving travel, Christina Ciocca, Chief Membership Officer of Travelzoo® (NASDAQ: TZOO), the club for travel...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039115/Release-11-18-2026.jpg?id=OA3089534&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/advisory-thanksgiving-travel-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ADVISORY: Thanksgiving Travel",
+        "description": "Looking ahead to next week's Thanksgiving travel, Christina Ciocca, Chief Membership Officer of Travelzoo® (NASDAQ: TZOO), the club for travel...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/advisory-thanksgiving-travel-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039115/Release-11-18-2026.jpg?id=OA3089534&p=facebook",
+          "caption": "ADVISORY: Thanksgiving Travel",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Nearly 20 million travelers will pass through airports over the upcoming Thanksgiving holiday. Many of us will experience cancellations and delays. \"This holiday season, as a Travelzoo Club Member, if your flight is delayed by an hour or more, I've negotiated complimentary lounge access for you and up to three guests to escape the chaos,\" says Ciocca. \"You might think that a benefit like this comes with your credit card or other programs. But, check the fine print: They usually come with limitations and lengthy terms & conditions. Here is how this&nbsp;Travelzoo benefit is different: Are you a travel enthusiast? Join the club today: https://travelzoo.com We, Travelzoo®, are the club for travel enthusiasts. We reach 30 million travelers. Club Members receive Club Offers negotiated and rigorously vetted by our deal experts around the globe. Our relationships with thousands of top travel companies give us access to irresistible deals. Our club and its benefits are built around the lifestyle of a modern travel enthusiast. Media Contact: Jonathan Jones – New York [email protected]&nbsp; Travelzoo® (NASDAQ: TZOO), the club for travel enthusiasts, announces three of many new Club Offers for Club Members in the UK. Rigorously vetted and ...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ADVISORY: introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nearly 20 million travelers will pass through airports over the upcoming Thanksgiving holiday. Many of us will experience cancellations and delays. \"This holiday season, as a Travelzoo Club Member, if your flight is delayed by an hour or more, I've negotiated complimentary lounge access for you and up to three guests to escape the chaos,\" says Ciocca."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"You might think that a benefit like this comes with your credit card or other programs. But, check the fine print: They usually come with limitations and lengthy terms & conditions. Here is how this&nbsp;Travelzoo benefit is different:"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ADVISORY: Thanksgiving Travel",
+            "item": "https://cryptocasinomedia.com/press-releases/advisory-thanksgiving-travel-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7795563",
+    "slug": "advisory-thanksgiving-travel-2026",
+    "title": "ADVISORY: Thanksgiving Travel",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ADVISORY:",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/advisory-thanksgiving-travel-302944386.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039115/Release-11-18-2026.jpg?id=OA3089534&p=facebook",
+    "excerpt": "Looking ahead to next week's Thanksgiving travel, Christina Ciocca, Chief Membership Officer of Travelzoo® (NASDAQ: TZOO), the club for travel...",
+    "lede": "Nearly 20 million travelers will pass through airports over the upcoming Thanksgiving holiday. Many of us will experience cancellations and delays. \"This holiday season, as a Travelzoo Club Member, if your flight is delayed by an hour or more, I've negotiated complimentary lounge access for you and up to three guests to escape the chaos,\" says Ciocca.",
+    "body": [
+      "Nearly 20 million travelers will pass through airports over the upcoming Thanksgiving holiday. Many of us will experience cancellations and delays. \"This holiday season, as a Travelzoo Club Member, if your flight is delayed by an hour or more, I've negotiated complimentary lounge access for you and up to three guests to escape the chaos,\" says Ciocca.",
+      "\"You might think that a benefit like this comes with your credit card or other programs. But, check the fine print: They usually come with limitations and lengthy terms & conditions. Here is how this&nbsp;Travelzoo benefit is different:",
+      "Are you a travel enthusiast? Join the club today: https://travelzoo.com",
+      "We, Travelzoo®, are the club for travel enthusiasts. We reach 30 million travelers. Club Members receive Club Offers negotiated and rigorously vetted by our deal experts around the globe. Our relationships with thousands of top travel companies give us access to irresistible deals. Our club and its benefits are built around the lifestyle of a modern travel enthusiast.",
+      "Media Contact: Jonathan Jones – New York [email protected]&nbsp;",
+      "Travelzoo® (NASDAQ: TZOO), the club for travel enthusiasts, announces three of many new Club Offers for Club Members in the UK. Rigorously vetted and ..."
+    ]
+  }
+}

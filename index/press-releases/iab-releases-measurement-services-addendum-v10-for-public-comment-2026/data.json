@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/iab-releases-measurement-services-addendum-v10-for-public-comment-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/iab-releases-measurement-services-addendum-v10-for-public-comment-2026/data.json",
+  "title": "IAB Releases Measurement Services Addendum v1.0 for Public Comment — CryptoCasinoMedia",
+  "description": "Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today released the Measurement...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA2961824&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/iab-releases-measurement-services-addendum-v10-for-public-comment-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IAB Releases Measurement Services Addendum v1.0 for Public Comment",
+        "description": "Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today released the Measurement...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/iab-releases-measurement-services-addendum-v10-for-public-comment-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA2961824&p=facebook",
+          "caption": "IAB Releases Measurement Services Addendum v1.0 for Public Comment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "\"Reliable measurement is fundamental to a healthy digital advertising marketplace, but the legal frameworks supporting those relationships have often been shaped one agreement at a time,\" said David Cohen, CEO, IAB. \"By developing a common contractual foundation for measurement services, we're giving the industry a practical starting point that can reduce friction, improve efficiency, and help organizations spend less time negotiating custom agreements and more time delivering value for all.\" The Measurement Services Addendum is the latest component of IAB's modular legal framework, building on the&nbsp;General Terms v1.1&nbsp;and Direct Buy Addendum v1.0&nbsp;released earlier this year. Designed for use by advertisers, agencies, publishers, media owners, platforms, and measurement providers, the framework establishes standardized terms for advertising measurement relationships, helping reduce contractual fragmentation, streamline negotiations, improve operational efficiency, and create greater consistency across the digital advertising ecosystem while remaining flexible enough to accommodate different technologies, methodologies, and business models. \"Measurement has become increasingly sophisticated, but the contracts governing those services haven't kept pace,\" said Cintia Gabilan, SVP, Centers of Excellence & Industry Initiatives, IAB. \"The Measurement Services Addendum gives organizations a practical legal framework they can adopt as written or incorporate into existing agreements, making it easier to create greater consistency across measurement relationships while accommodating different business models and technologies.\" The public comment package includes the Measurement Services Addendum v1.0, General Terms v1.1 and Appendix 1 – Definitions v1.1, which together establish a shared legal baseline for advertising measurement relationships. The General Terms are incorporated by reference into the addendum and are intended for use with an applicable addendum rather than as a standalone agreement. IAB invites advertisers, agencies, publishers, platforms, measurement providers, ad technology companies, and legal, procurement, finance, privacy and ad operations professionals to review the draft and provide feedback. Comments received during the public comment period will be considered in the finalization process. Public comments will be accepted through October 22, 2026. Feedback, including suggested edits, implementation questions, and general usability comments, may be submitted to [email protected]. Draft documents are available here.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has IAB introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Reliable measurement is fundamental to a healthy digital advertising marketplace, but the legal frameworks supporting those relationships have often been shaped one agreement at a time,\" said David Cohen, CEO, IAB. \"By developing a common contractual foundation for measurement services, we're giving the industry a practical starting point that can reduce friction, improve efficiency, and help organizations spend less time negotiating custom agreements and more time delivering value for all.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Measurement Services Addendum is the latest component of IAB's modular legal framework, building on the&nbsp;General Terms v1.1&nbsp;and Direct Buy Addendum v1.0&nbsp;released earlier this year. Designed for use by advertisers, agencies, publishers, media owners, platforms, and measurement providers, the framework establishes standardized terms for advertising measurement relationships, helping reduce contractual fragmentation, streamline negotiations, improve operational efficiency, and create greater consistency across the digital advertising ecosystem while remaining flexible enough to accommodate different technologies, methodologies, and business models."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IAB Releases Measurement Services Addendum v1.0 for Public Comment",
+            "item": "https://cryptocasinomedia.com/press-releases/iab-releases-measurement-services-addendum-v10-for-public-comment-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-281477",
+    "slug": "iab-releases-measurement-services-addendum-v10-for-public-comment-2026",
+    "title": "IAB Releases Measurement Services Addendum v1.0 for Public Comment",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "IAB",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/iab-releases-measurement-services-addendum-v1-0-for-public-comment-302885799.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA2961824&p=facebook",
+    "excerpt": "Interactive Advertising Bureau (IAB), the leading trade association for the digital advertising industry, today released the Measurement...",
+    "lede": "\"Reliable measurement is fundamental to a healthy digital advertising marketplace, but the legal frameworks supporting those relationships have often been shaped one agreement at a time,\" said David Cohen, CEO, IAB. \"By developing a common contractual foundation for measurement services, we're giving the industry a practical starting point that can reduce friction, improve efficiency, and help organizations spend less time negotiating custom agreements and more time delivering value for all.\"",
+    "body": [
+      "\"Reliable measurement is fundamental to a healthy digital advertising marketplace, but the legal frameworks supporting those relationships have often been shaped one agreement at a time,\" said David Cohen, CEO, IAB. \"By developing a common contractual foundation for measurement services, we're giving the industry a practical starting point that can reduce friction, improve efficiency, and help organizations spend less time negotiating custom agreements and more time delivering value for all.\"",
+      "The Measurement Services Addendum is the latest component of IAB's modular legal framework, building on the&nbsp;General Terms v1.1&nbsp;and Direct Buy Addendum v1.0&nbsp;released earlier this year. Designed for use by advertisers, agencies, publishers, media owners, platforms, and measurement providers, the framework establishes standardized terms for advertising measurement relationships, helping reduce contractual fragmentation, streamline negotiations, improve operational efficiency, and create greater consistency across the digital advertising ecosystem while remaining flexible enough to accommodate different technologies, methodologies, and business models.",
+      "\"Measurement has become increasingly sophisticated, but the contracts governing those services haven't kept pace,\" said Cintia Gabilan, SVP, Centers of Excellence & Industry Initiatives, IAB. \"The Measurement Services Addendum gives organizations a practical legal framework they can adopt as written or incorporate into existing agreements, making it easier to create greater consistency across measurement relationships while accommodating different business models and technologies.\"",
+      "The public comment package includes the Measurement Services Addendum v1.0, General Terms v1.1 and Appendix 1 – Definitions v1.1, which together establish a shared legal baseline for advertising measurement relationships. The General Terms are incorporated by reference into the addendum and are intended for use with an applicable addendum rather than as a standalone agreement.",
+      "IAB invites advertisers, agencies, publishers, platforms, measurement providers, ad technology companies, and legal, procurement, finance, privacy and ad operations professionals to review the draft and provide feedback. Comments received during the public comment period will be considered in the finalization process.",
+      "Public comments will be accepted through October 22, 2026. Feedback, including suggested edits, implementation questions, and general usability comments, may be submitted to [email protected]. Draft documents are available here."
+    ]
+  }
+}

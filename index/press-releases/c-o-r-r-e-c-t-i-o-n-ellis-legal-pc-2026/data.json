@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026/data.json",
+  "title": "/C O R R E C T I O N - Ellis Legal P.C./ — CryptoCasinoMedia",
+  "description": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2029409/Ellis-Legal-Logo.jpg?id=OA3063520&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "/C O R R E C T I O N - Ellis Legal P.C./",
+        "description": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2029409/Ellis-Legal-Logo.jpg?id=OA3063520&p=facebook",
+          "caption": "/C O R R E C T I O N - Ellis Legal P.C./",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal P.C. over PR Newswire, we are advised by a representative of the company that a hyperlink to the lawsuit has been added in the second paragraph. The complete, corrected release follows: Jaclyn Schwieger, represented by Ellis Legal P.C., alleges in a federal lawsuit that the school terminated her coaching role and declined to renew her teaching contract after she reported concerns about male volleyball coaches' conduct toward female athletes. Jaclyn Schwieger, a former collegiate volleyball standout and physical education teacher, has filed a First Amended Complaint in the U.S. District Court for the Northern District of Illinois (Case No. 1:26-cv-06918). It accuses Latin School of Chicago of discrimination based on her sex, retaliation and firing her from coaching and not renewing her teaching contract for speaking up to protect the health and safety of students. The lawsuit says Schwieger reported Matt Lawson's conduct to Brian Woodhouse at least five times and to Athletic Director&nbsp;Katie Johnson&nbsp;twice. On Nov. 15, 2024, she met with Johnson, Director of Athletic Operations&nbsp;Kathy Presburg, and Assistant HR Director&nbsp;Derek Streater. Less than a month later, on Dec. 13, 2024, HR Director&nbsp;Susan Bolon, Assistant Head of School&nbsp;Ryan Allen and Middle School Director&nbsp;Tray White&nbsp;handed her a nonrenewal notice. The notice also removed her from coaching, effective immediately.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has /C introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal P.C. over PR Newswire, we are advised by a representative of the company that a hyperlink to the lawsuit has been added in the second paragraph. The complete, corrected release follows:"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jaclyn Schwieger, represented by Ellis Legal P.C., alleges in a federal lawsuit that the school terminated her coaching role and declined to renew her teaching contract after she reported concerns about male volleyball coaches' conduct toward female athletes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "/C O R R E C T I O N - Ellis Legal P.C./",
+            "item": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9385336",
+    "slug": "c-o-r-r-e-c-t-i-o-n-ellis-legal-pc-2026",
+    "title": "/C O R R E C T I O N - Ellis Legal P.C./",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "/C",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/former-coach-sues-latin-school-of-chicago-alleging-retaliation-for-reporting-student-safety-concerns-302932517.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2029409/Ellis-Legal-Logo.jpg?id=OA3063520&p=facebook",
+    "excerpt": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal...",
+    "lede": "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal P.C. over PR Newswire, we are advised by a representative of the company that a hyperlink to the lawsuit has been added in the second paragraph. The complete, corrected release follows:",
+    "body": [
+      "In the news release, Former Coach Sues Latin School of Chicago, Alleging Retaliation for Reporting Student Safety Concerns, issued Nov. 9, 2026 by Ellis Legal P.C. over PR Newswire, we are advised by a representative of the company that a hyperlink to the lawsuit has been added in the second paragraph. The complete, corrected release follows:",
+      "Jaclyn Schwieger, represented by Ellis Legal P.C., alleges in a federal lawsuit that the school terminated her coaching role and declined to renew her teaching contract after she reported concerns about male volleyball coaches' conduct toward female athletes.",
+      "Jaclyn Schwieger, a former collegiate volleyball standout and physical education teacher, has filed a First Amended Complaint in the U.S. District Court for the Northern District of Illinois (Case No. 1:26-cv-06918). It accuses Latin School of Chicago of discrimination based on her sex, retaliation and firing her from coaching and not renewing her teaching contract for speaking up to protect the health and safety of students.",
+      "The lawsuit says Schwieger reported Matt Lawson's conduct to Brian Woodhouse at least five times and to Athletic Director&nbsp;Katie Johnson&nbsp;twice.",
+      "On Nov. 15, 2024, she met with Johnson, Director of Athletic Operations&nbsp;Kathy Presburg, and Assistant HR Director&nbsp;Derek Streater.",
+      "Less than a month later, on Dec. 13, 2024, HR Director&nbsp;Susan Bolon, Assistant Head of School&nbsp;Ryan Allen and Middle School Director&nbsp;Tray White&nbsp;handed her a nonrenewal notice. The notice also removed her from coaching, effective immediately."
+    ]
+  }
+}

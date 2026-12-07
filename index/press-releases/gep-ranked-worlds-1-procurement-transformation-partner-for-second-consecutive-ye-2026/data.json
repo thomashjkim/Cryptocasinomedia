@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026/data.json",
+  "title": "GEP RANKED WORLD'S #1 PROCUREMENT TRANSFORMATION PARTNER FOR SECOND CONSECUTIVE YEAR BY PROCUREMENT MAGAZINE — CryptoCasinoMedia",
+  "description": "GEP®, a leading provider of AI-powered procurement and supply chain platforms, consulting and managed services, announced today that...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS440830/GEP-Logo.jpg?id=OA3096527&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GEP RANKED WORLD'S #1 PROCUREMENT TRANSFORMATION PARTNER FOR SECOND CONSECUTIVE YEAR BY PROCUREMENT MAGAZINE",
+        "description": "GEP®, a leading provider of AI-powered procurement and supply chain platforms, consulting and managed services, announced today that...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS440830/GEP-Logo.jpg?id=OA3096527&p=facebook",
+          "caption": "GEP RANKED WORLD'S #1 PROCUREMENT TRANSFORMATION PARTNER FOR SECOND CONSECUTIVE YEAR BY PROCUREMENT MAGAZINE",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In its 2026 ranking of the world's Top 10 Procurement Transformation Partners, Procurement Magazine&nbsp;recognized GEP for its ability to combine deep procurement expertise, AI-driven technology and managed services to help global enterprises reduce costs, improve operational performance and create competitive advantage. \"Being ranked #1 for the second consecutive year reflects the trust our clients place in us and the results we deliver,\" said Subhash Makhija, CEO and co-founder of GEP. \"By combining our AI-native platforms with deep procurement expertise and managed services, we help enterprises transform procurement, reduce costs and deliver measurable business value.\" The recognition reinforces GEP's position as a global leader in procurement transformation, providing enterprises with integrated technology, consulting and services to accelerate transformation and deliver sustained results. Read the full Procurement Magazine&nbsp;ranking: https://procurementmag.com/top10/top-10-procurement-transformation-partners-2026 GEP® is a global leader in AI-first procurement and supply chain transformation, helping large global enterprises and mid-size businesses advance toward autonomous operations with agentic AI. GEP creates competitive advantage for clients by improving margins, unlocking value, strengthening resilience and accelerating growth. AI-native GEP Quantum Intelligence is the world's leading agentic platform for procurement and supply chains, with embedded intelligence and deep domain expertise.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has GEP introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In its 2026 ranking of the world's Top 10 Procurement Transformation Partners, Procurement Magazine&nbsp;recognized GEP for its ability to combine deep procurement expertise, AI-driven technology and managed services to help global enterprises reduce costs, improve operational performance and create competitive advantage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Being ranked #1 for the second consecutive year reflects the trust our clients place in us and the results we deliver,\" said Subhash Makhija, CEO and co-founder of GEP. \"By combining our AI-native platforms with deep procurement expertise and managed services, we help enterprises transform procurement, reduce costs and deliver measurable business value.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GEP RANKED WORLD'S #1 PROCUREMENT TRANSFORMATION PARTNER FOR SECOND CONSECUTIVE YEAR BY PROCUREMENT MAGAZINE",
+            "item": "https://cryptocasinomedia.com/press-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8125746",
+    "slug": "gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-ye-2026",
+    "title": "GEP RANKED WORLD'S #1 PROCUREMENT TRANSFORMATION PARTNER FOR SECOND CONSECUTIVE YEAR BY PROCUREMENT MAGAZINE",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "GEP",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/gep-ranked-worlds-1-procurement-transformation-partner-for-second-consecutive-year-by-procurement-magazine-302948371.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS440830/GEP-Logo.jpg?id=OA3096527&p=facebook",
+    "excerpt": "GEP®, a leading provider of AI-powered procurement and supply chain platforms, consulting and managed services, announced today that...",
+    "lede": "In its 2026 ranking of the world's Top 10 Procurement Transformation Partners, Procurement Magazine&nbsp;recognized GEP for its ability to combine deep procurement expertise, AI-driven technology and managed services to help global enterprises reduce costs, improve operational performance and create competitive advantage.",
+    "body": [
+      "In its 2026 ranking of the world's Top 10 Procurement Transformation Partners, Procurement Magazine&nbsp;recognized GEP for its ability to combine deep procurement expertise, AI-driven technology and managed services to help global enterprises reduce costs, improve operational performance and create competitive advantage.",
+      "\"Being ranked #1 for the second consecutive year reflects the trust our clients place in us and the results we deliver,\" said Subhash Makhija, CEO and co-founder of GEP. \"By combining our AI-native platforms with deep procurement expertise and managed services, we help enterprises transform procurement, reduce costs and deliver measurable business value.\"",
+      "The recognition reinforces GEP's position as a global leader in procurement transformation, providing enterprises with integrated technology, consulting and services to accelerate transformation and deliver sustained results.",
+      "Read the full Procurement Magazine&nbsp;ranking: https://procurementmag.com/top10/top-10-procurement-transformation-partners-2026",
+      "GEP® is a global leader in AI-first procurement and supply chain transformation, helping large global enterprises and mid-size businesses advance toward autonomous operations with agentic AI. GEP creates competitive advantage for clients by improving margins, unlocking value, strengthening resilience and accelerating growth.",
+      "AI-native GEP Quantum Intelligence is the world's leading agentic platform for procurement and supply chains, with embedded intelligence and deep domain expertise."
+    ]
+  }
+}

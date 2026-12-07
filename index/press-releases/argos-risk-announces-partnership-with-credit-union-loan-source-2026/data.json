@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/argos-risk-announces-partnership-with-credit-union-loan-source-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/argos-risk-announces-partnership-with-credit-union-loan-source-2026/data.json",
+  "title": "Argos Risk Announces Partnership with Credit Union Loan Source — CryptoCasinoMedia",
+  "description": "Argos Risk, LLC, a leading provider of third-party risk intelligence solutions, today announced a strategic partnership with Credit Union Loan...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2019784/Argos-Risk_logo.jpg?id=OA3037008&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/argos-risk-announces-partnership-with-credit-union-loan-source-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Argos Risk Announces Partnership with Credit Union Loan Source",
+        "description": "Argos Risk, LLC, a leading provider of third-party risk intelligence solutions, today announced a strategic partnership with Credit Union Loan...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/argos-risk-announces-partnership-with-credit-union-loan-source-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2019784/Argos-Risk_logo.jpg?id=OA3037008&p=facebook",
+          "caption": "Argos Risk Announces Partnership with Credit Union Loan Source",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Argos Risk and Credit Union Loan Source Partner to Bring Continuous Third-Party Risk Intelligence to Participating Credit Unions Through the partnership, CULS will introduce Argos Risk's AR Surveillance™ platform to its participating credit unions, providing them access to continuous, multidimensional risk intelligence designed to help identify and evaluate meaningful changes involving the businesses they rely on. The collaboration builds on a longstanding relationship between our two organizations. CULS has been utilizing the AR Surveillance platform for many years to support its own risk-management processes. This new partnership will extend the opportunity to its participating credit unions, helping them gain more timely insight into financial, cyber, legal, compliance, and reputational risk management. AR Surveillance delivers continuous, multidimensional risk intelligence, bringing relevant business intelligence together in one easy-to-understand platform. The solution helps organizations recognize meaningful changes, prioritize relationships requiring attention, and make more informed risk decisions. \"Credit unions need timely and dependable information to make informed decisions and manage risk effectively,\" said Bill Moniz, President and CEO of Credit Union Loan Source. \"Our experience with Argos Risk has demonstrated the value of continuous business-risk intelligence. Through our partnership, CULS can offer participating credit unions an additional resource that helps them identify meaningful changes and direct their attention in a timely and actionable manner.\" \"Credit Union Loan Source has been a valued Argos Risk subscriber for many years, and we are pleased to expand our relationship through this partnership,\" said Lori Frank, President and CEO of Argos Risk. \"CULS understands the importance of combining responsible loan growth with strong, ongoing oversight. Together, we are making it easier for participating credit unions to access timely intelligence and incorporate it into their risk-management processes.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Argos Risk Announces introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Argos Risk and Credit Union Loan Source Partner to Bring Continuous Third-Party Risk Intelligence to Participating Credit Unions"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through the partnership, CULS will introduce Argos Risk's AR Surveillance™ platform to its participating credit unions, providing them access to continuous, multidimensional risk intelligence designed to help identify and evaluate meaningful changes involving the businesses they rely on."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Argos Risk Announces Partnership with Credit Union Loan Source",
+            "item": "https://cryptocasinomedia.com/press-releases/argos-risk-announces-partnership-with-credit-union-loan-source-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1487936",
+    "slug": "argos-risk-announces-partnership-with-credit-union-loan-source-2026",
+    "title": "Argos Risk Announces Partnership with Credit Union Loan Source",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Argos Risk Announces",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/argos-risk-announces-partnership-with-credit-union-loan-source-302921409.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2019784/Argos-Risk_logo.jpg?id=OA3037008&p=facebook",
+    "excerpt": "Argos Risk, LLC, a leading provider of third-party risk intelligence solutions, today announced a strategic partnership with Credit Union Loan...",
+    "lede": "Argos Risk and Credit Union Loan Source Partner to Bring Continuous Third-Party Risk Intelligence to Participating Credit Unions",
+    "body": [
+      "Argos Risk and Credit Union Loan Source Partner to Bring Continuous Third-Party Risk Intelligence to Participating Credit Unions",
+      "Through the partnership, CULS will introduce Argos Risk's AR Surveillance™ platform to its participating credit unions, providing them access to continuous, multidimensional risk intelligence designed to help identify and evaluate meaningful changes involving the businesses they rely on.",
+      "The collaboration builds on a longstanding relationship between our two organizations. CULS has been utilizing the AR Surveillance platform for many years to support its own risk-management processes. This new partnership will extend the opportunity to its participating credit unions, helping them gain more timely insight into financial, cyber, legal, compliance, and reputational risk management.",
+      "AR Surveillance delivers continuous, multidimensional risk intelligence, bringing relevant business intelligence together in one easy-to-understand platform. The solution helps organizations recognize meaningful changes, prioritize relationships requiring attention, and make more informed risk decisions.",
+      "\"Credit unions need timely and dependable information to make informed decisions and manage risk effectively,\" said Bill Moniz, President and CEO of Credit Union Loan Source. \"Our experience with Argos Risk has demonstrated the value of continuous business-risk intelligence. Through our partnership, CULS can offer participating credit unions an additional resource that helps them identify meaningful changes and direct their attention in a timely and actionable manner.\"",
+      "\"Credit Union Loan Source has been a valued Argos Risk subscriber for many years, and we are pleased to expand our relationship through this partnership,\" said Lori Frank, President and CEO of Argos Risk. \"CULS understands the importance of combining responsible loan growth with strong, ongoing oversight. Together, we are making it easier for participating credit unions to access timely intelligence and incorporate it into their risk-management processes.\""
+    ]
+  }
+}

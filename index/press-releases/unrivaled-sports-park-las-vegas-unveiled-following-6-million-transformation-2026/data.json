@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026/data.json",
+  "title": "Unrivaled Sports Park Las Vegas Unveiled Following $6 Million Transformation — CryptoCasinoMedia",
+  "description": "As Las Vegas continues to establish itself as one of America's leading sports cities, Unrivaled Sports is investing in making sure young...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2030691/Unrivaled-Sports-Park-Las-Vegas-aerial-view.jpg?id=OA3066852&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Unrivaled Sports Park Las Vegas Unveiled Following $6 Million Transformation",
+        "description": "As Las Vegas continues to establish itself as one of America's leading sports cities, Unrivaled Sports is investing in making sure young...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2030691/Unrivaled-Sports-Park-Las-Vegas-aerial-view.jpg?id=OA3066852&p=facebook",
+          "caption": "Unrivaled Sports Park Las Vegas Unveiled Following $6 Million Transformation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Today, Unrivaled Sports is celebrating the official unveiling of Unrivaled Sports Park Las Vegas, following a $6 million transformation of the former Big League Dreams complex. A fixture in the Las Vegas youth sports community for more than 16 years, the park originally opened in January 2010 and became part of Unrivaled Sports in January 2025. At the time, the company committed to investing $2 million in improvements during its first 18 months of operating the property. Since then, Unrivaled Sports has invested more than three times that amount, with improvements touching nearly every part of the park. \"Las Vegas has become an incredible sports town, and we think young athletes deserve to feel like they're part of that,\" said Wade Martin, President of Unrivaled Sports. \"Our goal was never simply to put a new name on this park. We wanted to invest in a place that already meant something to this community and give local athletes and families a home field they can be proud of.\" The improvements include nearly 980,000 square feet of new AstroTurf across six rebuilt baseball fields. Unrivaled Sports also restored and reinforced the replica outfield walls, replaced the perimeter home run netting, and completed extensive landscaping, pedestrian, technology, and infrastructure upgrades. Nigro Construction renovated approximately 6,000 square feet of restaurant space across two restaurants. New Unrivaled Sports Park signage and wayfinding complete the park's updated look. The result is a park designed to serve two roles: a reliable, high-quality home field for Las Vegas athletes, coaches, and families, and a destination capable of bringing regional and national tournaments, teams, and visitors to the city. \"Gary Reese Freedom Park is a regional outdoor space that serves the entire Las Vegas valley and Ward 3,\" Mayor Pro Tem Olivia Diaz said. \"We will continue to invest and add new amenities for use by our residents, and the multi-million-dollar improvements by Unrivaled to the existing sports park area bring this facility to the next level. I look forward to families enjoying everything it has to offer, especially our young athletes.\" Unrivaled Sports has worked closely with the City of Las Vegas throughout the transformation, meeting regularly with city leaders on improvements to the park and ways the property can continue serving the surrounding community. That relationship will extend into the future, with a shared goal of creating meaningful youth sports experiences for athletes and families throughout Las Vegas.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Unrivaled introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Today, Unrivaled Sports is celebrating the official unveiling of Unrivaled Sports Park Las Vegas, following a $6 million transformation of the former Big League Dreams complex. A fixture in the Las Vegas youth sports community for more than 16 years, the park originally opened in January 2010 and became part of Unrivaled Sports in January 2025. At the time, the company committed to investing $2 million in improvements during its first 18 months of operating the property. Since then, Unrivaled Sports has invested more than three times that amount, with improvements touching nearly every part of the park."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Las Vegas has become an incredible sports town, and we think young athletes deserve to feel like they're part of that,\" said Wade Martin, President of Unrivaled Sports. \"Our goal was never simply to put a new name on this park. We wanted to invest in a place that already meant something to this community and give local athletes and families a home field they can be proud of.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Unrivaled Sports Park Las Vegas Unveiled Following $6 Million Transformation",
+            "item": "https://cryptocasinomedia.com/press-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2935252",
+    "slug": "unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-2026",
+    "title": "Unrivaled Sports Park Las Vegas Unveiled Following $6 Million Transformation",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Unrivaled",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/unrivaled-sports-park-las-vegas-unveiled-following-6-million-transformation-302933588.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2030691/Unrivaled-Sports-Park-Las-Vegas-aerial-view.jpg?id=OA3066852&p=facebook",
+    "excerpt": "As Las Vegas continues to establish itself as one of America's leading sports cities, Unrivaled Sports is investing in making sure young...",
+    "lede": "Today, Unrivaled Sports is celebrating the official unveiling of Unrivaled Sports Park Las Vegas, following a $6 million transformation of the former Big League Dreams complex. A fixture in the Las Vegas youth sports community for more than 16 years, the park originally opened in January 2010 and became part of Unrivaled Sports in January 2025. At the time, the company committed to investing $2 million in improvements during its first 18 months of operating the property. Since then, Unrivaled Sports has invested more than three times that amount, with improvements touching nearly every part of the park.",
+    "body": [
+      "Today, Unrivaled Sports is celebrating the official unveiling of Unrivaled Sports Park Las Vegas, following a $6 million transformation of the former Big League Dreams complex. A fixture in the Las Vegas youth sports community for more than 16 years, the park originally opened in January 2010 and became part of Unrivaled Sports in January 2025. At the time, the company committed to investing $2 million in improvements during its first 18 months of operating the property. Since then, Unrivaled Sports has invested more than three times that amount, with improvements touching nearly every part of the park.",
+      "\"Las Vegas has become an incredible sports town, and we think young athletes deserve to feel like they're part of that,\" said Wade Martin, President of Unrivaled Sports. \"Our goal was never simply to put a new name on this park. We wanted to invest in a place that already meant something to this community and give local athletes and families a home field they can be proud of.\"",
+      "The improvements include nearly 980,000 square feet of new AstroTurf across six rebuilt baseball fields. Unrivaled Sports also restored and reinforced the replica outfield walls, replaced the perimeter home run netting, and completed extensive landscaping, pedestrian, technology, and infrastructure upgrades. Nigro Construction renovated approximately 6,000 square feet of restaurant space across two restaurants. New Unrivaled Sports Park signage and wayfinding complete the park's updated look.",
+      "The result is a park designed to serve two roles: a reliable, high-quality home field for Las Vegas athletes, coaches, and families, and a destination capable of bringing regional and national tournaments, teams, and visitors to the city.",
+      "\"Gary Reese Freedom Park is a regional outdoor space that serves the entire Las Vegas valley and Ward 3,\" Mayor Pro Tem Olivia Diaz said. \"We will continue to invest and add new amenities for use by our residents, and the multi-million-dollar improvements by Unrivaled to the existing sports park area bring this facility to the next level. I look forward to families enjoying everything it has to offer, especially our young athletes.\"",
+      "Unrivaled Sports has worked closely with the City of Las Vegas throughout the transformation, meeting regularly with city leaders on improvements to the park and ways the property can continue serving the surrounding community. That relationship will extend into the future, with a shared goal of creating meaningful youth sports experiences for athletes and families throughout Las Vegas."
+    ]
+  }
+}

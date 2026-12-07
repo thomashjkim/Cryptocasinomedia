@@ -1,0 +1,116 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/topic/new-launches/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/topic/new-launches/data.json",
+  "title": "New Launches News & Press Releases — CryptoCasinoMedia",
+  "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding New Launches in the online gaming ecosystem.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/press-releases/topic/new-launches/#webpage",
+        "url": "https://cryptocasinomedia.com/press-releases/topic/new-launches/",
+        "name": "New Launches News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding New Launches in the online gaming ecosystem.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "New Launches News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding New Launches in the online gaming ecosystem.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/ethereum-nft-casino-gaming-june-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/roobet-ai-responsible-gambling-tools-may-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/wall-street-memes-wsm-casino-loyalty-nft-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/mega-dice-licensed-telegram-casino-dice-staking-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/tg-casino-telegram-web3-integration-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/fairspin-bc-game-top-crypto-casinos-may-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/bluff-21-million-funding-fifa-world-cup-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/celebrity-crypto-casinos-realbet-mcgregor-influence/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/realbet-mcgregor-crypto-casino-launch-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/high-roller-crypto-casinos-bitcoin-whales-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

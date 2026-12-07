@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026/data.json",
+  "title": "FocalPoint extends S-GNSS® to physical AI platforms dependent on reliable positioning — CryptoCasinoMedia",
+  "description": "FocalPoint today announced the expansion of its S-GNSS® technology into the smart cities and robotics markets, extending its positioning...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041491/Delivery-robot-city.jpg?id=OA3097196&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FocalPoint extends S-GNSS® to physical AI platforms dependent on reliable positioning",
+        "description": "FocalPoint today announced the expansion of its S-GNSS® technology into the smart cities and robotics markets, extending its positioning...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041491/Delivery-robot-city.jpg?id=OA3097196&p=facebook",
+          "caption": "FocalPoint extends S-GNSS® to physical AI platforms dependent on reliable positioning",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Proven in automotive, S-GNSS® now extends to smart cities and mobile robotics, from delivery drones to micromobility platforms. The expansion addresses a common challenge across these applications: maintaining reliable positioning in challenging environments. In cities, tall buildings reflect satellite signals, creating multipath that degrades accuracy. Under thick foliage and around other obstacles, satellite signals can be weakened or obstructed. Receivers are also increasingly vulnerable to jamming and spoofing. And the compact form factor of many robotic platforms often leaves antennas poorly placed. FocalPoint's Supercorrelation® signal processing addresses these challenges at the GNSS receiver level. It improves accuracy in multipath-heavy environments, strengthens resilience to spoofing and jamming, and helps recover performance where antenna placement is compromised. It works with existing receiver hardware, with no additional sensors required. As location-aware systems become increasingly autonomous, reliable positioning is fundamental to navigating their surroundings, supporting location-based services and operating safely around people. A delivery robot deciding which way to cross or a robotaxi receiving false positioning information from a spoofer must make decisions based on the information available to it. There is no driver to catch the error. S-GNSS® is already established in automotive and is available commercially as a firmware upgrade through FocalPoint's collaboration with STMicroelectronics. S-GNSS® Auto is integrated with ST's Teseo GNSS receivers, bringing enhanced positioning performance to autonomous driving applications. The expansion into smart cities and robotics extends FocalPoint's technology to new markets facing similar GNSS reliability challenges. \"Physical AI is moving out of controlled environments and into the real world, where reliable positioning becomes essential to what these systems can achieve,\" said Scott Pomerantz, CEO of FocalPoint Positioning. \"Our technology gives autonomous systems a sharper understanding of where they are, helping them navigate complex environments safely. We're excited to bring our years of experience in automotive to this next generation of intelligent machines.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FocalPoint introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Proven in automotive, S-GNSS® now extends to smart cities and mobile robotics, from delivery drones to micromobility platforms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The expansion addresses a common challenge across these applications: maintaining reliable positioning in challenging environments. In cities, tall buildings reflect satellite signals, creating multipath that degrades accuracy. Under thick foliage and around other obstacles, satellite signals can be weakened or obstructed. Receivers are also increasingly vulnerable to jamming and spoofing. And the compact form factor of many robotic platforms often leaves antennas poorly placed."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FocalPoint extends S-GNSS® to physical AI platforms dependent on reliable positioning",
+            "item": "https://cryptocasinomedia.com/press-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-170497",
+    "slug": "focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positio-2026",
+    "title": "FocalPoint extends S-GNSS® to physical AI platforms dependent on reliable positioning",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FocalPoint",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/focalpoint-extends-s-gnss-to-physical-ai-platforms-dependent-on-reliable-positioning-302949330.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041491/Delivery-robot-city.jpg?id=OA3097196&p=facebook",
+    "excerpt": "FocalPoint today announced the expansion of its S-GNSS® technology into the smart cities and robotics markets, extending its positioning...",
+    "lede": "Proven in automotive, S-GNSS® now extends to smart cities and mobile robotics, from delivery drones to micromobility platforms.",
+    "body": [
+      "Proven in automotive, S-GNSS® now extends to smart cities and mobile robotics, from delivery drones to micromobility platforms.",
+      "The expansion addresses a common challenge across these applications: maintaining reliable positioning in challenging environments. In cities, tall buildings reflect satellite signals, creating multipath that degrades accuracy. Under thick foliage and around other obstacles, satellite signals can be weakened or obstructed. Receivers are also increasingly vulnerable to jamming and spoofing. And the compact form factor of many robotic platforms often leaves antennas poorly placed.",
+      "FocalPoint's Supercorrelation® signal processing addresses these challenges at the GNSS receiver level. It improves accuracy in multipath-heavy environments, strengthens resilience to spoofing and jamming, and helps recover performance where antenna placement is compromised. It works with existing receiver hardware, with no additional sensors required.",
+      "As location-aware systems become increasingly autonomous, reliable positioning is fundamental to navigating their surroundings, supporting location-based services and operating safely around people. A delivery robot deciding which way to cross or a robotaxi receiving false positioning information from a spoofer must make decisions based on the information available to it. There is no driver to catch the error.",
+      "S-GNSS® is already established in automotive and is available commercially as a firmware upgrade through FocalPoint's collaboration with STMicroelectronics. S-GNSS® Auto is integrated with ST's Teseo GNSS receivers, bringing enhanced positioning performance to autonomous driving applications. The expansion into smart cities and robotics extends FocalPoint's technology to new markets facing similar GNSS reliability challenges.",
+      "\"Physical AI is moving out of controlled environments and into the real world, where reliable positioning becomes essential to what these systems can achieve,\" said Scott Pomerantz, CEO of FocalPoint Positioning. \"Our technology gives autonomous systems a sharper understanding of where they are, helping them navigate complex environments safely. We're excited to bring our years of experience in automotive to this next generation of intelligent machines.\""
+    ]
+  }
+}

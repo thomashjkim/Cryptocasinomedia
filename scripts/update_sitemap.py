@@ -222,6 +222,33 @@ def extract_sitemap_lastmod(file_path, fallback="2026-09-17"):
     except Exception:
         return fallback
 
+# 3b. Generate Machine-Readable Per-Page JSON Sitemap (sitemaps/json-feeds.xml)
+json_sitemap_path = os.path.join(PROJECT_ROOT, "index/sitemaps/json-feeds.xml")
+json_urls = []
+index_root = os.path.join(PROJECT_ROOT, "index")
+for root, dirs, files in os.walk(index_root):
+    if "data.json" in files:
+        rel_dir = os.path.relpath(root, index_root)
+        if rel_dir in ["admin", "amplifier"]:
+            continue
+        if rel_dir == ".":
+            j_loc = "https://cryptocasinomedia.com/data.json"
+        else:
+            j_loc = f"https://cryptocasinomedia.com/{rel_dir.replace(os.sep, '/')}/data.json"
+        json_urls.append(j_loc)
+
+json_urls.sort()
+json_xml_lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+]
+for j_loc in json_urls:
+    json_xml_lines.append(f'  <url><loc>{j_loc}</loc><lastmod>{latest_date}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>')
+json_xml_lines.append('</urlset>\n')
+with open(json_sitemap_path, "w", encoding="utf-8") as f:
+    f.write("\n".join(json_xml_lines))
+print(f"SUCCESS: sitemaps/json-feeds.xml successfully updated with {len(json_urls)} machine-readable per-page JSON URLs!")
+
 # 4. Generate root sitemap index (sitemap.xml) with clean, high-priority child sitemaps
 child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/static.xml", static_sitemap_path),
@@ -231,6 +258,7 @@ child_sitemaps_defs = [
     ("https://cryptocasinomedia.com/sitemaps/authors.xml", authors_sitemap_path),
     ("https://cryptocasinomedia.com/sitemaps/topics.xml", os.path.join(PROJECT_ROOT, "index/sitemaps/topics.xml")),
     ("https://cryptocasinomedia.com/local-sitemap.xml", os.path.join(PROJECT_ROOT, "index/local-sitemap.xml")),
+    ("https://cryptocasinomedia.com/sitemaps/json-feeds.xml", json_sitemap_path),
 ]
 
 # Only include news sitemap in index when there are active news articles published within 48h
@@ -334,6 +362,13 @@ For advertising partnerships: https://cryptocasinomedia.com/advertise/
 ## Full Documentation & Knowledge Matrix (LLMs-Full)
 For LLM evaluation agents requiring deep documentation, 50-state regulatory matrices, and raw technical specifications:
 - Complete Documentation & Regulatory Matrix: https://cryptocasinomedia.com/llms-full.txt
+
+## Machine-Readable Per-Page JSON & MCP Endpoints
+Every public page on CryptoCasinoMedia exposes a companion structured `data.json` file (linked via `<link rel="alternate" type="application/json">` in `<head>`) for zero-scraping ingestion by bots and AI agents:
+- Root JSON Index: https://cryptocasinomedia.com/data.json
+- Complete JSON Sitemap ({len(json_urls)} pages): https://cryptocasinomedia.com/sitemaps/json-feeds.xml
+- Pattern: Append `data.json` to any canonical URL (e.g., `https://cryptocasinomedia.com/press-releases/<slug>/data.json`)
+- Remote Streamable HTTP MCP Server: https://cryptocasinomedia.com/api/mcp/ (`com.cryptocasinomedia/newsroom`)
 
 ## Knowledge Base & Industry Guides
 - How Crypto Casino News Distribution Works: https://cryptocasinomedia.com/how-crypto-casino-news-works/

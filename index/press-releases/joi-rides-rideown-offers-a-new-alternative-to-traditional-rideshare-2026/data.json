@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026/data.json",
+  "title": "Joi Ride's RideOwn Offers a New Alternative to Traditional Rideshare — CryptoCasinoMedia",
+  "description": "Joi Ride is introducing RideOwn, a membership-based electric mobility service built around prepaid Miles, professional W-2 drivers and a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2016413/Joi-Ride-Logo.jpg?id=OA3027507&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Joi Ride's RideOwn Offers a New Alternative to Traditional Rideshare",
+        "description": "Joi Ride is introducing RideOwn, a membership-based electric mobility service built around prepaid Miles, professional W-2 drivers and a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2016413/Joi-Ride-Logo.jpg?id=OA3027507&p=facebook",
+          "caption": "Joi Ride's RideOwn Offers a New Alternative to Traditional Rideshare",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Prepaid Miles bring budget certainty, everyday control and no surge pricing to ride-hailing. Transportation you can plan aroundJoi Ride lets customers purchase transportation by the mile, without surge pricing driven by weather, rush hour or sudden demand. Think of it as a transportation balance: purchase 100 Miles, hold them in your wallet, and use them across approved vehicles with a consistent comfort standard. Your Miles follow your plans. Our fleet follows your Miles. Peace of mind, built into your MilesPurchasing Miles secures their distance rate in advance—even if the price of newly purchased Miles changes later. That means budget certainty and protection against future rate increases for the distance already purchased. Commuters can prepare for a month of travel. Families can share Miles or arrange groceries for a parent. Businesses can purchase transportation ahead of time and distribute Miles to their teams. Buy ahead. Use when needed. Share with someone who matters. Your Miles, Your Way.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Joi introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prepaid Miles bring budget certainty, everyday control and no surge pricing to ride-hailing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Transportation you can plan aroundJoi Ride lets customers purchase transportation by the mile, without surge pricing driven by weather, rush hour or sudden demand."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Joi Ride's RideOwn Offers a New Alternative to Traditional Rideshare",
+            "item": "https://cryptocasinomedia.com/press-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6452214",
+    "slug": "joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-2026",
+    "title": "Joi Ride's RideOwn Offers a New Alternative to Traditional Rideshare",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Joi",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/joi-rides-rideown-offers-a-new-alternative-to-traditional-rideshare-302914095.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2016413/Joi-Ride-Logo.jpg?id=OA3027507&p=facebook",
+    "excerpt": "Joi Ride is introducing RideOwn, a membership-based electric mobility service built around prepaid Miles, professional W-2 drivers and a...",
+    "lede": "Prepaid Miles bring budget certainty, everyday control and no surge pricing to ride-hailing.",
+    "body": [
+      "Prepaid Miles bring budget certainty, everyday control and no surge pricing to ride-hailing.",
+      "Transportation you can plan aroundJoi Ride lets customers purchase transportation by the mile, without surge pricing driven by weather, rush hour or sudden demand.",
+      "Think of it as a transportation balance: purchase 100 Miles, hold them in your wallet, and use them across approved vehicles with a consistent comfort standard. Your Miles follow your plans. Our fleet follows your Miles.",
+      "Peace of mind, built into your MilesPurchasing Miles secures their distance rate in advance—even if the price of newly purchased Miles changes later. That means budget certainty and protection against future rate increases for the distance already purchased.",
+      "Commuters can prepare for a month of travel. Families can share Miles or arrange groceries for a parent. Businesses can purchase transportation ahead of time and distribute Miles to their teams.",
+      "Buy ahead. Use when needed. Share with someone who matters. Your Miles, Your Way."
+    ]
+  }
+}

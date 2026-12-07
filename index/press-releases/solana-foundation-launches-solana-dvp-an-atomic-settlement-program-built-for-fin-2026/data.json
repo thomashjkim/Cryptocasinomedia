@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/data.json",
+  "title": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions — CryptoCasinoMedia",
+  "description": "Solana Foundation, a non-profit dedicated to the decentralization, growth, and security of Solana, today announced Solana DvP, an open-source...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1976577/Size-96-Color-color-black.jpg?id=OA2988095&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
+        "description": "Solana Foundation, a non-profit dedicated to the decentralization, growth, and security of Solana, today announced Solana DvP, an open-source...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1976577/Size-96-Color-color-black.jpg?id=OA2988095&p=facebook",
+          "caption": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Released under the MIT license, it aims to bring the settlement certainty that banks and other financial institutions require to public blockchain infrastructure for the first time as a reusable standard that is atomically settled, provides isolated escrow, and enforces deadlines. J.P. Morgan provided Solana Foundation with valuable input on institutional settlement practices and requirements. The result combines J.P. Morgan's decades of securities settlement expertise with Solana's performance as the leading venue for tokenized real-world assets. Until now, institutional trades settling onchain have typically relied on bespoke smart contracts. Solana DvP replaces that with one standard rail. \"Atomic settlement removes counterparty risk that is inherent in traditional finance. Solana DvP program provides institutions with one open standard across the Solana ecosystem, on public infrastructure, with finality in seconds instead of days.\" – Catherine Gu, Head of Product, Digital Assets, Solana Foundation. \"A shared, open standard for atomic delivery-versus-payment is exactly the kind of foundational infrastructure institutional market participants require to operate at scale without introducing settlement risk and counterparty exposure. We were pleased to contribute our settlement expertise.\" – Rhodel D'souza, Head of Markets Digital Assets, J.P. Morgan. Delivery-versus-payment is the bedrock of securities settlement: it ensures the asset and cash move simultaneously to eliminate principal risk. Traditional markets achieve this through a multi-day chain of clearinghouses, depositories, and custodians, tying up capital for one to two days. Solana DvP hopes to compress that process into a single atomic transaction: both legs settle together, or neither does, with finality in seconds rather than days. The program is meant for the assets institutions can hold. Solana DvP supports SPL Token and Token-2022, including the extensions regulated issuers depend on — like permanent delegate, pausable tokens, and transfer hooks.&nbsp;Any two counterparties can use it with any settlement agent — a bank, a custodian, an exchange. J.P. Morgan's feedback helped shape the program to meet institutional requirements from day one. The result is an open standard that anyone can adopt, build on, and use.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Solana",
+            "sameAs": "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Released under the MIT license, it aims to bring the settlement certainty that banks and other financial institutions require to public blockchain infrastructure for the first time as a reusable standard that is atomically settled, provides isolated escrow, and enforces deadlines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "J.P. Morgan provided Solana Foundation with valuable input on institutional settlement practices and requirements. The result combines J.P. Morgan's decades of securities settlement expertise with Solana's performance as the leading venue for tokenized real-world assets. Until now, institutional trades settling onchain have typically relied on bespoke smart contracts. Solana DvP replaces that with one standard rail."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
+            "item": "https://cryptocasinomedia.com/press-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3882133",
+    "slug": "solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-fin-2026",
+    "title": "Solana Foundation Launches Solana DvP, an Atomic Settlement Program Built for Financial Institutions",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Solana Foundation",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/solana-foundation-launches-solana-dvp-an-atomic-settlement-program-built-for-financial-institutions-302898811.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1976577/Size-96-Color-color-black.jpg?id=OA2988095&p=facebook",
+    "excerpt": "Solana Foundation, a non-profit dedicated to the decentralization, growth, and security of Solana, today announced Solana DvP, an open-source...",
+    "lede": "Released under the MIT license, it aims to bring the settlement certainty that banks and other financial institutions require to public blockchain infrastructure for the first time as a reusable standard that is atomically settled, provides isolated escrow, and enforces deadlines.",
+    "body": [
+      "Released under the MIT license, it aims to bring the settlement certainty that banks and other financial institutions require to public blockchain infrastructure for the first time as a reusable standard that is atomically settled, provides isolated escrow, and enforces deadlines.",
+      "J.P. Morgan provided Solana Foundation with valuable input on institutional settlement practices and requirements. The result combines J.P. Morgan's decades of securities settlement expertise with Solana's performance as the leading venue for tokenized real-world assets. Until now, institutional trades settling onchain have typically relied on bespoke smart contracts. Solana DvP replaces that with one standard rail.",
+      "\"Atomic settlement removes counterparty risk that is inherent in traditional finance. Solana DvP program provides institutions with one open standard across the Solana ecosystem, on public infrastructure, with finality in seconds instead of days.\" – Catherine Gu, Head of Product, Digital Assets, Solana Foundation.",
+      "\"A shared, open standard for atomic delivery-versus-payment is exactly the kind of foundational infrastructure institutional market participants require to operate at scale without introducing settlement risk and counterparty exposure. We were pleased to contribute our settlement expertise.\" – Rhodel D'souza, Head of Markets Digital Assets, J.P. Morgan.",
+      "Delivery-versus-payment is the bedrock of securities settlement: it ensures the asset and cash move simultaneously to eliminate principal risk. Traditional markets achieve this through a multi-day chain of clearinghouses, depositories, and custodians, tying up capital for one to two days. Solana DvP hopes to compress that process into a single atomic transaction: both legs settle together, or neither does, with finality in seconds rather than days.",
+      "The program is meant for the assets institutions can hold. Solana DvP supports SPL Token and Token-2022, including the extensions regulated issuers depend on — like permanent delegate, pausable tokens, and transfer hooks.&nbsp;Any two counterparties can use it with any settlement agent — a bank, a custodian, an exchange. J.P. Morgan's feedback helped shape the program to meet institutional requirements from day one. The result is an open standard that anyone can adopt, build on, and use."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026/data.json",
+  "title": "Bybit and Franklin Templeton Form Strategic Collaboration to Expand Access to Tokenized Investing — CryptoCasinoMedia",
+  "description": "Bybit, the New Financial Platform trusted by more than 80 million users worldwide, today announced a strategic collaboration with Franklin...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1997368/20260928071412EDT_image_1.jpg?id=OA2973455&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bybit and Franklin Templeton Form Strategic Collaboration to Expand Access to Tokenized Investing",
+        "description": "Bybit, the New Financial Platform trusted by more than 80 million users worldwide, today announced a strategic collaboration with Franklin...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1997368/20260928071412EDT_image_1.jpg?id=OA2973455&p=facebook",
+          "caption": "Bybit and Franklin Templeton Form Strategic Collaboration to Expand Access to Tokenized Investing",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The wider collaboration launches with a new off-exchange collateral program that unlocks trading liquidity for institutional clients, alongside initiatives to bring tokenized wealth and yield-generation strategies to wallet-based investors The collaboration's first initiative allows eligible clients to use tokenized money market fund shares as off-exchange collateral when trading on Bybit. The shares are issued through the Benji Technology Platform, Franklin Templeton's proprietary blockchain-integrated recordkeeping and transfer agency infrastructure. Eligible investors can now pledge Benji-issued fund shares through&nbsp;ByCustody, an institutional-grade custody platform, to access USDT or USDC trading credit lines on Bybit while the underlying tokenized assets remain held off-exchange in custody. The value is mirrored within Bybit's trading environment, allowing clients to continue earning yield on holdings while supporting their trading activity. \"As institutional adoption of digital assets accelerates, investors increasingly expect the same flexibility, capital efficiency, and risk management standards they are accustomed to in traditional markets,\" said Yoyee Wang, Global Head of RWA and TradFi at Bybit. \"By expanding the range of high-quality collateral available through our off-exchange infrastructure, we are helping clients deploy capital more effectively while maintaining exposure to trusted, regulated investment products.\" The program extends Bybit's growing suite of institutional infrastructure, giving eligible clients another way to access trading liquidity against regulated, yield-bearing collateral without moving those assets onto the exchange, reducing counterparty exposure and improving capital efficiency and treasury management. The collaboration also extends to wallet-based investors, with a tokenized wealth product on the Bybit exchange and Mantle chain that provides access to Franklin Templeton investment strategies. Bybit and Mantle will share further details separately.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bybit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The wider collaboration launches with a new off-exchange collateral program that unlocks trading liquidity for institutional clients, alongside initiatives to bring tokenized wealth and yield-generation strategies to wallet-based investors"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The collaboration's first initiative allows eligible clients to use tokenized money market fund shares as off-exchange collateral when trading on Bybit. The shares are issued through the Benji Technology Platform, Franklin Templeton's proprietary blockchain-integrated recordkeeping and transfer agency infrastructure."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bybit and Franklin Templeton Form Strategic Collaboration to Expand Access to Tokenized Investing",
+            "item": "https://cryptocasinomedia.com/press-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1038777",
+    "slug": "bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-to-2026",
+    "title": "Bybit and Franklin Templeton Form Strategic Collaboration to Expand Access to Tokenized Investing",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bybit",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bybit-and-franklin-templeton-form-strategic-collaboration-to-expand-access-to-tokenized-investing-302891429.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1997368/20260928071412EDT_image_1.jpg?id=OA2973455&p=facebook",
+    "excerpt": "Bybit, the New Financial Platform trusted by more than 80 million users worldwide, today announced a strategic collaboration with Franklin...",
+    "lede": "The wider collaboration launches with a new off-exchange collateral program that unlocks trading liquidity for institutional clients, alongside initiatives to bring tokenized wealth and yield-generation strategies to wallet-based investors",
+    "body": [
+      "The wider collaboration launches with a new off-exchange collateral program that unlocks trading liquidity for institutional clients, alongside initiatives to bring tokenized wealth and yield-generation strategies to wallet-based investors",
+      "The collaboration's first initiative allows eligible clients to use tokenized money market fund shares as off-exchange collateral when trading on Bybit. The shares are issued through the Benji Technology Platform, Franklin Templeton's proprietary blockchain-integrated recordkeeping and transfer agency infrastructure.",
+      "Eligible investors can now pledge Benji-issued fund shares through&nbsp;ByCustody, an institutional-grade custody platform, to access USDT or USDC trading credit lines on Bybit while the underlying tokenized assets remain held off-exchange in custody. The value is mirrored within Bybit's trading environment, allowing clients to continue earning yield on holdings while supporting their trading activity.",
+      "\"As institutional adoption of digital assets accelerates, investors increasingly expect the same flexibility, capital efficiency, and risk management standards they are accustomed to in traditional markets,\" said Yoyee Wang, Global Head of RWA and TradFi at Bybit. \"By expanding the range of high-quality collateral available through our off-exchange infrastructure, we are helping clients deploy capital more effectively while maintaining exposure to trusted, regulated investment products.\"",
+      "The program extends Bybit's growing suite of institutional infrastructure, giving eligible clients another way to access trading liquidity against regulated, yield-bearing collateral without moving those assets onto the exchange, reducing counterparty exposure and improving capital efficiency and treasury management.",
+      "The collaboration also extends to wallet-based investors, with a tokenized wealth product on the Bybit exchange and Mantle chain that provides access to Franklin Templeton investment strategies. Bybit and Mantle will share further details separately."
+    ]
+  }
+}

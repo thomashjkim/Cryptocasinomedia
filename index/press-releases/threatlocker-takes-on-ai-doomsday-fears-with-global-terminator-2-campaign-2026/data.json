@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026/data.json",
+  "title": "ThreatLocker takes on AI doomsday fears with global Terminator 2 campaign — CryptoCasinoMedia",
+  "description": "ThreatLocker™, a global leader in securing AI, today announced a global advertising campaign featuring the iconic film Terminator 2: Judgment...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2019016/ThreatLocker.jpg?id=OA3034924&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ThreatLocker takes on AI doomsday fears with global Terminator 2 campaign",
+        "description": "ThreatLocker™, a global leader in securing AI, today announced a global advertising campaign featuring the iconic film Terminator 2: Judgment...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2019016/ThreatLocker.jpg?id=OA3034924&p=facebook",
+          "caption": "ThreatLocker takes on AI doomsday fears with global Terminator 2 campaign",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "\"Stop Judgment Day\" campaign reminds the world that the future is not set and promotes security designed to keep AI within defined boundaries The campaign comes as warnings about the potential consequences of advanced AI have moved fears once associated with science fiction into mainstream public debate. There is growing fear that AI could \"kill us all by the end of the decade.\" A recent Quinnipiac University poll found 73% of Americans are concerned that future AI systems could potentially threaten human survival. ThreatLocker is taking a different message to the public. As Terminator 2 famously put it, \"The future's not set. There's no fate but what we make for ourselves.\" Organizations do not have to choose between embracing AI and surrendering control. Security tools can establish boundaries around what AI is permitted to access and do, then enforce those boundaries independently of the AI itself. \"Terminator 2 gave the world one of the most memorable visions of what could happen when machines operate outside human control,\" said Danny Jenkins, CEO and co-founder of ThreatLocker. \"Today, people are hearing frightening warnings about where AI could lead, but that is not a future we have to accept. We can put AI to work while setting boundaries around what it is allowed to do and enforcing those boundaries. We want people to know there are solutions, and they can adopt AI without handing over the keys.\"&nbsp; The campaign begins with out-of-home advertising across the United States, United Kingdom and Australia, including billboards, airports, public transportation and other high-visibility placements. ThreatLocker digital properties will also feature the campaign, with additional creative content and commercials planned for the coming months. The campaign follows the launch this week of ThreatLocker Zero Trust AI Control (ZTAIC), which applies Zero Trust principles to agentic AI. ZTAIC allows organizations to define what AI agents can access, launch, connect to and change, with controls enforced outside the AI itself and maintained as agents invoke other applications and processes.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ThreatLocker introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Stop Judgment Day\" campaign reminds the world that the future is not set and promotes security designed to keep AI within defined boundaries"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The campaign comes as warnings about the potential consequences of advanced AI have moved fears once associated with science fiction into mainstream public debate. There is growing fear that AI could \"kill us all by the end of the decade.\" A recent Quinnipiac University poll found 73% of Americans are concerned that future AI systems could potentially threaten human survival."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ThreatLocker takes on AI doomsday fears with global Terminator 2 campaign",
+            "item": "https://cryptocasinomedia.com/press-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4238705",
+    "slug": "threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-2026",
+    "title": "ThreatLocker takes on AI doomsday fears with global Terminator 2 campaign",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "ThreatLocker",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/threatlocker-takes-on-ai-doomsday-fears-with-global-terminator-2-campaign-302917174.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2019016/ThreatLocker.jpg?id=OA3034924&p=facebook",
+    "excerpt": "ThreatLocker™, a global leader in securing AI, today announced a global advertising campaign featuring the iconic film Terminator 2: Judgment...",
+    "lede": "\"Stop Judgment Day\" campaign reminds the world that the future is not set and promotes security designed to keep AI within defined boundaries",
+    "body": [
+      "\"Stop Judgment Day\" campaign reminds the world that the future is not set and promotes security designed to keep AI within defined boundaries",
+      "The campaign comes as warnings about the potential consequences of advanced AI have moved fears once associated with science fiction into mainstream public debate. There is growing fear that AI could \"kill us all by the end of the decade.\" A recent Quinnipiac University poll found 73% of Americans are concerned that future AI systems could potentially threaten human survival.",
+      "ThreatLocker is taking a different message to the public. As Terminator 2 famously put it, \"The future's not set. There's no fate but what we make for ourselves.\" Organizations do not have to choose between embracing AI and surrendering control. Security tools can establish boundaries around what AI is permitted to access and do, then enforce those boundaries independently of the AI itself.",
+      "\"Terminator 2 gave the world one of the most memorable visions of what could happen when machines operate outside human control,\" said Danny Jenkins, CEO and co-founder of ThreatLocker. \"Today, people are hearing frightening warnings about where AI could lead, but that is not a future we have to accept. We can put AI to work while setting boundaries around what it is allowed to do and enforcing those boundaries. We want people to know there are solutions, and they can adopt AI without handing over the keys.\"&nbsp;",
+      "The campaign begins with out-of-home advertising across the United States, United Kingdom and Australia, including billboards, airports, public transportation and other high-visibility placements. ThreatLocker digital properties will also feature the campaign, with additional creative content and commercials planned for the coming months.",
+      "The campaign follows the launch this week of ThreatLocker Zero Trust AI Control (ZTAIC), which applies Zero Trust principles to agentic AI. ZTAIC allows organizations to define what AI agents can access, launch, connect to and change, with controls enforced outside the AI itself and maintained as agents invoke other applications and processes."
+    ]
+  }
+}

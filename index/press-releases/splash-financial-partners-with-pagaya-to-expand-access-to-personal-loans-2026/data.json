@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026/data.json",
+  "title": "Splash Financial Partners with Pagaya to Expand Access to Personal Loans — CryptoCasinoMedia",
+  "description": "Splash Financial (\"Splash\"), a leading AI-enabled lending marketplace, today announced a partnership with Pagaya Technologies Ltd. (NASDAQ:...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1146506/Splash-Logo-Black-300dpi-2-Logo.jpg?id=OA3082925&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Splash Financial Partners with Pagaya to Expand Access to Personal Loans",
+        "description": "Splash Financial (\"Splash\"), a leading AI-enabled lending marketplace, today announced a partnership with Pagaya Technologies Ltd. (NASDAQ:...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1146506/Splash-Logo-Black-300dpi-2-Logo.jpg?id=OA3082925&p=facebook",
+          "caption": "Splash Financial Partners with Pagaya to Expand Access to Personal Loans",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "By embedding Pagaya's decisioning network, Splash is able to expand credit access for more consumers without taking on additional risk. Loans are powered by Pagaya's underwriting technology and data network, which helps qualify a broader range of borrowers with competitive offers. Splash will deliver the modern, frictionless borrowing experience its customers expect. The partnership strengthens Splash's position as a premier destination for consumers seeking competitive personal loan rates. Many consumers who come to Splash are looking to consolidate debt and simplify their monthly payments. By combining Splash's marketplace with Pagaya's decisioning, more of those borrowers can find a path forward. \"Splash was built to make borrowing simpler, faster, and more transparent,\" said Steven Muszynski, Founder and CEO of Splash Financial. \"Partnering with Pagaya helps us reach more borrowers and deliver a streamlined, competitive personal loan experience.\" At the heart of Splash's strategy is a mission to make people more powerful than their debt, with a focus on helping consumers achieve their financial goals at every stage of life. For many, that starts with consolidating high-interest debt into a single, manageable personal loan. Splash is the first partner to launch directly through Pagaya's Affiliate Optimizer Engine, expanding beyond a traditional application decline flow. Built on Pagaya's newest API platform, the engine embeds Pagaya's AI models into affiliate channels - expanding Splash's visibility to more borrowers while supporting direct-to-creditor debt consolidation offers and streamlined verification. \"Pagaya is excited to partner with Splash to responsibly expand access to credit and help more consumers take control of their finances. Both teams moved with remarkable speed to take this integration from kickoff to live in just four months,\" said Sanjiv Das, President and Co-Founder of Pagaya. \"Splash is our first partner to debut with our Affiliate Optimizer Engine, underscoring that our partners see Pagaya as far more than a second look tool—we're a full-suite growth partner built for flexibility.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Splash Financial introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By embedding Pagaya's decisioning network, Splash is able to expand credit access for more consumers without taking on additional risk. Loans are powered by Pagaya's underwriting technology and data network, which helps qualify a broader range of borrowers with competitive offers. Splash will deliver the modern, frictionless borrowing experience its customers expect."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The partnership strengthens Splash's position as a premier destination for consumers seeking competitive personal loan rates. Many consumers who come to Splash are looking to consolidate debt and simplify their monthly payments. By combining Splash's marketplace with Pagaya's decisioning, more of those borrowers can find a path forward."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Splash Financial Partners with Pagaya to Expand Access to Personal Loans",
+            "item": "https://cryptocasinomedia.com/press-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9588324",
+    "slug": "splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-2026",
+    "title": "Splash Financial Partners with Pagaya to Expand Access to Personal Loans",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Splash Financial",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/splash-financial-partners-with-pagaya-to-expand-access-to-personal-loans-302941545.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1146506/Splash-Logo-Black-300dpi-2-Logo.jpg?id=OA3082925&p=facebook",
+    "excerpt": "Splash Financial (\"Splash\"), a leading AI-enabled lending marketplace, today announced a partnership with Pagaya Technologies Ltd. (NASDAQ:...",
+    "lede": "By embedding Pagaya's decisioning network, Splash is able to expand credit access for more consumers without taking on additional risk. Loans are powered by Pagaya's underwriting technology and data network, which helps qualify a broader range of borrowers with competitive offers. Splash will deliver the modern, frictionless borrowing experience its customers expect.",
+    "body": [
+      "By embedding Pagaya's decisioning network, Splash is able to expand credit access for more consumers without taking on additional risk. Loans are powered by Pagaya's underwriting technology and data network, which helps qualify a broader range of borrowers with competitive offers. Splash will deliver the modern, frictionless borrowing experience its customers expect.",
+      "The partnership strengthens Splash's position as a premier destination for consumers seeking competitive personal loan rates. Many consumers who come to Splash are looking to consolidate debt and simplify their monthly payments. By combining Splash's marketplace with Pagaya's decisioning, more of those borrowers can find a path forward.",
+      "\"Splash was built to make borrowing simpler, faster, and more transparent,\" said Steven Muszynski, Founder and CEO of Splash Financial. \"Partnering with Pagaya helps us reach more borrowers and deliver a streamlined, competitive personal loan experience.\"",
+      "At the heart of Splash's strategy is a mission to make people more powerful than their debt, with a focus on helping consumers achieve their financial goals at every stage of life. For many, that starts with consolidating high-interest debt into a single, manageable personal loan.",
+      "Splash is the first partner to launch directly through Pagaya's Affiliate Optimizer Engine, expanding beyond a traditional application decline flow. Built on Pagaya's newest API platform, the engine embeds Pagaya's AI models into affiliate channels - expanding Splash's visibility to more borrowers while supporting direct-to-creditor debt consolidation offers and streamlined verification.",
+      "\"Pagaya is excited to partner with Splash to responsibly expand access to credit and help more consumers take control of their finances. Both teams moved with remarkable speed to take this integration from kickoff to live in just four months,\" said Sanjiv Das, President and Co-Founder of Pagaya. \"Splash is our first partner to debut with our Affiliate Optimizer Engine, underscoring that our partners see Pagaya as far more than a second look tool—we're a full-suite growth partner built for flexibility.\""
+    ]
+  }
+}

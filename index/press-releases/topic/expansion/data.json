@@ -1,0 +1,116 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/topic/expansion/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/topic/expansion/data.json",
+  "title": "Expansion News & Press Releases — CryptoCasinoMedia",
+  "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Expansion in the online gaming ecosystem.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/press-releases/topic/expansion/#webpage",
+        "url": "https://cryptocasinomedia.com/press-releases/topic/expansion/",
+        "name": "Expansion News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Expansion in the online gaming ecosystem.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Expansion News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Expansion in the online gaming ecosystem.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/ton-wallet-integration-on-chain-settlement-telegram-sportsbooks/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/brazil-new-regulated-igaming-compliance-payment-rules-crypto-operators/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/social-sweepstakes-bracket-challenges-world-cup-usa/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/stake-world-cup-2026-crypto-sportsbook-pool/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/sportsbet-latam-partnership-world-cup-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/coinbase-crypto-casino-payment-integration-june-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/bitcoin-halving-crypto-casino-impact-june-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/fanduel-sports-betting-record-june-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/ethereum-nft-casino-gaming-june-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/curacao-igaming-reform-operator-impact-may-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

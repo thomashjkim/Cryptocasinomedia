@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026/data.json",
+  "title": "Bank Director's 2027 Bank M&A Survey: Seller Shortage Cools Appetite for Acquisitions — CryptoCasinoMedia",
+  "description": "Today, Bank Director, the leading information resource for directors and officers of financial institutions nationwide, released the results of...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2036844/BankDirector-Logo-Registered.jpg?id=OA3082347&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bank Director's 2027 Bank M&A Survey: Seller Shortage Cools Appetite for Acquisitions",
+        "description": "Today, Bank Director, the leading information resource for directors and officers of financial institutions nationwide, released the results of...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2036844/BankDirector-Logo-Registered.jpg?id=OA3082347&p=facebook",
+          "caption": "Bank Director's 2027 Bank M&A Survey: Seller Shortage Cools Appetite for Acquisitions",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "With more buyers than sellers in the market, bankers are weighing lending team liftouts in pursuit of growth, according to the 2027 Bank M&A Survey. According to the survey, 35% of bank executives and directors say their bank is very likely or somewhat likely to make a whole bank acquisition in 2027, down from 45% who said the same a year earlier. Two-thirds of potential acquirers cite a lack of suitable targets as a top barrier to making a deal, and the percentage who say their board and management team would be open to selling for the right price in the next five years fell slightly to 46%. \"While it's possible that some bank boards could be swayed by an attractive price or the potential upside of a combination, many prefer to remain independent,\" says Patrick Vernon, strategy and transaction advisory partner with Crowe. \"There are still plenty of opportunities to grow independently — from expanding into new business lines or markets to improving profitability.\" Without suitable targets, some banks may settle for poaching talent instead. Thirty-five percent of bank leaders believe it is very or somewhat likely their bank will lift out a lending team, an increase of 11 percentage points from a year ago. Banks have also seen indirect gains from consolidation: 62% say their institution picked up customers as a result of in-market consolidation in 2025 or 2026. \"It's not only the buyer and seller that benefit in an acquisition,\" says Emily McCormick, vice president of editorial & research at Bank Director. \"Not everyone wants to stay with a bigger institution. Bank leaders should have a game plan for picking up dissatisfied clients and talent.\"&nbsp; Bank Director's 2027 Bank M&A Survey Key Findings:",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bank introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With more buyers than sellers in the market, bankers are weighing lending team liftouts in pursuit of growth, according to the 2027 Bank M&A Survey."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to the survey, 35% of bank executives and directors say their bank is very likely or somewhat likely to make a whole bank acquisition in 2027, down from 45% who said the same a year earlier. Two-thirds of potential acquirers cite a lack of suitable targets as a top barrier to making a deal, and the percentage who say their board and management team would be open to selling for the right price in the next five years fell slightly to 46%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bank Director's 2027 Bank M&A Survey: Seller Shortage Cools Appetite for Acquisitions",
+            "item": "https://cryptocasinomedia.com/press-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4573189",
+    "slug": "bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitio-2026",
+    "title": "Bank Director's 2027 Bank M&A Survey: Seller Shortage Cools Appetite for Acquisitions",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bank",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bank-directors-2027-bank-ma-survey-seller-shortage-cools-appetite-for-acquisitions-302942191.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2036844/BankDirector-Logo-Registered.jpg?id=OA3082347&p=facebook",
+    "excerpt": "Today, Bank Director, the leading information resource for directors and officers of financial institutions nationwide, released the results of...",
+    "lede": "With more buyers than sellers in the market, bankers are weighing lending team liftouts in pursuit of growth, according to the 2027 Bank M&A Survey.",
+    "body": [
+      "With more buyers than sellers in the market, bankers are weighing lending team liftouts in pursuit of growth, according to the 2027 Bank M&A Survey.",
+      "According to the survey, 35% of bank executives and directors say their bank is very likely or somewhat likely to make a whole bank acquisition in 2027, down from 45% who said the same a year earlier. Two-thirds of potential acquirers cite a lack of suitable targets as a top barrier to making a deal, and the percentage who say their board and management team would be open to selling for the right price in the next five years fell slightly to 46%.",
+      "\"While it's possible that some bank boards could be swayed by an attractive price or the potential upside of a combination, many prefer to remain independent,\" says Patrick Vernon, strategy and transaction advisory partner with Crowe. \"There are still plenty of opportunities to grow independently — from expanding into new business lines or markets to improving profitability.\"",
+      "Without suitable targets, some banks may settle for poaching talent instead. Thirty-five percent of bank leaders believe it is very or somewhat likely their bank will lift out a lending team, an increase of 11 percentage points from a year ago. Banks have also seen indirect gains from consolidation: 62% say their institution picked up customers as a result of in-market consolidation in 2025 or 2026.",
+      "\"It's not only the buyer and seller that benefit in an acquisition,\" says Emily McCormick, vice president of editorial & research at Bank Director. \"Not everyone wants to stay with a bigger institution. Bank leaders should have a game plan for picking up dissatisfied clients and talent.\"&nbsp;",
+      "Bank Director's 2027 Bank M&A Survey Key Findings:"
+    ]
+  }
+}

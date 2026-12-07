@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026/data.json",
+  "title": "Happy State Bank Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed — CryptoCasinoMedia",
+  "description": "Edelson Lechtzin LLP, a national class action law firm, is investigating data privacy claims arising from a reported data breach at Happy State...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1803521/safe-image.jpg?id=OA2965736&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Happy State Bank Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+        "description": "Edelson Lechtzin LLP, a national class action law firm, is investigating data privacy claims arising from a reported data breach at Happy State...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1803521/safe-image.jpg?id=OA2965736&p=facebook",
+          "caption": "Happy State Bank Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "National class action law firm offers free, confidential case evaluations to Happy State Bank and Centennial Bank customers whose personal information may have been exposed in the reported data breach. According to a notification filed with the Texas Attorney General, Happy State Bank and its parent, Centennial Bank, reported a data security incident affecting customer information. Public accounts describe the incident as arising from a third-party vendor error: an associate at Fidelity Information Services (FIS), which assists the bank with certain banking operations, is said to have prepared a secure email containing a customer file and inadvertently sent it to an unintended recipient — reportedly an employee at another financial institution. Public accounts indicate the misdirected file was sent on or about August 7, 2026, and that the unintended recipient opened it on or about August 10, 2026, before notifying FIS. FIS and the bank report taking steps to contain the incident, including recalling the email, terminating access to the file, and confirming the file was destroyed. Important details — including the incident's true scope, the specific data involved for each individual, and the total number of people affected nationwide — have not been fully confirmed publicly. Based on the notification filed with the Texas Attorney General, the information potentially involved may include: Financial institutions maintain highly sensitive customer information. The combination of Social Security numbers, financial account information, and government identification can increase the risk of identity theft, financial fraud, unauthorized transactions, and fraudulent account activity.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Happy introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "National class action law firm offers free, confidential case evaluations to Happy State Bank and Centennial Bank customers whose personal information may have been exposed in the reported data breach."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to a notification filed with the Texas Attorney General, Happy State Bank and its parent, Centennial Bank, reported a data security incident affecting customer information. Public accounts describe the incident as arising from a third-party vendor error: an associate at Fidelity Information Services (FIS), which assists the bank with certain banking operations, is said to have prepared a secure email containing a customer file and inadvertently sent it to an unintended recipient — reportedly an employee at another financial institution."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Happy State Bank Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+            "item": "https://cryptocasinomedia.com/press-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4887743",
+    "slug": "happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-act-2026",
+    "title": "Happy State Bank Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Happy",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/happy-state-bank-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed-302887011.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1803521/safe-image.jpg?id=OA2965736&p=facebook",
+    "excerpt": "Edelson Lechtzin LLP, a national class action law firm, is investigating data privacy claims arising from a reported data breach at Happy State...",
+    "lede": "National class action law firm offers free, confidential case evaluations to Happy State Bank and Centennial Bank customers whose personal information may have been exposed in the reported data breach.",
+    "body": [
+      "National class action law firm offers free, confidential case evaluations to Happy State Bank and Centennial Bank customers whose personal information may have been exposed in the reported data breach.",
+      "According to a notification filed with the Texas Attorney General, Happy State Bank and its parent, Centennial Bank, reported a data security incident affecting customer information. Public accounts describe the incident as arising from a third-party vendor error: an associate at Fidelity Information Services (FIS), which assists the bank with certain banking operations, is said to have prepared a secure email containing a customer file and inadvertently sent it to an unintended recipient — reportedly an employee at another financial institution.",
+      "Public accounts indicate the misdirected file was sent on or about August 7, 2026, and that the unintended recipient opened it on or about August 10, 2026, before notifying FIS. FIS and the bank report taking steps to contain the incident, including recalling the email, terminating access to the file, and confirming the file was destroyed.",
+      "Important details — including the incident's true scope, the specific data involved for each individual, and the total number of people affected nationwide — have not been fully confirmed publicly.",
+      "Based on the notification filed with the Texas Attorney General, the information potentially involved may include:",
+      "Financial institutions maintain highly sensitive customer information. The combination of Social Security numbers, financial account information, and government identification can increase the risk of identity theft, financial fraud, unauthorized transactions, and fraudulent account activity."
+    ]
+  }
+}

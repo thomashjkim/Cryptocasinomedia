@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026/data.json",
+  "title": "Realm Security Expands Channel Program with Crush Security and ProCern as Demand for Independent Data Pipelines Accelerates in AI Era — CryptoCasinoMedia",
+  "description": "Realm Security, the SOC-aware Security Data Pipeline Platform (SDPP), today announced the expansion of its Realm Partner Program with the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1769089/Realm-Security-Logo.jpg?id=OA3045909&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Realm Security Expands Channel Program with Crush Security and ProCern as Demand for Independent Data Pipelines Accelerates in AI Era",
+        "description": "Realm Security, the SOC-aware Security Data Pipeline Platform (SDPP), today announced the expansion of its Realm Partner Program with the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1769089/Realm-Security-Logo.jpg?id=OA3045909&p=facebook",
+          "caption": "Realm Security Expands Channel Program with Crush Security and ProCern as Demand for Independent Data Pipelines Accelerates in AI Era",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Most of the major pipeline vendors have now been acquired by a SIEM or XDR vendor, or have moved into the SIEM business themselves. The data layer that was supposed to sit in front of every SOC's SIEM, data lake, and AI tools is now also selling the destination. For CISOs trying to modernize their SOC for the AI era, the sunk cost of parsers, enrichment, and detection logic locked into a single platform is becoming the thing standing in the way. Channel partners guiding those CISOs through modernization see the same pattern, and they're looking for a pipeline that isn't part of it. \"Our partner program is growing because trusted security partners keep getting the same request from their customers: they want to avoid lock-in and own the future of their security program,\" said Pete Martin, CEO and co-founder of Realm Security. \"A pipeline that sells its own SIEM isn't neutral anymore. It controls what data reaches its competitors, and it has every reason to make leaving harder. Partners like Crush Security and ProCern are being asked by their customers to help avoid exactly that trap, and they're turning to Realm.\" Crush Security is a cybersecurity VAR built for the AI era. Its autonomous VAR platform and AI assistants let CISOs compare vendors and map products to key frameworks based on their actual environment. ProCern is an MSSP whose full-stack detection and response practice integrates the Realm Platform into a fully managed data pipeline service. It offers customers SIEM cost reduction and an optimized data layer for AI SOC agent triage. Why Neutrality Matters More in the AI Cybersecurity Stack As enterprises deploy AI agents into the SOC, the data layer beneath them has become one of the most important architectural decisions a CISO can make. Clean, contextualized, portable data determines whether AI defense actually works, whether an agent can be swapped out as the market shifts, and whether the enterprise, not the vendor, controls what context the AI sees. A pipeline owned by a SIEM vendor has every incentive to make that context flow toward its own analytics layer, not toward whatever AI tool a customer chooses next. \"The security data layer is one of the most consequential decisions CISOs will make in the next 24 months, because every AI-driven SOC capability depends on it. Realm is the pipeline platform we recommend when a client wants control over cost and coverage without betting on their SIEM vendor to become their data platform,\" said Josh Jones, Co-Founder and CEO of Crush Security.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Realm Security introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most of the major pipeline vendors have now been acquired by a SIEM or XDR vendor, or have moved into the SIEM business themselves. The data layer that was supposed to sit in front of every SOC's SIEM, data lake, and AI tools is now also selling the destination. For CISOs trying to modernize their SOC for the AI era, the sunk cost of parsers, enrichment, and detection logic locked into a single platform is becoming the thing standing in the way. Channel partners guiding those CISOs through modernization see the same pattern, and they're looking for a pipeline that isn't part of it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our partner program is growing because trusted security partners keep getting the same request from their customers: they want to avoid lock-in and own the future of their security program,\" said Pete Martin, CEO and co-founder of Realm Security. \"A pipeline that sells its own SIEM isn't neutral anymore. It controls what data reaches its competitors, and it has every reason to make leaving harder. Partners like Crush Security and ProCern are being asked by their customers to help avoid exactly that trap, and they're turning to Realm.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Realm Security Expands Channel Program with Crush Security and ProCern as Demand for Independent Data Pipelines Accelerates in AI Era",
+            "item": "https://cryptocasinomedia.com/press-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2417602",
+    "slug": "realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-2026",
+    "title": "Realm Security Expands Channel Program with Crush Security and ProCern as Demand for Independent Data Pipelines Accelerates in AI Era",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Realm Security",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/realm-security-expands-channel-program-with-crush-security-and-procern-as-demand-for-independent-data-pipelines-accelerates-in-ai-era-302922986.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1769089/Realm-Security-Logo.jpg?id=OA3045909&p=facebook",
+    "excerpt": "Realm Security, the SOC-aware Security Data Pipeline Platform (SDPP), today announced the expansion of its Realm Partner Program with the...",
+    "lede": "Most of the major pipeline vendors have now been acquired by a SIEM or XDR vendor, or have moved into the SIEM business themselves. The data layer that was supposed to sit in front of every SOC's SIEM, data lake, and AI tools is now also selling the destination. For CISOs trying to modernize their SOC for the AI era, the sunk cost of parsers, enrichment, and detection logic locked into a single platform is becoming the thing standing in the way. Channel partners guiding those CISOs through modernization see the same pattern, and they're looking for a pipeline that isn't part of it.",
+    "body": [
+      "Most of the major pipeline vendors have now been acquired by a SIEM or XDR vendor, or have moved into the SIEM business themselves. The data layer that was supposed to sit in front of every SOC's SIEM, data lake, and AI tools is now also selling the destination. For CISOs trying to modernize their SOC for the AI era, the sunk cost of parsers, enrichment, and detection logic locked into a single platform is becoming the thing standing in the way. Channel partners guiding those CISOs through modernization see the same pattern, and they're looking for a pipeline that isn't part of it.",
+      "\"Our partner program is growing because trusted security partners keep getting the same request from their customers: they want to avoid lock-in and own the future of their security program,\" said Pete Martin, CEO and co-founder of Realm Security. \"A pipeline that sells its own SIEM isn't neutral anymore. It controls what data reaches its competitors, and it has every reason to make leaving harder. Partners like Crush Security and ProCern are being asked by their customers to help avoid exactly that trap, and they're turning to Realm.\"",
+      "Crush Security is a cybersecurity VAR built for the AI era. Its autonomous VAR platform and AI assistants let CISOs compare vendors and map products to key frameworks based on their actual environment. ProCern is an MSSP whose full-stack detection and response practice integrates the Realm Platform into a fully managed data pipeline service. It offers customers SIEM cost reduction and an optimized data layer for AI SOC agent triage.",
+      "Why Neutrality Matters More in the AI Cybersecurity Stack",
+      "As enterprises deploy AI agents into the SOC, the data layer beneath them has become one of the most important architectural decisions a CISO can make. Clean, contextualized, portable data determines whether AI defense actually works, whether an agent can be swapped out as the market shifts, and whether the enterprise, not the vendor, controls what context the AI sees. A pipeline owned by a SIEM vendor has every incentive to make that context flow toward its own analytics layer, not toward whatever AI tool a customer chooses next.",
+      "\"The security data layer is one of the most consequential decisions CISOs will make in the next 24 months, because every AI-driven SOC capability depends on it. Realm is the pipeline platform we recommend when a client wants control over cost and coverage without betting on their SIEM vendor to become their data platform,\" said Josh Jones, Co-Founder and CEO of Crush Security."
+    ]
+  }
+}

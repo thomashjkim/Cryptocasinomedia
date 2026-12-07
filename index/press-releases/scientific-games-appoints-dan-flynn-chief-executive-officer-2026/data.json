@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-2026/data.json",
+  "title": "Scientific Games Appoints Tech Veteran Dan Flynn as Chief Executive Officer to Lead Global Digital Transformation — CryptoCasinoMedia",
+  "description": "Scientific Games has appointed proven operational leader Dan Flynn as Chief Executive Officer, succeeding Pat McHugh to accelerate lottery modernization, cloud systems integration, and digital gaming delivery worldwide.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/scientific-games-appoints-dan-flynn-chief-executive-officer-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Scientific Games Appoints Tech Veteran Dan Flynn as Chief Executive Officer to Lead Global Digital Transformation",
+        "description": "Scientific Games has appointed proven operational leader Dan Flynn as Chief Executive Officer, succeeding Pat McHugh to accelerate lottery modernization, cloud systems integration, and digital gaming delivery worldwide.",
+        "datePublished": "2026-11-05T14:00:00Z",
+        "dateModified": "2026-11-05T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/scientific-games-appoints-dan-flynn-chief-executive-officer-2026.jpg?v=3",
+          "caption": "Scientific Games Appoints Tech Veteran Dan Flynn as Chief Executive Officer to Lead Global Digital Transformation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Scientific Games, Dan Flynn, Executive Leadership, Lottery Modernization, Digital Gaming, State Regulators",
+        "articleBody": "ATLANTA, Nov. 5, 2026 /PRNewswire/ — Scientific Games today announced that its Board of Directors has appointed Dan Flynn as Chief Executive Officer, effective immediately. Flynn succeeds Pat McHugh, who led the company through substantial operational and digital expansion following its acquisition by Brookfield Business Partners. McHugh will transition into a strategic senior advisory role to support executive leadership. \"For over fifty years, Scientific Games has driven innovation through strong customer partnerships and deep technology expertise,\" said Michael Schneider, Member of the Scientific Games Board of Directors. \"Dan Flynn brings the operational and technological leadership required to advance our global digital capabilities.\" Flynn brings decades of executive experience leading mission-critical technology transformations, including senior leadership roles at CDK Global, Caterpillar, and Hertz. His focus will center on expanding cloud-based lottery engines and secure mobile gaming architectures. \"Scientific Games combines global scale with high-integrity customer delivery,\" stated Flynn. \"I look forward to working with our talented teams to responsibly grow revenue for public education and government-sponsored causes worldwide.\"",
+        "dateline": "ATLANTA, Nov. 5, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Scientific Games introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Scientific Games, the global leader in lottery games, technology, and analytics partnering with government-sponsored lotteries worldwide, today announced the appointment of Dan Flynn as its new Chief Executive Officer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flynn succeeds Pat McHugh, who led the company through substantial operational and digital expansion following its acquisition by Brookfield Business Partners. McHugh will transition into a strategic senior advisory role to support executive leadership."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Scientific Games Appoints Tech Veteran Dan Flynn as Chief Executive Officer to Lead Global Digital Transformation",
+            "item": "https://cryptocasinomedia.com/press-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-193-scientific-games-appoints-dan-flynn-chief-executive-officer-2026",
+    "slug": "scientific-games-appoints-dan-flynn-chief-executive-officer-2026",
+    "title": "Scientific Games Appoints Tech Veteran Dan Flynn as Chief Executive Officer to Lead Global Digital Transformation",
+    "publishedAt": "2026-11-05T14:00:00Z",
+    "modifiedAt": "2026-11-05T14:00:00Z",
+    "dateline": "ATLANTA, Nov. 5, 2026 /PRNewswire/",
+    "company": "Scientific Games",
+    "sourceName": "PR Newswire / Scientific Games Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/scientific-games-appoints-dan-flynn-chief-executive-officer-302929679.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Scientific Games",
+      "Dan Flynn",
+      "Executive Leadership",
+      "Lottery Modernization",
+      "Digital Gaming",
+      "State Regulators"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/scientific-games-appoints-dan-flynn-chief-executive-officer-2026.jpg?v=3",
+    "excerpt": "Scientific Games has appointed proven operational leader Dan Flynn as Chief Executive Officer, succeeding Pat McHugh to accelerate lottery modernization, cloud systems integration, and digital gaming delivery worldwide.",
+    "lede": "Scientific Games, the global leader in lottery games, technology, and analytics partnering with government-sponsored lotteries worldwide, today announced the appointment of Dan Flynn as its new Chief Executive Officer.",
+    "body": [
+      "ATLANTA, Nov. 5, 2026 /PRNewswire/ — Scientific Games today announced that its Board of Directors has appointed Dan Flynn as Chief Executive Officer, effective immediately.",
+      "Flynn succeeds Pat McHugh, who led the company through substantial operational and digital expansion following its acquisition by Brookfield Business Partners. McHugh will transition into a strategic senior advisory role to support executive leadership.",
+      "\"For over fifty years, Scientific Games has driven innovation through strong customer partnerships and deep technology expertise,\" said Michael Schneider, Member of the Scientific Games Board of Directors. \"Dan Flynn brings the operational and technological leadership required to advance our global digital capabilities.\"",
+      "Flynn brings decades of executive experience leading mission-critical technology transformations, including senior leadership roles at CDK Global, Caterpillar, and Hertz. His focus will center on expanding cloud-based lottery engines and secure mobile gaming architectures.",
+      "\"Scientific Games combines global scale with high-integrity customer delivery,\" stated Flynn. \"I look forward to working with our talented teams to responsibly grow revenue for public education and government-sponsored causes worldwide.\""
+    ]
+  }
+}

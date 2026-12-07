@@ -1,0 +1,181 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027/data.json",
+  "title": "Yaamava' Resort & Casino at San Manuel Retains Prestigious AAA Five Diamond Status for 2027 — CryptoCasinoMedia",
+  "description": "Yaamava' Resort & Casino at San Manuel retained its AAA Five Diamond designation for the third consecutive year, remaining the only AAA Five-Diamond casino resort in the United States.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Yaamava' Resort & Casino at San Manuel Retains Prestigious AAA Five Diamond Status for 2027",
+        "description": "Yaamava' Resort & Casino at San Manuel retained its AAA Five Diamond designation for the third consecutive year, remaining the only AAA Five-Diamond casino resort in the United States.",
+        "datePublished": "2026-11-03T12:00:00Z",
+        "dateModified": "2026-11-03T12:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027.jpg?v=3",
+          "caption": "Yaamava' Resort & Casino at San Manuel Retains Prestigious AAA Five Diamond Status for 2027",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Yaamava Resort, San Manuel Band, AAA Five Diamond, Tribal Gaming, Luxury Casino, Southern California Gaming",
+        "articleBody": "HIGHLAND, Calif., Nov. 3, 2026 /PRNewswire/ — For a third consecutive year, Yaamava' Resort & Casino at San Manuel has retained the prestigious AAA Five Diamond designation, an honor earned by fewer than 1% of nearly 23,000 AAA-inspected hotels. Yaamava' remains the only AAA Five-Diamond casino resort in the United States, a distinction that reflects its commitment to luxury, personalized hospitality and exceptional guest experiences. Awarded to a select group of hotels that exemplify the highest standards of hospitality, the AAA Five-Diamond designation recognizes properties that deliver exceptional accommodations, elevated amenities and meticulous service evaluated through unannounced, in-person professional inspections. \"Inspired by the enduring commitment the Yuhaaviatam of San Manuel Nation has demonstrated in stewarding this enterprise, this recognition reflects the dedication and passion our team members bring to every guest interaction,\" said Kenji Hall, General Manager of Yaamava' Resort & Casino at San Manuel. Further underscoring its standing among elite hospitality destinations, Yaamava' was recently ranked No. 2 among casino hotels nationwide in AAA's 2026 Diamond Top 10 list. The redesignation marks another milestone in a banner year for the resort, which celebrated its 40th anniversary and earned Property of the Year honors at the 2026 Global Gaming Awards Americas, while sister property Palms Casino Resort in Las Vegas also swept top honors. Yaamava' features over 7,500 slot machines, five high-limit gaming rooms, luxury retail shops, award-winning fine dining including The Pines Modern Steakhouse, and an elevated pool deck with Forbes Four-Star luxury accommodations just 70 miles from downtown Los Angeles.",
+        "dateline": "HIGHLAND, Calif., Nov. 3, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Yaamava' Resort & Casino introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a third consecutive year, Yaamava' Resort & Casino at San Manuel has retained its prestigious AAA Five Diamond designation, remaining the only casino resort in the United States to hold the honor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Awarded to a select group of hotels that exemplify the highest standards of hospitality, the AAA Five-Diamond designation recognizes properties that deliver exceptional accommodations, elevated amenities and meticulous service evaluated through unannounced, in-person professional inspections."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Yaamava' Resort & Casino at San Manuel Retains Prestigious AAA Five Diamond Status for 2027",
+            "item": "https://cryptocasinomedia.com/press-releases/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-183-yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027",
+    "slug": "yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027",
+    "title": "Yaamava' Resort & Casino at San Manuel Retains Prestigious AAA Five Diamond Status for 2027",
+    "publishedAt": "2026-11-03T12:00:00Z",
+    "modifiedAt": "2026-11-03T12:00:00Z",
+    "dateline": "HIGHLAND, Calif., Nov. 3, 2026 /PRNewswire/",
+    "company": "Yaamava' Resort & Casino",
+    "sourceName": "PR Newswire / Yaamava' Resort & Casino",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/yaamava-resort--casino-at-san-manuel-retains-aaa-five-diamond-status-for-2027-status-for-2027-302926124.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Yaamava Resort",
+      "San Manuel Band",
+      "AAA Five Diamond",
+      "Tribal Gaming",
+      "Luxury Casino",
+      "Southern California Gaming"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/yaamava-resort-casino-san-manuel-retains-aaa-five-diamond-status-2027.jpg?v=3",
+    "excerpt": "Yaamava' Resort & Casino at San Manuel retained its AAA Five Diamond designation for the third consecutive year, remaining the only AAA Five-Diamond casino resort in the United States.",
+    "lede": "For a third consecutive year, Yaamava' Resort & Casino at San Manuel has retained its prestigious AAA Five Diamond designation, remaining the only casino resort in the United States to hold the honor.",
+    "body": [
+      "HIGHLAND, Calif., Nov. 3, 2026 /PRNewswire/ — For a third consecutive year, Yaamava' Resort & Casino at San Manuel has retained the prestigious AAA Five Diamond designation, an honor earned by fewer than 1% of nearly 23,000 AAA-inspected hotels. Yaamava' remains the only AAA Five-Diamond casino resort in the United States, a distinction that reflects its commitment to luxury, personalized hospitality and exceptional guest experiences.",
+      "Awarded to a select group of hotels that exemplify the highest standards of hospitality, the AAA Five-Diamond designation recognizes properties that deliver exceptional accommodations, elevated amenities and meticulous service evaluated through unannounced, in-person professional inspections.",
+      "\"Inspired by the enduring commitment the Yuhaaviatam of San Manuel Nation has demonstrated in stewarding this enterprise, this recognition reflects the dedication and passion our team members bring to every guest interaction,\" said Kenji Hall, General Manager of Yaamava' Resort & Casino at San Manuel.",
+      "Further underscoring its standing among elite hospitality destinations, Yaamava' was recently ranked No. 2 among casino hotels nationwide in AAA's 2026 Diamond Top 10 list.",
+      "The redesignation marks another milestone in a banner year for the resort, which celebrated its 40th anniversary and earned Property of the Year honors at the 2026 Global Gaming Awards Americas, while sister property Palms Casino Resort in Las Vegas also swept top honors.",
+      "Yaamava' features over 7,500 slot machines, five high-limit gaming rooms, luxury retail shops, award-winning fine dining including The Pines Modern Steakhouse, and an elevated pool deck with Forbes Four-Star luxury accommodations just 70 miles from downtown Los Angeles."
+    ]
+  }
+}

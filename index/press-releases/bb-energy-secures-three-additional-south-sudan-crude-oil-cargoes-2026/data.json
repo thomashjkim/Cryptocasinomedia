@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026/data.json",
+  "title": "BB Energy Secures Three Additional South Sudan Crude Oil Cargoes — CryptoCasinoMedia",
+  "description": "BB Energy secures three additional crude oil cargos from the Republic of South Sudan. BB Energy is pleased to announce that it has been awarded...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/3004777/BB_Energy.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BB Energy Secures Three Additional South Sudan Crude Oil Cargoes",
+        "description": "BB Energy secures three additional crude oil cargos from the Republic of South Sudan. BB Energy is pleased to announce that it has been awarded...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/3004777/BB_Energy.jpg?p=facebook",
+          "caption": "BB Energy Secures Three Additional South Sudan Crude Oil Cargoes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "BB Energy is pleased to announce that it has been awarded three additional crude oil cargoes by the Republic of South Sudan, scheduled for delivery in August, September and November 2026. In consideration of these awards, BB Energy has agreed to relax the existing injunction restrictions that had prevented the Republic of South Sudan from accepting advance payments for crude oil cargoes. The relaxation of the injunction will remain in effect until the end of November 2026. Jas Grewall, Head of Business Development at BB Energy, said: \"We thank the Republic of South Sudan for its positive commercial engagement, in particular to Minister of Finance, Hon. Kuol Daniel Ayulo, First Undersecretary of Finance, Hon. Malual Tap Dieu and Under Secretary of Petroleum, Hon. Dr. Santino Ayuel Longar. We look forward to a continuing commercial relationship and to fully resolving this matter\". This multi-party legal issue was resolved through constructive discussions with RSS and the other market participants involved. The three cargoes will assist in paying down the amount outstanding to BB Energy, and each of BB Energy and the Republic of South Sudan is committed to negotiating a long-term solution for the full balance over the coming months.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has BB Energy introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BB Energy is pleased to announce that it has been awarded three additional crude oil cargoes by the Republic of South Sudan, scheduled for delivery in August, September and November 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In consideration of these awards, BB Energy has agreed to relax the existing injunction restrictions that had prevented the Republic of South Sudan from accepting advance payments for crude oil cargoes. The relaxation of the injunction will remain in effect until the end of November 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BB Energy Secures Three Additional South Sudan Crude Oil Cargoes",
+            "item": "https://cryptocasinomedia.com/press-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4567262",
+    "slug": "bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-2026",
+    "title": "BB Energy Secures Three Additional South Sudan Crude Oil Cargoes",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "BB Energy",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bb-energy-secures-three-additional-south-sudan-crude-oil-cargoes-302820524.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/3004777/BB_Energy.jpg?p=facebook",
+    "excerpt": "BB Energy secures three additional crude oil cargos from the Republic of South Sudan. BB Energy is pleased to announce that it has been awarded...",
+    "lede": "BB Energy is pleased to announce that it has been awarded three additional crude oil cargoes by the Republic of South Sudan, scheduled for delivery in August, September and November 2026.",
+    "body": [
+      "BB Energy is pleased to announce that it has been awarded three additional crude oil cargoes by the Republic of South Sudan, scheduled for delivery in August, September and November 2026.",
+      "In consideration of these awards, BB Energy has agreed to relax the existing injunction restrictions that had prevented the Republic of South Sudan from accepting advance payments for crude oil cargoes. The relaxation of the injunction will remain in effect until the end of November 2026.",
+      "Jas Grewall, Head of Business Development at BB Energy, said: \"We thank the Republic of South Sudan for its positive commercial engagement, in particular to Minister of Finance, Hon. Kuol Daniel Ayulo, First Undersecretary of Finance, Hon. Malual Tap Dieu and Under Secretary of Petroleum, Hon. Dr. Santino Ayuel Longar. We look forward to a continuing commercial relationship and to fully resolving this matter\".",
+      "This multi-party legal issue was resolved through constructive discussions with RSS and the other market participants involved.",
+      "The three cargoes will assist in paying down the amount outstanding to BB Energy, and each of BB Energy and the Republic of South Sudan is committed to negotiating a long-term solution for the full balance over the coming months."
+    ]
+  }
+}

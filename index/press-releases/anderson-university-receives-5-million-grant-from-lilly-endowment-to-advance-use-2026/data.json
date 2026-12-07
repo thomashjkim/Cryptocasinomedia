@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026/data.json",
+  "title": "Anderson University Receives $5 Million Grant From Lilly Endowment to Advance Use of Artificial Intelligence — CryptoCasinoMedia",
+  "description": "Anderson University (AU) has received a grant of $5 million from Lilly Endowment Inc. to transform AU's use of Artificial Intelligence (AI)....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2034080/Anderson-University-Reports-Significant-Financial-Progress-Toward-Turnaround.jpg?id=OA3076006",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Anderson University Receives $5 Million Grant From Lilly Endowment to Advance Use of Artificial Intelligence",
+        "description": "Anderson University (AU) has received a grant of $5 million from Lilly Endowment Inc. to transform AU's use of Artificial Intelligence (AI)....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2034080/Anderson-University-Reports-Significant-Financial-Progress-Toward-Turnaround.jpg?id=OA3076006",
+          "caption": "Anderson University Receives $5 Million Grant From Lilly Endowment to Advance Use of Artificial Intelligence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "\"We are deeply grateful to the Lilly Endowment for its generous $5 million grant supporting the Artificial Intelligence in Higher Education initiative,\" said Scott Moats, president of Anderson University. \"This investment will help Anderson University thoughtfully advance the use of artificial intelligence in higher education. I also want to thank the faculty and staff whose work made this grant possible. Special thanks to Provost Courtney Taylor for leading the grant team and bringing this effort together.\" Current internal data reveals that while 78% of faculty and staff already use AI to some degree, over half lack the confidence or training to use it effectively. Moreover, 82% of AU alumni report that AI is important to their current careers, and 83% of current students express concern that over-reliance on these tools could reduce learning. \"The integration of Artificial Intelligence and generative AI does not diminish the purpose of Christian higher education or undermine its goals,\" Taylor said. \"This technology offers institutions of higher education an opportunity to innovate in our approach to teaching and learning. Anderson University will use AI as a catalyst to strengthen human formation, redesign learning and build institutional coherence so that faculty, students, and staff can engage AI ethically.\"&nbsp; With the $5 million of support from Lilly Endowment, Anderson University will implement an institution-wide transformation focused on four mutually reinforcing pillars over a three-year period from Jan.1, 2027 through Dec. 31, 2029. Curriculum & Assessment Redesign: Transitioning from \"AI-proof\" assignments to AI-resilient assessment models. This includes integrating AI-informed learning modules into general education and cornerstone courses to emphasize critical reasoning and ethical evaluation. Faculty & Staff Training and Professional Development: Establishing an AI Fellows program to lead peer-to-peer development. The project will provide enterprise-level access to AI tools and&nbsp;robust training to move the campus from isolated experimentation to a shared institutional standard.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Anderson introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We are deeply grateful to the Lilly Endowment for its generous $5 million grant supporting the Artificial Intelligence in Higher Education initiative,\" said Scott Moats, president of Anderson University. \"This investment will help Anderson University thoughtfully advance the use of artificial intelligence in higher education. I also want to thank the faculty and staff whose work made this grant possible. Special thanks to Provost Courtney Taylor for leading the grant team and bringing this effort together.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Current internal data reveals that while 78% of faculty and staff already use AI to some degree, over half lack the confidence or training to use it effectively. Moreover, 82% of AU alumni report that AI is important to their current careers, and 83% of current students express concern that over-reliance on these tools could reduce learning."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Anderson University Receives $5 Million Grant From Lilly Endowment to Advance Use of Artificial Intelligence",
+            "item": "https://cryptocasinomedia.com/press-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7261288",
+    "slug": "anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-2026",
+    "title": "Anderson University Receives $5 Million Grant From Lilly Endowment to Advance Use of Artificial Intelligence",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Anderson",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/anderson-university-receives-5-million-grant-from-lilly-endowment-to-advance-use-of-artificial-intelligence-302949751.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2034080/Anderson-University-Reports-Significant-Financial-Progress-Toward-Turnaround.jpg?id=OA3076006",
+    "excerpt": "Anderson University (AU) has received a grant of $5 million from Lilly Endowment Inc. to transform AU's use of Artificial Intelligence (AI)....",
+    "lede": "\"We are deeply grateful to the Lilly Endowment for its generous $5 million grant supporting the Artificial Intelligence in Higher Education initiative,\" said Scott Moats, president of Anderson University. \"This investment will help Anderson University thoughtfully advance the use of artificial intelligence in higher education. I also want to thank the faculty and staff whose work made this grant possible. Special thanks to Provost Courtney Taylor for leading the grant team and bringing this effort together.\"",
+    "body": [
+      "\"We are deeply grateful to the Lilly Endowment for its generous $5 million grant supporting the Artificial Intelligence in Higher Education initiative,\" said Scott Moats, president of Anderson University. \"This investment will help Anderson University thoughtfully advance the use of artificial intelligence in higher education. I also want to thank the faculty and staff whose work made this grant possible. Special thanks to Provost Courtney Taylor for leading the grant team and bringing this effort together.\"",
+      "Current internal data reveals that while 78% of faculty and staff already use AI to some degree, over half lack the confidence or training to use it effectively. Moreover, 82% of AU alumni report that AI is important to their current careers, and 83% of current students express concern that over-reliance on these tools could reduce learning.",
+      "\"The integration of Artificial Intelligence and generative AI does not diminish the purpose of Christian higher education or undermine its goals,\" Taylor said. \"This technology offers institutions of higher education an opportunity to innovate in our approach to teaching and learning. Anderson University will use AI as a catalyst to strengthen human formation, redesign learning and build institutional coherence so that faculty, students, and staff can engage AI ethically.\"&nbsp;",
+      "With the $5 million of support from Lilly Endowment, Anderson University will implement an institution-wide transformation focused on four mutually reinforcing pillars over a three-year period from Jan.1, 2027 through Dec. 31, 2029.",
+      "Curriculum & Assessment Redesign: Transitioning from \"AI-proof\" assignments to AI-resilient assessment models. This includes integrating AI-informed learning modules into general education and cornerstone courses to emphasize critical reasoning and ethical evaluation.",
+      "Faculty & Staff Training and Professional Development: Establishing an AI Fellows program to lead peer-to-peer development. The project will provide enterprise-level access to AI tools and&nbsp;robust training to move the campus from isolated experimentation to a shared institutional standard."
+    ]
+  }
+}

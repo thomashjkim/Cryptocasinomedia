@@ -1,0 +1,65 @@
+{
+  "url": "https://cryptocasinomedia.com/regulation/topic/canada/",
+  "jsonUrl": "https://cryptocasinomedia.com/regulation/topic/canada/data.json",
+  "title": "Canada News & Press Releases — CryptoCasinoMedia",
+  "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Canada in the online gaming ecosystem.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/regulation/topic/canada/#webpage",
+        "url": "https://cryptocasinomedia.com/regulation/topic/canada/",
+        "name": "Canada News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Canada in the online gaming ecosystem.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Canada News & Press Releases — CryptoCasinoMedia",
+        "description": "Comprehensive B2B coverage, press releases, and compliance updates regarding Canada in the online gaming ecosystem.",
+        "itemListElement": []
+      }
+    ]
+  }
+}

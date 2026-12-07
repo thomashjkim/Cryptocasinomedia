@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026/data.json",
+  "title": "Hecto Group Joins Singapore FinTech Festival 2026, Taking the \"Hecto Group Ecosystem\" to Global Markets — CryptoCasinoMedia",
+  "description": "Korean business group Hecto Group is accelerating its global expansion through the \"Hecto Group Ecosystem,\" which connects digital asset...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2034230/20261112210441EST_image_1.jpg?id=OA3076465&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hecto Group Joins Singapore FinTech Festival 2026, Taking the \"Hecto Group Ecosystem\" to Global Markets",
+        "description": "Korean business group Hecto Group is accelerating its global expansion through the \"Hecto Group Ecosystem,\" which connects digital asset...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2034230/20261112210441EST_image_1.jpg?id=OA3076465&p=facebook",
+          "caption": "Hecto Group Joins Singapore FinTech Festival 2026, Taking the \"Hecto Group Ecosystem\" to Global Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Hecto Group will host a unified booth at Singapore FinTech Festival (SFF) 2026, taking place November 18–20 at Singapore EXPO. Under the theme \"THE HECTO ORBIT—Where Technology Connects Everyday Life\" the booth will visualize how the technologies and services of each Hecto Group affiliate come together like orbits. Through the exhibition, Hecto Group aims to strengthen its presence in global markets while offering visitors a range of benefits. Hecto Innovation, an IT services company; Hecto Financial, a global fintech company; and Hecto Data, a data specialist, will take center stage at the unified booth, focusing on acquiring new customers and expanding global partnerships. This marks Hecto Group's first participation in SFF at the group level. By showcasing an integrated ecosystem that connects Hecto Innovation's wallet solutions, Hecto Financial's global payment and settlement infrastructure, and Hecto Data's e-commerce solutions, the group aims to address the diverse needs of global financial institutions, fintech firms, and e-commerce companies. Hecto Innovation will target global markets by leveraging wallet technology brought in-house through its acquisition of Hecto Walletone, a specialist in blockchain wallet infrastructure, last year. At SFF, the company will showcase O-HI Wallet, an in-app wallet, and Octet, an enterprise wallet infrastructure solution. It will also host a wallet event where digital assets are converted into rewards, supporting customer acquisition. Visitors can participate in the wallet event by scanning QR codes displayed at the Hecto Group booth and other locations. Through a dedicated event wallet page, participants can receive coins (event points), which can be exchanged at the booth for beverages, merchandise, and other items. Participants can also enter a prize draw. Those who retain their unused coins will receive additional benefits at a later date. Hecto Financial will showcase its stablecoin-based global payment and settlement infrastructure, along with a range of payment and settlement services for global customers. To expand its global partnerships, the company will introduce:",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hecto introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hecto Group will host a unified booth at Singapore FinTech Festival (SFF) 2026, taking place November 18–20 at Singapore EXPO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the theme \"THE HECTO ORBIT—Where Technology Connects Everyday Life\" the booth will visualize how the technologies and services of each Hecto Group affiliate come together like orbits. Through the exhibition, Hecto Group aims to strengthen its presence in global markets while offering visitors a range of benefits. Hecto Innovation, an IT services company; Hecto Financial, a global fintech company; and Hecto Data, a data specialist, will take center stage at the unified booth, focusing on acquiring new customers and expanding global partnerships."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hecto Group Joins Singapore FinTech Festival 2026, Taking the \"Hecto Group Ecosystem\" to Global Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2537030",
+    "slug": "hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosyst-2026",
+    "title": "Hecto Group Joins Singapore FinTech Festival 2026, Taking the \"Hecto Group Ecosystem\" to Global Markets",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hecto",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hecto-group-joins-singapore-fintech-festival-2026-taking-the-hecto-group-ecosystem-to-global-markets-302939597.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2034230/20261112210441EST_image_1.jpg?id=OA3076465&p=facebook",
+    "excerpt": "Korean business group Hecto Group is accelerating its global expansion through the \"Hecto Group Ecosystem,\" which connects digital asset...",
+    "lede": "Hecto Group will host a unified booth at Singapore FinTech Festival (SFF) 2026, taking place November 18–20 at Singapore EXPO.",
+    "body": [
+      "Hecto Group will host a unified booth at Singapore FinTech Festival (SFF) 2026, taking place November 18–20 at Singapore EXPO.",
+      "Under the theme \"THE HECTO ORBIT—Where Technology Connects Everyday Life\" the booth will visualize how the technologies and services of each Hecto Group affiliate come together like orbits. Through the exhibition, Hecto Group aims to strengthen its presence in global markets while offering visitors a range of benefits. Hecto Innovation, an IT services company; Hecto Financial, a global fintech company; and Hecto Data, a data specialist, will take center stage at the unified booth, focusing on acquiring new customers and expanding global partnerships.",
+      "This marks Hecto Group's first participation in SFF at the group level. By showcasing an integrated ecosystem that connects Hecto Innovation's wallet solutions, Hecto Financial's global payment and settlement infrastructure, and Hecto Data's e-commerce solutions, the group aims to address the diverse needs of global financial institutions, fintech firms, and e-commerce companies.",
+      "Hecto Innovation will target global markets by leveraging wallet technology brought in-house through its acquisition of Hecto Walletone, a specialist in blockchain wallet infrastructure, last year. At SFF, the company will showcase O-HI Wallet, an in-app wallet, and Octet, an enterprise wallet infrastructure solution. It will also host a wallet event where digital assets are converted into rewards, supporting customer acquisition.",
+      "Visitors can participate in the wallet event by scanning QR codes displayed at the Hecto Group booth and other locations. Through a dedicated event wallet page, participants can receive coins (event points), which can be exchanged at the booth for beverages, merchandise, and other items. Participants can also enter a prize draw. Those who retain their unused coins will receive additional benefits at a later date.",
+      "Hecto Financial will showcase its stablecoin-based global payment and settlement infrastructure, along with a range of payment and settlement services for global customers. To expand its global partnerships, the company will introduce:"
+    ]
+  }
+}

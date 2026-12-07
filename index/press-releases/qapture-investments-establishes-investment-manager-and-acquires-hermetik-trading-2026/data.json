@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026/data.json",
+  "title": "Qapture Investments Establishes Investment Manager and Acquires Hermetik Trading's DeFi Strategies; Appoints Brendan MacNeil as Head of DeFi — CryptoCasinoMedia",
+  "description": "Qapture Investments, a Bermuda-based investment manager led by Frederick Pye, founder of 3iQ Corp, today announced the completion of two...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/3008938/Qapture_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Qapture Investments Establishes Investment Manager and Acquires Hermetik Trading's DeFi Strategies; Appoints Brendan MacNeil as Head of DeFi",
+        "description": "Qapture Investments, a Bermuda-based investment manager led by Frederick Pye, founder of 3iQ Corp, today announced the completion of two...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/3008938/Qapture_Logo.jpg?p=facebook",
+          "caption": "Qapture Investments Establishes Investment Manager and Acquires Hermetik Trading's DeFi Strategies; Appoints Brendan MacNeil as Head of DeFi",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Together, the acquisitions position Qapture to be a regulated investment manager and a leading on-chain strategy provider, expanding both its regulatory footprint and product capabilities. Qapture recently purchased the on-chain yield strategies and operational infrastructure of Hermetik Trading Technologies Inc., a Canadian DeFi technology company, and appointed its founder, Brendan MacNeil, as Head of DeFi. Mr. MacNeil brings a decade of experience working in the digital asset sector. He founded and operated Hermetik Trading Technologies Inc. as a Decentralized Finance (DeFi) technology company for three years with backing from East Valley Ventures, an angel investor group based in Atlantic Canada. His strategies are designed for investors seeking consistent returns, in contrast to the frequent volatility and drawdowns often experienced throughout the sector. The acquisition adds a three-year track record in on-chain yield strategies, complementing Qapture's existing eight-year track record in directional digital asset strategies. Brendan's addition to the team strengthens Qapture's position as a data-driven active manager building the new standard of investing for a digital future. \"Brendan's track record of designing reliable on-chain strategies aligns perfectly with our vision of offering next-generation products as on-chain asset managers,\" said Daniel Pye, President and COO at Qapture. \"Together, Qapture is now equipped to service clients across the full spectrum of risk tolerance with strategies flexible to help achieve our client's goals.\" As Head of DeFi, MacNeil will join Qapture's Research and Investment Committees, leading the development of all on-chain strategies and product initiatives. The integration brings Hermetik's proprietary systems and operational infrastructure into Qapture's platform, enhancing the firm's capabilities in yield optimization, risk management, and automated execution.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Qapture introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Together, the acquisitions position Qapture to be a regulated investment manager and a leading on-chain strategy provider, expanding both its regulatory footprint and product capabilities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Qapture recently purchased the on-chain yield strategies and operational infrastructure of Hermetik Trading Technologies Inc., a Canadian DeFi technology company, and appointed its founder, Brendan MacNeil, as Head of DeFi."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Qapture Investments Establishes Investment Manager and Acquires Hermetik Trading's DeFi Strategies; Appoints Brendan MacNeil as Head of DeFi",
+            "item": "https://cryptocasinomedia.com/press-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6283440",
+    "slug": "qapture-investments-establishes-investment-manager-and-acquires-hermetik-trading-2026",
+    "title": "Qapture Investments Establishes Investment Manager and Acquires Hermetik Trading's DeFi Strategies; Appoints Brendan MacNeil as Head of DeFi",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Qapture",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/qapture-investments-establishes-investment-manager-and-acquires-hermetik-tradings-defi-strategies-appoints-brendan-macneil-as-head-of-defi-302868047.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/3008938/Qapture_Logo.jpg?p=facebook",
+    "excerpt": "Qapture Investments, a Bermuda-based investment manager led by Frederick Pye, founder of 3iQ Corp, today announced the completion of two...",
+    "lede": "Together, the acquisitions position Qapture to be a regulated investment manager and a leading on-chain strategy provider, expanding both its regulatory footprint and product capabilities.",
+    "body": [
+      "Together, the acquisitions position Qapture to be a regulated investment manager and a leading on-chain strategy provider, expanding both its regulatory footprint and product capabilities.",
+      "Qapture recently purchased the on-chain yield strategies and operational infrastructure of Hermetik Trading Technologies Inc., a Canadian DeFi technology company, and appointed its founder, Brendan MacNeil, as Head of DeFi.",
+      "Mr. MacNeil brings a decade of experience working in the digital asset sector. He founded and operated Hermetik Trading Technologies Inc. as a Decentralized Finance (DeFi) technology company for three years with backing from East Valley Ventures, an angel investor group based in Atlantic Canada. His strategies are designed for investors seeking consistent returns, in contrast to the frequent volatility and drawdowns often experienced throughout the sector.",
+      "The acquisition adds a three-year track record in on-chain yield strategies, complementing Qapture's existing eight-year track record in directional digital asset strategies. Brendan's addition to the team strengthens Qapture's position as a data-driven active manager building the new standard of investing for a digital future.",
+      "\"Brendan's track record of designing reliable on-chain strategies aligns perfectly with our vision of offering next-generation products as on-chain asset managers,\" said Daniel Pye, President and COO at Qapture. \"Together, Qapture is now equipped to service clients across the full spectrum of risk tolerance with strategies flexible to help achieve our client's goals.\"",
+      "As Head of DeFi, MacNeil will join Qapture's Research and Investment Committees, leading the development of all on-chain strategies and product initiatives. The integration brings Hermetik's proprietary systems and operational infrastructure into Qapture's platform, enhancing the firm's capabilities in yield optimization, risk management, and automated execution."
+    ]
+  }
+}

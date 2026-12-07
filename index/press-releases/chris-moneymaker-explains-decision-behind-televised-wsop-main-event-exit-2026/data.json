@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026/data.json",
+  "title": "Chris Moneymaker Explains Decision Behind Televised WSOP Main Event Exit — CryptoCasinoMedia",
+  "description": "Americas Cardroom Pro Chris Moneymaker has provided an exclusive analysis of the hand that ended his run on the money bubble of the 2026 World...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1962285/Americas-Cardroom.jpg?id=OA2820262&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chris Moneymaker Explains Decision Behind Televised WSOP Main Event Exit",
+        "description": "Americas Cardroom Pro Chris Moneymaker has provided an exclusive analysis of the hand that ended his run on the money bubble of the 2026 World...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1962285/Americas-Cardroom.jpg?id=OA2820262&p=facebook",
+          "caption": "Chris Moneymaker Explains Decision Behind Televised WSOP Main Event Exit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The Americas Cardroom Pro provides context surrounding his 2026 elimination. The 2003 WSOP Main Event champion explained how his stack size, the tournament situation and his read on opponent Antonio Vargas influenced the river decision featured during ESPN's coverage. Moneymaker entered Day 4 with 221,000 chips, equal to approximately 27.6 big blinds. There were 1,389 players remaining, with 1,382 scheduled to reach the money. Although the field was only seven eliminations from a payout, Moneymaker believed his stack was large enough to continue playing rather than fold until the bubble passed. Vargas also played a significant role in his decision-making. Moneymaker viewed him as an active opponent capable of using the bubble to pressure other players. After Moneymaker raised from the hijack, Vargas three-bet. Moneymaker called because he believed Vargas could be playing a wider range than a tighter opponent would use in the same situation.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Chris introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Americas Cardroom Pro provides context surrounding his 2026 elimination."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 2003 WSOP Main Event champion explained how his stack size, the tournament situation and his read on opponent Antonio Vargas influenced the river decision featured during ESPN's coverage."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chris Moneymaker Explains Decision Behind Televised WSOP Main Event Exit",
+            "item": "https://cryptocasinomedia.com/press-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7419115",
+    "slug": "chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-2026",
+    "title": "Chris Moneymaker Explains Decision Behind Televised WSOP Main Event Exit",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Chris",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/chris-moneymaker-explains-decision-behind-televised-wsop-main-event-exit-302840517.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1962285/Americas-Cardroom.jpg?id=OA2820262&p=facebook",
+    "excerpt": "Americas Cardroom Pro Chris Moneymaker has provided an exclusive analysis of the hand that ended his run on the money bubble of the 2026 World...",
+    "lede": "The Americas Cardroom Pro provides context surrounding his 2026 elimination.",
+    "body": [
+      "The Americas Cardroom Pro provides context surrounding his 2026 elimination.",
+      "The 2003 WSOP Main Event champion explained how his stack size, the tournament situation and his read on opponent Antonio Vargas influenced the river decision featured during ESPN's coverage.",
+      "Moneymaker entered Day 4 with 221,000 chips, equal to approximately 27.6 big blinds. There were 1,389 players remaining, with 1,382 scheduled to reach the money.",
+      "Although the field was only seven eliminations from a payout, Moneymaker believed his stack was large enough to continue playing rather than fold until the bubble passed.",
+      "Vargas also played a significant role in his decision-making. Moneymaker viewed him as an active opponent capable of using the bubble to pressure other players.",
+      "After Moneymaker raised from the hijack, Vargas three-bet. Moneymaker called because he believed Vargas could be playing a wider range than a tighter opponent would use in the same situation."
+    ]
+  }
+}

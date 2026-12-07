@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026/data.json",
+  "title": "GMA Consulting Welcomes Alisa Mirabal and David Robins as Senior Advisors — CryptoCasinoMedia",
+  "description": "GMA Consulting, a world-leading gaming, hospitality, integrated resort, sports and entertainment research and consulting firm, today announced...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1993876/GMA-consultancy.jpg?id=OA2963544&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GMA Consulting Welcomes Alisa Mirabal and David Robins as Senior Advisors",
+        "description": "GMA Consulting, a world-leading gaming, hospitality, integrated resort, sports and entertainment research and consulting firm, today announced...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1993876/GMA-consultancy.jpg?id=OA2963544&p=facebook",
+          "caption": "GMA Consulting Welcomes Alisa Mirabal and David Robins as Senior Advisors",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Appointments bring deep casino marketing modernization and world-class hospitality and culinary operations expertise to the firm's Senior Advisor team Alisa Mirabal joins GMA Consulting as a Senior Advisor specializing in casino marketing modernization and connected customer growth strategy. With more than 20 years of leadership across casino operations, marketing strategy, product innovation, and digital transformation, Mirabal helps gaming, hospitality, sports and entertainment organizations turn legacy loyalty, CRM, and technology investments into measurable growth. Most recently, Mirabal served as Vice President, Advanced Products & Global CXS Products at Aristocrat Technologies, where she directed five-year product roadmaps and led global gaming systems CXS product lines across the U.S., Asia, and Australia — overseeing a $25 million development budget and 40 legacy product lines where she focused on elevating innovation for regulated omni-channel and payment systems. She previously built the customer success function and product capabilities at sports-tech SaaS company Lava.ai, supporting 17 major clients across the NFL, NBA, NHL, and MLS to deliver digital real-time fan engagement experiences. Mirabal's casino operating background spans 16 years as an operational marketer in such roles as Vice President & Assistant General Manager at Red Rock Casino Resort, where she led a full-spectrum resort operation with 2,600 employees and $450 million in annualized revenue, and Vice President, Marketing, Sales & Entertainment at Hard Rock Hotel & Casino Lake Tahoe, where she delivered a $10 million EBITDA swing in 18 months. She holds an MBA in Marketing from the University of Wisconsin, Whitewater, and a B.S. in Gaming Management from the University of Nevada, Reno. David Robins joins&nbsp;GMA Consulting as a Senior Advisor, bringing more than 35 years of hospitality operations, culinary leadership, and brand development experience to the firm. Robins is the founder and principal consultant of Robins Hospitality, a full-service consultancy he launched in 2025 that partners with hotels, restaurant groups, developers, and lifestyle brands on concept development, operational turnarounds, culinary innovation, and leadership coaching. From 1992 to 2025, Robins served as Executive Vice President of Operations, Corporate Chef, and Managing Partner for Wolfgang Puck Fine Dining Group, directing culinary and operational functions across a global, multi-concept restaurant portfolio — including Spago, CUT, and Wolfgang Puck Bar & Grill — spanning Las Vegas, Beverly Hills, New York, London, Singapore, and beyond. He led more than 30 domestic and international restaurant openings, oversaw more than 1,500 employees and $400 million in annual revenue responsibility, and partnered with luxury hospitality brands including Four Seasons, MGM Resorts, The Ritz-Carlton, Caesars Entertainment, The Venetian, and the Walt Disney Company. During this period, Robins concurrently served as Executive Chef of Spago, Wolfgang Puck's flagship restaurant, helping establish Las Vegas as a world-class dining destination.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has GMA introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Appointments bring deep casino marketing modernization and world-class hospitality and culinary operations expertise to the firm's Senior Advisor team"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alisa Mirabal joins GMA Consulting as a Senior Advisor specializing in casino marketing modernization and connected customer growth strategy. With more than 20 years of leadership across casino operations, marketing strategy, product innovation, and digital transformation, Mirabal helps gaming, hospitality, sports and entertainment organizations turn legacy loyalty, CRM, and technology investments into measurable growth."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GMA Consulting Welcomes Alisa Mirabal and David Robins as Senior Advisors",
+            "item": "https://cryptocasinomedia.com/press-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-598592",
+    "slug": "gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-2026",
+    "title": "GMA Consulting Welcomes Alisa Mirabal and David Robins as Senior Advisors",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "GMA",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/gma-consulting-welcomes-alisa-mirabal-and-david-robins-as-senior-advisors-302886381.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1993876/GMA-consultancy.jpg?id=OA2963544&p=facebook",
+    "excerpt": "GMA Consulting, a world-leading gaming, hospitality, integrated resort, sports and entertainment research and consulting firm, today announced...",
+    "lede": "Appointments bring deep casino marketing modernization and world-class hospitality and culinary operations expertise to the firm's Senior Advisor team",
+    "body": [
+      "Appointments bring deep casino marketing modernization and world-class hospitality and culinary operations expertise to the firm's Senior Advisor team",
+      "Alisa Mirabal joins GMA Consulting as a Senior Advisor specializing in casino marketing modernization and connected customer growth strategy. With more than 20 years of leadership across casino operations, marketing strategy, product innovation, and digital transformation, Mirabal helps gaming, hospitality, sports and entertainment organizations turn legacy loyalty, CRM, and technology investments into measurable growth.",
+      "Most recently, Mirabal served as Vice President, Advanced Products & Global CXS Products at Aristocrat Technologies, where she directed five-year product roadmaps and led global gaming systems CXS product lines across the U.S., Asia, and Australia — overseeing a $25 million development budget and 40 legacy product lines where she focused on elevating innovation for regulated omni-channel and payment systems. She previously built the customer success function and product capabilities at sports-tech SaaS company Lava.ai, supporting 17 major clients across the NFL, NBA, NHL, and MLS to deliver digital real-time fan engagement experiences.",
+      "Mirabal's casino operating background spans 16 years as an operational marketer in such roles as Vice President & Assistant General Manager at Red Rock Casino Resort, where she led a full-spectrum resort operation with 2,600 employees and $450 million in annualized revenue, and Vice President, Marketing, Sales & Entertainment at Hard Rock Hotel & Casino Lake Tahoe, where she delivered a $10 million EBITDA swing in 18 months. She holds an MBA in Marketing from the University of Wisconsin, Whitewater, and a B.S. in Gaming Management from the University of Nevada, Reno.",
+      "David Robins joins&nbsp;GMA Consulting as a Senior Advisor, bringing more than 35 years of hospitality operations, culinary leadership, and brand development experience to the firm. Robins is the founder and principal consultant of Robins Hospitality, a full-service consultancy he launched in 2025 that partners with hotels, restaurant groups, developers, and lifestyle brands on concept development, operational turnarounds, culinary innovation, and leadership coaching.",
+      "From 1992 to 2025, Robins served as Executive Vice President of Operations, Corporate Chef, and Managing Partner for Wolfgang Puck Fine Dining Group, directing culinary and operational functions across a global, multi-concept restaurant portfolio — including Spago, CUT, and Wolfgang Puck Bar & Grill — spanning Las Vegas, Beverly Hills, New York, London, Singapore, and beyond. He led more than 30 domestic and international restaurant openings, oversaw more than 1,500 employees and $400 million in annual revenue responsibility, and partnered with luxury hospitality brands including Four Seasons, MGM Resorts, The Ritz-Carlton, Caesars Entertainment, The Venetian, and the Walt Disney Company. During this period, Robins concurrently served as Executive Chef of Spago, Wolfgang Puck's flagship restaurant, helping establish Las Vegas as a world-class dining destination."
+    ]
+  }
+}

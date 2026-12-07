@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026/data.json",
+  "title": "Hach Rose Schirripa & Rehns LLP Secures $150 Million Settlement for Block, Inc. In in Landmark Oversight Litigation — CryptoCasinoMedia",
+  "description": "Hach Rose Schirripa & Rehns LLP (\"HRSR\") announced today that it has reached a proposed $150 million settlement on behalf of Block, Inc. in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1807799/HRSR-Logo.jpg?id=OA3071533&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hach Rose Schirripa & Rehns LLP Secures $150 Million Settlement for Block, Inc. In in Landmark Oversight Litigation",
+        "description": "Hach Rose Schirripa & Rehns LLP (\"HRSR\") announced today that it has reached a proposed $150 million settlement on behalf of Block, Inc. in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1807799/HRSR-Logo.jpg?id=OA3071533&p=facebook",
+          "caption": "Hach Rose Schirripa & Rehns LLP Secures $150 Million Settlement for Block, Inc. In in Landmark Oversight Litigation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Subject to court approval, the settlement will require defendants' insurers to pay $150 million in cash directly to the Company. The proposed resolution is among the largest monetary settlements ever obtained in stockholder derivative action based on oversight claims under In re Caremark International Inc. Derivative Litigation. Block launched Cash App in 2013 as a money-transfer service. According to the complaint, the service was built around \"frictionless onboarding,\" allowing users to open accounts with minimal identifying information. The complaint alleged that this feature made the Cash App attractive to fraudsters, money launderers, sex traffickers, and other bad actors. It further alleged that Block's officers and directors failed to establish or maintain adequate systems for monitoring these risks and failed to respond appropriately to warning signs concerning the platform's misuse. A March 2023 report alleged that Block overstated the number of genuine Cash App users, permitted fraud and criminal activity to proliferate on the platform, and maintained a \"Wild West\" approach to compliance. The alleged misconduct was followed by a series of regulatory actions and substantial financial consequences for Block, including: Block also continues to face a related securities-fraud class action in connection with the alleged misconduct.&nbsp; Shareholder James Kelly and HRSR began investigating the alleged misconduct in March 2023 and undertook an extensive two-year pre-suit investigation which culminated in a 117-page derivative complaint filed on April 24, 2025. The complaint asserted that certain Block fiduciaries breached their duties by failing to oversee the company's compliance operations and by failing to respond to warning signs concerning criminal abuse of the Company's Cash App platform.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hach Rose Schirripa & Rehns LLP introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subject to court approval, the settlement will require defendants' insurers to pay $150 million in cash directly to the Company. The proposed resolution is among the largest monetary settlements ever obtained in stockholder derivative action based on oversight claims under In re Caremark International Inc. Derivative Litigation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Block launched Cash App in 2013 as a money-transfer service. According to the complaint, the service was built around \"frictionless onboarding,\" allowing users to open accounts with minimal identifying information. The complaint alleged that this feature made the Cash App attractive to fraudsters, money launderers, sex traffickers, and other bad actors. It further alleged that Block's officers and directors failed to establish or maintain adequate systems for monitoring these risks and failed to respond appropriately to warning signs concerning the platform's misuse."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hach Rose Schirripa & Rehns LLP Secures $150 Million Settlement for Block, Inc. In in Landmark Oversight Litigation",
+            "item": "https://cryptocasinomedia.com/press-releases/hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3663122",
+    "slug": "hach-rose-schirripa-rehns-llp-secures-150-million-settlement-for-block-inc-in-in-2026",
+    "title": "Hach Rose Schirripa & Rehns LLP Secures $150 Million Settlement for Block, Inc. In in Landmark Oversight Litigation",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hach Rose Schirripa & Rehns LLP",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hach-rose-schirripa--rehns-llp-secures-150-million-settlement-for-block-inc-in-in-landmark-oversight-litigation-302935736.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1807799/HRSR-Logo.jpg?id=OA3071533&p=facebook",
+    "excerpt": "Hach Rose Schirripa & Rehns LLP (\"HRSR\") announced today that it has reached a proposed $150 million settlement on behalf of Block, Inc. in...",
+    "lede": "Subject to court approval, the settlement will require defendants' insurers to pay $150 million in cash directly to the Company. The proposed resolution is among the largest monetary settlements ever obtained in stockholder derivative action based on oversight claims under In re Caremark International Inc. Derivative Litigation.",
+    "body": [
+      "Subject to court approval, the settlement will require defendants' insurers to pay $150 million in cash directly to the Company. The proposed resolution is among the largest monetary settlements ever obtained in stockholder derivative action based on oversight claims under In re Caremark International Inc. Derivative Litigation.",
+      "Block launched Cash App in 2013 as a money-transfer service. According to the complaint, the service was built around \"frictionless onboarding,\" allowing users to open accounts with minimal identifying information. The complaint alleged that this feature made the Cash App attractive to fraudsters, money launderers, sex traffickers, and other bad actors. It further alleged that Block's officers and directors failed to establish or maintain adequate systems for monitoring these risks and failed to respond appropriately to warning signs concerning the platform's misuse.",
+      "A March 2023 report alleged that Block overstated the number of genuine Cash App users, permitted fraud and criminal activity to proliferate on the platform, and maintained a \"Wild West\" approach to compliance.",
+      "The alleged misconduct was followed by a series of regulatory actions and substantial financial consequences for Block, including:",
+      "Block also continues to face a related securities-fraud class action in connection with the alleged misconduct.&nbsp;",
+      "Shareholder James Kelly and HRSR began investigating the alleged misconduct in March 2023 and undertook an extensive two-year pre-suit investigation which culminated in a 117-page derivative complaint filed on April 24, 2025. The complaint asserted that certain Block fiduciaries breached their duties by failing to oversee the company's compliance operations and by failing to respond to warning signs concerning criminal abuse of the Company's Cash App platform."
+    ]
+  }
+}

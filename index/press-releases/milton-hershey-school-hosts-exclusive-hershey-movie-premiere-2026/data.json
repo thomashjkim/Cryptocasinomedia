@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026/data.json",
+  "title": "Milton Hershey School Hosts Exclusive HERSHEY Movie Premiere — CryptoCasinoMedia",
+  "description": "Milton Hershey School (MHS) students became the first large audience to watch the HERSHEY movie during an exclusive premiere at Founders Hall...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2037792/Immersive-exhibits-inside-Founders-Hall-at-Milton-Hershey-School-during-the-HERSHEY-movie-premiere.jpg?id=OA3085031&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Milton Hershey School Hosts Exclusive HERSHEY Movie Premiere",
+        "description": "Milton Hershey School (MHS) students became the first large audience to watch the HERSHEY movie during an exclusive premiere at Founders Hall...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2037792/Immersive-exhibits-inside-Founders-Hall-at-Milton-Hershey-School-during-the-HERSHEY-movie-premiere.jpg?id=OA3085031&p=facebook",
+          "caption": "Milton Hershey School Hosts Exclusive HERSHEY Movie Premiere",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "\"Our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream.\" \"Our students were not simply invited to see the HERSHEY&nbsp;movie. They were given the distinction of experiencing it first,\" said MHS President Peter G. Gurt. \"That made the premiere especially meaningful because our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream. There could be no more fitting audience with whom to share this story.\" The premiere transformed the MHS campus into a movie extravaganza designed specifically for students. They walked a 739-foot gold carpet reflecting one of the school's signature colors, explored immersive exhibits about Milton and Catherine Hershey's lives and contributions, viewed rarely shown artifacts and costumes from the film, and took part in a custom-designed LED floor activation connected to the MHS Alma Mater. The event also featured appearances by influencers, celebrities, and actors, including Alexandra Daddario and Candace Cameron Bure, before students gathered for the screening. The premiere capped a weeklong celebration rooted in the Hersheys' signing of the Deed of Trust in 1909 that established the school. Founders Week also included a special chapel service; a tree-planting ceremony for high school seniors; Founders Feast, a meal of gratitude served by MHS staff to all 2,200 students; a Founders Day Assembly and parade; fireworks above Founders Hall; and a Student Government Association Leadership Conference featuring Hershey entity executives. \"Being at Milton Hershey School and seeing firsthand the impact that Milton and Catherine Hershey's vision continues to have on young people is incredibly moving,\" said Daddario, who portrays Catherine Hershey in the HERSHEY film. \"MHS is an amazing home and school for children and brings to life the very best of the Hersheys' ever-inspiring influence on the world.\" Founded 117 years ago, MHS has a mission to nurture and educate children in social and financial need to lead fulfilling and productive lives. Honoring the Hersheys' wishes, its students live on campus in family-style homes led by married houseparent couples. Because of the Hersheys' incredible generosity, no student ever pays to attend, and all costs—including healthcare, food, clothing, activities, and more—are fully covered.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Milton introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Our students were not simply invited to see the HERSHEY&nbsp;movie. They were given the distinction of experiencing it first,\" said MHS President Peter G. Gurt. \"That made the premiere especially meaningful because our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream. There could be no more fitting audience with whom to share this story.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Milton Hershey School Hosts Exclusive HERSHEY Movie Premiere",
+            "item": "https://cryptocasinomedia.com/press-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-545642",
+    "slug": "milton-hershey-school-hosts-exclusive-hershey-movie-premiere-2026",
+    "title": "Milton Hershey School Hosts Exclusive HERSHEY Movie Premiere",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Milton",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/milton-hershey-school-hosts-exclusive-hershey-movie-premiere-302942398.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2037792/Immersive-exhibits-inside-Founders-Hall-at-Milton-Hershey-School-during-the-HERSHEY-movie-premiere.jpg?id=OA3085031&p=facebook",
+    "excerpt": "Milton Hershey School (MHS) students became the first large audience to watch the HERSHEY movie during an exclusive premiere at Founders Hall...",
+    "lede": "\"Our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream.\"",
+    "body": [
+      "\"Our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream.\"",
+      "\"Our students were not simply invited to see the HERSHEY&nbsp;movie. They were given the distinction of experiencing it first,\" said MHS President Peter G. Gurt. \"That made the premiere especially meaningful because our students are the Hersheys' heirs and the living embodiment of Milton and Catherine's dream. There could be no more fitting audience with whom to share this story.\"",
+      "The premiere transformed the MHS campus into a movie extravaganza designed specifically for students. They walked a 739-foot gold carpet reflecting one of the school's signature colors, explored immersive exhibits about Milton and Catherine Hershey's lives and contributions, viewed rarely shown artifacts and costumes from the film, and took part in a custom-designed LED floor activation connected to the MHS Alma Mater. The event also featured appearances by influencers, celebrities, and actors, including Alexandra Daddario and Candace Cameron Bure, before students gathered for the screening.",
+      "The premiere capped a weeklong celebration rooted in the Hersheys' signing of the Deed of Trust in 1909 that established the school. Founders Week also included a special chapel service; a tree-planting ceremony for high school seniors; Founders Feast, a meal of gratitude served by MHS staff to all 2,200 students; a Founders Day Assembly and parade; fireworks above Founders Hall; and a Student Government Association Leadership Conference featuring Hershey entity executives.",
+      "\"Being at Milton Hershey School and seeing firsthand the impact that Milton and Catherine Hershey's vision continues to have on young people is incredibly moving,\" said Daddario, who portrays Catherine Hershey in the HERSHEY film. \"MHS is an amazing home and school for children and brings to life the very best of the Hersheys' ever-inspiring influence on the world.\"",
+      "Founded 117 years ago, MHS has a mission to nurture and educate children in social and financial need to lead fulfilling and productive lives. Honoring the Hersheys' wishes, its students live on campus in family-style homes led by married houseparent couples. Because of the Hersheys' incredible generosity, no student ever pays to attend, and all costs—including healthcare, food, clothing, activities, and more—are fully covered."
+    ]
+  }
+}

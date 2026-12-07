@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/data.json",
+  "title": "WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit — CryptoCasinoMedia",
+  "description": "WPS Health has launched a Medicare Supplement High-Deductible Plan for Wisconsin seniors seeking lower monthly premiums and no provider network...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041095/WPS-Health-Logo.jpg?id=OA3095326&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit",
+        "description": "WPS Health has launched a Medicare Supplement High-Deductible Plan for Wisconsin seniors seeking lower monthly premiums and no provider network...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041095/WPS-Health-Logo.jpg?id=OA3095326&p=facebook",
+          "caption": "WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "New plan offers lower monthly premiums, the freedom to see any provider that accepts Medicare or&nbsp;Medicare patients1, and stable coverage, effective Jan. 1, 2027 The new plan offers a lower-premium option for seniors who want the freedom to see any provider that accepts Medicare and Medicare patients1, and protection from high medical bills once the deductible is&nbsp;met. Medicare still pays its share of covered services first. \"For Wisconsin seniors affected by Medicare Advantage plan exits, or anyone reconsidering their&nbsp;coverage, this plan is a lower-premium option that doesn't tie them to a network,\" said Marcus Julian,&nbsp;Chief Health Plan Officer at WPS Health. \"We are giving Wisconsin seniors another Medicare Supplement option to fit their budgets while continuing to let them choose their own doctors.\" The plan is designed for seniors who use less medical care in a typical year, want to reduce fixed&nbsp;monthly costs or have the financial flexibility to handle a deductible when needed. The structure mirrors traditional Medicare Supplement coverage but shifts more initial costs to members in exchange for a lower premium. \"Some seniors are willing to take on more upfront costs in exchange for a lower premium,\" Julian said. \"They shouldn't have to give up provider freedom to do it.\" Founded in Wisconsin in 1946, WPS is the #1 Medicare Supplement Insurance provider in Wisconsin, based on 2025 enrollment data submitted to the National Association of Insurance Commissioners&nbsp;(NAIC).3&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has WPS Health introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New plan offers lower monthly premiums, the freedom to see any provider that accepts Medicare or&nbsp;Medicare patients1, and stable coverage, effective Jan. 1, 2027"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new plan offers a lower-premium option for seniors who want the freedom to see any provider that accepts Medicare and Medicare patients1, and protection from high medical bills once the deductible is&nbsp;met. Medicare still pays its share of covered services first."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit",
+            "item": "https://cryptocasinomedia.com/press-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9069685",
+    "slug": "wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-senio-2026",
+    "title": "WPS Health Launches Medicare Supplement High-Deductible Plan for Wisconsin Seniors as Some Medicare Advantage Plans Exit",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "WPS Health",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/wps-health-launches-medicare-supplement-high-deductible-plan-for-wisconsin-seniors-as-some-medicare-advantage-plans-exit-302947716.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041095/WPS-Health-Logo.jpg?id=OA3095326&p=facebook",
+    "excerpt": "WPS Health has launched a Medicare Supplement High-Deductible Plan for Wisconsin seniors seeking lower monthly premiums and no provider network...",
+    "lede": "New plan offers lower monthly premiums, the freedom to see any provider that accepts Medicare or&nbsp;Medicare patients1, and stable coverage, effective Jan. 1, 2027",
+    "body": [
+      "New plan offers lower monthly premiums, the freedom to see any provider that accepts Medicare or&nbsp;Medicare patients1, and stable coverage, effective Jan. 1, 2027",
+      "The new plan offers a lower-premium option for seniors who want the freedom to see any provider that accepts Medicare and Medicare patients1, and protection from high medical bills once the deductible is&nbsp;met. Medicare still pays its share of covered services first.",
+      "\"For Wisconsin seniors affected by Medicare Advantage plan exits, or anyone reconsidering their&nbsp;coverage, this plan is a lower-premium option that doesn't tie them to a network,\" said Marcus Julian,&nbsp;Chief Health Plan Officer at WPS Health. \"We are giving Wisconsin seniors another Medicare Supplement option to fit their budgets while continuing to let them choose their own doctors.\"",
+      "The plan is designed for seniors who use less medical care in a typical year, want to reduce fixed&nbsp;monthly costs or have the financial flexibility to handle a deductible when needed. The structure mirrors traditional Medicare Supplement coverage but shifts more initial costs to members in exchange for a lower premium.",
+      "\"Some seniors are willing to take on more upfront costs in exchange for a lower premium,\" Julian said. \"They shouldn't have to give up provider freedom to do it.\"",
+      "Founded in Wisconsin in 1946, WPS is the #1 Medicare Supplement Insurance provider in Wisconsin, based on 2025 enrollment data submitted to the National Association of Insurance Commissioners&nbsp;(NAIC).3&nbsp;"
+    ]
+  }
+}

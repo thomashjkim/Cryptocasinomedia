@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026/data.json",
+  "title": "Tesorai Raises $5.3 Million to Put Vast Troves of Untapped Research Data to Work — CryptoCasinoMedia",
+  "description": "Tesorai, an AI company building a searchable knowledge layer for life sciences, today announced $5.3 million in seed funding, bringing its...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038847/Tesorai_logo.jpg?id=OA3088778&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tesorai Raises $5.3 Million to Put Vast Troves of Untapped Research Data to Work",
+        "description": "Tesorai, an AI company building a searchable knowledge layer for life sciences, today announced $5.3 million in seed funding, bringing its...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038847/Tesorai_logo.jpg?id=OA3088778&p=facebook",
+          "caption": "Tesorai Raises $5.3 Million to Put Vast Troves of Untapped Research Data to Work",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The AI platform from former Google and Verily leaders processes raw data from new and past experiments, so researchers can test findings against existing evidence and train AI models on it AI models of biology are limited by the experimental data they learn from, and funders are now paying to produce more. On Oct. 7, Biohub, Google DeepMind, Meta, Isomorphic Labs, and U.S. agencies announced a $1.8 billion effort&nbsp;to generate and standardize biological data for AI. Tesorai complements these efforts by starting with data that already exists, reprocessing and harmonizing thousands of publicly available datasets to recover information that was previously missed and make it available to scientists and AI developers. Raw data from millions of experiments sits scattered across public repositories, institutional archives, and company databases, processed with different methods and often poorly annotated. Rather than simply indexing papers or aggregating existing analyses, Tesorai's AI goes back to that raw data, which holds far more information than older analysis methods could accurately and quickly extract, and harmonizes the results across studies so researchers can search and compare them. The result is a new way for researchers to interact with scientific knowledge: asking questions not just about what has been published, but about what the experiments themselves reveal. Tesorai Search processes that data in the cloud, whether it comes from a lab's newest experiment or a study published years ago, and its patented model has processed thousands of files and terabytes of data in just a few hours, which previously required months to complete. Tesorai Chat runs downstream analyses using conversational prompts, a task that usually requires bioinformaticians, and Tesorai Trove empowers researchers to validate and cross-analyze their results against tens of thousands of past studies. \"Life science R&D is accelerating and becoming increasingly autonomous, which makes it more important to extract as much insight as possible from every experiment,\" said Charlie Kim, co-founder and chief scientific officer of Tesorai. \"Tesorai does this for a lab's new data and for thousands of published studies. The gains compound as each experiment builds on the last, and ultimately, this helps the industry develop better medicines and products, faster.\" The potential of this approach is already becoming tangible. To test the Alzheimer's panel, published in JAMA Neurology&nbsp;on Aug. 10, Tesorai's team reprocessed raw files from five public brain studies and recovered p-tau217, one of the panel's seven proteins and a leading Alzheimer's marker, which none of the original studies had previously reported. It posted the analysis as a preprint&nbsp;three weeks later.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Tesorai introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AI platform from former Google and Verily leaders processes raw data from new and past experiments, so researchers can test findings against existing evidence and train AI models on it"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI models of biology are limited by the experimental data they learn from, and funders are now paying to produce more. On Oct. 7, Biohub, Google DeepMind, Meta, Isomorphic Labs, and U.S. agencies announced a $1.8 billion effort&nbsp;to generate and standardize biological data for AI. Tesorai complements these efforts by starting with data that already exists, reprocessing and harmonizing thousands of publicly available datasets to recover information that was previously missed and make it available to scientists and AI developers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tesorai Raises $5.3 Million to Put Vast Troves of Untapped Research Data to Work",
+            "item": "https://cryptocasinomedia.com/press-releases/tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9184575",
+    "slug": "tesorai-raises-53-million-to-put-vast-troves-of-untapped-research-data-to-work-2026",
+    "title": "Tesorai Raises $5.3 Million to Put Vast Troves of Untapped Research Data to Work",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Tesorai",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tesorai-raises-5-3-million-to-put-vast-troves-of-untapped-research-data-to-work-302944021.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038847/Tesorai_logo.jpg?id=OA3088778&p=facebook",
+    "excerpt": "Tesorai, an AI company building a searchable knowledge layer for life sciences, today announced $5.3 million in seed funding, bringing its...",
+    "lede": "The AI platform from former Google and Verily leaders processes raw data from new and past experiments, so researchers can test findings against existing evidence and train AI models on it",
+    "body": [
+      "The AI platform from former Google and Verily leaders processes raw data from new and past experiments, so researchers can test findings against existing evidence and train AI models on it",
+      "AI models of biology are limited by the experimental data they learn from, and funders are now paying to produce more. On Oct. 7, Biohub, Google DeepMind, Meta, Isomorphic Labs, and U.S. agencies announced a $1.8 billion effort&nbsp;to generate and standardize biological data for AI. Tesorai complements these efforts by starting with data that already exists, reprocessing and harmonizing thousands of publicly available datasets to recover information that was previously missed and make it available to scientists and AI developers.",
+      "Raw data from millions of experiments sits scattered across public repositories, institutional archives, and company databases, processed with different methods and often poorly annotated. Rather than simply indexing papers or aggregating existing analyses, Tesorai's AI goes back to that raw data, which holds far more information than older analysis methods could accurately and quickly extract, and harmonizes the results across studies so researchers can search and compare them.",
+      "The result is a new way for researchers to interact with scientific knowledge: asking questions not just about what has been published, but about what the experiments themselves reveal. Tesorai Search processes that data in the cloud, whether it comes from a lab's newest experiment or a study published years ago, and its patented model has processed thousands of files and terabytes of data in just a few hours, which previously required months to complete. Tesorai Chat runs downstream analyses using conversational prompts, a task that usually requires bioinformaticians, and Tesorai Trove empowers researchers to validate and cross-analyze their results against tens of thousands of past studies.",
+      "\"Life science R&D is accelerating and becoming increasingly autonomous, which makes it more important to extract as much insight as possible from every experiment,\" said Charlie Kim, co-founder and chief scientific officer of Tesorai. \"Tesorai does this for a lab's new data and for thousands of published studies. The gains compound as each experiment builds on the last, and ultimately, this helps the industry develop better medicines and products, faster.\"",
+      "The potential of this approach is already becoming tangible. To test the Alzheimer's panel, published in JAMA Neurology&nbsp;on Aug. 10, Tesorai's team reprocessed raw files from five public brain studies and recovered p-tau217, one of the panel's seven proteins and a leading Alzheimer's marker, which none of the original studies had previously reported. It posted the analysis as a preprint&nbsp;three weeks later."
+    ]
+  }
+}

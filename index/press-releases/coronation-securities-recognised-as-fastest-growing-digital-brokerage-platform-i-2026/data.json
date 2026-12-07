@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026/data.json",
+  "title": "CORONATION SECURITIES RECOGNISED AS FASTEST GROWING DIGITAL BROKERAGE PLATFORM IN NIGERIA AT THE GLOBAL BRAND AWARDS 2026 — CryptoCasinoMedia",
+  "description": "Coronation Securities Limited has been named 'Fastest Growing Digital Brokerage Platform – Nigeria' at the Global Brand Awards 2026, organised...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1994689/Global-Brand-Awards-Logo.jpg?id=OA3060020&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CORONATION SECURITIES RECOGNISED AS FASTEST GROWING DIGITAL BROKERAGE PLATFORM IN NIGERIA AT THE GLOBAL BRAND AWARDS 2026",
+        "description": "Coronation Securities Limited has been named 'Fastest Growing Digital Brokerage Platform – Nigeria' at the Global Brand Awards 2026, organised...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1994689/Global-Brand-Awards-Logo.jpg?id=OA3060020&p=facebook",
+          "caption": "CORONATION SECURITIES RECOGNISED AS FASTEST GROWING DIGITAL BROKERAGE PLATFORM IN NIGERIA AT THE GLOBAL BRAND AWARDS 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The Global Brand Awards recognise organisations that have shown consistent performance, innovation and clear results in their industries. Coronation Securities Limited was recognised for the progress it has made in digital brokerage. It brings its market expertise and technology together to offer investment products that meet the changing needs of investors. The company has built a strong position in Nigeria's financial services sector by making investing accessible, running a disciplined operation and staying close to its investors. Its expanding digital offering and client-focused approach&nbsp;are helping more people take part in the capital market and are contributing to the growth of Nigeria's investment landscape. Commenting on the recognition, Jay Reddy, CEO of Global Brands Magazine, said: \"Coronation Securities Limited is part of a wider move towards investing that is more accessible and driven by technology. Its progress in digital brokerage shows how innovation can bring more people into the market and give investors in Nigeria a better experience.\" Responding to the award, the CEO of Coronation Securities Limited, Mr. Jibola Odedina, stated: \"This recognition reflects Coronation Securities Limited's continued commitment to building a digital brokerage experience that investors can trust and access with ease. As the way people invest changes, we remain focused on offering technology-enabled solutions that help clients take part in the capital markets with confidence and build lasting wealth over the long term. Being recognised alongside leading global institutions strengthens our ambition to deliver financial solutions of the highest standard, widen access to investment and support market development in Nigeria.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CORONATION introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Global Brand Awards recognise organisations that have shown consistent performance, innovation and clear results in their industries. Coronation Securities Limited was recognised for the progress it has made in digital brokerage. It brings its market expertise and technology together to offer investment products that meet the changing needs of investors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company has built a strong position in Nigeria's financial services sector by making investing accessible, running a disciplined operation and staying close to its investors. Its expanding digital offering and client-focused approach&nbsp;are helping more people take part in the capital market and are contributing to the growth of Nigeria's investment landscape."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CORONATION SECURITIES RECOGNISED AS FASTEST GROWING DIGITAL BROKERAGE PLATFORM IN NIGERIA AT THE GLOBAL BRAND AWARDS 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4743637",
+    "slug": "coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-i-2026",
+    "title": "CORONATION SECURITIES RECOGNISED AS FASTEST GROWING DIGITAL BROKERAGE PLATFORM IN NIGERIA AT THE GLOBAL BRAND AWARDS 2026",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "CORONATION",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/coronation-securities-recognised-as-fastest-growing-digital-brokerage-platform-in-nigeria-at-the-global-brand-awards-2026-302930331.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1994689/Global-Brand-Awards-Logo.jpg?id=OA3060020&p=facebook",
+    "excerpt": "Coronation Securities Limited has been named 'Fastest Growing Digital Brokerage Platform – Nigeria' at the Global Brand Awards 2026, organised...",
+    "lede": "The Global Brand Awards recognise organisations that have shown consistent performance, innovation and clear results in their industries. Coronation Securities Limited was recognised for the progress it has made in digital brokerage. It brings its market expertise and technology together to offer investment products that meet the changing needs of investors.",
+    "body": [
+      "The Global Brand Awards recognise organisations that have shown consistent performance, innovation and clear results in their industries. Coronation Securities Limited was recognised for the progress it has made in digital brokerage. It brings its market expertise and technology together to offer investment products that meet the changing needs of investors.",
+      "The company has built a strong position in Nigeria's financial services sector by making investing accessible, running a disciplined operation and staying close to its investors. Its expanding digital offering and client-focused approach&nbsp;are helping more people take part in the capital market and are contributing to the growth of Nigeria's investment landscape.",
+      "Commenting on the recognition, Jay Reddy, CEO of Global Brands Magazine, said:",
+      "\"Coronation Securities Limited is part of a wider move towards investing that is more accessible and driven by technology. Its progress in digital brokerage shows how innovation can bring more people into the market and give investors in Nigeria a better experience.\"",
+      "Responding to the award, the CEO of Coronation Securities Limited, Mr. Jibola Odedina, stated:",
+      "\"This recognition reflects Coronation Securities Limited's continued commitment to building a digital brokerage experience that investors can trust and access with ease. As the way people invest changes, we remain focused on offering technology-enabled solutions that help clients take part in the capital markets with confidence and build lasting wealth over the long term. Being recognised alongside leading global institutions strengthens our ambition to deliver financial solutions of the highest standard, widen access to investment and support market development in Nigeria.\""
+    ]
+  }
+}

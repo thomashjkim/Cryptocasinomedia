@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026/data.json",
+  "title": "CardVault by Tom Brady to Open First Florida Store in Orlando — CryptoCasinoMedia",
+  "description": "CardVault by Tom Brady, the first national retailer dedicated to sports cards, trading cards and authenticated memorabilia, today announced...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2028179/CardVault_by_Tom_Brady_-_East_Hampton.jpg?id=OA3060511&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CardVault by Tom Brady to Open First Florida Store in Orlando",
+        "description": "CardVault by Tom Brady, the first national retailer dedicated to sports cards, trading cards and authenticated memorabilia, today announced...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2028179/CardVault_by_Tom_Brady_-_East_Hampton.jpg?id=OA3060511&p=facebook",
+          "caption": "CardVault by Tom Brady to Open First Florida Store in Orlando",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The collaboration reunites two of football's most celebrated players, Tom Brady and Charles Woodson, whose friendship dates back to their days as teammates at the University of Michigan. Brady, a seven-time Super Bowl champion and widely regarded as the greatest quarterback of all time, and Woodson, a Super Bowl champion, nine-time Pro Bowler, and the only primarily defensive player to win the Heisman Trophy, share a storied history on and off the field. Now, the former teammates are coming together to bring their passion for sports, collecting and community to fans in two new markets. Both Orlando residents, Woodson and Edwards bring strong local ties to the Florida community.&nbsp; Their involvement also extends to Canton, Ohio, where CardVault will open a store at Hall of Fame Village, the sports and entertainment destination surrounding the Pro Football Hall of Fame. Together, the two locations will bring CardVault's signature retail experience to communities with deep connections to sports and entertainment. \"Charles and I go all the way back to Michigan, and there aren't many people I respect more as a competitor, teammate and friend,\" said Tom Brady, Co-Owner of CardVault by Tom Brady. \"We've both been fortunate to build incredible careers around the game we love, and now we have an opportunity to come together in a new way. CardVault is about bringing fans closer to the sports, athletes and moments that mean something to them. I'm excited to team up with Charles to bring that experience to Orlando and Canton, two cities with a deep passion for sports.\" \"Tom and I have shared a lot of great memories since our Michigan days, and it's exciting to come together again on something we're both passionate about,\" said Charles Woodson. \"Orlando is home for me, and bringing CardVault here with Tom, Jordan, and the CardVault team is an opportunity to create something special for the local community and connect with sports fans visiting from around the world. I'm equally excited to bring CardVault to Canton, a place that celebrates the history of the game and the players who helped shape it.\" Founded by Ed Kane, Chris Costa, Randy Greenstein, Tim Bonito and Scott Heigelmann, CardVault has rapidly expanded its national footprint since Tom Brady joined as a co-owner in February 2025. With a growing presence in premier sports and entertainment destinations nationwide, the company is building toward its vision of more than 100 stores across the country. The Orlando store will be located at 8371 International Dr Unit 90 Orlando, FL 32819 within ICON Park, one of the city's premier entertainment destinations. Both locations will feature CardVault's signature retail experience, offering a curated selection of single cards, sealed boxes, packs and collectibles from leading brands including Topps, Panini, Upper Deck, Pokémon and Fanatics Authentic. Customers can submit cards for professional grading through PSA, Beckett and SGC. The stores will also feature CardVault's signature vault, showcasing a rotating collection of autographed and authenticated memorabilia, including helmets, jerseys, bats and balls.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Florida",
+            "sameAs": "https://en.wikipedia.org/wiki/Florida"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CardVault introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The collaboration reunites two of football's most celebrated players, Tom Brady and Charles Woodson, whose friendship dates back to their days as teammates at the University of Michigan. Brady, a seven-time Super Bowl champion and widely regarded as the greatest quarterback of all time, and Woodson, a Super Bowl champion, nine-time Pro Bowler, and the only primarily defensive player to win the Heisman Trophy, share a storied history on and off the field. Now, the former teammates are coming together to bring their passion for sports, collecting and community to fans in two new markets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Both Orlando residents, Woodson and Edwards bring strong local ties to the Florida community.&nbsp; Their involvement also extends to Canton, Ohio, where CardVault will open a store at Hall of Fame Village, the sports and entertainment destination surrounding the Pro Football Hall of Fame. Together, the two locations will bring CardVault's signature retail experience to communities with deep connections to sports and entertainment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CardVault by Tom Brady to Open First Florida Store in Orlando",
+            "item": "https://cryptocasinomedia.com/press-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3867283",
+    "slug": "cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-2026",
+    "title": "CardVault by Tom Brady to Open First Florida Store in Orlando",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "CardVault",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cardvault-by-tom-brady-to-open-first-florida-store-in-orlando-302930860.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2028179/CardVault_by_Tom_Brady_-_East_Hampton.jpg?id=OA3060511&p=facebook",
+    "excerpt": "CardVault by Tom Brady, the first national retailer dedicated to sports cards, trading cards and authenticated memorabilia, today announced...",
+    "lede": "The collaboration reunites two of football's most celebrated players, Tom Brady and Charles Woodson, whose friendship dates back to their days as teammates at the University of Michigan. Brady, a seven-time Super Bowl champion and widely regarded as the greatest quarterback of all time, and Woodson, a Super Bowl champion, nine-time Pro Bowler, and the only primarily defensive player to win the Heisman Trophy, share a storied history on and off the field. Now, the former teammates are coming together to bring their passion for sports, collecting and community to fans in two new markets.",
+    "body": [
+      "The collaboration reunites two of football's most celebrated players, Tom Brady and Charles Woodson, whose friendship dates back to their days as teammates at the University of Michigan. Brady, a seven-time Super Bowl champion and widely regarded as the greatest quarterback of all time, and Woodson, a Super Bowl champion, nine-time Pro Bowler, and the only primarily defensive player to win the Heisman Trophy, share a storied history on and off the field. Now, the former teammates are coming together to bring their passion for sports, collecting and community to fans in two new markets.",
+      "Both Orlando residents, Woodson and Edwards bring strong local ties to the Florida community.&nbsp; Their involvement also extends to Canton, Ohio, where CardVault will open a store at Hall of Fame Village, the sports and entertainment destination surrounding the Pro Football Hall of Fame. Together, the two locations will bring CardVault's signature retail experience to communities with deep connections to sports and entertainment.",
+      "\"Charles and I go all the way back to Michigan, and there aren't many people I respect more as a competitor, teammate and friend,\" said Tom Brady, Co-Owner of CardVault by Tom Brady. \"We've both been fortunate to build incredible careers around the game we love, and now we have an opportunity to come together in a new way. CardVault is about bringing fans closer to the sports, athletes and moments that mean something to them. I'm excited to team up with Charles to bring that experience to Orlando and Canton, two cities with a deep passion for sports.\"",
+      "\"Tom and I have shared a lot of great memories since our Michigan days, and it's exciting to come together again on something we're both passionate about,\" said Charles Woodson. \"Orlando is home for me, and bringing CardVault here with Tom, Jordan, and the CardVault team is an opportunity to create something special for the local community and connect with sports fans visiting from around the world. I'm equally excited to bring CardVault to Canton, a place that celebrates the history of the game and the players who helped shape it.\"",
+      "Founded by Ed Kane, Chris Costa, Randy Greenstein, Tim Bonito and Scott Heigelmann, CardVault has rapidly expanded its national footprint since Tom Brady joined as a co-owner in February 2025. With a growing presence in premier sports and entertainment destinations nationwide, the company is building toward its vision of more than 100 stores across the country.",
+      "The Orlando store will be located at 8371 International Dr Unit 90 Orlando, FL 32819 within ICON Park, one of the city's premier entertainment destinations. Both locations will feature CardVault's signature retail experience, offering a curated selection of single cards, sealed boxes, packs and collectibles from leading brands including Topps, Panini, Upper Deck, Pokémon and Fanatics Authentic. Customers can submit cards for professional grading through PSA, Beckett and SGC. The stores will also feature CardVault's signature vault, showcasing a rotating collection of autographed and authenticated memorabilia, including helmets, jerseys, bats and balls."
+    ]
+  }
+}

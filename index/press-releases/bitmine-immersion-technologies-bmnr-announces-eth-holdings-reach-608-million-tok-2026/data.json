@@ -1,0 +1,184 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/data.json",
+  "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion — CryptoCasinoMedia",
+  "description": "Bitmine Immersion Technologies announced its corporate Ethereum balance sheet has surpassed 6.08 million tokens, generating tens of millions in annual staking yield.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion",
+        "description": "Bitmine Immersion Technologies announced its corporate Ethereum balance sheet has surpassed 6.08 million tokens, generating tens of millions in annual staking yield.",
+        "datePublished": "2026-11-16T15:30:00Z",
+        "dateModified": "2026-11-16T15:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026.jpg?v=3",
+          "caption": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Press Releases",
+        "genre": "Submitted Press Release",
+        "keywords": "Ethereum, Crypto Mining, Bitmine, ETH Treasury, Proof-of-Stake Yield",
+        "articleBody": "Digital asset mining and immersion technology leader Bitmine Immersion Technologies confirmed today that its verified corporate reserves now hold 6,082,140 ETH tokens. The company noted that the position reflects strategic dollar-cost averaging, low-cost mining operations, and validator node staking compounding throughout fiscal 2026. Bitmine currently operates proprietary liquid-immersion data centers across North America, achieving exceptional energy efficiency and continuous hardware uptime. Management reaffirmed that all held digital assets are stored in multi-signature institutional custody with qualified trust custodians. The corporate treasury yields continuous passive cash flow through staking rewards, funding further data center expansions and next-generation ASIC deployments.",
+        "dateline": "ATLANTA, Nov. 16, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Ethereum",
+            "sameAs": "https://en.wikipedia.org/wiki/Ethereum"
+          },
+          {
+            "@type": "Thing",
+            "name": "Stake",
+            "sameAs": "https://en.wikipedia.org/wiki/Stake.com"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bitmine Immersion Technologies, Inc. introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bitmine Immersion Technologies, Inc. (OTC: BMNR) reported that its aggregate digital asset reserves have expanded to 6.08 million Ethereum tokens, valued at more than $1.4 billion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company noted that the position reflects strategic dollar-cost averaging, low-cost mining operations, and validator node staking compounding throughout fiscal 2026."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion",
+            "item": "https://cryptocasinomedia.com/press-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-239-bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026",
+    "slug": "bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026",
+    "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.08 Million Tokens Valued Over $1.4 Billion",
+    "publishedAt": "2026-11-16T15:30:00Z",
+    "modifiedAt": "2026-11-16T15:30:00Z",
+    "dateline": "ATLANTA, Nov. 16, 2026 /PRNewswire/",
+    "company": "Bitmine Immersion Technologies, Inc.",
+    "sourceName": "PR Newswire / Bitmine Immersion Technologies",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tokens-14-billion-balance-sheet-302940380.html",
+    "primaryCategory": "press-releases",
+    "topics": [
+      "Ethereum",
+      "Crypto Mining",
+      "Bitmine",
+      "ETH Treasury",
+      "Proof-of-Stake Yield"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tok-2026.jpg?v=3",
+    "excerpt": "Bitmine Immersion Technologies announced its corporate Ethereum balance sheet has surpassed 6.08 million tokens, generating tens of millions in annual staking yield.",
+    "lede": "Bitmine Immersion Technologies, Inc. (OTC: BMNR) reported that its aggregate digital asset reserves have expanded to 6.08 million Ethereum tokens, valued at more than $1.4 billion.",
+    "body": [
+      "Digital asset mining and immersion technology leader Bitmine Immersion Technologies confirmed today that its verified corporate reserves now hold 6,082,140 ETH tokens.",
+      "The company noted that the position reflects strategic dollar-cost averaging, low-cost mining operations, and validator node staking compounding throughout fiscal 2026.",
+      "Bitmine currently operates proprietary liquid-immersion data centers across North America, achieving exceptional energy efficiency and continuous hardware uptime.",
+      "Management reaffirmed that all held digital assets are stored in multi-signature institutional custody with qualified trust custodians.",
+      "The corporate treasury yields continuous passive cash flow through staking rewards, funding further data center expansions and next-generation ASIC deployments."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026/data.json",
+  "title": "BETTOR CAPITAL BACKED HEY SEVEN FROM DAY ONE, FUNDING THE GAMING INDUSTRY'S FIRST AI-NATIVE PLAYER DEVELOPMENT PLATFORM — CryptoCasinoMedia",
+  "description": "Hey Seven today announced that Bettor Capital, a leading venture capital firm focused on the real-money online gaming sector, was the company's...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1878077/Hey-Seven-Inc-Logo.jpg?id=OA2772865&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BETTOR CAPITAL BACKED HEY SEVEN FROM DAY ONE, FUNDING THE GAMING INDUSTRY'S FIRST AI-NATIVE PLAYER DEVELOPMENT PLATFORM",
+        "description": "Hey Seven today announced that Bettor Capital, a leading venture capital firm focused on the real-money online gaming sector, was the company's...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1878077/Hey-Seven-Inc-Logo.jpg?id=OA2772865&p=facebook",
+          "caption": "BETTOR CAPITAL BACKED HEY SEVEN FROM DAY ONE, FUNDING THE GAMING INDUSTRY'S FIRST AI-NATIVE PLAYER DEVELOPMENT PLATFORM",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Gaming operators face growing pressure to increase revenue and build more personalized, high-value player relationships with limited staff. Human player development teams can only maintain a limited number of high-touch relationships, while emerging premium players often stay hidden inside legacy segmentation models. Hey Seven enables operators to identify high-potential players earlier, communicate with greater relevance, and deliver host-level attention at scale. \"Bettor Capital understood what we were building before anyone else did,\" said Tal Rubinstein, CEO and Co-Founder of Hey Seven. \"As our first institutional investor, they gave us the conviction and the resources to build a platform that operators can put to work from day one.\" Because Bettor Capital funded the platform's development, operators can invest in proven technology that delivers earlier identification of tomorrow's VIPs, stronger player relationships, and measurable incremental revenue, not in financing product development. \"Player development represents a large opportunity for efficiency gains and optimization, where AI and new technology can make a significant impact,\" said David VanEgmond, Managing Partner of Bettor Capital. \"Hey Seven combines deep operator expertise with purpose-built AI to address a problem every casino and digital gambling platform faces: building stronger relationships with premium players at scale. We backed this team early because we believe they have the experience and vision to define the next generation of player development.\" Bettor Capital invested in Hey Seven based on the founding team's unique combination of tier-one gaming operating experience, enterprise technology expertise, and a shared vision for the future of AI in player development. Together, Bettor Capital and Hey Seven share the conviction that AI will fundamentally transform player development, enabling operators to build deeper relationships, improve productivity, drive measurable incremental revenue, and strengthen long-term player loyalty.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has BETTOR introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gaming operators face growing pressure to increase revenue and build more personalized, high-value player relationships with limited staff. Human player development teams can only maintain a limited number of high-touch relationships, while emerging premium players often stay hidden inside legacy segmentation models. Hey Seven enables operators to identify high-potential players earlier, communicate with greater relevance, and deliver host-level attention at scale."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Bettor Capital understood what we were building before anyone else did,\" said Tal Rubinstein, CEO and Co-Founder of Hey Seven. \"As our first institutional investor, they gave us the conviction and the resources to build a platform that operators can put to work from day one.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BETTOR CAPITAL BACKED HEY SEVEN FROM DAY ONE, FUNDING THE GAMING INDUSTRY'S FIRST AI-NATIVE PLAYER DEVELOPMENT PLATFORM",
+            "item": "https://cryptocasinomedia.com/press-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5329456",
+    "slug": "bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-2026",
+    "title": "BETTOR CAPITAL BACKED HEY SEVEN FROM DAY ONE, FUNDING THE GAMING INDUSTRY'S FIRST AI-NATIVE PLAYER DEVELOPMENT PLATFORM",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "BETTOR",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bettor-capital-backed-hey-seven-from-day-one-funding-the-gaming-industrys-first-ai-native-player-development-platform-302830170.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1878077/Hey-Seven-Inc-Logo.jpg?id=OA2772865&p=facebook",
+    "excerpt": "Hey Seven today announced that Bettor Capital, a leading venture capital firm focused on the real-money online gaming sector, was the company's...",
+    "lede": "Gaming operators face growing pressure to increase revenue and build more personalized, high-value player relationships with limited staff. Human player development teams can only maintain a limited number of high-touch relationships, while emerging premium players often stay hidden inside legacy segmentation models. Hey Seven enables operators to identify high-potential players earlier, communicate with greater relevance, and deliver host-level attention at scale.",
+    "body": [
+      "Gaming operators face growing pressure to increase revenue and build more personalized, high-value player relationships with limited staff. Human player development teams can only maintain a limited number of high-touch relationships, while emerging premium players often stay hidden inside legacy segmentation models. Hey Seven enables operators to identify high-potential players earlier, communicate with greater relevance, and deliver host-level attention at scale.",
+      "\"Bettor Capital understood what we were building before anyone else did,\" said Tal Rubinstein, CEO and Co-Founder of Hey Seven. \"As our first institutional investor, they gave us the conviction and the resources to build a platform that operators can put to work from day one.\"",
+      "Because Bettor Capital funded the platform's development, operators can invest in proven technology that delivers earlier identification of tomorrow's VIPs, stronger player relationships, and measurable incremental revenue, not in financing product development.",
+      "\"Player development represents a large opportunity for efficiency gains and optimization, where AI and new technology can make a significant impact,\" said David VanEgmond, Managing Partner of Bettor Capital. \"Hey Seven combines deep operator expertise with purpose-built AI to address a problem every casino and digital gambling platform faces: building stronger relationships with premium players at scale. We backed this team early because we believe they have the experience and vision to define the next generation of player development.\"",
+      "Bettor Capital invested in Hey Seven based on the founding team's unique combination of tier-one gaming operating experience, enterprise technology expertise, and a shared vision for the future of AI in player development.",
+      "Together, Bettor Capital and Hey Seven share the conviction that AI will fundamentally transform player development, enabling operators to build deeper relationships, improve productivity, drive measurable incremental revenue, and strengthen long-term player loyalty."
+    ]
+  }
+}

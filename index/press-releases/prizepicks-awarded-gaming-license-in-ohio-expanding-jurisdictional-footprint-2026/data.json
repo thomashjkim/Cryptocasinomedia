@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/data.json",
+  "title": "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint — CryptoCasinoMedia",
+  "description": "PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint",
+        "description": "PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator...",
+        "datePublished": "2026-11-19T14:00:00Z",
+        "dateModified": "2026-11-19T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026.jpg?v=3",
+          "caption": "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "ATLANTA, Nov. 18, 2026 /PRNewswire/ -- PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator license by the Ohio Casino Control Commission. PrizePicks will launch its leaderboard-style contest offering in Ohio in the coming months, allowing fans to compete against one another in skill-based daily fantasy sports contests. \"We have been working collaboratively with the Ohio Casino Control Commission for three years to design a fantasy contest that meets the state's high standards,\" said Jason Barclay, PrizePicks' Chief Legal Officer and Head of Public Policy. \"Thank you to the OCCC for their thoughtful analysis and consideration. We are thrilled to give the people in Ohio a fun and responsible way to engage with the sports they love.\" Ohio marks a significant milestone as the 17th licensed jurisdiction to formally ratify that PrizePicks' contests can be offered as games of skill under state fantasy sports laws, underscoring the company's ongoing momentum and commitment to regulatory alignment. This marks the second recent approval from regulators following adjustments to earlier versions of PrizePicks' fantasy contests. The New York State Gaming Commission issued an interactive fantasy sports operating license in October 2025. As PrizePicks continues to expand to new markets, investment in Responsible Use remains a key focus. In 2025, PrizePicks was awarded iCAP accreditation by the National Council on Problem Gambling (NCPG) for its Responsible Gaming practices and efforts, becoming the first and only fantasy sports operator to earn the certification. For more information on responsible gaming, visit www.prizepicks.com/responsible-gaming. About PrizePicksPrizePicks is one of the fastest growing sports entertainment operators in the United States. Founded in Atlanta, PrizePicks was built on the belief that fans everywhere deserve a more social, engaging and rewarding sports experience. Today, PrizePicks is the #1 daily fantasy sports platform with prediction markets and digital collectibles offerings, making it one of the most dynamic sports apps in the country. PrizePicks is committed to consumer protections and responsible use, while delivering the best experience for our fans. Learn more at prizepicks.com.",
+        "dateline": "NEW YORK, Nov. 19, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ATLANTA, Nov. 18, 2026 /PRNewswire/ -- PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator license by the Ohio Casino Control Commission. PrizePicks will launch its leaderboard-style contest offering in Ohio in the coming months, allowing fans to compete against one another in skill-based daily fantasy sports contests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We have been working collaboratively with the Ohio Casino Control Commission for three years to design a fantasy contest that meets the state's high standards,\" said Jason Barclay, PrizePicks' Chief Legal Officer and Head of Public Policy. \"Thank you to the OCCC for their thoughtful analysis and consideration. We are thrilled to give the people in Ohio a fun and responsible way to engage with the sports they love.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint",
+            "item": "https://cryptocasinomedia.com/press-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-250-prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026",
+    "slug": "prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026",
+    "title": "PrizePicks Awarded Gaming License in Ohio, Expanding Jurisdictional Footprint",
+    "publishedAt": "2026-11-19T14:00:00Z",
+    "modifiedAt": "2026-11-19T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 19, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-302944084.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/prizepicks-awarded-gaming-license-in-ohio-expanding-jurisdictional-footprint-2026.jpg?v=3",
+    "excerpt": "PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator...",
+    "lede": "ATLANTA, Nov. 18, 2026 /PRNewswire/ -- PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator license by the Ohio Casino Control Commission. PrizePicks will launch its leaderboard-style contest offering in Ohio in the coming months, allowing fans to compete against one another in skill-based daily fantasy sports contests.",
+    "body": [
+      "ATLANTA, Nov. 18, 2026 /PRNewswire/ -- PrizePicks, a leading sports entertainment company in the United States, announced today that it has been awarded a fantasy contest operator license by the Ohio Casino Control Commission. PrizePicks will launch its leaderboard-style contest offering in Ohio in the coming months, allowing fans to compete against one another in skill-based daily fantasy sports contests.",
+      "\"We have been working collaboratively with the Ohio Casino Control Commission for three years to design a fantasy contest that meets the state's high standards,\" said Jason Barclay, PrizePicks' Chief Legal Officer and Head of Public Policy. \"Thank you to the OCCC for their thoughtful analysis and consideration. We are thrilled to give the people in Ohio a fun and responsible way to engage with the sports they love.\"",
+      "Ohio marks a significant milestone as the 17th licensed jurisdiction to formally ratify that PrizePicks' contests can be offered as games of skill under state fantasy sports laws, underscoring the company's ongoing momentum and commitment to regulatory alignment.",
+      "This marks the second recent approval from regulators following adjustments to earlier versions of PrizePicks' fantasy contests. The New York State Gaming Commission issued an interactive fantasy sports operating license in October 2025.",
+      "As PrizePicks continues to expand to new markets, investment in Responsible Use remains a key focus. In 2025, PrizePicks was awarded iCAP accreditation by the National Council on Problem Gambling (NCPG) for its Responsible Gaming practices and efforts, becoming the first and only fantasy sports operator to earn the certification. For more information on responsible gaming, visit www.prizepicks.com/responsible-gaming.",
+      "About PrizePicksPrizePicks is one of the fastest growing sports entertainment operators in the United States. Founded in Atlanta, PrizePicks was built on the belief that fans everywhere deserve a more social, engaging and rewarding sports experience. Today, PrizePicks is the #1 daily fantasy sports platform with prediction markets and digital collectibles offerings, making it one of the most dynamic sports apps in the country. PrizePicks is committed to consumer protections and responsible use, while delivering the best experience for our fans. Learn more at prizepicks.com."
+    ]
+  }
+}

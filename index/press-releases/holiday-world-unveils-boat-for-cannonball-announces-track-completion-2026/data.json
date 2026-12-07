@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026/data.json",
+  "title": "Holiday World Unveils Boat for Cannonball!, Announces track completion — CryptoCasinoMedia",
+  "description": "The watermelon boat for Holiday World & Splashin' Safari's Cannonball! water roller coaster was unveiled by park officials at the International...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038373/Holiday-World-and-Splashin-Safari-Cannonball.jpg?id=OA3086618",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Holiday World Unveils Boat for Cannonball!, Announces track completion",
+        "description": "The watermelon boat for Holiday World & Splashin' Safari's Cannonball! water roller coaster was unveiled by park officials at the International...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038373/Holiday-World-and-Splashin-Safari-Cannonball.jpg?id=OA3086618",
+          "caption": "Holiday World Unveils Boat for Cannonball!, Announces track completion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "\"Cannonball! water roller coaster is a perfect ride for families,\" says Leah Koch-Blumhardt, Director of Communications and Fourth-Generation Owner. \"We've been investing aggressively to make Holiday World & Splashin' Safari the premier destination for families. We deliver amazing value every day with Free Unlimited Soft Drinks, Sunscreen, and Parking, and now we're adding a seventh coaster to our outstanding lineup.\" Holiday World & Splashin' Safari, located in Santa Claus, Indiana, includes Holiday World theme park, Splashin' Safari water park, and Santa's Cottages resort. Founded in 1946 as Santa Claus Land, the parks have become famous for value, offering Free Unlimited Soft Drinks, Parking, and Sunscreen to all Guests. Holiday World & Splashin' Safari were recently recognized for customer service by Forbes, and Splashin' Safari was named the top water park in the world. Cannonball! water roller coaster is a hybrid roller coaster and water ride. It will be the first ride of its kind in the Midwest and features the tallest drop and fastest maximum speed of any water roller coaster in the country. The ride is themed to a Fourth of July community pool party, with seven unique themed boats: \"Today is a dream come true,\" adds Koch-Blumhardt. \"In a family business, things are a little more personal, and developing rides takes time. Seeing the boat in-person and having the track installation complete makes this ride real and brings us one step closer to our Guests enjoying Cannonball!\" Cannonball! water roller coaster will open in May of 2027. Free Pre-K Passes&nbsp;for children born between July 1, 2021, and November 1, 2023 are available now, and 2027 Season Passes are on sale. Platinum Season Passholders are eligible for Early Entry to ride Cannonball! water roller coaster every day, weather permitting, in June and July. Holiday World's location in Santa Claus, Indiana—just a few hours from cities like Indianapolis, Louisville, Cincinnati, St. Louis, Nashville, and Columbus—makes it an accessible and worthwhile destination for families and thrill-seekers alike. Holiday World is a popular multi-day getaway destination for residents of Kansas City, Atlanta, and Chicago.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Holiday World introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Cannonball! water roller coaster is a perfect ride for families,\" says Leah Koch-Blumhardt, Director of Communications and Fourth-Generation Owner. \"We've been investing aggressively to make Holiday World & Splashin' Safari the premier destination for families. We deliver amazing value every day with Free Unlimited Soft Drinks, Sunscreen, and Parking, and now we're adding a seventh coaster to our outstanding lineup.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Holiday World & Splashin' Safari, located in Santa Claus, Indiana, includes Holiday World theme park, Splashin' Safari water park, and Santa's Cottages resort. Founded in 1946 as Santa Claus Land, the parks have become famous for value, offering Free Unlimited Soft Drinks, Parking, and Sunscreen to all Guests. Holiday World & Splashin' Safari were recently recognized for customer service by Forbes, and Splashin' Safari was named the top water park in the world."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Holiday World Unveils Boat for Cannonball!, Announces track completion",
+            "item": "https://cryptocasinomedia.com/press-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2517315",
+    "slug": "holiday-world-unveils-boat-for-cannonball-announces-track-completion-2026",
+    "title": "Holiday World Unveils Boat for Cannonball!, Announces track completion",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Holiday World",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/holiday-world-unveils-boat-for-cannonball-announces-track-completion-302943765.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038373/Holiday-World-and-Splashin-Safari-Cannonball.jpg?id=OA3086618",
+    "excerpt": "The watermelon boat for Holiday World & Splashin' Safari's Cannonball! water roller coaster was unveiled by park officials at the International...",
+    "lede": "\"Cannonball! water roller coaster is a perfect ride for families,\" says Leah Koch-Blumhardt, Director of Communications and Fourth-Generation Owner. \"We've been investing aggressively to make Holiday World & Splashin' Safari the premier destination for families. We deliver amazing value every day with Free Unlimited Soft Drinks, Sunscreen, and Parking, and now we're adding a seventh coaster to our outstanding lineup.\"",
+    "body": [
+      "\"Cannonball! water roller coaster is a perfect ride for families,\" says Leah Koch-Blumhardt, Director of Communications and Fourth-Generation Owner. \"We've been investing aggressively to make Holiday World & Splashin' Safari the premier destination for families. We deliver amazing value every day with Free Unlimited Soft Drinks, Sunscreen, and Parking, and now we're adding a seventh coaster to our outstanding lineup.\"",
+      "Holiday World & Splashin' Safari, located in Santa Claus, Indiana, includes Holiday World theme park, Splashin' Safari water park, and Santa's Cottages resort. Founded in 1946 as Santa Claus Land, the parks have become famous for value, offering Free Unlimited Soft Drinks, Parking, and Sunscreen to all Guests. Holiday World & Splashin' Safari were recently recognized for customer service by Forbes, and Splashin' Safari was named the top water park in the world.",
+      "Cannonball! water roller coaster is a hybrid roller coaster and water ride. It will be the first ride of its kind in the Midwest and features the tallest drop and fastest maximum speed of any water roller coaster in the country. The ride is themed to a Fourth of July community pool party, with seven unique themed boats:",
+      "\"Today is a dream come true,\" adds Koch-Blumhardt. \"In a family business, things are a little more personal, and developing rides takes time. Seeing the boat in-person and having the track installation complete makes this ride real and brings us one step closer to our Guests enjoying Cannonball!\"",
+      "Cannonball! water roller coaster will open in May of 2027. Free Pre-K Passes&nbsp;for children born between July 1, 2021, and November 1, 2023 are available now, and 2027 Season Passes are on sale. Platinum Season Passholders are eligible for Early Entry to ride Cannonball! water roller coaster every day, weather permitting, in June and July.",
+      "Holiday World's location in Santa Claus, Indiana—just a few hours from cities like Indianapolis, Louisville, Cincinnati, St. Louis, Nashville, and Columbus—makes it an accessible and worthwhile destination for families and thrill-seekers alike. Holiday World is a popular multi-day getaway destination for residents of Kansas City, Atlanta, and Chicago."
+    ]
+  }
+}

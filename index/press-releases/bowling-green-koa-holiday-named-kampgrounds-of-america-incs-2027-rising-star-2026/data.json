@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026/data.json",
+  "title": "Bowling Green KOA Holiday Named Kampgrounds of America, Inc.'s 2027 Rising Star — CryptoCasinoMedia",
+  "description": "Kampgrounds of America, Inc. (KOA), the leader in outdoor hospitality, has named Bowling Green KOA Holiday, owned and operated by Adam Kuzma...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041199/KOA-recognize-Bowling-Green-KOA-Holiday.jpg?id=OA3095616&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bowling Green KOA Holiday Named Kampgrounds of America, Inc.'s 2027 Rising Star",
+        "description": "Kampgrounds of America, Inc. (KOA), the leader in outdoor hospitality, has named Bowling Green KOA Holiday, owned and operated by Adam Kuzma...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041199/KOA-recognize-Bowling-Green-KOA-Holiday.jpg?id=OA3095616&p=facebook",
+          "caption": "Bowling Green KOA Holiday Named Kampgrounds of America, Inc.'s 2027 Rising Star",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Since purchasing the 26-acre property between Nashville and Louisville in 2021, Kuzma and Kranz have transformed it through extensive infrastructure improvements, upgraded accommodations and new recreational amenities. \"Adam and Christian represent the entrepreneurial spirit and commitment to hospitality that our Rising Star Award celebrates,\" said Toby O'Rourke, president and CEO of Kampgrounds of America, Inc. \"In just a few years, they've made significant investments in their campground, introduced new ways for families to enjoy the outdoors and built meaningful connections within their community. Their dedication to their guests, employees and the future of their campground is a wonderful example of what makes the KOA system so special.\" With backgrounds in healthcare and real estate investment, neither Kuzma nor Kranz had operated a campground before. What began as an unexpected business opportunity quickly became a shared commitment to creating a place where guests could connect with the outdoors and one another. The partners began with the campground's electrical and plumbing systems, then turned to guest-facing improvements guided by camper feedback. Recurring comments from guests led them to completely rebuild the pool and remodel the bathhouses. They also renovated the office and store, improved roads and RV sites, and added stone fire pits, a jumping pillow, gem-mining station, playground, volleyball court and pickleball court. Guests frequently praise the property's cleanliness, amenities and welcoming staff, earning it a five-star camper rating on KOA.com. \"When we took over, we saw a lot of potential, but we also knew there was a lot of work to be done,\" said Christian Kranz, co-owner of Bowling Green KOA Holiday. \"We started with the basics, making sure everything was safe and worked the way it should, and then focused on creating a place where families would genuinely want to spend time. Seeing longtime campers come back and recognize how much work we've put into the campground has been incredibly rewarding.\" Through four rounds of KOA's Royalty Incentive Program, the partners have added three accommodations and renovated 21 RV sites. The campground now offers traditional RV sites, KOA Patio® Sites, Camping Cabins, Deluxe Cabins and Covered Wagons overlooking the water.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bowling introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Since purchasing the 26-acre property between Nashville and Louisville in 2021, Kuzma and Kranz have transformed it through extensive infrastructure improvements, upgraded accommodations and new recreational amenities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Adam and Christian represent the entrepreneurial spirit and commitment to hospitality that our Rising Star Award celebrates,\" said Toby O'Rourke, president and CEO of Kampgrounds of America, Inc. \"In just a few years, they've made significant investments in their campground, introduced new ways for families to enjoy the outdoors and built meaningful connections within their community. Their dedication to their guests, employees and the future of their campground is a wonderful example of what makes the KOA system so special.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bowling Green KOA Holiday Named Kampgrounds of America, Inc.'s 2027 Rising Star",
+            "item": "https://cryptocasinomedia.com/press-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6401051",
+    "slug": "bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-2026",
+    "title": "Bowling Green KOA Holiday Named Kampgrounds of America, Inc.'s 2027 Rising Star",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bowling",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bowling-green-koa-holiday-named-kampgrounds-of-america-incs-2027-rising-star-302947940.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041199/KOA-recognize-Bowling-Green-KOA-Holiday.jpg?id=OA3095616&p=facebook",
+    "excerpt": "Kampgrounds of America, Inc. (KOA), the leader in outdoor hospitality, has named Bowling Green KOA Holiday, owned and operated by Adam Kuzma...",
+    "lede": "Since purchasing the 26-acre property between Nashville and Louisville in 2021, Kuzma and Kranz have transformed it through extensive infrastructure improvements, upgraded accommodations and new recreational amenities.",
+    "body": [
+      "Since purchasing the 26-acre property between Nashville and Louisville in 2021, Kuzma and Kranz have transformed it through extensive infrastructure improvements, upgraded accommodations and new recreational amenities.",
+      "\"Adam and Christian represent the entrepreneurial spirit and commitment to hospitality that our Rising Star Award celebrates,\" said Toby O'Rourke, president and CEO of Kampgrounds of America, Inc. \"In just a few years, they've made significant investments in their campground, introduced new ways for families to enjoy the outdoors and built meaningful connections within their community. Their dedication to their guests, employees and the future of their campground is a wonderful example of what makes the KOA system so special.\"",
+      "With backgrounds in healthcare and real estate investment, neither Kuzma nor Kranz had operated a campground before. What began as an unexpected business opportunity quickly became a shared commitment to creating a place where guests could connect with the outdoors and one another.",
+      "The partners began with the campground's electrical and plumbing systems, then turned to guest-facing improvements guided by camper feedback. Recurring comments from guests led them to completely rebuild the pool and remodel the bathhouses. They also renovated the office and store, improved roads and RV sites, and added stone fire pits, a jumping pillow, gem-mining station, playground, volleyball court and pickleball court. Guests frequently praise the property's cleanliness, amenities and welcoming staff, earning it a five-star camper rating on KOA.com.",
+      "\"When we took over, we saw a lot of potential, but we also knew there was a lot of work to be done,\" said Christian Kranz, co-owner of Bowling Green KOA Holiday. \"We started with the basics, making sure everything was safe and worked the way it should, and then focused on creating a place where families would genuinely want to spend time. Seeing longtime campers come back and recognize how much work we've put into the campground has been incredibly rewarding.\"",
+      "Through four rounds of KOA's Royalty Incentive Program, the partners have added three accommodations and renovated 21 RV sites. The campground now offers traditional RV sites, KOA Patio® Sites, Camping Cabins, Deluxe Cabins and Covered Wagons overlooking the water."
+    ]
+  }
+}

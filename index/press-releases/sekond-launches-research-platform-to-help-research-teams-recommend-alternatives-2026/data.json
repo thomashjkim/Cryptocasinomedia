@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026/data.json",
+  "title": "Sekond Launches Research Platform to Help Research Teams Recommend Alternatives With Confidence — CryptoCasinoMedia",
+  "description": "Sekond, an independent alternative investments intelligence platform for RIA research and wealth management teams, today launched its Research...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2032185/image1.jpg?id=OA3070724&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sekond Launches Research Platform to Help Research Teams Recommend Alternatives With Confidence",
+        "description": "Sekond, an independent alternative investments intelligence platform for RIA research and wealth management teams, today launched its Research...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2032185/image1.jpg?id=OA3070724&p=facebook",
+          "caption": "Sekond Launches Research Platform to Help Research Teams Recommend Alternatives With Confidence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Over the past decade, semi-liquid funds investing in private credit, real estate, private equity and infrastructure have become one of the main ways wealth advisors bring alternatives to their clients. As the market grows, so does the work on both sides of the firm. Research teams must evaluate a crowded field of complex funds, monitor funds after they're approved, and educate advisors and clients about these products. However, most of the information available to research teams comes from the manager's own marketing materials or raw SEC filings. This process puts a burden on the research team to collect information when building an independent view on a fund. It's a structural barrier that hampers adoption and usage of alternatives among advisors and clients. Sekond's Research Platform resolves this bottleneck by bringing the industry's most comprehensive semi-liquid dataset with verified insights directly to the research team. The platform fits seamlessly into the modern workflow of the research team, helping them explore available products, build watchlists, and create product shelf lists. Research teams have access to hundreds of metrics on demand to build custom views that update automatically with real-time information. One-click exports into Excel and an MCP server make Sekond's Research Platform the perfect data layer for modern AI analysis. \"Research teams put hours of serious work into deciding which semi-liquid funds their firm offers. Where firms need the most help is understanding when and how these funds should make their way into clients' portfolios,\" said Rasmus Goksor, Founder and CEO of Sekond. \"Our Research Platform empowers research teams to make trusted, informed recommendations about these funds and educate advisors. When a client asks specific questions about returns, investment and origination strategy, or risk of a fund, research teams can support advisors with a clear answer that's backed by data.\" Sekond's intelligence platform was built specifically to address the challenges of research and advisory work of bringing alternative investments to more clients. It tracks more than 500 semi-liquid funds and their underlying holdings for the following: Sekond will attend the RIA Edge Private Markets Conference, November 9-11, 2026, at the Four Seasons in Austin, Texas. To inquire about Advisor Enablement and the Sekond alternatives intelligence platform, email [email protected]. Sekond is a technology platform focused on improving transparency in and access to alternative investments. The company provides independent data and analysis that help research teams and advisors better understand how funds operate and generate returns over time. Headquartered in Boston, Sekond combines private markets expertise with advanced analytics to give the wealth market clearer insight into alternative investments.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Sekond introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Over the past decade, semi-liquid funds investing in private credit, real estate, private equity and infrastructure have become one of the main ways wealth advisors bring alternatives to their clients. As the market grows, so does the work on both sides of the firm. Research teams must evaluate a crowded field of complex funds, monitor funds after they're approved, and educate advisors and clients about these products. However, most of the information available to research teams comes from the manager's own marketing materials or raw SEC filings. This process puts a burden on the research team to collect information when building an independent view on a fund. It's a structural barrier that hampers adoption and usage of alternatives among advisors and clients."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sekond's Research Platform resolves this bottleneck by bringing the industry's most comprehensive semi-liquid dataset with verified insights directly to the research team. The platform fits seamlessly into the modern workflow of the research team, helping them explore available products, build watchlists, and create product shelf lists. Research teams have access to hundreds of metrics on demand to build custom views that update automatically with real-time information. One-click exports into Excel and an MCP server make Sekond's Research Platform the perfect data layer for modern AI analysis."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sekond Launches Research Platform to Help Research Teams Recommend Alternatives With Confidence",
+            "item": "https://cryptocasinomedia.com/press-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9798391",
+    "slug": "sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-2026",
+    "title": "Sekond Launches Research Platform to Help Research Teams Recommend Alternatives With Confidence",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Sekond",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/sekond-launches-research-platform-to-help-research-teams-recommend-alternatives-with-confidence-302935982.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2032185/image1.jpg?id=OA3070724&p=facebook",
+    "excerpt": "Sekond, an independent alternative investments intelligence platform for RIA research and wealth management teams, today launched its Research...",
+    "lede": "Over the past decade, semi-liquid funds investing in private credit, real estate, private equity and infrastructure have become one of the main ways wealth advisors bring alternatives to their clients. As the market grows, so does the work on both sides of the firm. Research teams must evaluate a crowded field of complex funds, monitor funds after they're approved, and educate advisors and clients about these products. However, most of the information available to research teams comes from the manager's own marketing materials or raw SEC filings. This process puts a burden on the research team to collect information when building an independent view on a fund. It's a structural barrier that hampers adoption and usage of alternatives among advisors and clients.",
+    "body": [
+      "Over the past decade, semi-liquid funds investing in private credit, real estate, private equity and infrastructure have become one of the main ways wealth advisors bring alternatives to their clients. As the market grows, so does the work on both sides of the firm. Research teams must evaluate a crowded field of complex funds, monitor funds after they're approved, and educate advisors and clients about these products. However, most of the information available to research teams comes from the manager's own marketing materials or raw SEC filings. This process puts a burden on the research team to collect information when building an independent view on a fund. It's a structural barrier that hampers adoption and usage of alternatives among advisors and clients.",
+      "Sekond's Research Platform resolves this bottleneck by bringing the industry's most comprehensive semi-liquid dataset with verified insights directly to the research team. The platform fits seamlessly into the modern workflow of the research team, helping them explore available products, build watchlists, and create product shelf lists. Research teams have access to hundreds of metrics on demand to build custom views that update automatically with real-time information. One-click exports into Excel and an MCP server make Sekond's Research Platform the perfect data layer for modern AI analysis.",
+      "\"Research teams put hours of serious work into deciding which semi-liquid funds their firm offers. Where firms need the most help is understanding when and how these funds should make their way into clients' portfolios,\" said Rasmus Goksor, Founder and CEO of Sekond. \"Our Research Platform empowers research teams to make trusted, informed recommendations about these funds and educate advisors. When a client asks specific questions about returns, investment and origination strategy, or risk of a fund, research teams can support advisors with a clear answer that's backed by data.\"",
+      "Sekond's intelligence platform was built specifically to address the challenges of research and advisory work of bringing alternative investments to more clients. It tracks more than 500 semi-liquid funds and their underlying holdings for the following:",
+      "Sekond will attend the RIA Edge Private Markets Conference, November 9-11, 2026, at the Four Seasons in Austin, Texas. To inquire about Advisor Enablement and the Sekond alternatives intelligence platform, email [email protected].",
+      "Sekond is a technology platform focused on improving transparency in and access to alternative investments. The company provides independent data and analysis that help research teams and advisors better understand how funds operate and generate returns over time. Headquartered in Boston, Sekond combines private markets expertise with advanced analytics to give the wealth market clearer insight into alternative investments."
+    ]
+  }
+}

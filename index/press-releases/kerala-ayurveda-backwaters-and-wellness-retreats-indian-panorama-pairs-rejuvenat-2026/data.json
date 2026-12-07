@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026/data.json",
+  "title": "Kerala Ayurveda, Backwaters and Wellness Retreats - Indian Panorama Pairs Rejuvenating Stays with Backwater and Spice Garden Experiences — CryptoCasinoMedia",
+  "description": "Indian Panorama introduces a collection of Kerala journeys that combine traditional Ayurveda, tranquil backwaters and immersive spice garden...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2026243/Indian-Panorama.jpg?id=OA3054534&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Kerala Ayurveda, Backwaters and Wellness Retreats - Indian Panorama Pairs Rejuvenating Stays with Backwater and Spice Garden Experiences",
+        "description": "Indian Panorama introduces a collection of Kerala journeys that combine traditional Ayurveda, tranquil backwaters and immersive spice garden...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2026243/Indian-Panorama.jpg?id=OA3054534&p=facebook",
+          "caption": "Kerala Ayurveda, Backwaters and Wellness Retreats - Indian Panorama Pairs Rejuvenating Stays with Backwater and Spice Garden Experiences",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Kerala's longstanding association with Ayurveda lies at the heart of these journeys. Carefully selected wellness retreats offer personalised Ayurvedic consultations, traditional therapies, yoga and meditation, allowing guests to unwind and rejuvenate amid lush greenery and tropical landscapes. Beyond wellness, the journeys explore the serene backwaters of Alleppey and Kumarakom. Cruises along winding canals, past paddy fields and picturesque villages, provide glimpses of everyday life along Kerala's waterways. Sunrise and sunset lend particular charm to these peaceful surroundings. The itineraries also extend to the highlands of Munnar&nbsp;and Thekkady, renowned for their spice-growing traditions. Visits to spice plantations introduce travellers to the cultivation of pepper, cardamom, cloves and cinnamon, revealing how these commodities have shaped Kerala's cuisine, historic trade connections and traditional wellness practices. Mr Pandian Kumaravel, Managing Director of Indian Panorama, said, \"Kerala offers a beautiful blend of wellness, nature and tradition, making it an ideal destination for travellers looking to unwind while discovering something meaningful. Through these curated journeys, we want our guests to experience the best of Kerala, from the rejuvenating traditions of Ayurveda and the tranquillity of its backwaters to the rich aromas and stories of its spice gardens. Our aim is to create thoughtfully planned holidays that allow travellers to relax, explore and connect with the destination at their own pace.\" The itineraries cater to varied interests and schedules, from dedicated wellness retreats to extended journeys combining Ayurveda, backwater cruises and hill-country exploration. Indian Panorama coordinates accommodation, ground transport, wellness experiences and guided excursions into cohesive itineraries tailored to individual requirements. Through these journeys, Indian Panorama continues to showcase India with thoughtfully curated experiences that bring together regional traditions, natural landscapes and authentic local encounters, offering a rewarding balance of relaxation, discovery and rejuvenation.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Kerala introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kerala's longstanding association with Ayurveda lies at the heart of these journeys. Carefully selected wellness retreats offer personalised Ayurvedic consultations, traditional therapies, yoga and meditation, allowing guests to unwind and rejuvenate amid lush greenery and tropical landscapes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Beyond wellness, the journeys explore the serene backwaters of Alleppey and Kumarakom. Cruises along winding canals, past paddy fields and picturesque villages, provide glimpses of everyday life along Kerala's waterways. Sunrise and sunset lend particular charm to these peaceful surroundings."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Kerala Ayurveda, Backwaters and Wellness Retreats - Indian Panorama Pairs Rejuvenating Stays with Backwater and Spice Garden Experiences",
+            "item": "https://cryptocasinomedia.com/press-releases/kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8664469",
+    "slug": "kerala-ayurveda-backwaters-and-wellness-retreats-indian-panorama-pairs-rejuvenat-2026",
+    "title": "Kerala Ayurveda, Backwaters and Wellness Retreats - Indian Panorama Pairs Rejuvenating Stays with Backwater and Spice Garden Experiences",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Kerala",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kerala-ayurveda-backwaters-and-wellness-retreats---indian-panorama-pairs-rejuvenating-stays-with-backwater-and-spice-garden-experiences-302927712.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2026243/Indian-Panorama.jpg?id=OA3054534&p=facebook",
+    "excerpt": "Indian Panorama introduces a collection of Kerala journeys that combine traditional Ayurveda, tranquil backwaters and immersive spice garden...",
+    "lede": "Kerala's longstanding association with Ayurveda lies at the heart of these journeys. Carefully selected wellness retreats offer personalised Ayurvedic consultations, traditional therapies, yoga and meditation, allowing guests to unwind and rejuvenate amid lush greenery and tropical landscapes.",
+    "body": [
+      "Kerala's longstanding association with Ayurveda lies at the heart of these journeys. Carefully selected wellness retreats offer personalised Ayurvedic consultations, traditional therapies, yoga and meditation, allowing guests to unwind and rejuvenate amid lush greenery and tropical landscapes.",
+      "Beyond wellness, the journeys explore the serene backwaters of Alleppey and Kumarakom. Cruises along winding canals, past paddy fields and picturesque villages, provide glimpses of everyday life along Kerala's waterways. Sunrise and sunset lend particular charm to these peaceful surroundings.",
+      "The itineraries also extend to the highlands of Munnar&nbsp;and Thekkady, renowned for their spice-growing traditions. Visits to spice plantations introduce travellers to the cultivation of pepper, cardamom, cloves and cinnamon, revealing how these commodities have shaped Kerala's cuisine, historic trade connections and traditional wellness practices.",
+      "Mr Pandian Kumaravel, Managing Director of Indian Panorama, said, \"Kerala offers a beautiful blend of wellness, nature and tradition, making it an ideal destination for travellers looking to unwind while discovering something meaningful. Through these curated journeys, we want our guests to experience the best of Kerala, from the rejuvenating traditions of Ayurveda and the tranquillity of its backwaters to the rich aromas and stories of its spice gardens. Our aim is to create thoughtfully planned holidays that allow travellers to relax, explore and connect with the destination at their own pace.\"",
+      "The itineraries cater to varied interests and schedules, from dedicated wellness retreats to extended journeys combining Ayurveda, backwater cruises and hill-country exploration. Indian Panorama coordinates accommodation, ground transport, wellness experiences and guided excursions into cohesive itineraries tailored to individual requirements.",
+      "Through these journeys, Indian Panorama continues to showcase India with thoughtfully curated experiences that bring together regional traditions, natural landscapes and authentic local encounters, offering a rewarding balance of relaxation, discovery and rejuvenation."
+    ]
+  }
+}

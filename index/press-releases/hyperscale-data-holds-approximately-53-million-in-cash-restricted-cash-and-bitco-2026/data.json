@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026/data.json",
+  "title": "Hyperscale Data Holds Approximately $53 Million in Cash, Restricted Cash and Bitcoin, Representing Nearly 200% of Recent Market Capitalization — CryptoCasinoMedia",
+  "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2930199&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hyperscale Data Holds Approximately $53 Million in Cash, Restricted Cash and Bitcoin, Representing Nearly 200% of Recent Market Capitalization",
+        "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2930199&p=facebook",
+          "caption": "Hyperscale Data Holds Approximately $53 Million in Cash, Restricted Cash and Bitcoin, Representing Nearly 200% of Recent Market Capitalization",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "As of September 3, 2026, the Company's combined cash, restricted cash and Bitcoin holdings totaled approximately $53 million, based on a Bitcoin price of approximately $81,500, representing nearly 200% of the Company's equity market capitalization as of that date. Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data, stated, \"Hyperscale Data currently holds approximately $36 million in cash and restricted cash and approximately 215 Bitcoin, with an estimated market value of approximately $18 million. Together, these assets total approximately $53 million, equal to nearly twice the Company's recent equity market capitalization. \"We sold a portion of our Bitcoin and deployed the proceeds to support the continued buildout of our Michigan AI data center as we prepare to perform under our master services agreement (the 'MSA') with a California-based neocloud provider. The MSA provides for the deployment of 20 megawatts, has an initial term of 10 years and includes two five-year extension options that may be exercised by the customer. If the customer exercises both extension options, the MSA is expected to generate in excess of $1.2 billion in revenue over the maximum 20-year term. \"This was a deliberate capital-allocation decision. We believe investing in the infrastructure necessary to perform under the MSA has the potential to create substantially greater long-term value for the Company and our stockholders. Even after deploying capital toward the Michigan facility, the value of our cash, restricted cash and remaining Bitcoin substantially exceeds our recent equity market capitalization. Although this comparison does not reflect our liabilities or the restrictions applicable to certain cash balances, we believe it provides meaningful context regarding the Company's current market valuation and underlying assets. In my view, the market is not presently reflecting the underlying value of the Company.\" The Company notes that the market value of Bitcoin and the market capitalization of Hyperscale Data fluctuate continuously. Restricted cash is subject to applicable restrictions on its use. The comparison in this release is intended to highlight the relationship between these specific assets and the Company's recent equity market capitalization and should not be interpreted as a calculation of net cash, enterprise value, liquidation value or amounts available for distribution to stockholders. Through its wholly owned subsidiary Sentinum, Inc., Hyperscale Data owns and operates a data center that offers colocation and hosting services for the emerging AI ecosystems and other industries. Hyperscale Data's other wholly owned subsidiary, Ault Capital Group, Inc. (\"ACG\"), is a hybrid private equity firm and operating company that acquires, finances, builds and actively manages businesses across financial services, digital assets, industrial services, hospitality, defense technologies and other sectors.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hyperscale introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of September 3, 2026, the Company's combined cash, restricted cash and Bitcoin holdings totaled approximately $53 million, based on a Bitcoin price of approximately $81,500, representing nearly 200% of the Company's equity market capitalization as of that date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data, stated, \"Hyperscale Data currently holds approximately $36 million in cash and restricted cash and approximately 215 Bitcoin, with an estimated market value of approximately $18 million. Together, these assets total approximately $53 million, equal to nearly twice the Company's recent equity market capitalization."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hyperscale Data Holds Approximately $53 Million in Cash, Restricted Cash and Bitcoin, Representing Nearly 200% of Recent Market Capitalization",
+            "item": "https://cryptocasinomedia.com/press-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7649574",
+    "slug": "hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitco-2026",
+    "title": "Hyperscale Data Holds Approximately $53 Million in Cash, Restricted Cash and Bitcoin, Representing Nearly 200% of Recent Market Capitalization",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hyperscale",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hyperscale-data-holds-approximately-53-million-in-cash-restricted-cash-and-bitcoin-representing-nearly-200-of-recent-market-capitalization-302869832.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2930199&p=facebook",
+    "excerpt": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+    "lede": "As of September 3, 2026, the Company's combined cash, restricted cash and Bitcoin holdings totaled approximately $53 million, based on a Bitcoin price of approximately $81,500, representing nearly 200% of the Company's equity market capitalization as of that date.",
+    "body": [
+      "As of September 3, 2026, the Company's combined cash, restricted cash and Bitcoin holdings totaled approximately $53 million, based on a Bitcoin price of approximately $81,500, representing nearly 200% of the Company's equity market capitalization as of that date.",
+      "Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data, stated, \"Hyperscale Data currently holds approximately $36 million in cash and restricted cash and approximately 215 Bitcoin, with an estimated market value of approximately $18 million. Together, these assets total approximately $53 million, equal to nearly twice the Company's recent equity market capitalization.",
+      "\"We sold a portion of our Bitcoin and deployed the proceeds to support the continued buildout of our Michigan AI data center as we prepare to perform under our master services agreement (the 'MSA') with a California-based neocloud provider. The MSA provides for the deployment of 20 megawatts, has an initial term of 10 years and includes two five-year extension options that may be exercised by the customer. If the customer exercises both extension options, the MSA is expected to generate in excess of $1.2 billion in revenue over the maximum 20-year term.",
+      "\"This was a deliberate capital-allocation decision. We believe investing in the infrastructure necessary to perform under the MSA has the potential to create substantially greater long-term value for the Company and our stockholders. Even after deploying capital toward the Michigan facility, the value of our cash, restricted cash and remaining Bitcoin substantially exceeds our recent equity market capitalization. Although this comparison does not reflect our liabilities or the restrictions applicable to certain cash balances, we believe it provides meaningful context regarding the Company's current market valuation and underlying assets. In my view, the market is not presently reflecting the underlying value of the Company.\"",
+      "The Company notes that the market value of Bitcoin and the market capitalization of Hyperscale Data fluctuate continuously. Restricted cash is subject to applicable restrictions on its use. The comparison in this release is intended to highlight the relationship between these specific assets and the Company's recent equity market capitalization and should not be interpreted as a calculation of net cash, enterprise value, liquidation value or amounts available for distribution to stockholders.",
+      "Through its wholly owned subsidiary Sentinum, Inc., Hyperscale Data owns and operates a data center that offers colocation and hosting services for the emerging AI ecosystems and other industries. Hyperscale Data's other wholly owned subsidiary, Ault Capital Group, Inc. (\"ACG\"), is a hybrid private equity firm and operating company that acquires, finances, builds and actively manages businesses across financial services, digital assets, industrial services, hospitality, defense technologies and other sectors."
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "url": "https://cryptocasinomedia.com/guides/regulation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/guides/regulation-2026/data.json",
+  "title": "The 2026 Crypto Casino Regulatory Guide — CryptoCasinoMedia",
+  "description": "A comprehensive B2B guide covering Curacao LOK, EU MiCA impact, and emerging LatAm regulatory frameworks.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/guides/regulation-2026/#webpage",
+        "url": "https://cryptocasinomedia.com/guides/regulation-2026/",
+        "name": "The 2026 Crypto Casino Regulatory Guide — CryptoCasinoMedia",
+        "description": "A comprehensive B2B guide covering Curacao LOK, EU MiCA impact, and emerging LatAm regulatory frameworks.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "The 2026 Crypto Casino Regulatory Guide",
+        "description": "A comprehensive B2B guide covering Curacao LOK, EU MiCA impact, and emerging LatAm regulatory frameworks.",
+        "url": "https://cryptocasinomedia.com/guides/regulation-2026/",
+        "datePublished": "2026-05-01",
+        "author": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia",
+          "url": "https://cryptocasinomedia.com/"
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://cryptocasinomedia.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://cryptocasinomedia.com/guides/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "The 2026 Crypto Casino Regulatory Guide",
+              "item": "https://cryptocasinomedia.com/guides/regulation-2026/"
+            }
+          ]
+        },
+        "mainEntityOfPage": "https://cryptocasinomedia.com/guides/regulation-2026/#webpage"
+      }
+    ]
+  }
+}

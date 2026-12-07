@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026/data.json",
+  "title": "ACR Poker Launches $20M GTD Online Super Series Alongside Quattro Day 2 and WSOP Paradise Satellite Action — CryptoCasinoMedia",
+  "description": "ACR Poker has kicked off its flagship $20 Million GTD Online Super Series (OSS), featuring dual $1 Million GTD Mystery Bounty tournaments, Quattro Day 2 flights, and direct crypto satellite qualifiers for WSOP Paradise.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Launches $20M GTD Online Super Series Alongside Quattro Day 2 and WSOP Paradise Satellite Action",
+        "description": "ACR Poker has kicked off its flagship $20 Million GTD Online Super Series (OSS), featuring dual $1 Million GTD Mystery Bounty tournaments, Quattro Day 2 flights, and direct crypto satellite qualifiers for WSOP Paradise.",
+        "datePublished": "2026-11-06T13:42:00Z",
+        "dateModified": "2026-11-06T13:42:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026.jpg?v=3",
+          "caption": "ACR Poker Launches $20M GTD Online Super Series Alongside Quattro Day 2 and WSOP Paradise Satellite Action",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "ACR Poker, Online Super Series, $20M GTD, Crypto Poker, Mystery Bounty, WSOP Paradise",
+        "articleBody": "SAN JOSE, Costa Rica, Nov. 6, 2026 /PRNewswire/ — ACR Poker has officially begun its massive $20 Million GTD Online Super Series (OSS), offering an expansive tournament schedule tailored for players across all buy-in tiers. The series features two flagship $1,000,000 GTD Mystery Bounty events with top mystery envelopes awarding life-changing cash sums, as well as the opening Day 2 flights of the groundbreaking Quattro tournament series. \"November represents one of our most thrilling tournament seasons to date,\" said an ACR Poker representative. \"With $20 million in guaranteed prize money and direct qualifiers to WSOP Paradise, players have access to unprecedented tournament value.\" Satellites are running around the clock, allowing players to qualify for pennies or through crypto freerolls. The schedule also includes exclusive $30,000 package satellites sending winners directly to the Bahamas for live tournament action. Operating with high-speed cryptocurrency deposits and verified on-chain settlements, ACR Poker continues to set the benchmark for global crypto table game liquidity.",
+        "dateline": "SAN JOSE, Costa Rica, Nov. 6, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ACR Poker introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ACR Poker, the premier destination for international crypto poker and high-stakes online gaming, today announced the commencement of its blockbuster $20 Million GTD Online Super Series, headlining an action-packed November tournament calendar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The series features two flagship $1,000,000 GTD Mystery Bounty events with top mystery envelopes awarding life-changing cash sums, as well as the opening Day 2 flights of the groundbreaking Quattro tournament series."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Launches $20M GTD Online Super Series Alongside Quattro Day 2 and WSOP Paradise Satellite Action",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-197-acr-poker-launches-20-million-gtd-online-super-series-quattro-2026",
+    "slug": "acr-poker-launches-20-million-gtd-online-super-series-quattro-2026",
+    "title": "ACR Poker Launches $20M GTD Online Super Series Alongside Quattro Day 2 and WSOP Paradise Satellite Action",
+    "publishedAt": "2026-11-06T13:42:00Z",
+    "modifiedAt": "2026-11-06T13:42:00Z",
+    "dateline": "SAN JOSE, Costa Rica, Nov. 6, 2026 /PRNewswire/",
+    "company": "ACR Poker",
+    "sourceName": "PR Newswire / ACR Poker Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/20m-oss-start-leads-acr-pokers-sunday-schedule-along-with-first-quattro-day-2-and-wsop-paradise-action-302931079.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "ACR Poker",
+      "Online Super Series",
+      "$20M GTD",
+      "Crypto Poker",
+      "Mystery Bounty",
+      "WSOP Paradise"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-launches-20-million-gtd-online-super-series-quattro-2026.jpg?v=3",
+    "excerpt": "ACR Poker has kicked off its flagship $20 Million GTD Online Super Series (OSS), featuring dual $1 Million GTD Mystery Bounty tournaments, Quattro Day 2 flights, and direct crypto satellite qualifiers for WSOP Paradise.",
+    "lede": "ACR Poker, the premier destination for international crypto poker and high-stakes online gaming, today announced the commencement of its blockbuster $20 Million GTD Online Super Series, headlining an action-packed November tournament calendar.",
+    "body": [
+      "SAN JOSE, Costa Rica, Nov. 6, 2026 /PRNewswire/ — ACR Poker has officially begun its massive $20 Million GTD Online Super Series (OSS), offering an expansive tournament schedule tailored for players across all buy-in tiers.",
+      "The series features two flagship $1,000,000 GTD Mystery Bounty events with top mystery envelopes awarding life-changing cash sums, as well as the opening Day 2 flights of the groundbreaking Quattro tournament series.",
+      "\"November represents one of our most thrilling tournament seasons to date,\" said an ACR Poker representative. \"With $20 million in guaranteed prize money and direct qualifiers to WSOP Paradise, players have access to unprecedented tournament value.\"",
+      "Satellites are running around the clock, allowing players to qualify for pennies or through crypto freerolls. The schedule also includes exclusive $30,000 package satellites sending winners directly to the Bahamas for live tournament action.",
+      "Operating with high-speed cryptocurrency deposits and verified on-chain settlements, ACR Poker continues to set the benchmark for global crypto table game liquidity."
+    ]
+  }
+}

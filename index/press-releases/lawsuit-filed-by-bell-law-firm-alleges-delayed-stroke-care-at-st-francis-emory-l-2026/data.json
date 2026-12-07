@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026/data.json",
+  "title": "Lawsuit filed by Bell Law Firm Alleges Delayed Stroke Care at St. Francis-Emory Left Columbus Woman Permanently Disabled — CryptoCasinoMedia",
+  "description": "Bell Law Firm has filed a medical malpractice lawsuit against St. Francis – Emory Healthcare and other defendants on behalf of Tammy and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1770488/Bell-Law-Firm-Logo.jpg?id=OA3055700&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Lawsuit filed by Bell Law Firm Alleges Delayed Stroke Care at St. Francis-Emory Left Columbus Woman Permanently Disabled",
+        "description": "Bell Law Firm has filed a medical malpractice lawsuit against St. Francis – Emory Healthcare and other defendants on behalf of Tammy and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1770488/Bell-Law-Firm-Logo.jpg?id=OA3055700&p=facebook",
+          "caption": "Lawsuit filed by Bell Law Firm Alleges Delayed Stroke Care at St. Francis-Emory Left Columbus Woman Permanently Disabled",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Filed in September 2026, the complaint states that Tammy arrived at St. Francis at approximately 6:36 a.m. and reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., nearly eight hours later. The complaint alleges that timely diagnosis and transfer would have allowed treatment while brain tissue remained salvageable and would have substantially reduced her permanent injuries. \"Tammy arrived at the hospital with severe neurological symptoms that demanded an immediate stroke response,\" said Lloyd Bell, founding partner of Bell Law Firm. \"We believe evidence will show that critical delays cost her the chance to preserve brain function and live independently.\" Tammy, then 47 and employed by the Muscogee County School District, arrived by ambulance on October 7, 2024, with right-sided paralysis, facial droop, and an inability to speak or understand language. The complaint identifies failures across her care, including delayed vascular imaging and neurological consultation, an initial head CT incorrectly reported as normal, and nursing staff's failure to activate a stroke alert or escalate concerns. According to the complaint, around midday, a neurologist recommended transfer for mechanical thrombectomy, a procedure to remove the clot blocking blood flow to Tammy's brain. By the time she reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., imaging showed that the stroke had progressed too far for the procedure. The complaint states that Tammy subsequently required emergency surgery to relieve brain swelling, a tracheostomy, and a feeding tube. \"Tammy and Michael deserve answers and accountability,\" Bell said. \"We are seeking compensation for the lasting harm they have suffered and the care Tammy will need throughout her life.\" The full complaint can be accessed here. For more information about Bell Law Firm's work representing victims of medical malpractice, including several cases against St. Francis, visit www.belllawfirm.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Lawsuit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Filed in September 2026, the complaint states that Tammy arrived at St. Francis at approximately 6:36 a.m. and reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., nearly eight hours later. The complaint alleges that timely diagnosis and transfer would have allowed treatment while brain tissue remained salvageable and would have substantially reduced her permanent injuries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Tammy arrived at the hospital with severe neurological symptoms that demanded an immediate stroke response,\" said Lloyd Bell, founding partner of Bell Law Firm. \"We believe evidence will show that critical delays cost her the chance to preserve brain function and live independently.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Lawsuit filed by Bell Law Firm Alleges Delayed Stroke Care at St. Francis-Emory Left Columbus Woman Permanently Disabled",
+            "item": "https://cryptocasinomedia.com/press-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6298312",
+    "slug": "lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-l-2026",
+    "title": "Lawsuit filed by Bell Law Firm Alleges Delayed Stroke Care at St. Francis-Emory Left Columbus Woman Permanently Disabled",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Lawsuit",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/lawsuit-filed-by-bell-law-firm-alleges-delayed-stroke-care-at-st-francis-emory-left-columbus-woman-permanently-disabled-302928251.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1770488/Bell-Law-Firm-Logo.jpg?id=OA3055700&p=facebook",
+    "excerpt": "Bell Law Firm has filed a medical malpractice lawsuit against St. Francis – Emory Healthcare and other defendants on behalf of Tammy and...",
+    "lede": "Filed in September 2026, the complaint states that Tammy arrived at St. Francis at approximately 6:36 a.m. and reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., nearly eight hours later. The complaint alleges that timely diagnosis and transfer would have allowed treatment while brain tissue remained salvageable and would have substantially reduced her permanent injuries.",
+    "body": [
+      "Filed in September 2026, the complaint states that Tammy arrived at St. Francis at approximately 6:36 a.m. and reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., nearly eight hours later. The complaint alleges that timely diagnosis and transfer would have allowed treatment while brain tissue remained salvageable and would have substantially reduced her permanent injuries.",
+      "\"Tammy arrived at the hospital with severe neurological symptoms that demanded an immediate stroke response,\" said Lloyd Bell, founding partner of Bell Law Firm. \"We believe evidence will show that critical delays cost her the chance to preserve brain function and live independently.\"",
+      "Tammy, then 47 and employed by the Muscogee County School District, arrived by ambulance on October 7, 2024, with right-sided paralysis, facial droop, and an inability to speak or understand language. The complaint identifies failures across her care, including delayed vascular imaging and neurological consultation, an initial head CT incorrectly reported as normal, and nursing staff's failure to activate a stroke alert or escalate concerns.",
+      "According to the complaint, around midday, a neurologist recommended transfer for mechanical thrombectomy, a procedure to remove the clot blocking blood flow to Tammy's brain. By the time she reached Piedmont Columbus Regional Midtown Hospital at approximately 2:22 p.m., imaging showed that the stroke had progressed too far for the procedure. The complaint states that Tammy subsequently required emergency surgery to relieve brain swelling, a tracheostomy, and a feeding tube.",
+      "\"Tammy and Michael deserve answers and accountability,\" Bell said. \"We are seeking compensation for the lasting harm they have suffered and the care Tammy will need throughout her life.\"",
+      "The full complaint can be accessed here. For more information about Bell Law Firm's work representing victims of medical malpractice, including several cases against St. Francis, visit www.belllawfirm.com."
+    ]
+  }
+}

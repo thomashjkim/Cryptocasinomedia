@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/data.json",
+  "title": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure — CryptoCasinoMedia",
+  "description": "Tether, the largest company in the digital asset industry, today announced a strategic investment in SCRYPT, one of Switzerland's largest...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039927/SCRYPT-X-TETHER.jpg?id=OA3092211&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
+        "description": "Tether, the largest company in the digital asset industry, today announced a strategic investment in SCRYPT, one of Switzerland's largest...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039927/SCRYPT-X-TETHER.jpg?id=OA3092211&p=facebook",
+          "caption": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "SCRYPT is an institutional platform that brings payments, trading, custody, and asset management together across fiat, stablecoins, and digital assets. Institutions can move, trade, hold, and earn through a single access point, with 24/7 spot, OTC, and FX trading; segregated, MPC-secured custody in Switzerland; and institutional investment strategies. SCRYPT aims to let institutions move money as easily as information moves today, removing friction between them and the markets they serve. Through this investment, both companies aim to address one of global finance's biggest challenges. Cross-border payments still depend on banking hours, correspondent networks, and capital tied up in pre-funded accounts, slowing trade and raising costs for businesses and their customers. Stablecoins settle in minutes, around the clock, freeing up liquidity and lowering the cost of moving value between markets. SCRYPT makes this simple in practice for institutions: fiat in, stablecoins across the border, fiat out. A commodity trader can settle with a counterparty in another time zone the same day, not when both banks next open. A payment firm can move liquidity between markets in minutes, rather than leave capital idle in pre-funded accounts. \"A growing share of global finance already settles on stablecoins, and that will only increase. The institutions that move the world's money, the banks, brokers and payment firms, need to be able to use them inside the systems they already run. That is what SCRYPT is building. Our investment reflects a straightforward view: when settlement takes minutes instead of days, money moves at the speed of business, not the speed of banks,\" said Paolo Ardoino, CEO of Tether. \"We started SCRYPT believing the world would move on-chain, and that money would take new forms, like stablecoins. Today that's how finance settles, moves, earns, and pays. We're proud to have Tether's backing as we expand into fiat accounts and payments, and grow the stablecoin platform institutions rely on to move money at scale,\" said Norman Wooding, Founder and CEO of SCRYPT. As stablecoins move from the edges of the financial system to its center, the infrastructure connecting them to traditional institutions will shape how money moves in the coming years. Tether's investment in SCRYPT reflects a shared belief that this future must be built on trust, efficiency, and real economic utility. Together, the two companies aim to make stablecoins the&nbsp;standard way institutions settle value across borders, not just an alternative payment option. Tether is a pioneer in stablecoin technology. It aims to revolutionize the global financial landscape and provide accessible, secure, and efficient financial, communication, and energy infrastructure. Tether enables greater financial inclusion and communication resilience, fosters economic growth, and empowers individuals and businesses.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Tether",
+            "sameAs": "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why have fiat-pegged stablecoins become the dominant transaction method for crypto casino settlement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SCRYPT is an institutional platform that brings payments, trading, custody, and asset management together across fiat, stablecoins, and digital assets. Institutions can move, trade, hold, and earn through a single access point, with 24/7 spot, OTC, and FX trading; segregated, MPC-secured custody in Switzerland; and institutional investment strategies. SCRYPT aims to let institutions move money as easily as information moves today, removing friction between them and the markets they serve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through this investment, both companies aim to address one of global finance's biggest challenges. Cross-border payments still depend on banking hours, correspondent networks, and capital tied up in pre-funded accounts, slowing trade and raising costs for businesses and their customers. Stablecoins settle in minutes, around the clock, freeing up liquidity and lowering the cost of moving value between markets. SCRYPT makes this simple in practice for institutions: fiat in, stablecoins across the border, fiat out. A commodity trader can settle with a counterparty in another time zone the same day, not when both banks next open. A payment firm can move liquidity between markets in minutes, rather than leave capital idle in pre-funded accounts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
+            "item": "https://cryptocasinomedia.com/press-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4219346",
+    "slug": "tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-i-2026",
+    "title": "Tether Makes Strategic Investment in SCRYPT to Expand Institutional Stablecoin Infrastructure",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Tether",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tether-makes-strategic-investment-in-scrypt-to-expand-institutional-stablecoin-infrastructure-302945804.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039927/SCRYPT-X-TETHER.jpg?id=OA3092211&p=facebook",
+    "excerpt": "Tether, the largest company in the digital asset industry, today announced a strategic investment in SCRYPT, one of Switzerland's largest...",
+    "lede": "SCRYPT is an institutional platform that brings payments, trading, custody, and asset management together across fiat, stablecoins, and digital assets. Institutions can move, trade, hold, and earn through a single access point, with 24/7 spot, OTC, and FX trading; segregated, MPC-secured custody in Switzerland; and institutional investment strategies. SCRYPT aims to let institutions move money as easily as information moves today, removing friction between them and the markets they serve.",
+    "body": [
+      "SCRYPT is an institutional platform that brings payments, trading, custody, and asset management together across fiat, stablecoins, and digital assets. Institutions can move, trade, hold, and earn through a single access point, with 24/7 spot, OTC, and FX trading; segregated, MPC-secured custody in Switzerland; and institutional investment strategies. SCRYPT aims to let institutions move money as easily as information moves today, removing friction between them and the markets they serve.",
+      "Through this investment, both companies aim to address one of global finance's biggest challenges. Cross-border payments still depend on banking hours, correspondent networks, and capital tied up in pre-funded accounts, slowing trade and raising costs for businesses and their customers. Stablecoins settle in minutes, around the clock, freeing up liquidity and lowering the cost of moving value between markets. SCRYPT makes this simple in practice for institutions: fiat in, stablecoins across the border, fiat out. A commodity trader can settle with a counterparty in another time zone the same day, not when both banks next open. A payment firm can move liquidity between markets in minutes, rather than leave capital idle in pre-funded accounts.",
+      "\"A growing share of global finance already settles on stablecoins, and that will only increase. The institutions that move the world's money, the banks, brokers and payment firms, need to be able to use them inside the systems they already run. That is what SCRYPT is building. Our investment reflects a straightforward view: when settlement takes minutes instead of days, money moves at the speed of business, not the speed of banks,\" said Paolo Ardoino, CEO of Tether.",
+      "\"We started SCRYPT believing the world would move on-chain, and that money would take new forms, like stablecoins. Today that's how finance settles, moves, earns, and pays. We're proud to have Tether's backing as we expand into fiat accounts and payments, and grow the stablecoin platform institutions rely on to move money at scale,\" said Norman Wooding, Founder and CEO of SCRYPT.",
+      "As stablecoins move from the edges of the financial system to its center, the infrastructure connecting them to traditional institutions will shape how money moves in the coming years. Tether's investment in SCRYPT reflects a shared belief that this future must be built on trust, efficiency, and real economic utility. Together, the two companies aim to make stablecoins the&nbsp;standard way institutions settle value across borders, not just an alternative payment option.",
+      "Tether is a pioneer in stablecoin technology. It aims to revolutionize the global financial landscape and provide accessible, secure, and efficient financial, communication, and energy infrastructure. Tether enables greater financial inclusion and communication resilience, fosters economic growth, and empowers individuals and businesses."
+    ]
+  }
+}

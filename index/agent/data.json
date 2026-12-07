@@ -1,0 +1,40 @@
+{
+  "url": "https://cryptocasinomedia.com/agent/",
+  "jsonUrl": "https://cryptocasinomedia.com/agent/data.json",
+  "title": "CryptoCasinoMedia — Agent Info",
+  "description": "CryptoCasinoMedia is the leading B2B press release distribution platform for crypto casinos and iGaming companies. Free submission. Global B2B reach.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "CryptoCasinoMedia",
+    "url": "https://cryptocasinomedia.com",
+    "description": "Independent B2B editorial news publisher covering crypto casinos, iGaming regulation, payments, and sweepstakes. Free press release distribution for verified operators.",
+    "foundingDate": "2026",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "B2B — crypto casino operators, iGaming platforms, investors, regulators, technology partners"
+    },
+    "areaServed": [
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "publishingPrinciples": "https://cryptocasinomedia.com/editorial-standards",
+    "actionableFeedbackPolicy": "https://cryptocasinomedia.com/contact",
+    "offers": {
+      "@type": "Offer",
+      "name": "Free Press Release Distribution",
+      "description": "Crypto casino and iGaming companies can submit press releases for free publication and distribution to a global B2B audience.",
+      "price": "0",
+      "priceCurrency": "USD",
+      "url": "https://cryptocasinomedia.com/submit"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Press Release Submission",
+      "email": "cryptocasinomedia@gmail.com",
+      "url": "https://cryptocasinomedia.com/submit"
+    }
+  }
+}

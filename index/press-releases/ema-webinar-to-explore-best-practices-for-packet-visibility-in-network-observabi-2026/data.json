@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026/data.json",
+  "title": "EMA Webinar to Explore Best Practices for Packet Visibility in Network Observability — CryptoCasinoMedia",
+  "description": "Enterprise Management Associates (EMA), a leading IT research and consulting firm, will host a live webinar, Best Practices for Incorporating...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2021112/best-practices-for-incorporating-packet-visibility-01.jpg?id=OA3040287&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EMA Webinar to Explore Best Practices for Packet Visibility in Network Observability",
+        "description": "Enterprise Management Associates (EMA), a leading IT research and consulting firm, will host a live webinar, Best Practices for Incorporating...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2021112/best-practices-for-incorporating-packet-visibility-01.jpg?id=OA3040287&p=facebook",
+          "caption": "EMA Webinar to Explore Best Practices for Packet Visibility in Network Observability",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "EMA research finds that 42% of IT professionals say packets and packet metadata have become more important to network operations over the past three years. \"Every IT organization has network monitoring and observability tools that provide signals that something is wrong, but they often lack the depth to answer questions about what is happening and why,\" McGillicuddy said. \"Packets and good packet metadata provide definitive evidence that can answer those questions and accelerate resolution. The big question is how to collect and analyze this data effectively and affordably.\" As enterprise networks grow more complex, network teams need the visibility to identify performance issues, troubleshoot problems and investigate security incidents. Packet capture and analytics can provide detailed evidence of network activity, helping teams investigate issues that broader monitoring tools may not fully explain. However, budget constraints and skills gaps can prevent organizations from incorporating packet visibility into their network observability practices. As a result, teams may rely heavily on device and flow monitoring, which can leave gaps in the information available for troubleshooting and analysis. During the webinar, McGillicuddy and Canney will discuss best practices for addressing these challenges, including: The webinar will take place Wednesday, Nov. 11, at 11 a.m. Eastern. Registration is available at: https://info.enterprisemanagement.com/packet-visibility-into-network-observability-webinar-pr",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has EMA introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EMA research finds that 42% of IT professionals say packets and packet metadata have become more important to network operations over the past three years."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Every IT organization has network monitoring and observability tools that provide signals that something is wrong, but they often lack the depth to answer questions about what is happening and why,\" McGillicuddy said. \"Packets and good packet metadata provide definitive evidence that can answer those questions and accelerate resolution. The big question is how to collect and analyze this data effectively and affordably.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EMA Webinar to Explore Best Practices for Packet Visibility in Network Observability",
+            "item": "https://cryptocasinomedia.com/press-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3640942",
+    "slug": "ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observabi-2026",
+    "title": "EMA Webinar to Explore Best Practices for Packet Visibility in Network Observability",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "EMA",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ema-webinar-to-explore-best-practices-for-packet-visibility-in-network-observability-302921626.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2021112/best-practices-for-incorporating-packet-visibility-01.jpg?id=OA3040287&p=facebook",
+    "excerpt": "Enterprise Management Associates (EMA), a leading IT research and consulting firm, will host a live webinar, Best Practices for Incorporating...",
+    "lede": "EMA research finds that 42% of IT professionals say packets and packet metadata have become more important to network operations over the past three years.",
+    "body": [
+      "EMA research finds that 42% of IT professionals say packets and packet metadata have become more important to network operations over the past three years.",
+      "\"Every IT organization has network monitoring and observability tools that provide signals that something is wrong, but they often lack the depth to answer questions about what is happening and why,\" McGillicuddy said. \"Packets and good packet metadata provide definitive evidence that can answer those questions and accelerate resolution. The big question is how to collect and analyze this data effectively and affordably.\"",
+      "As enterprise networks grow more complex, network teams need the visibility to identify performance issues, troubleshoot problems and investigate security incidents. Packet capture and analytics can provide detailed evidence of network activity, helping teams investigate issues that broader monitoring tools may not fully explain.",
+      "However, budget constraints and skills gaps can prevent organizations from incorporating packet visibility into their network observability practices. As a result, teams may rely heavily on device and flow monitoring, which can leave gaps in the information available for troubleshooting and analysis.",
+      "During the webinar, McGillicuddy and Canney will discuss best practices for addressing these challenges, including:",
+      "The webinar will take place Wednesday, Nov. 11, at 11 a.m. Eastern. Registration is available at: https://info.enterprisemanagement.com/packet-visibility-into-network-observability-webinar-pr"
+    ]
+  }
+}

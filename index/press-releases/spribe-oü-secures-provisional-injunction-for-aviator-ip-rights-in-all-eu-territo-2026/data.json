@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/data.json",
+  "title": "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories — CryptoCasinoMedia",
+  "description": "SPRIBE OÜ, the developer and owner of the globally recognised Aviator game, has secured provisional protection from the Maltese courts in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1984752/Aviator.jpg?id=OA2938485&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories",
+        "description": "SPRIBE OÜ, the developer and owner of the globally recognised Aviator game, has secured provisional protection from the Maltese courts in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1984752/Aviator.jpg?id=OA2938485&p=facebook",
+          "caption": "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The proceedings were initiated by SPRIBE under Malta's Intellectual Property Rights Enforcement Act, with the company seeking urgent precautionary and provisional measures to prevent the alleged continued infringement of SPRIBE's European Union trademarks. The trademarks relate to the game's logo, plane icon, as well as the audiovisual elements of the game. The decision of the First Hall of the Civil Court in Malta was issued on an ex parte basis against companies of Aviator Studios, and provides protection to SPRIBE across the EU. It means Aviator Studio Companies shall cease and desist using any identical/similar signs and cease all use accessible at aviator.studio or any other website, which includes an identical/similar trademark. The decision relates to the rights arising from the&nbsp;EU trade marks with registration numbers 018817594&nbsp;and 018825078 (the \"Trademarks\"). In the application to the Court, SPRIBE demonstrated that Aviator Studios had sought to promote and commercialise their 'imitation' version of the Aviator game, in a way that is likely to mislead and confuse players, operators, and commercial partners.&nbsp; \"We are grateful that the Honourable Court of Malta has provided SPRIBE with the provisional injunction across the EU from the persistent infringement of our intellectual property rights. This is further momentum for SPRIBE after several positive outcomes, including cancellation of the trademarks of infringers in Curacao, and the registration of our iconic logo in Kenya. We hope the positive outcomes will continue in October in the UK, where there will be a hearing of our application for a multiterritorial preliminary injunction request. We are continuing to take all reasonable steps to protect our creation, the Aviator game, that is enjoyed by customers in Europe and across the world.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the European MiCA regulatory regime impact crypto gaming transactions and licensing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The proceedings were initiated by SPRIBE under Malta's Intellectual Property Rights Enforcement Act, with the company seeking urgent precautionary and provisional measures to prevent the alleged continued infringement of SPRIBE's European Union trademarks. The trademarks relate to the game's logo, plane icon, as well as the audiovisual elements of the game."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The decision of the First Hall of the Civil Court in Malta was issued on an ex parte basis against companies of Aviator Studios, and provides protection to SPRIBE across the EU."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories",
+            "item": "https://cryptocasinomedia.com/press-releases/spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-115050",
+    "slug": "spribe-oü-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territo-2026",
+    "title": "SPRIBE OÜ secures Provisional Injunction for Aviator IP rights in all EU territories",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "SPRIBE",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/spribe-ou-secures-provisional-injunction-for-aviator-ip-rights-in-all-eu-territories-302873883.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1984752/Aviator.jpg?id=OA2938485&p=facebook",
+    "excerpt": "SPRIBE OÜ, the developer and owner of the globally recognised Aviator game, has secured provisional protection from the Maltese courts in...",
+    "lede": "The proceedings were initiated by SPRIBE under Malta's Intellectual Property Rights Enforcement Act, with the company seeking urgent precautionary and provisional measures to prevent the alleged continued infringement of SPRIBE's European Union trademarks. The trademarks relate to the game's logo, plane icon, as well as the audiovisual elements of the game.",
+    "body": [
+      "The proceedings were initiated by SPRIBE under Malta's Intellectual Property Rights Enforcement Act, with the company seeking urgent precautionary and provisional measures to prevent the alleged continued infringement of SPRIBE's European Union trademarks. The trademarks relate to the game's logo, plane icon, as well as the audiovisual elements of the game.",
+      "The decision of the First Hall of the Civil Court in Malta was issued on an ex parte basis against companies of Aviator Studios, and provides protection to SPRIBE across the EU.",
+      "It means Aviator Studio Companies shall cease and desist using any identical/similar signs and cease all use accessible at aviator.studio or any other website, which includes an identical/similar trademark.",
+      "The decision relates to the rights arising from the&nbsp;EU trade marks with registration numbers 018817594&nbsp;and 018825078 (the \"Trademarks\").",
+      "In the application to the Court, SPRIBE demonstrated that Aviator Studios had sought to promote and commercialise their 'imitation' version of the Aviator game, in a way that is likely to mislead and confuse players, operators, and commercial partners.&nbsp;",
+      "\"We are grateful that the Honourable Court of Malta has provided SPRIBE with the provisional injunction across the EU from the persistent infringement of our intellectual property rights. This is further momentum for SPRIBE after several positive outcomes, including cancellation of the trademarks of infringers in Curacao, and the registration of our iconic logo in Kenya. We hope the positive outcomes will continue in October in the UK, where there will be a hearing of our application for a multiterritorial preliminary injunction request. We are continuing to take all reasonable steps to protect our creation, the Aviator game, that is enjoyed by customers in Europe and across the world.\""
+    ]
+  }
+}

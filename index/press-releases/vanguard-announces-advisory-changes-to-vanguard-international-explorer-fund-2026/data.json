@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026/data.json",
+  "title": "Vanguard Announces Advisory Changes to Vanguard International Explorer Fund — CryptoCasinoMedia",
+  "description": "Vanguard today announced changes to the investment advisory arrangements of Vanguard International Explorer Fund (Ticker VINEX). Effective...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS550364/Vanguard-Logo.jpg?id=OA3094522&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Vanguard Announces Advisory Changes to Vanguard International Explorer Fund",
+        "description": "Vanguard today announced changes to the investment advisory arrangements of Vanguard International Explorer Fund (Ticker VINEX). Effective...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS550364/Vanguard-Logo.jpg?id=OA3094522&p=facebook",
+          "caption": "Vanguard Announces Advisory Changes to Vanguard International Explorer Fund",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "These changes reflect Vanguard's ongoing commitment to providing investors with access to high-quality active management at a reasonable cost. The fund's Board of Trustees approved the changes following a comprehensive review process, concluding that the updated advisory structure is designed to best serve shareholders over the long term. Wellington Management Company will continue to manage 65% of the fund's assets, and Vanguard, through VPM's Quantitative Equity team, will manage 35%. As a result of these changes, the fund's expense ratio will decrease from 0.46% to 0.41%, reducing costs for shareholders in a higher-cost segment of the investment market. Vanguard will seek to manage the transition in a tax-efficient manner; however, portfolio repositioning may result in realized capital gains. \"Vanguard, through VPM's Quantitative Equity team, has demonstrated its capabilities in systematic small-cap and international equity investing with a disciplined, research-driven approach,\" said Dan Reyes, Global Head of Investment Product at Vanguard. \"By combining sophisticated quantitative techniques with rigorous risk management and portfolio construction, the Quantitative Equity team has built expertise in navigating this diverse and dynamic segment of the market while maintaining a steadfast focus on long-term investor outcomes.\" The Quantitative Equity team manages over $55 billion across more than 20 mandates. Cesar Orosco, CFA, Ph.D., head of the Quantitative Equity team, and Sharon Hill, Ph.D., head of Global & Income Active Equity, will be the named portfolio managers on the fund. The investment objective, principal investment strategies, and policies of the fund will remain the same. About VanguardFounded in 1975, Vanguard is one of the world's leading investment management companies. The firm offers investments, advice, and retirement services to tens of millions of individual investors around the globe—directly, through workplace plans, and through financial intermediaries. Vanguard operates under a unique, investor-owned structure where Vanguard fund shareholders own the funds, which in turn own Vanguard. As such, Vanguard adheres to a simple purpose: To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success. For more information, visit vanguard.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Vanguard introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "These changes reflect Vanguard's ongoing commitment to providing investors with access to high-quality active management at a reasonable cost. The fund's Board of Trustees approved the changes following a comprehensive review process, concluding that the updated advisory structure is designed to best serve shareholders over the long term."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wellington Management Company will continue to manage 65% of the fund's assets, and Vanguard, through VPM's Quantitative Equity team, will manage 35%. As a result of these changes, the fund's expense ratio will decrease from 0.46% to 0.41%, reducing costs for shareholders in a higher-cost segment of the investment market. Vanguard will seek to manage the transition in a tax-efficient manner; however, portfolio repositioning may result in realized capital gains."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vanguard Announces Advisory Changes to Vanguard International Explorer Fund",
+            "item": "https://cryptocasinomedia.com/press-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9340571",
+    "slug": "vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-2026",
+    "title": "Vanguard Announces Advisory Changes to Vanguard International Explorer Fund",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Vanguard",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/vanguard-announces-advisory-changes-to-vanguard-international-explorer-fund-302948266.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS550364/Vanguard-Logo.jpg?id=OA3094522&p=facebook",
+    "excerpt": "Vanguard today announced changes to the investment advisory arrangements of Vanguard International Explorer Fund (Ticker VINEX). Effective...",
+    "lede": "These changes reflect Vanguard's ongoing commitment to providing investors with access to high-quality active management at a reasonable cost. The fund's Board of Trustees approved the changes following a comprehensive review process, concluding that the updated advisory structure is designed to best serve shareholders over the long term.",
+    "body": [
+      "These changes reflect Vanguard's ongoing commitment to providing investors with access to high-quality active management at a reasonable cost. The fund's Board of Trustees approved the changes following a comprehensive review process, concluding that the updated advisory structure is designed to best serve shareholders over the long term.",
+      "Wellington Management Company will continue to manage 65% of the fund's assets, and Vanguard, through VPM's Quantitative Equity team, will manage 35%. As a result of these changes, the fund's expense ratio will decrease from 0.46% to 0.41%, reducing costs for shareholders in a higher-cost segment of the investment market. Vanguard will seek to manage the transition in a tax-efficient manner; however, portfolio repositioning may result in realized capital gains.",
+      "\"Vanguard, through VPM's Quantitative Equity team, has demonstrated its capabilities in systematic small-cap and international equity investing with a disciplined, research-driven approach,\" said Dan Reyes, Global Head of Investment Product at Vanguard. \"By combining sophisticated quantitative techniques with rigorous risk management and portfolio construction, the Quantitative Equity team has built expertise in navigating this diverse and dynamic segment of the market while maintaining a steadfast focus on long-term investor outcomes.\"",
+      "The Quantitative Equity team manages over $55 billion across more than 20 mandates. Cesar Orosco, CFA, Ph.D., head of the Quantitative Equity team, and Sharon Hill, Ph.D., head of Global & Income Active Equity, will be the named portfolio managers on the fund.",
+      "The investment objective, principal investment strategies, and policies of the fund will remain the same.",
+      "About VanguardFounded in 1975, Vanguard is one of the world's leading investment management companies. The firm offers investments, advice, and retirement services to tens of millions of individual investors around the globe—directly, through workplace plans, and through financial intermediaries. Vanguard operates under a unique, investor-owned structure where Vanguard fund shareholders own the funds, which in turn own Vanguard. As such, Vanguard adheres to a simple purpose: To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success. For more information, visit vanguard.com."
+    ]
+  }
+}

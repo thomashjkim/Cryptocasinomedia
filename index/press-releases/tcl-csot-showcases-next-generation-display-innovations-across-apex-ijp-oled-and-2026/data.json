@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026/data.json",
+  "title": "TCL CSOT Showcases Next-Generation Display Innovations Across APEX, IJP OLED, and Beyond at DTC2026 — CryptoCasinoMedia",
+  "description": "On November 13, the TCL CSOT Global Display Tech-Ecosystem Conference 2026 (DTC2026) took place in Wuhan under the theme \"True Vision, AI in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2042170/20261124053012EST_image_1.jpg?id=OA3098362&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "TCL CSOT Showcases Next-Generation Display Innovations Across APEX, IJP OLED, and Beyond at DTC2026",
+        "description": "On November 13, the TCL CSOT Global Display Tech-Ecosystem Conference 2026 (DTC2026) took place in Wuhan under the theme \"True Vision, AI in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2042170/20261124053012EST_image_1.jpg?id=OA3098362&p=facebook",
+          "caption": "TCL CSOT Showcases Next-Generation Display Innovations Across APEX, IJP OLED, and Beyond at DTC2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "APEX: Advancing Display Experiences Through Technology BreakthroughsAPEX is TCL CSOT's advanced display technology brand built around four pillars: Amazing Display Experience, Protective of Eye Health, Eco-friendly to Build and Use, and Unlimited Imaginative Potential. At DTC2026, the company demonstrated how these priorities translate into display innovations addressing different viewing needs. For more lifelike images and smoother motion, TCL CSOT showcased an 85-inch WHVA Ultra LCD TV Display featuring a native RGBX four-color pixel arrangement that supports a color gamut of 131% BT.2020 area ratio and a native contrast ratio of 7,000:1. For competitive gaming, the 27-inch Native 1,250Hz QHD Gaming Display supports refresh rates of up to 1,250Hz at native QHD resolution, with a 1ms response time to keep fast-moving visuals sharp and fluid. To support visual comfort, a 14-inch Six-Primary-Color Full-Spectrum Notebook Display combines a six-primary-color pixel architecture with a 380–780nm full-spectrum light source to more closely replicate natural light. Meanwhile, a 150-inch Natural-Light MLCD Display integrates Lambertian emission, flicker-free operation, and low-glare technology to provide more comfortable viewing from multiple angles in conference rooms and public spaces. Improving energy efficiency, TCL CSOT's 75-inch Field-Sequential Display consumes just 300W in 4,000-nit high-brightness mode, while a 14-inch Matrix Partitioned Refresh Notebook Display uses variable refresh rates across screen zones to reduce unnecessary power consumption. By locally adjusting refresh rates from 0.01Hz to 120Hz based on the displayed content, panel power consumption can be reduced by 20%–50% without compromising visual performance. Beyond conventional screens, TCL CSOT also demonstrated a 2.24-inch glass-based OLED VR display with 2,100 PPI and a Real RGB resolution of 3900 × 2784, producing finer details for more immersive experiences. With its 0.1-inch single-chip full-color Si-MicroLED Display delivering over one million nits of brightness, the novel display opens up new possibilities for compact, high-visibility displays in next-generation AR devices. IJP OLED: Pushing Performance and Reimagining Display Form FactorsTCL CSOT is advancing inkjet-printed OLED (IJP OLED) technology through innovations that address both display performance and product design, extending the technology's potential across gaming and notebook applications.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has TCL introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "APEX: Advancing Display Experiences Through Technology BreakthroughsAPEX is TCL CSOT's advanced display technology brand built around four pillars: Amazing Display Experience, Protective of Eye Health, Eco-friendly to Build and Use, and Unlimited Imaginative Potential. At DTC2026, the company demonstrated how these priorities translate into display innovations addressing different viewing needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For more lifelike images and smoother motion, TCL CSOT showcased an 85-inch WHVA Ultra LCD TV Display featuring a native RGBX four-color pixel arrangement that supports a color gamut of 131% BT.2020 area ratio and a native contrast ratio of 7,000:1. For competitive gaming, the 27-inch Native 1,250Hz QHD Gaming Display supports refresh rates of up to 1,250Hz at native QHD resolution, with a 1ms response time to keep fast-moving visuals sharp and fluid."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TCL CSOT Showcases Next-Generation Display Innovations Across APEX, IJP OLED, and Beyond at DTC2026",
+            "item": "https://cryptocasinomedia.com/press-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1628560",
+    "slug": "tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-2026",
+    "title": "TCL CSOT Showcases Next-Generation Display Innovations Across APEX, IJP OLED, and Beyond at DTC2026",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "TCL",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tcl-csot-showcases-next-generation-display-innovations-across-apex-ijp-oled-and-beyond-at-dtc2026-302949492.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2042170/20261124053012EST_image_1.jpg?id=OA3098362&p=facebook",
+    "excerpt": "On November 13, the TCL CSOT Global Display Tech-Ecosystem Conference 2026 (DTC2026) took place in Wuhan under the theme \"True Vision, AI in...",
+    "lede": "APEX: Advancing Display Experiences Through Technology BreakthroughsAPEX is TCL CSOT's advanced display technology brand built around four pillars: Amazing Display Experience, Protective of Eye Health, Eco-friendly to Build and Use, and Unlimited Imaginative Potential. At DTC2026, the company demonstrated how these priorities translate into display innovations addressing different viewing needs.",
+    "body": [
+      "APEX: Advancing Display Experiences Through Technology BreakthroughsAPEX is TCL CSOT's advanced display technology brand built around four pillars: Amazing Display Experience, Protective of Eye Health, Eco-friendly to Build and Use, and Unlimited Imaginative Potential. At DTC2026, the company demonstrated how these priorities translate into display innovations addressing different viewing needs.",
+      "For more lifelike images and smoother motion, TCL CSOT showcased an 85-inch WHVA Ultra LCD TV Display featuring a native RGBX four-color pixel arrangement that supports a color gamut of 131% BT.2020 area ratio and a native contrast ratio of 7,000:1. For competitive gaming, the 27-inch Native 1,250Hz QHD Gaming Display supports refresh rates of up to 1,250Hz at native QHD resolution, with a 1ms response time to keep fast-moving visuals sharp and fluid.",
+      "To support visual comfort, a 14-inch Six-Primary-Color Full-Spectrum Notebook Display combines a six-primary-color pixel architecture with a 380–780nm full-spectrum light source to more closely replicate natural light. Meanwhile, a 150-inch Natural-Light MLCD Display integrates Lambertian emission, flicker-free operation, and low-glare technology to provide more comfortable viewing from multiple angles in conference rooms and public spaces.",
+      "Improving energy efficiency, TCL CSOT's 75-inch Field-Sequential Display consumes just 300W in 4,000-nit high-brightness mode, while a 14-inch Matrix Partitioned Refresh Notebook Display uses variable refresh rates across screen zones to reduce unnecessary power consumption. By locally adjusting refresh rates from 0.01Hz to 120Hz based on the displayed content, panel power consumption can be reduced by 20%–50% without compromising visual performance.",
+      "Beyond conventional screens, TCL CSOT also demonstrated a 2.24-inch glass-based OLED VR display with 2,100 PPI and a Real RGB resolution of 3900 × 2784, producing finer details for more immersive experiences. With its 0.1-inch single-chip full-color Si-MicroLED Display delivering over one million nits of brightness, the novel display opens up new possibilities for compact, high-visibility displays in next-generation AR devices.",
+      "IJP OLED: Pushing Performance and Reimagining Display Form FactorsTCL CSOT is advancing inkjet-printed OLED (IJP OLED) technology through innovations that address both display performance and product design, extending the technology's potential across gaming and notebook applications."
+    ]
+  }
+}

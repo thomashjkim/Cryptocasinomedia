@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026/data.json",
+  "title": "Trading Technologies Acquires TRAFiX, Expanding Multi-Asset OEMS Coverage to Global Equities and Equity Options — CryptoCasinoMedia",
+  "description": "Trading Technologies International, Inc. (TT), a global capital markets technology provider, today announced it has acquired TRAFiX LLC...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS594904/Trading-Technologies-Logo.jpg?id=OA2977320&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Trading Technologies Acquires TRAFiX, Expanding Multi-Asset OEMS Coverage to Global Equities and Equity Options",
+        "description": "Trading Technologies International, Inc. (TT), a global capital markets technology provider, today announced it has acquired TRAFiX LLC...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS594904/Trading-Technologies-Logo.jpg?id=OA2977320&p=facebook",
+          "caption": "Trading Technologies Acquires TRAFiX, Expanding Multi-Asset OEMS Coverage to Global Equities and Equity Options",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Strengthens TT's ability to deliver full multi-asset trading, risk management and order execution on a single SaaS platform Extends&nbsp;TT's proven, cloud-native platform to equities—empowering buy-side and sell-side customers to replace fragmented legacy vendor stacks with a unified trading architecture Terms of the transaction, which closed today, were not disclosed. This acquisition builds on TT's long-standing market leadership in futures and options execution and the launch of the firm's fixed income, FX and cryptocurrency offerings. The integration of TRAFiX's market-leading OEMS capabilities for global equities and equity options will create a single, end-to-end global multi-asset trading platform offering best-in-class execution management system (EMS) and order management system (OMS) tools; comprehensive FIX and market connectivity; multi-asset risk management, analytics and regulatory reporting; multi-asset trade surveillance and compliance workflows; and multi-asset pre-trade and intra-day margin analytics. The enhanced&nbsp;TT platform will enable customers to replace fragmented legacy vendor stacks with a modern, cloud-native trading architecture. It will help them unify and simplify risk management with capital efficiency across all asset classes in real time; automate workflows and seamlessly execute innovative cross-asset trading strategies; and expand venue access through a single connectivity layer reaching key liquidity providers worldwide across exchange-traded and over-the-counter (OTC) products. Justin Llewellyn-Jones, CEO of Trading Technologies, said: \"This acquisition is transformational for TT and represents a significant step forward in our multi-asset evolution. With TRAFiX fully integrated into the TT platform, clients will have access to a single, cloud-native system delivering unparalleled cross-asset trading capabilities. TRAFiX has built an exceptional product and talented team, trusted by more than 200 customers globally, with connectivity to more than 100 trading venues. Together, we are creating something truly differentiated for our customers that will redefine the capital markets landscape.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Trading introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Strengthens TT's ability to deliver full multi-asset trading, risk management and order execution on a single SaaS platform"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Extends&nbsp;TT's proven, cloud-native platform to equities—empowering buy-side and sell-side customers to replace fragmented legacy vendor stacks with a unified trading architecture"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Trading Technologies Acquires TRAFiX, Expanding Multi-Asset OEMS Coverage to Global Equities and Equity Options",
+            "item": "https://cryptocasinomedia.com/press-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1073108",
+    "slug": "trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-glob-2026",
+    "title": "Trading Technologies Acquires TRAFiX, Expanding Multi-Asset OEMS Coverage to Global Equities and Equity Options",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Trading",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/trading-technologies-acquires-trafix-expanding-multi-asset-oems-coverage-to-global-equities-and-equity-options-302893885.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS594904/Trading-Technologies-Logo.jpg?id=OA2977320&p=facebook",
+    "excerpt": "Trading Technologies International, Inc. (TT), a global capital markets technology provider, today announced it has acquired TRAFiX LLC...",
+    "lede": "Strengthens TT's ability to deliver full multi-asset trading, risk management and order execution on a single SaaS platform",
+    "body": [
+      "Strengthens TT's ability to deliver full multi-asset trading, risk management and order execution on a single SaaS platform",
+      "Extends&nbsp;TT's proven, cloud-native platform to equities—empowering buy-side and sell-side customers to replace fragmented legacy vendor stacks with a unified trading architecture",
+      "Terms of the transaction, which closed today, were not disclosed.",
+      "This acquisition builds on TT's long-standing market leadership in futures and options execution and the launch of the firm's fixed income, FX and cryptocurrency offerings. The integration of TRAFiX's market-leading OEMS capabilities for global equities and equity options will create a single, end-to-end global multi-asset trading platform offering best-in-class execution management system (EMS) and order management system (OMS) tools; comprehensive FIX and market connectivity; multi-asset risk management, analytics and regulatory reporting; multi-asset trade surveillance and compliance workflows; and multi-asset pre-trade and intra-day margin analytics.",
+      "The enhanced&nbsp;TT platform will enable customers to replace fragmented legacy vendor stacks with a modern, cloud-native trading architecture. It will help them unify and simplify risk management with capital efficiency across all asset classes in real time; automate workflows and seamlessly execute innovative cross-asset trading strategies; and expand venue access through a single connectivity layer reaching key liquidity providers worldwide across exchange-traded and over-the-counter (OTC) products.",
+      "Justin Llewellyn-Jones, CEO of Trading Technologies, said: \"This acquisition is transformational for TT and represents a significant step forward in our multi-asset evolution. With TRAFiX fully integrated into the TT platform, clients will have access to a single, cloud-native system delivering unparalleled cross-asset trading capabilities. TRAFiX has built an exceptional product and talented team, trusted by more than 200 customers globally, with connectivity to more than 100 trading venues. Together, we are creating something truly differentiated for our customers that will redefine the capital markets landscape.\""
+    ]
+  }
+}

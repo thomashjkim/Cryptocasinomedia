@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-social-casino-expansion/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-social-casino-expansion/data.json",
+  "title": "Flutter Entertainment Expands North American Footprint with New Social Sweepstakes Brand — CryptoCasinoMedia",
+  "description": "Flutter Entertainment targets the booming North American market with a newly developed social sweepstakes gaming platform.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/ccm_035.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-social-casino-expansion/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Flutter Entertainment Expands North American Footprint with New Social Sweepstakes Brand",
+        "description": "Flutter Entertainment targets the booming North American market with a newly developed social sweepstakes gaming platform.",
+        "datePublished": "2026-06-03T09:00:00Z",
+        "dateModified": "2026-06-03T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-social-casino-expansion/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/ccm_035.jpg?v=3",
+          "caption": "Flutter Entertainment Expands North American Footprint with New Social Sweepstakes Brand",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, Social Casinos, iGaming, North America",
+        "articleBody": "Flutter Entertainment has officially announced its entry into the rapidly expanding North American social sweepstakes market with the launch of a dedicated crypto-compatible platform. The new brand is designed to capitalize on the soaring consumer demand for legally compliant social casinos across the United States. The platform operates under a dual-currency model, utilizing free-to-play Gold Coins alongside Sweepstakes Coins that can be redeemed for real prizes. To appeal to modern audiences, Flutter has integrated digital asset payment gateways, enabling seamless purchases of play packages via Bitcoin and Ethereum. “Expanding into the social sweepstakes vertical allows us to engage with a highly active, digital-native demographic in regions where traditional iGaming is not yet regulated,” said Peter Jackson, CEO of Flutter Entertainment. “By combining our world-class operational standards with modern web3 technology, we are setting a new benchmark for social gaming.” Industry analysts view this move as a strategic hedge against the slower-than-expected rollout of traditional real-money online casino regulations in several US states. Sweepstakes casinos have emerged as a multi-billion dollar alternative, providing a highly effective acquisition funnel for mainstream gaming operators. The new platform is built with rigorous geographical geofencing, robust age verification systems, and advanced responsible social gaming features. Flutter hopes to capture significant market share in this high-growth sector by leveraging its existing marketing scale and proprietary gaming libraries.",
+        "dateline": "DUBLIN, Ireland, Jun. 3, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Flutter Entertainment",
+            "sameAs": "https://www.flutter.com/"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flutter Entertainment has officially announced its entry into the rapidly expanding North American social sweepstakes market with the launch of a dedicated crypto-compatible platform. The new brand is designed to capitalize on the soaring consumer demand for legally compliant social casinos across the United States."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform operates under a dual-currency model, utilizing free-to-play Gold Coins alongside Sweepstakes Coins that can be redeemed for real prizes. To appeal to modern audiences, Flutter has integrated digital asset payment gateways, enabling seamless purchases of play packages via Bitcoin and Ethereum."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flutter Entertainment Expands North American Footprint with New Social Sweepstakes Brand",
+            "item": "https://cryptocasinomedia.com/press-releases/flutter-entertainment-social-casino-expansion/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-53",
+    "slug": "flutter-entertainment-social-casino-expansion",
+    "title": "Flutter Entertainment Expands North American Footprint with New Social Sweepstakes Brand",
+    "publishedAt": "2026-06-03T09:00:00Z",
+    "modifiedAt": "2026-06-03T09:00:00Z",
+    "dateline": "DUBLIN, Ireland, Jun. 3, 2026",
+    "company": "Flutter Entertainment",
+    "sourceName": "Flutter Entertainment",
+    "sourceUrl": "https://www.flutter.com/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Social Casinos",
+      "iGaming",
+      "North America"
+    ],
+    "region": "USA",
+    "imageUrl": "https://cryptocasinomedia.com/images/ccm_035.jpg?v=3",
+    "excerpt": "Flutter Entertainment targets the booming North American market with a newly developed social sweepstakes gaming platform.",
+    "lede": "Flutter Entertainment has officially announced its entry into the rapidly expanding North American social sweepstakes market with the launch of a dedicated crypto-compatible platform. The new brand is designed to capitalize on the soaring consumer demand for legally compliant social casinos across the United States.",
+    "body": [
+      "Flutter Entertainment has officially announced its entry into the rapidly expanding North American social sweepstakes market with the launch of a dedicated crypto-compatible platform. The new brand is designed to capitalize on the soaring consumer demand for legally compliant social casinos across the United States.",
+      "The platform operates under a dual-currency model, utilizing free-to-play Gold Coins alongside Sweepstakes Coins that can be redeemed for real prizes. To appeal to modern audiences, Flutter has integrated digital asset payment gateways, enabling seamless purchases of play packages via Bitcoin and Ethereum.",
+      "“Expanding into the social sweepstakes vertical allows us to engage with a highly active, digital-native demographic in regions where traditional iGaming is not yet regulated,” said Peter Jackson, CEO of Flutter Entertainment. “By combining our world-class operational standards with modern web3 technology, we are setting a new benchmark for social gaming.”",
+      "Industry analysts view this move as a strategic hedge against the slower-than-expected rollout of traditional real-money online casino regulations in several US states. Sweepstakes casinos have emerged as a multi-billion dollar alternative, providing a highly effective acquisition funnel for mainstream gaming operators.",
+      "The new platform is built with rigorous geographical geofencing, robust age verification systems, and advanced responsible social gaming features. Flutter hopes to capture significant market share in this high-growth sector by leveraging its existing marketing scale and proprietary gaming libraries."
+    ]
+  }
+}

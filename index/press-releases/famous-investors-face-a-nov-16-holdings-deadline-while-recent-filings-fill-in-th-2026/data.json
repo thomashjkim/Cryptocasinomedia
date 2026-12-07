@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026/data.json",
+  "title": "Famous Investors Face a Nov. 16 Holdings Deadline While Recent Filings Fill In the Gap — CryptoCasinoMedia",
+  "description": "Market Updates News Commentary - Investors who follow Warren Buffett, Bill Ackman and Michael Burry by the paperwork they leave behind have a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2012087/Market-Updates-Logo.jpg?id=OA3071937&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Famous Investors Face a Nov. 16 Holdings Deadline While Recent Filings Fill In the Gap",
+        "description": "Market Updates News Commentary - Investors who follow Warren Buffett, Bill Ackman and Michael Burry by the paperwork they leave behind have a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2012087/Market-Updates-Logo.jpg?id=OA3071937&p=facebook",
+          "caption": "Famous Investors Face a Nov. 16 Holdings Deadline While Recent Filings Fill In the Gap",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "According to the SEC staff's frequently asked questions about Form 13F, each report is due within 45 days after the end of a calendar quarter, and when that deadline falls on a weekend or holiday it moves to the first business day after. The 45th day after Sept. 30 is Saturday, Nov. 14, and the SEC lists Monday, Nov. 16, 2026 as the deadline for the third quarter of 2026. The same guidance says a 13F lists the issuer, the class of security, the number of shares owned and their fair market value as of the end of the calendar quarter, and that short positions are not included. That means the reports due next week will describe holdings as of Sept. 30, not what any manager owns on the day a report is posted. Berkshire Hathaway Inc. (NYSE: BRK.B)&nbsp;published its third quarter 2026 results&nbsp;on Nov. 7 and filed its 10-Q on Nov. 9. Operating earnings were $12,705 million, compared with $13,485 million a year earlier, and the company said it acquired approximately $9.6 billion in treasury shares during the quarter, bringing the nine-month total to about $14.4 billion. Insurance float was approximately $178.5 billion at Sept. 30. The 10-Q's certification was signed by Gregory E. Abel as President and Principal Executive Officer, and a Sept. 18 release on Berkshire's website is titled \"Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman.\" The 10-Q shows purchases of equity securities of $41,771 million and sales of $30,572 million in the first nine months of 2026, along with $336.7 billion of short-term investments in U.S. Treasury Bills on the Insurance and Other balance sheet at Sept. 30. Berkshire's 10-Q names Apple Inc. (NASDAQ: AAPL)&nbsp;among its five largest holdings at Sept. 30, 2026, and Berkshire's 13F for June 30 lists 227,917,808 Apple shares, the same count as in its March 31 report. Apple's fiscal fourth quarter results, released Nov. 2 for the quarter ended Sept. 26, showed revenue of $114.5 billion, up 12 percent year over year, and diluted earnings per share of $2.10, up 14 percent, including a favorable impact of $0.05 from tariff refunds. Apple's release cited all-time record revenue of $479 billion for fiscal 2026 and $28 billion returned to shareholders during the quarter. Apple's board of directors also declared a cash dividend of $0.27 per share, payable on Nov. 16, 2026, to shareholders of record as of the close of business on Nov. 12, 2026.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Famous introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to the SEC staff's frequently asked questions about Form 13F, each report is due within 45 days after the end of a calendar quarter, and when that deadline falls on a weekend or holiday it moves to the first business day after. The 45th day after Sept. 30 is Saturday, Nov. 14, and the SEC lists Monday, Nov. 16, 2026 as the deadline for the third quarter of 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The same guidance says a 13F lists the issuer, the class of security, the number of shares owned and their fair market value as of the end of the calendar quarter, and that short positions are not included. That means the reports due next week will describe holdings as of Sept. 30, not what any manager owns on the day a report is posted."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Famous Investors Face a Nov. 16 Holdings Deadline While Recent Filings Fill In the Gap",
+            "item": "https://cryptocasinomedia.com/press-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4160707",
+    "slug": "famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-th-2026",
+    "title": "Famous Investors Face a Nov. 16 Holdings Deadline While Recent Filings Fill In the Gap",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Famous",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/famous-investors-face-a-nov-16-holdings-deadline-while-recent-filings-fill-in-the-gap-302936096.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2012087/Market-Updates-Logo.jpg?id=OA3071937&p=facebook",
+    "excerpt": "Market Updates News Commentary - Investors who follow Warren Buffett, Bill Ackman and Michael Burry by the paperwork they leave behind have a...",
+    "lede": "According to the SEC staff's frequently asked questions about Form 13F, each report is due within 45 days after the end of a calendar quarter, and when that deadline falls on a weekend or holiday it moves to the first business day after. The 45th day after Sept. 30 is Saturday, Nov. 14, and the SEC lists Monday, Nov. 16, 2026 as the deadline for the third quarter of 2026.",
+    "body": [
+      "According to the SEC staff's frequently asked questions about Form 13F, each report is due within 45 days after the end of a calendar quarter, and when that deadline falls on a weekend or holiday it moves to the first business day after. The 45th day after Sept. 30 is Saturday, Nov. 14, and the SEC lists Monday, Nov. 16, 2026 as the deadline for the third quarter of 2026.",
+      "The same guidance says a 13F lists the issuer, the class of security, the number of shares owned and their fair market value as of the end of the calendar quarter, and that short positions are not included. That means the reports due next week will describe holdings as of Sept. 30, not what any manager owns on the day a report is posted.",
+      "Berkshire Hathaway Inc. (NYSE: BRK.B)&nbsp;published its third quarter 2026 results&nbsp;on Nov. 7 and filed its 10-Q on Nov. 9. Operating earnings were $12,705 million, compared with $13,485 million a year earlier, and the company said it acquired approximately $9.6 billion in treasury shares during the quarter, bringing the nine-month total to about $14.4 billion. Insurance float was approximately $178.5 billion at Sept. 30.",
+      "The 10-Q's certification was signed by Gregory E. Abel as President and Principal Executive Officer, and a Sept. 18 release on Berkshire's website is titled \"Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman.\" The 10-Q shows purchases of equity securities of $41,771 million and sales of $30,572 million in the first nine months of 2026, along with $336.7 billion of short-term investments in U.S. Treasury Bills on the Insurance and Other balance sheet at Sept. 30.",
+      "Berkshire's 10-Q names Apple Inc. (NASDAQ: AAPL)&nbsp;among its five largest holdings at Sept. 30, 2026, and Berkshire's 13F for June 30 lists 227,917,808 Apple shares, the same count as in its March 31 report. Apple's fiscal fourth quarter results, released Nov. 2 for the quarter ended Sept. 26, showed revenue of $114.5 billion, up 12 percent year over year, and diluted earnings per share of $2.10, up 14 percent, including a favorable impact of $0.05 from tariff refunds.",
+      "Apple's release cited all-time record revenue of $479 billion for fiscal 2026 and $28 billion returned to shareholders during the quarter. Apple's board of directors also declared a cash dividend of $0.27 per share, payable on Nov. 16, 2026, to shareholders of record as of the close of business on Nov. 12, 2026."
+    ]
+  }
+}

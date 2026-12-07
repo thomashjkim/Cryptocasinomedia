@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026/data.json",
+  "title": "MSIG USA Appoints Andrew Pateyuk as Head of Retail and Wholesale Property — CryptoCasinoMedia",
+  "description": "MSIG USA today announced the appointment of Andrew Pateyuk as head of retail and wholesale property, further strengthening the company's...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2029177/MSIG-Andrew-Pateyuk.jpg?id=OA3063060&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MSIG USA Appoints Andrew Pateyuk as Head of Retail and Wholesale Property",
+        "description": "MSIG USA today announced the appointment of Andrew Pateyuk as head of retail and wholesale property, further strengthening the company's...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2029177/MSIG-Andrew-Pateyuk.jpg?id=OA3063060&p=facebook",
+          "caption": "MSIG USA Appoints Andrew Pateyuk as Head of Retail and Wholesale Property",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Pateyuk brings more than 20 years of experience in property underwriting and leadership, with deep expertise in large commercial and industrial risks, natural catastrophe exposures and portfolio management. \"Andrew brings the technical expertise, underwriting judgment and leadership experience needed to advance our property business,\" said Peter McKenna, chief executive officer of MSIG USA. \"His background across underwriting and risk engineering, combined with his understanding of the retail and wholesale markets, will be instrumental as we continue to expand our capabilities while maintaining the discipline and consistency that underpin our long-term strategy.\" In his new role, Pateyuk will oversee MSIG USA's retail and wholesale property businesses, with responsibility for underwriting strategy, portfolio performance and profitable growth. He will work closely with underwriting and distribution leadership to strengthen the company's market position, leveraging data, analytics and technical expertise to support disciplined risk selection and execution. Pateyuk joins MSIG USA from SCOR Business Solutions, where he most recently served as senior vice president and head of complex property and power generation underwriting for North America. In that role, he led underwriting strategy and portfolio performance across large commercial and industrial property risks, including power generation and natural catastrophe exposures. Previously, he held senior underwriting and leadership positions at Allianz and Munich Re, following earlier roles at FM Global. Pateyuk holds an MBA from Chadron State College and a bachelor's degree in chemical engineering from McGill University. Pateyuk's appointment reflects MSIG USA's continued investment in experienced underwriting leadership and its deliberate approach to building a data-driven, market-leading specialty insurance business.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MSIG introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pateyuk brings more than 20 years of experience in property underwriting and leadership, with deep expertise in large commercial and industrial risks, natural catastrophe exposures and portfolio management."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Andrew brings the technical expertise, underwriting judgment and leadership experience needed to advance our property business,\" said Peter McKenna, chief executive officer of MSIG USA. \"His background across underwriting and risk engineering, combined with his understanding of the retail and wholesale markets, will be instrumental as we continue to expand our capabilities while maintaining the discipline and consistency that underpin our long-term strategy.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MSIG USA Appoints Andrew Pateyuk as Head of Retail and Wholesale Property",
+            "item": "https://cryptocasinomedia.com/press-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8935636",
+    "slug": "msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-2026",
+    "title": "MSIG USA Appoints Andrew Pateyuk as Head of Retail and Wholesale Property",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "MSIG",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/msig-usa-appoints-andrew-pateyuk-as-head-of-retail-and-wholesale-property-302932817.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2029177/MSIG-Andrew-Pateyuk.jpg?id=OA3063060&p=facebook",
+    "excerpt": "MSIG USA today announced the appointment of Andrew Pateyuk as head of retail and wholesale property, further strengthening the company's...",
+    "lede": "Pateyuk brings more than 20 years of experience in property underwriting and leadership, with deep expertise in large commercial and industrial risks, natural catastrophe exposures and portfolio management.",
+    "body": [
+      "Pateyuk brings more than 20 years of experience in property underwriting and leadership, with deep expertise in large commercial and industrial risks, natural catastrophe exposures and portfolio management.",
+      "\"Andrew brings the technical expertise, underwriting judgment and leadership experience needed to advance our property business,\" said Peter McKenna, chief executive officer of MSIG USA. \"His background across underwriting and risk engineering, combined with his understanding of the retail and wholesale markets, will be instrumental as we continue to expand our capabilities while maintaining the discipline and consistency that underpin our long-term strategy.\"",
+      "In his new role, Pateyuk will oversee MSIG USA's retail and wholesale property businesses, with responsibility for underwriting strategy, portfolio performance and profitable growth. He will work closely with underwriting and distribution leadership to strengthen the company's market position, leveraging data, analytics and technical expertise to support disciplined risk selection and execution.",
+      "Pateyuk joins MSIG USA from SCOR Business Solutions, where he most recently served as senior vice president and head of complex property and power generation underwriting for North America. In that role, he led underwriting strategy and portfolio performance across large commercial and industrial property risks, including power generation and natural catastrophe exposures. Previously, he held senior underwriting and leadership positions at Allianz and Munich Re, following earlier roles at FM Global.",
+      "Pateyuk holds an MBA from Chadron State College and a bachelor's degree in chemical engineering from McGill University.",
+      "Pateyuk's appointment reflects MSIG USA's continued investment in experienced underwriting leadership and its deliberate approach to building a data-driven, market-leading specialty insurance business."
+    ]
+  }
+}

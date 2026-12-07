@@ -1,0 +1,228 @@
+{
+  "url": "https://cryptocasinomedia.com/sweepstakes/",
+  "jsonUrl": "https://cryptocasinomedia.com/sweepstakes/data.json",
+  "title": "Sweepstakes — CryptoCasinoMedia",
+  "description": "US sweepstakes casino market analysis, operator updates, and coin trends.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/sweepstakes/#collection",
+        "name": "Sweepstakes — CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/sweepstakes/",
+        "description": "US sweepstakes casino market analysis, operator updates, and coin trends.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "about": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Article",
+                "headline": "Edelson Lechtzin LLP Is Investigating Hermès Over Tariff-Driven Price Increases That Were Not Refunded to Consumers After the Supreme Court Struck Down the Tariffs",
+                "url": "https://cryptocasinomedia.com/press-releases/edelson-lechtzin-llp-is-investigating-hermès-over-tariff-driven-price-increases-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Article",
+                "headline": "EdgeLabs Expands Global Reach Through New Partnership with Stake",
+                "url": "https://cryptocasinomedia.com/press-releases/edgelabs-expands-global-reach-through-new-partnership-with-stake-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Article",
+                "headline": "FP Markets: A Democratic sweep is the market's base case",
+                "url": "https://cryptocasinomedia.com/press-releases/fp-markets-a-democratic-sweep-is-the-markets-base-case-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Article",
+                "headline": "Thunderpick World Championship 2026 Returns to Malta with $1 Million Prize Pool",
+                "url": "https://cryptocasinomedia.com/press-releases/thunderpick-world-championship-2026-returns-to-malta-with-1-million-prize-pool-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Article",
+                "headline": "SCHLOSS JOHANNISBERG IS NAMED THE WORLD'S BEST VINEYARD 2026 AS THE LIST OF THE 50 BEST VINEYARDS IS REVEALED",
+                "url": "https://cryptocasinomedia.com/press-releases/schloss-johannisberg-is-named-the-worlds-best-vineyard-2026-as-the-list-of-the-5-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Article",
+                "headline": "Mont SUTTON is sliding into a new era",
+                "url": "https://cryptocasinomedia.com/press-releases/mont-sutton-is-sliding-into-a-new-era-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Article",
+                "headline": "Rob Riggle to Host Vegas Fantasy Football Draft with BetMGM and Marriott Bonvoy",
+                "url": "https://cryptocasinomedia.com/press-releases/rob-riggle-to-host-vegas-fantasy-football-draft-with-betmgm-and-marriott-bonvoy-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "Article",
+                "headline": "Stake.us Introduces Dynamic State-Level Geofencing Engine to Ensure Strict Social Casino Compliance",
+                "url": "https://cryptocasinomedia.com/press-releases/stakeus-introduces-dynamic-state-level-geofencing-engine-to-ensure-strict-social-casino-co-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "Article",
+                "headline": "Stake.us Introduces Enhanced State Geofencing and Biometric Verification to Satisfy Strict Sweepstakes Rules",
+                "url": "https://cryptocasinomedia.com/press-releases/stakeus-introduces-enhanced-state-geofencing-and-biometric-verification-to-satisfy-strict--2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "Article",
+                "headline": "VGW Holdings Enhances Multi-State Geofencing and Age Verification Protocols for U.S. Sweepstakes Platforms",
+                "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Sweepstakes — CryptoCasinoMedia",
+        "description": "US sweepstakes casino market analysis, operator updates, and coin trends.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/edelson-lechtzin-llp-is-investigating-hermès-over-tariff-driven-price-increases-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/edgelabs-expands-global-reach-through-new-partnership-with-stake-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/fp-markets-a-democratic-sweep-is-the-markets-base-case-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/thunderpick-world-championship-2026-returns-to-malta-with-1-million-prize-pool-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/schloss-johannisberg-is-named-the-worlds-best-vineyard-2026-as-the-list-of-the-5-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/mont-sutton-is-sliding-into-a-new-era-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/rob-riggle-to-host-vegas-fantasy-football-draft-with-betmgm-and-marriott-bonvoy-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/stakeus-introduces-dynamic-state-level-geofencing-engine-to-ensure-strict-social-casino-co-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/stakeus-introduces-enhanced-state-geofencing-and-biometric-verification-to-satisfy-strict--2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/vgw-holdings-enhances-multi-state-geofencing-and-age-verification-protocols-for-us-sweepst-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

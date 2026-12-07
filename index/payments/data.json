@@ -1,0 +1,228 @@
+{
+  "url": "https://cryptocasinomedia.com/payments/",
+  "jsonUrl": "https://cryptocasinomedia.com/payments/data.json",
+  "title": "Payments & Technology — CryptoCasinoMedia",
+  "description": "Payment processing infrastructure, blockchain integrations, and stablecoin trends.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/payments/#collection",
+        "name": "Payments & Technology — CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/payments/",
+        "description": "Payment processing infrastructure, blockchain integrations, and stablecoin trends.",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "about": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Article",
+                "headline": "/C O R R E C T I O N - TriStar Bank/",
+                "url": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Article",
+                "headline": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+                "url": "https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Article",
+                "headline": "Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.",
+                "url": "https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Article",
+                "headline": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+                "url": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Article",
+                "headline": "Former UBS Chairman and Bundesbank President Axel Weber Chairs Vivox AI Advisory Board",
+                "url": "https://cryptocasinomedia.com/press-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Article",
+                "headline": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM",
+                "url": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Article",
+                "headline": "Jason Goldberg Rejoins IDB Bank as Head of New York Commercial Banking",
+                "url": "https://cryptocasinomedia.com/press-releases/jason-goldberg-rejoins-idb-bank-as-head-of-new-york-commercial-banking-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "Article",
+                "headline": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
+                "url": "https://cryptocasinomedia.com/press-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "Article",
+                "headline": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards",
+                "url": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "Article",
+                "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Clearwater Paper Corporation - CLW",
+                "url": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-2026/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Payments & Technology",
+            "item": "https://cryptocasinomedia.com/payments/"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Payments & Technology — CryptoCasinoMedia",
+        "description": "Payment processing infrastructure, blockchain integrations, and stablecoin trends.",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-tristar-bank-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://cryptocasinomedia.com/press-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://cryptocasinomedia.com/press-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://cryptocasinomedia.com/press-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://cryptocasinomedia.com/press-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "url": "https://cryptocasinomedia.com/press-releases/jason-goldberg-rejoins-idb-bank-as-head-of-new-york-commercial-banking-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://cryptocasinomedia.com/press-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-2026/"
+          }
+        ]
+      }
+    ]
+  }
+}

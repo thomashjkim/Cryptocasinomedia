@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026/data.json",
+  "title": "DXtrade Launches New Dedicated White-Label Cryptocurrency Interface — CryptoCasinoMedia",
+  "description": "DXtrade, the flagship white-label, multi-asset trading platform from global software developer for the capital markets, Devexperts, has...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2017993/Devexperts_logo.jpg?id=OA3031849&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DXtrade Launches New Dedicated White-Label Cryptocurrency Interface",
+        "description": "DXtrade, the flagship white-label, multi-asset trading platform from global software developer for the capital markets, Devexperts, has...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2017993/Devexperts_logo.jpg?id=OA3031849&p=facebook",
+          "caption": "DXtrade Launches New Dedicated White-Label Cryptocurrency Interface",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The new offering is built specifically with cryptocurrency spot traders in mind, combining a simplified layout with a streamlined workflow designed to deliver an optimized cryptocurrency trading experience. &nbsp; With UX and ease of use at its forefront, the platform frontend offers comprehensive market monitoring, order execution, and portfolio management capabilities in a single, cryptocurrency-focused workspace. The new interface is designed in a familiar layout cryptocurrency traders will find immediately recognizable, as well as easy to navigate. It includes features such as: Available for web and mobile, including via a dedicated white-label mobile app, DXtrade allows brokers to customize the new interface in line with their own style and branding. &nbsp; Brokers can also benefit from DXtrade's open APIs, built for flexibility of third-party integrations; as well as DXtrade's add-on modules, which include Devexperts' AI-powered client support and user profiling solutions. &nbsp; DXtrade is developed by Devexperts, the global software developer responsible for some of the most trusted and widely used trading technology applications in the capital markets industry. &nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has DXtrade introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new offering is built specifically with cryptocurrency spot traders in mind, combining a simplified layout with a streamlined workflow designed to deliver an optimized cryptocurrency trading experience. &nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With UX and ease of use at its forefront, the platform frontend offers comprehensive market monitoring, order execution, and portfolio management capabilities in a single, cryptocurrency-focused workspace."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DXtrade Launches New Dedicated White-Label Cryptocurrency Interface",
+            "item": "https://cryptocasinomedia.com/press-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5162059",
+    "slug": "dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-2026",
+    "title": "DXtrade Launches New Dedicated White-Label Cryptocurrency Interface",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "DXtrade",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/dxtrade-launches-new-dedicated-white-label-cryptocurrency-interface-302915552.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2017993/Devexperts_logo.jpg?id=OA3031849&p=facebook",
+    "excerpt": "DXtrade, the flagship white-label, multi-asset trading platform from global software developer for the capital markets, Devexperts, has...",
+    "lede": "The new offering is built specifically with cryptocurrency spot traders in mind, combining a simplified layout with a streamlined workflow designed to deliver an optimized cryptocurrency trading experience. &nbsp;",
+    "body": [
+      "The new offering is built specifically with cryptocurrency spot traders in mind, combining a simplified layout with a streamlined workflow designed to deliver an optimized cryptocurrency trading experience. &nbsp;",
+      "With UX and ease of use at its forefront, the platform frontend offers comprehensive market monitoring, order execution, and portfolio management capabilities in a single, cryptocurrency-focused workspace.",
+      "The new interface is designed in a familiar layout cryptocurrency traders will find immediately recognizable, as well as easy to navigate. It includes features such as:",
+      "Available for web and mobile, including via a dedicated white-label mobile app, DXtrade allows brokers to customize the new interface in line with their own style and branding. &nbsp;",
+      "Brokers can also benefit from DXtrade's open APIs, built for flexibility of third-party integrations; as well as DXtrade's add-on modules, which include Devexperts' AI-powered client support and user profiling solutions. &nbsp;",
+      "DXtrade is developed by Devexperts, the global software developer responsible for some of the most trusted and widely used trading technology applications in the capital markets industry. &nbsp;"
+    ]
+  }
+}

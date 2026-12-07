@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026/data.json",
+  "title": "Bybit Teases Industry-First Perp Options, Unlocking 24/7 US Equity Options Trading — CryptoCasinoMedia",
+  "description": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, has announced the upcoming launch of Perp Options on September 17,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1974386/Bybit-Updated-Logo_18-Aug-2026.jpg?id=OA2922661&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bybit Teases Industry-First Perp Options, Unlocking 24/7 US Equity Options Trading",
+        "description": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, has announced the upcoming launch of Perp Options on September 17,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1974386/Bybit-Updated-Logo_18-Aug-2026.jpg?id=OA2922661&p=facebook",
+          "caption": "Bybit Teases Industry-First Perp Options, Unlocking 24/7 US Equity Options Trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Trading in Perp Options is set to go live on September 17, 2026, at 20:00 UTC, with SpaceX and Nvidia as the first available underlyings. Tesla, QQQ, SOXL, and Micron, and more, are next in line, with plans to expand asset lineup on a rolling basis. \"Traders today don't think in terms of crypto versus traditional markets anymore, they want access to opportunities across markets and geographies. Bybit's Perp Options gives them one account to trade across the artificial divide of asset classes: no waiting for the market to open, all strategies,\" said Mike Xue, Head of Bybit Option Business. Bybit Perp Options will be settled in USDT and will integrate fully with Bybit's Unified Trading Account (UTA), allowing users to hold perpetuals, options, and spot positions within a single account. Traders will be able to execute a full range of strategies at launch, including buying/selling naked options, spreads, straddles, and combination trades. The product will also support fractional lot sizes with a contract multiplier of one, forgoing the standard $25,000 minimum and 100-share lot requirements in traditional options markets. Bybit's Perp Options contracts will be European-style and cash-settled, minimizing early assignment risk. Portfolio Margin support will allow positions in Perp Options to be cross-offset against related perpetual and spot holdings, reducing overall margin requirements while traders manage risk across asset classes. At launch, API trading, Demo Trade, and Trial Funds will be available to support both algorithmic traders and users new to options trading.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bybit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trading in Perp Options is set to go live on September 17, 2026, at 20:00 UTC, with SpaceX and Nvidia as the first available underlyings. Tesla, QQQ, SOXL, and Micron, and more, are next in line, with plans to expand asset lineup on a rolling basis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Traders today don't think in terms of crypto versus traditional markets anymore, they want access to opportunities across markets and geographies. Bybit's Perp Options gives them one account to trade across the artificial divide of asset classes: no waiting for the market to open, all strategies,\" said Mike Xue, Head of Bybit Option Business."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bybit Teases Industry-First Perp Options, Unlocking 24/7 US Equity Options Trading",
+            "item": "https://cryptocasinomedia.com/press-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1865253",
+    "slug": "bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-2026",
+    "title": "Bybit Teases Industry-First Perp Options, Unlocking 24/7 US Equity Options Trading",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bybit",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bybit-teases-industry-first-perp-options-unlocking-247-us-equity-options-trading-302866030.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1974386/Bybit-Updated-Logo_18-Aug-2026.jpg?id=OA2922661&p=facebook",
+    "excerpt": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, has announced the upcoming launch of Perp Options on September 17,...",
+    "lede": "Trading in Perp Options is set to go live on September 17, 2026, at 20:00 UTC, with SpaceX and Nvidia as the first available underlyings. Tesla, QQQ, SOXL, and Micron, and more, are next in line, with plans to expand asset lineup on a rolling basis.",
+    "body": [
+      "Trading in Perp Options is set to go live on September 17, 2026, at 20:00 UTC, with SpaceX and Nvidia as the first available underlyings. Tesla, QQQ, SOXL, and Micron, and more, are next in line, with plans to expand asset lineup on a rolling basis.",
+      "\"Traders today don't think in terms of crypto versus traditional markets anymore, they want access to opportunities across markets and geographies. Bybit's Perp Options gives them one account to trade across the artificial divide of asset classes: no waiting for the market to open, all strategies,\" said Mike Xue, Head of Bybit Option Business.",
+      "Bybit Perp Options will be settled in USDT and will integrate fully with Bybit's Unified Trading Account (UTA), allowing users to hold perpetuals, options, and spot positions within a single account. Traders will be able to execute a full range of strategies at launch, including buying/selling naked options, spreads, straddles, and combination trades.",
+      "The product will also support fractional lot sizes with a contract multiplier of one, forgoing the standard $25,000 minimum and 100-share lot requirements in traditional options markets.",
+      "Bybit's Perp Options contracts will be European-style and cash-settled, minimizing early assignment risk. Portfolio Margin support will allow positions in Perp Options to be cross-offset against related perpetual and spot holdings, reducing overall margin requirements while traders manage risk across asset classes.",
+      "At launch, API trading, Demo Trade, and Trial Funds will be available to support both algorithmic traders and users new to options trading."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-evoke-security-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-evoke-security-2026/data.json",
+  "title": "/C O R R E C T I O N - Evoke Security/ — CryptoCasinoMedia",
+  "description": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3084735&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-evoke-security-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "/C O R R E C T I O N - Evoke Security/",
+        "description": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-evoke-security-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3084735&p=facebook",
+          "caption": "/C O R R E C T I O N - Evoke Security/",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security over PR Newswire, we are advised by a representative of the company that changes have been made throughout the press release. The complete, corrected release follows: Built from rogue-agent behavior Evoke sees in live environments, the lab shows security practitioners what agent evidence exists and how to investigate agent-involved security incidents effectively. \"The next incident most security teams investigate will involve an AI agent,\" said Jason Rebholz, co-founder of Evoke Security. \"Agents are already running commands, moving sensitive data, and taking action across endpoint, SaaS, and cloud systems on behalf of employees. Most security teams have never investigated one, and most don't know which systems hold the evidence they'd need. We want them to learn that now, in a lab, not in the middle of a breach.\" Inside the lab, participants get the complete record of what an agent did, drawn from the same data Evoke collects in customer environments: the prompts and instructions the agent received, every tool and MCP server call and what was passed to it, commands executed in the runtime environment, files and records accessed, and actions taken in SaaS applications and cloud services, each tied back to the person and the agent responsible. Participants see where each piece of evidence originates, what it reveals, and how the pieces connect into a single timeline. The CTF centers on the two most common issues Evoke observes in customer environments: employee misuse of agents and agents that go rogue. Every individual step can look legitimate in isolation. The CTF shows how those steps add up to a security incident, and what it takes to prove it. Working the case, participants separate what the user asked for from what the agent actually did, pinpoint where the agent went beyond its instructions, flag the suspicious behavior, and reconstruct the incident timeline. They also see how much of the case disappears without agent telemetry. Many teams can already pull in agent activity, from AI providers' compliance and audit logs to endpoint, SIEM, and identity data. What they cannot do today with existing tools is tie those sources into a single view that shows what the agent did and where it crossed the line, leaving threats missed and investigations stalled.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has /C introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security over PR Newswire, we are advised by a representative of the company that changes have been made throughout the press release. The complete, corrected release follows:"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Built from rogue-agent behavior Evoke sees in live environments, the lab shows security practitioners what agent evidence exists and how to investigate agent-involved security incidents effectively."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "/C O R R E C T I O N - Evoke Security/",
+            "item": "https://cryptocasinomedia.com/press-releases/c-o-r-r-e-c-t-i-o-n-evoke-security-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6390957",
+    "slug": "c-o-r-r-e-c-t-i-o-n-evoke-security-2026",
+    "title": "/C O R R E C T I O N - Evoke Security/",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "/C",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/evoke-security-launches-defender-ctf-the-first-hands-on-lab-for-investigating-ai-agent-incidents-302942311.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1775101/evoke-logo-Logo.jpg?id=OA3084735&p=facebook",
+    "excerpt": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security...",
+    "lede": "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security over PR Newswire, we are advised by a representative of the company that changes have been made throughout the press release. The complete, corrected release follows:",
+    "body": [
+      "In the news release, Evoke Security Launches Defender CTF, the First Hands-On Lab for Investigating AI Agent Incidents, issued Nov. 17, 2026 by Evoke Security over PR Newswire, we are advised by a representative of the company that changes have been made throughout the press release. The complete, corrected release follows:",
+      "Built from rogue-agent behavior Evoke sees in live environments, the lab shows security practitioners what agent evidence exists and how to investigate agent-involved security incidents effectively.",
+      "\"The next incident most security teams investigate will involve an AI agent,\" said Jason Rebholz, co-founder of Evoke Security. \"Agents are already running commands, moving sensitive data, and taking action across endpoint, SaaS, and cloud systems on behalf of employees. Most security teams have never investigated one, and most don't know which systems hold the evidence they'd need. We want them to learn that now, in a lab, not in the middle of a breach.\"",
+      "Inside the lab, participants get the complete record of what an agent did, drawn from the same data Evoke collects in customer environments: the prompts and instructions the agent received, every tool and MCP server call and what was passed to it, commands executed in the runtime environment, files and records accessed, and actions taken in SaaS applications and cloud services, each tied back to the person and the agent responsible. Participants see where each piece of evidence originates, what it reveals, and how the pieces connect into a single timeline.",
+      "The CTF centers on the two most common issues Evoke observes in customer environments: employee misuse of agents and agents that go rogue. Every individual step can look legitimate in isolation. The CTF shows how those steps add up to a security incident, and what it takes to prove it.",
+      "Working the case, participants separate what the user asked for from what the agent actually did, pinpoint where the agent went beyond its instructions, flag the suspicious behavior, and reconstruct the incident timeline. They also see how much of the case disappears without agent telemetry. Many teams can already pull in agent activity, from AI providers' compliance and audit logs to endpoint, SIEM, and identity data. What they cannot do today with existing tools is tie those sources into a single view that shows what the agent did and where it crossed the line, leaving threats missed and investigations stalled."
+    ]
+  }
+}

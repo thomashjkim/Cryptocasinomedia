@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/data.json",
+  "title": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026 — CryptoCasinoMedia",
+  "description": "Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1790773/Hyperliquid-Strategies-Inc-Logo.jpg?id=OA3036963&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026",
+        "description": "Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1790773/Hyperliquid-Strategies-Inc-Logo.jpg?id=OA3036963&p=facebook",
+          "caption": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The webcast will feature remarks from senior management including David Schamis, CEO and Brett Beldner, CFO. A replay of the webcast will be available after the event on the Company's investor relations website at www.hypestrat.xyz.&nbsp; About Hyperliquid Strategies IncHyperliquid Strategies Inc (NASDAQ: PURR) is a digital asset treasury company whose primary focus is to maximize shareholder value through accumulating HYPE, the native token of Hyperliquid, a high-performance blockchain custom-built to house all of finance. HSI aims to provide capital-efficient and productive access to the HYPE token for U.S. and institutional investors, generating compounding shareholder returns that individual holders may not be able to replicate through staking, yield optimization, and active ecosystem engagement. HSI is currently the largest HYPE-focused digital asset treasury vehicle capitalizing on Hyperliquid's rapid growth and providing exposure to one of the largest and fastest growing revenue pools in digital assets. For more information, please visit www.hypestrat.xyz. Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid ecosystem, ... Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid ecosystem, ...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hyperliquid introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The webcast will feature remarks from senior management including David Schamis, CEO and Brett Beldner, CFO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A replay of the webcast will be available after the event on the Company's investor relations website at www.hypestrat.xyz.&nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2146042",
+    "slug": "hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-2026",
+    "title": "Hyperliquid Strategies Inc Announces Webcast to Discuss Results for the Quarter Ended September 30, 2026",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hyperliquid",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hyperliquid-strategies-inc-announces-webcast-to-discuss-results-for-the-quarter-ended-september-30-2026-302918354.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1790773/Hyperliquid-Strategies-Inc-Logo.jpg?id=OA3036963&p=facebook",
+    "excerpt": "Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid...",
+    "lede": "The webcast will feature remarks from senior management including David Schamis, CEO and Brett Beldner, CFO.",
+    "body": [
+      "The webcast will feature remarks from senior management including David Schamis, CEO and Brett Beldner, CFO.",
+      "A replay of the webcast will be available after the event on the Company's investor relations website at www.hypestrat.xyz.&nbsp;",
+      "About Hyperliquid Strategies IncHyperliquid Strategies Inc (NASDAQ: PURR) is a digital asset treasury company whose primary focus is to maximize shareholder value through accumulating HYPE, the native token of Hyperliquid, a high-performance blockchain custom-built to house all of finance. HSI aims to provide capital-efficient and productive access to the HYPE token for U.S. and institutional investors, generating compounding shareholder returns that individual holders may not be able to replicate through staking, yield optimization, and active ecosystem engagement. HSI is currently the largest HYPE-focused digital asset treasury vehicle capitalizing on Hyperliquid's rapid growth and providing exposure to one of the largest and fastest growing revenue pools in digital assets. For more information, please visit www.hypestrat.xyz.",
+      "Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid ecosystem, ...",
+      "Hyperliquid Strategies Inc (NASDAQ: PURR) (\"HSI\" or the \"Company\"), the premier digital asset treasury platform focused on the Hyperliquid ecosystem, ..."
+    ]
+  }
+}

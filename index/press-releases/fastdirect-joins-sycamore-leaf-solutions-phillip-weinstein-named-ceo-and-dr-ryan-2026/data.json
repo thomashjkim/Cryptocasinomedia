@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026/data.json",
+  "title": "FastDirect Joins Sycamore Leaf Solutions; Phillip Weinstein Named CEO and Dr. Ryan Lowe Chief Payments Officer — CryptoCasinoMedia",
+  "description": "Sycamore Leaf Solutions, LLC (\"Sycamore\"), maker of an all-in-one school management platform for independent K-12 schools, today announced that...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2036788/sycamore-future-of-schools-poster.jpg?id=OA3082191&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "FastDirect Joins Sycamore Leaf Solutions; Phillip Weinstein Named CEO and Dr. Ryan Lowe Chief Payments Officer",
+        "description": "Sycamore Leaf Solutions, LLC (\"Sycamore\"), maker of an all-in-one school management platform for independent K-12 schools, today announced that...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2036788/sycamore-future-of-schools-poster.jpg?id=OA3082191&p=facebook",
+          "caption": "FastDirect Joins Sycamore Leaf Solutions; Phillip Weinstein Named CEO and Dr. Ryan Lowe Chief Payments Officer",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Two school software companies with decades of loyal customers come together behind a more modern product, more people for every school and simpler payments for families Glen Ellis founded Sycamore in 1999 in Fremont, Nebraska. Randy Hilleren founded FastDirect in 1998 in St. Louis, where it built its reputation serving preschools and faith-based K-8 schools. Hilleren, alongside his whole team, including his two daughters, has joined Sycamore to continue providing great service to independent schools. Together, the companies are putting new investment behind three priorities: a more modern product, more people behind every school and a simpler experience for families. Together, Sycamore and FastDirect serve hundreds of independent schools across the United States and in more than 35 countries. Sycamore's product, engineering and support staff bring decades of experience working with independent schools. The company plans selective hiring in engineering and customer success. Sycamore Leaf Solutions, LLC makes an all-in-one school management platform for independent schools from preschool through grade 12. The platform covers student information, admissions and enrollment, attendance, grading, family communication, tuition billing and payments, daycare, cafeteria, health records and mobile family access, with training through Sycamore Academy. Founded in 1999, Sycamore serves hundreds of schools across the United States and in more than 35 countries, including the schools of FastDirect Communications. Learn more at sycamoreleaf.com. MEDIA CONTACT: Phillip Weinstein • [email protected]&nbsp;• 516-312-3538",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has FastDirect introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two school software companies with decades of loyal customers come together behind a more modern product, more people for every school and simpler payments for families"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Glen Ellis founded Sycamore in 1999 in Fremont, Nebraska. Randy Hilleren founded FastDirect in 1998 in St. Louis, where it built its reputation serving preschools and faith-based K-8 schools. Hilleren, alongside his whole team, including his two daughters, has joined Sycamore to continue providing great service to independent schools. Together, the companies are putting new investment behind three priorities: a more modern product, more people behind every school and a simpler experience for families."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "FastDirect Joins Sycamore Leaf Solutions; Phillip Weinstein Named CEO and Dr. Ryan Lowe Chief Payments Officer",
+            "item": "https://cryptocasinomedia.com/press-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7731753",
+    "slug": "fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-2026",
+    "title": "FastDirect Joins Sycamore Leaf Solutions; Phillip Weinstein Named CEO and Dr. Ryan Lowe Chief Payments Officer",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "FastDirect",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/fastdirect-joins-sycamore-leaf-solutions-phillip-weinstein-named-ceo-and-dr-ryan-lowe-chief-payments-officer-302941695.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2036788/sycamore-future-of-schools-poster.jpg?id=OA3082191&p=facebook",
+    "excerpt": "Sycamore Leaf Solutions, LLC (\"Sycamore\"), maker of an all-in-one school management platform for independent K-12 schools, today announced that...",
+    "lede": "Two school software companies with decades of loyal customers come together behind a more modern product, more people for every school and simpler payments for families",
+    "body": [
+      "Two school software companies with decades of loyal customers come together behind a more modern product, more people for every school and simpler payments for families",
+      "Glen Ellis founded Sycamore in 1999 in Fremont, Nebraska. Randy Hilleren founded FastDirect in 1998 in St. Louis, where it built its reputation serving preschools and faith-based K-8 schools. Hilleren, alongside his whole team, including his two daughters, has joined Sycamore to continue providing great service to independent schools. Together, the companies are putting new investment behind three priorities: a more modern product, more people behind every school and a simpler experience for families.",
+      "Together, Sycamore and FastDirect serve hundreds of independent schools across the United States and in more than 35 countries.",
+      "Sycamore's product, engineering and support staff bring decades of experience working with independent schools. The company plans selective hiring in engineering and customer success.",
+      "Sycamore Leaf Solutions, LLC makes an all-in-one school management platform for independent schools from preschool through grade 12. The platform covers student information, admissions and enrollment, attendance, grading, family communication, tuition billing and payments, daycare, cafeteria, health records and mobile family access, with training through Sycamore Academy. Founded in 1999, Sycamore serves hundreds of schools across the United States and in more than 35 countries, including the schools of FastDirect Communications. Learn more at sycamoreleaf.com.",
+      "MEDIA CONTACT: Phillip Weinstein • [email protected]&nbsp;• 516-312-3538"
+    ]
+  }
+}

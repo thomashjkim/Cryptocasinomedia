@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026/data.json",
+  "title": "KickHouse Announces Sam Alvey Partnership and Signature Boxing Gloves — CryptoCasinoMedia",
+  "description": "KickHouse today announced its partnership with professional fighter Smile'N Sam Alvey and the availability of three signature boxing glove...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2024475/kickhouse-logo.jpg?id=OA3049800",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KickHouse Announces Sam Alvey Partnership and Signature Boxing Gloves",
+        "description": "KickHouse today announced its partnership with professional fighter Smile'N Sam Alvey and the availability of three signature boxing glove...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2024475/kickhouse-logo.jpg?id=OA3049800",
+          "caption": "KickHouse Announces Sam Alvey Partnership and Signature Boxing Gloves",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Warbird, Desert Ghost and Night Ops are available now as KickHouse develops a broader line for the veteran fighter On the opportunity to create his own gear, Alvey said: \"Of course I said yes, because this is a dream of mine. I am going to be able to create some gear that I have always wanted.\" Shop the Sam Alvey signature boxing gloves:&nbsp;https://kickhousegear.com/products/luxe-lte-series-hanger-collection The broader collection preview includes an additional glove concept, along with shirt and wrap concepts. These previews show the direction for future additions to the line; they are separate from the three glove designs available today. Final details for the additional products remain subject to change. Alvey is a former MFC champion and was Team Carwin's first selection on The Ultimate Fighter Season 16. He made 24 UFC appearances between 2014 and 2022, competing at middleweight and light heavyweight. In December 2023, he defeated Ross Levine at Karate Combat 43 to become the promotion's inaugural heavyweight world champion. Alvey is scheduled to fight at BKFC Fight Night Hershey on December 4, 2026, at GIANT Center in Hershey, Pennsylvania. The KickHouse partnership announcement introduces his signature collection ahead of that appearance.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has KickHouse Announces Sam Alvey introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Warbird, Desert Ghost and Night Ops are available now as KickHouse develops a broader line for the veteran fighter"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the opportunity to create his own gear, Alvey said: \"Of course I said yes, because this is a dream of mine. I am going to be able to create some gear that I have always wanted.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KickHouse Announces Sam Alvey Partnership and Signature Boxing Gloves",
+            "item": "https://cryptocasinomedia.com/press-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5038855",
+    "slug": "kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-2026",
+    "title": "KickHouse Announces Sam Alvey Partnership and Signature Boxing Gloves",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "KickHouse Announces Sam Alvey",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kickhouse-announces-sam-alvey-partnership-and-signature-boxing-gloves-302925131.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2024475/kickhouse-logo.jpg?id=OA3049800",
+    "excerpt": "KickHouse today announced its partnership with professional fighter Smile'N Sam Alvey and the availability of three signature boxing glove...",
+    "lede": "Warbird, Desert Ghost and Night Ops are available now as KickHouse develops a broader line for the veteran fighter",
+    "body": [
+      "Warbird, Desert Ghost and Night Ops are available now as KickHouse develops a broader line for the veteran fighter",
+      "On the opportunity to create his own gear, Alvey said: \"Of course I said yes, because this is a dream of mine. I am going to be able to create some gear that I have always wanted.\"",
+      "Shop the Sam Alvey signature boxing gloves:&nbsp;https://kickhousegear.com/products/luxe-lte-series-hanger-collection",
+      "The broader collection preview includes an additional glove concept, along with shirt and wrap concepts. These previews show the direction for future additions to the line; they are separate from the three glove designs available today. Final details for the additional products remain subject to change.",
+      "Alvey is a former MFC champion and was Team Carwin's first selection on The Ultimate Fighter Season 16. He made 24 UFC appearances between 2014 and 2022, competing at middleweight and light heavyweight. In December 2023, he defeated Ross Levine at Karate Combat 43 to become the promotion's inaugural heavyweight world champion.",
+      "Alvey is scheduled to fight at BKFC Fight Night Hershey on December 4, 2026, at GIANT Center in Hershey, Pennsylvania. The KickHouse partnership announcement introduces his signature collection ahead of that appearance."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026/data.json",
+  "title": "KUDDZOO Officially Launches the Creator-First App Where Fans Back the Creators They Believe In and Brings Music Business Heavy Hitters Into Its Leadership — CryptoCasinoMedia",
+  "description": "KUDDZOO, the creator-first app where fans back the creators they believe in, officially launched today along with its own label, KUDDZOO...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038466/Kuddzoo-Image.jpg?id=OA3086827&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KUDDZOO Officially Launches the Creator-First App Where Fans Back the Creators They Believe In and Brings Music Business Heavy Hitters Into Its Leadership",
+        "description": "KUDDZOO, the creator-first app where fans back the creators they believe in, officially launched today along with its own label, KUDDZOO...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038466/Kuddzoo-Image.jpg?id=OA3086827&p=facebook",
+          "caption": "KUDDZOO Officially Launches the Creator-First App Where Fans Back the Creators They Believe In and Brings Music Business Heavy Hitters Into Its Leadership",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "KUDDZOO is a full ecosystem where creators stream, post and build community, and where fans do more than follow. There's no algorithm deciding who gets seen. Fans back the creators they believe in with $1 a month that goes to the creator they choose, and daily rankings built on real activity spotlight the top creators for streams, posts and backers. The name is a nod to kudzu, the vine that grows faster than anything around it. \"KUDDZOO was created as a platform for all creators to be seen and heard. It's a place where anyone can play without the game being tilted against them by anyone, including an algorithm. It doesn't matter if you're in Music City, LA or the panhandle of Oklahoma. It doesn't matter if you're signed to a label, an independent artist or just trying to build your career. If you're a creator who can get 1,000 fans to subscribe to you, we want to help you turn that into real, recurring income,\" said Kurt Ravenstein, co-founder, President and CEO of KUDDZOO. \"I'm honored to have an incredible team that shares a passion for uplifting artists and creators. Having David and Issy on the team, people who have looked out for artists their entire careers at the highest level, is humbling, and it represents what we're doing for creators in the entertainment industry.\" Ravenstein has spent 30 years building and disrupting businesses, from leaving a fifth-generation family farm and ranch to start his own management company at 25, to helping own and operate more than 50 senior living properties nationwide and turning around companies across healthcare, construction and insurance. Today he runs the Nashville-based music label Raven Entertainment and, with his partner, fashion designer Dara, leads the acclaimed design brand La Dara, whose custom pieces have been worn by Kid Rock, Carrie Underwood, Miranda Lambert and Tim McGraw. Chief Operating Officer and General Counsel Jon Townsend is an attorney and entrepreneur with more than 12 years structuring businesses and protecting ownership. A songwriter with roots in music and ministry leadership, he brings a creative eye to the legal side. Chief Brand Officer Nikia Shanard came up on Uptown Records' street promotion team and has spent 30 years building brands across music and fashion. He founded the creative and marketing company Toil & Leisure and NiVe Entertainment Group, which gives independent artists label-level support while they keep ownership of their work.&nbsp; A 2026 Billboard Top Music Lawyer, David Fritz has spent more than three decades as one of the industry's most trusted dealmakers, representing Marc Anthony, Alicia Keys, Joan Jett and Lil Tecca and serving as part of Napster's outside counsel. As KUDDZOO's outside counsel, he handles the company's legal and business affairs.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has KUDDZOO Officially introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KUDDZOO is a full ecosystem where creators stream, post and build community, and where fans do more than follow. There's no algorithm deciding who gets seen. Fans back the creators they believe in with $1 a month that goes to the creator they choose, and daily rankings built on real activity spotlight the top creators for streams, posts and backers. The name is a nod to kudzu, the vine that grows faster than anything around it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"KUDDZOO was created as a platform for all creators to be seen and heard. It's a place where anyone can play without the game being tilted against them by anyone, including an algorithm. It doesn't matter if you're in Music City, LA or the panhandle of Oklahoma. It doesn't matter if you're signed to a label, an independent artist or just trying to build your career. If you're a creator who can get 1,000 fans to subscribe to you, we want to help you turn that into real, recurring income,\" said Kurt Ravenstein, co-founder, President and CEO of KUDDZOO. \"I'm honored to have an incredible team that shares a passion for uplifting artists and creators. Having David and Issy on the team, people who have looked out for artists their entire careers at the highest level, is humbling, and it represents what we're doing for creators in the entertainment industry.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KUDDZOO Officially Launches the Creator-First App Where Fans Back the Creators They Believe In and Brings Music Business Heavy Hitters Into Its Leadership",
+            "item": "https://cryptocasinomedia.com/press-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9533652",
+    "slug": "kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-t-2026",
+    "title": "KUDDZOO Officially Launches the Creator-First App Where Fans Back the Creators They Believe In and Brings Music Business Heavy Hitters Into Its Leadership",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "KUDDZOO Officially",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kuddzoo-officially-launches-the-creator-first-app-where-fans-back-the-creators-they-believe-in-and-brings-music-business-heavy-hitters-into-its-leadership-302943244.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038466/Kuddzoo-Image.jpg?id=OA3086827&p=facebook",
+    "excerpt": "KUDDZOO, the creator-first app where fans back the creators they believe in, officially launched today along with its own label, KUDDZOO...",
+    "lede": "KUDDZOO is a full ecosystem where creators stream, post and build community, and where fans do more than follow. There's no algorithm deciding who gets seen. Fans back the creators they believe in with $1 a month that goes to the creator they choose, and daily rankings built on real activity spotlight the top creators for streams, posts and backers. The name is a nod to kudzu, the vine that grows faster than anything around it.",
+    "body": [
+      "KUDDZOO is a full ecosystem where creators stream, post and build community, and where fans do more than follow. There's no algorithm deciding who gets seen. Fans back the creators they believe in with $1 a month that goes to the creator they choose, and daily rankings built on real activity spotlight the top creators for streams, posts and backers. The name is a nod to kudzu, the vine that grows faster than anything around it.",
+      "\"KUDDZOO was created as a platform for all creators to be seen and heard. It's a place where anyone can play without the game being tilted against them by anyone, including an algorithm. It doesn't matter if you're in Music City, LA or the panhandle of Oklahoma. It doesn't matter if you're signed to a label, an independent artist or just trying to build your career. If you're a creator who can get 1,000 fans to subscribe to you, we want to help you turn that into real, recurring income,\" said Kurt Ravenstein, co-founder, President and CEO of KUDDZOO. \"I'm honored to have an incredible team that shares a passion for uplifting artists and creators. Having David and Issy on the team, people who have looked out for artists their entire careers at the highest level, is humbling, and it represents what we're doing for creators in the entertainment industry.\"",
+      "Ravenstein has spent 30 years building and disrupting businesses, from leaving a fifth-generation family farm and ranch to start his own management company at 25, to helping own and operate more than 50 senior living properties nationwide and turning around companies across healthcare, construction and insurance. Today he runs the Nashville-based music label Raven Entertainment and, with his partner, fashion designer Dara, leads the acclaimed design brand La Dara, whose custom pieces have been worn by Kid Rock, Carrie Underwood, Miranda Lambert and Tim McGraw.",
+      "Chief Operating Officer and General Counsel Jon Townsend is an attorney and entrepreneur with more than 12 years structuring businesses and protecting ownership. A songwriter with roots in music and ministry leadership, he brings a creative eye to the legal side.",
+      "Chief Brand Officer Nikia Shanard came up on Uptown Records' street promotion team and has spent 30 years building brands across music and fashion. He founded the creative and marketing company Toil & Leisure and NiVe Entertainment Group, which gives independent artists label-level support while they keep ownership of their work.&nbsp;",
+      "A 2026 Billboard Top Music Lawyer, David Fritz has spent more than three decades as one of the industry's most trusted dealmakers, representing Marc Anthony, Alicia Keys, Joan Jett and Lil Tecca and serving as part of Napster's outside counsel. As KUDDZOO's outside counsel, he handles the company's legal and business affairs."
+    ]
+  }
+}

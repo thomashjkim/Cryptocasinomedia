@@ -1,0 +1,168 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026/data.json",
+  "title": "Formidium Named Fund Administrator of the Year: Real Assets & Infrastructure at Private Equity Wire® US Awards 2026 — CryptoCasinoMedia",
+  "description": "Formidium, an AI-native global fund administrator, has been named Fund Administrator of the Year: Real Assets & Infrastructure at the Private...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1408609/Formidium-2026-Logo.jpg?id=OA3086142&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Formidium Named Fund Administrator of the Year: Real Assets & Infrastructure at Private Equity Wire® US Awards 2026",
+        "description": "Formidium, an AI-native global fund administrator, has been named Fund Administrator of the Year: Real Assets & Infrastructure at the Private...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1408609/Formidium-2026-Logo.jpg?id=OA3086142&p=facebook",
+          "caption": "Formidium Named Fund Administrator of the Year: Real Assets & Infrastructure at Private Equity Wire® US Awards 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "About FormidiumFormidium&nbsp;is an AI-native global fund administrator serving alternative investment managers. Founded in 2016, the firm has offices in the U.S., India, Canada, Singapore, the U.K., Hong Kong, Switzerland and Luxembourg, and has more than $38 billion in assets under administration across multiple asset classes. Formidium is SOC 1 Type 2 and SOC 2 Type 2 audited. Formidium, an AI-native global fund administrator, today announced the acquisition of Ci Fund Services S.A., a Luxembourg-based provider of Private... Formidium has been named Fund Accounting & Reporting Solution of the Year at the Hedgeweek US Awards 2026, following a selection process combining a...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Formidium introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About FormidiumFormidium&nbsp;is an AI-native global fund administrator serving alternative investment managers. Founded in 2016, the firm has offices in the U.S., India, Canada, Singapore, the U.K., Hong Kong, Switzerland and Luxembourg, and has more than $38 billion in assets under administration across multiple asset classes. Formidium is SOC 1 Type 2 and SOC 2 Type 2 audited."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Formidium, an AI-native global fund administrator, today announced the acquisition of Ci Fund Services S.A., a Luxembourg-based provider of Private..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Formidium Named Fund Administrator of the Year: Real Assets & Infrastructure at Private Equity Wire® US Awards 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6866472",
+    "slug": "formidium-named-fund-administrator-of-the-year-real-assets-infrastructure-at-pri-2026",
+    "title": "Formidium Named Fund Administrator of the Year: Real Assets & Infrastructure at Private Equity Wire® US Awards 2026",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Formidium",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/formidium-named-fund-administrator-of-the-year-real-assets--infrastructure-at-private-equity-wire-us-awards-2026-302943129.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1408609/Formidium-2026-Logo.jpg?id=OA3086142&p=facebook",
+    "excerpt": "Formidium, an AI-native global fund administrator, has been named Fund Administrator of the Year: Real Assets & Infrastructure at the Private...",
+    "lede": "About FormidiumFormidium&nbsp;is an AI-native global fund administrator serving alternative investment managers. Founded in 2016, the firm has offices in the U.S., India, Canada, Singapore, the U.K., Hong Kong, Switzerland and Luxembourg, and has more than $38 billion in assets under administration across multiple asset classes. Formidium is SOC 1 Type 2 and SOC 2 Type 2 audited.",
+    "body": [
+      "About FormidiumFormidium&nbsp;is an AI-native global fund administrator serving alternative investment managers. Founded in 2016, the firm has offices in the U.S., India, Canada, Singapore, the U.K., Hong Kong, Switzerland and Luxembourg, and has more than $38 billion in assets under administration across multiple asset classes. Formidium is SOC 1 Type 2 and SOC 2 Type 2 audited.",
+      "Formidium, an AI-native global fund administrator, today announced the acquisition of Ci Fund Services S.A., a Luxembourg-based provider of Private...",
+      "Formidium has been named Fund Accounting & Reporting Solution of the Year at the Hedgeweek US Awards 2026, following a selection process combining a..."
+    ]
+  }
+}

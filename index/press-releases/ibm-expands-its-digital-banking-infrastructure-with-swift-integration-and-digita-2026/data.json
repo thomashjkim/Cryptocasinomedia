@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026/data.json",
+  "title": "IBM Expands Its Digital Banking Infrastructure with Swift Integration and Digital Asset Haven On-Premises — CryptoCasinoMedia",
+  "description": "IBM (NYSE: IBM) today announced two key capabilities designed to help financial institutions, governments, and other regulated organizations...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS654328/IBM-LOGO-1.jpg?id=OA2968023&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "IBM Expands Its Digital Banking Infrastructure with Swift Integration and Digital Asset Haven On-Premises",
+        "description": "IBM (NYSE: IBM) today announced two key capabilities designed to help financial institutions, governments, and other regulated organizations...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS654328/IBM-LOGO-1.jpg?id=OA2968023&p=facebook",
+          "caption": "IBM Expands Its Digital Banking Infrastructure with Swift Integration and Digital Asset Haven On-Premises",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "According to J.P. Morgan Payments, 93% of financial institutions are modernizing their payments infrastructure¹ as banks look to move money more efficiently across borders and manage a growing range of digital assets. This shift is increasing demand for infrastructure that can support new forms of digital transactions while meeting banks' security, compliance, and operational requirements. IBM advances cross-border payments with Swift's ledger IBM Digital Asset Haven now enables clients to connect to Swift's blockchain-based shared ledger. Swift is the globally inclusive cooperative that connects 12,500 financial institutions across 200+ markets. With the beta release of the IBM Digital Asset Haven ISO 20022 Messaging Adapter feature, institutions can instruct tokenized deposit transactions using standard ISO 20022 messages through the shared ledger infrastructure, allowing them to build on existing payment message formats and operational processes instead of blockchain-specific workflows. Swift's ledger supports bank-issued tokenized deposits and participating IBM clients can move digital assets 24 hours a day, 7 days a week, ahead of final settlement through existing systems, while continuing to use established Swift standards and banks' own compliance processes. Announced at Sibos 2025 and designed in collaboration with more than 40 financial institutions worldwide, Swift's ledger moved from concept to activation within nine months and is being put to first use by 17 first-mover institutions piloting tokenized deposit transactions. Financial institutions already participating in the program have successfully tested tokenized deposits on the Swift shared ledger with IBM Digital Asset Haven, demonstrating how banks can use existing standards and compliance processes to explore new models for moving money digitally. IBM Digital Asset Haven extends to on-premises beta deployment IBM is also extending Digital Asset Haven, a platform built to help banks, governments, and other regulated organizations manage and secure digital assets, to an on-premises beta deployment for clients.&nbsp;This deployment allows organizations to manage digital assets such as stablecoins and tokenized deposits entirely within their own environments.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has IBM introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "According to J.P. Morgan Payments, 93% of financial institutions are modernizing their payments infrastructure¹ as banks look to move money more efficiently across borders and manage a growing range of digital assets. This shift is increasing demand for infrastructure that can support new forms of digital transactions while meeting banks' security, compliance, and operational requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IBM Digital Asset Haven now enables clients to connect to Swift's blockchain-based shared ledger. Swift is the globally inclusive cooperative that connects 12,500 financial institutions across 200+ markets. With the beta release of the IBM Digital Asset Haven ISO 20022 Messaging Adapter feature, institutions can instruct tokenized deposit transactions using standard ISO 20022 messages through the shared ledger infrastructure, allowing them to build on existing payment message formats and operational processes instead of blockchain-specific workflows. Swift's ledger supports bank-issued tokenized deposits and participating IBM clients can move digital assets 24 hours a day, 7 days a week, ahead of final settlement through existing systems, while continuing to use established Swift standards and banks' own compliance processes."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IBM Expands Its Digital Banking Infrastructure with Swift Integration and Digital Asset Haven On-Premises",
+            "item": "https://cryptocasinomedia.com/press-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2169188",
+    "slug": "ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digita-2026",
+    "title": "IBM Expands Its Digital Banking Infrastructure with Swift Integration and Digital Asset Haven On-Premises",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "IBM",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ibm-expands-its-digital-banking-infrastructure-with-swift-integration-and-digital-asset-haven-on-premises-302888354.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS654328/IBM-LOGO-1.jpg?id=OA2968023&p=facebook",
+    "excerpt": "IBM (NYSE: IBM) today announced two key capabilities designed to help financial institutions, governments, and other regulated organizations...",
+    "lede": "According to J.P. Morgan Payments, 93% of financial institutions are modernizing their payments infrastructure¹ as banks look to move money more efficiently across borders and manage a growing range of digital assets. This shift is increasing demand for infrastructure that can support new forms of digital transactions while meeting banks' security, compliance, and operational requirements.",
+    "body": [
+      "According to J.P. Morgan Payments, 93% of financial institutions are modernizing their payments infrastructure¹ as banks look to move money more efficiently across borders and manage a growing range of digital assets. This shift is increasing demand for infrastructure that can support new forms of digital transactions while meeting banks' security, compliance, and operational requirements.",
+      "IBM advances cross-border payments with Swift's ledger",
+      "IBM Digital Asset Haven now enables clients to connect to Swift's blockchain-based shared ledger. Swift is the globally inclusive cooperative that connects 12,500 financial institutions across 200+ markets. With the beta release of the IBM Digital Asset Haven ISO 20022 Messaging Adapter feature, institutions can instruct tokenized deposit transactions using standard ISO 20022 messages through the shared ledger infrastructure, allowing them to build on existing payment message formats and operational processes instead of blockchain-specific workflows. Swift's ledger supports bank-issued tokenized deposits and participating IBM clients can move digital assets 24 hours a day, 7 days a week, ahead of final settlement through existing systems, while continuing to use established Swift standards and banks' own compliance processes.",
+      "Announced at Sibos 2025 and designed in collaboration with more than 40 financial institutions worldwide, Swift's ledger moved from concept to activation within nine months and is being put to first use by 17 first-mover institutions piloting tokenized deposit transactions. Financial institutions already participating in the program have successfully tested tokenized deposits on the Swift shared ledger with IBM Digital Asset Haven, demonstrating how banks can use existing standards and compliance processes to explore new models for moving money digitally.",
+      "IBM Digital Asset Haven extends to on-premises beta deployment",
+      "IBM is also extending Digital Asset Haven, a platform built to help banks, governments, and other regulated organizations manage and secure digital assets, to an on-premises beta deployment for clients.&nbsp;This deployment allows organizations to manage digital assets such as stablecoins and tokenized deposits entirely within their own environments."
+    ]
+  }
+}

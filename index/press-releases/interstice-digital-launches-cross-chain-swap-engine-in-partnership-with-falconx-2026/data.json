@@ -1,0 +1,183 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/data.json",
+  "title": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network — CryptoCasinoMedia",
+  "description": "Interstice Digital today announced the launch of the Cross-Chain Swap Engine in partnership with FalconX, a leading digital asset prime...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1968863/Interstice-Digital-Logo.jpg?id=OA2872888&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+        "description": "Interstice Digital today announced the launch of the Cross-Chain Swap Engine in partnership with FalconX, a leading digital asset prime...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1968863/Interstice-Digital-Logo.jpg?id=OA2872888&p=facebook",
+          "caption": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The Interstice Digital cross-chain swap engine opens a direct path between Canton's institutional-grade market infrastructure and the largest pools of retail liquidity in digital assets: \"We built the cross-chain swap engine to help connect Solana, Ethereum, and Robinhood Chain to the growing Canton ecosystem where over $9T in tokenized RWA flow monthly\" says Janine Yorio, CEO of Interstice Digital. \"As institutional demand for digital assets grows, the firms that win will be the ones who can&nbsp;move capital across ecosystems without friction. The cross-chain swap engine we've developed&nbsp;with Interstice Digital is exactly the kind of infrastructure this market needs,\" says Hassan Bassiri, Head of Trading Strategy at FalconX. The Cross-Chain Swap Engine is powered by established blockchain infrastructure and compliance providers including Trulioo, TRM Labs, CertiK, Canton Strategic Holdings and MPCH. For more information, visit www.intersticedigital.io Interstice Digital provides non-custodial infrastructure only. Quotes are provided independently by counterparties and Interstice does not take custody of assets or execute transactions on behalf of users.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Ethereum",
+            "sameAs": "https://en.wikipedia.org/wiki/Ethereum"
+          },
+          {
+            "@type": "Thing",
+            "name": "Solana",
+            "sameAs": "https://en.wikipedia.org/wiki/Solana_(blockchain_platform)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What technical advantages do high-throughput Layer-1 and Layer-2 blockchains provide for on-chain wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Interstice Digital cross-chain swap engine opens a direct path between Canton's institutional-grade market infrastructure and the largest pools of retail liquidity in digital assets:"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We built the cross-chain swap engine to help connect Solana, Ethereum, and Robinhood Chain to the growing Canton ecosystem where over $9T in tokenized RWA flow monthly\" says Janine Yorio, CEO of Interstice Digital."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+            "item": "https://cryptocasinomedia.com/press-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1037263",
+    "slug": "interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-2026",
+    "title": "Interstice Digital Launches Cross-Chain Swap Engine in Partnership with FalconX, Connecting Institutional-Grade Liquidity between Robinhood Chain, Solana, Ethereum and the Canton Network",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Interstice Digital",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/interstice-digital-launches-cross-chain-swap-engine-in-partnership-with-falconx-connecting-institutional-grade-liquidity-between-robinhood-chain-solana-ethereum-and-the-canton-network-302851497.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1968863/Interstice-Digital-Logo.jpg?id=OA2872888&p=facebook",
+    "excerpt": "Interstice Digital today announced the launch of the Cross-Chain Swap Engine in partnership with FalconX, a leading digital asset prime...",
+    "lede": "The Interstice Digital cross-chain swap engine opens a direct path between Canton's institutional-grade market infrastructure and the largest pools of retail liquidity in digital assets:",
+    "body": [
+      "The Interstice Digital cross-chain swap engine opens a direct path between Canton's institutional-grade market infrastructure and the largest pools of retail liquidity in digital assets:",
+      "\"We built the cross-chain swap engine to help connect Solana, Ethereum, and Robinhood Chain to the growing Canton ecosystem where over $9T in tokenized RWA flow monthly\" says Janine Yorio, CEO of Interstice Digital.",
+      "\"As institutional demand for digital assets grows, the firms that win will be the ones who can&nbsp;move capital across ecosystems without friction. The cross-chain swap engine we've developed&nbsp;with Interstice Digital is exactly the kind of infrastructure this market needs,\" says Hassan Bassiri, Head of Trading Strategy at FalconX.",
+      "The Cross-Chain Swap Engine is powered by established blockchain infrastructure and compliance providers including Trulioo, TRM Labs, CertiK, Canton Strategic Holdings and MPCH.",
+      "For more information, visit www.intersticedigital.io",
+      "Interstice Digital provides non-custodial infrastructure only. Quotes are provided independently by counterparties and Interstice does not take custody of assets or execute transactions on behalf of users."
+    ]
+  }
+}

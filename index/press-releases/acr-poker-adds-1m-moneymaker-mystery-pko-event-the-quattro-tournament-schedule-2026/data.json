@@ -1,0 +1,174 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026/data.json",
+  "title": "ACR Poker Expands Mystery PKO Schedule with Moneymaker $1M GTD and The Quattro Following ScreenShield Rollout — CryptoCasinoMedia",
+  "description": "ACR Poker has bolstered its tournament roster with the Moneymaker $1M GTD Mystery PKO and 'The Quattro' weekly series, backed by a network-wide security upgrade that enables ScreenShield table protection by default.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-moneymaker-mystery-pko-the-quattro-tournament-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Expands Mystery PKO Schedule with Moneymaker $1M GTD and The Quattro Following ScreenShield Rollout",
+        "description": "ACR Poker has bolstered its tournament roster with the Moneymaker $1M GTD Mystery PKO and 'The Quattro' weekly series, backed by a network-wide security upgrade that enables ScreenShield table protection by default.",
+        "datePublished": "2026-11-09T11:30:00Z",
+        "dateModified": "2026-11-09T11:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-moneymaker-mystery-pko-the-quattro-tournament-2026.jpg?v=3",
+          "caption": "ACR Poker Expands Mystery PKO Schedule with Moneymaker $1M GTD and The Quattro Following ScreenShield Rollout",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "ACR Poker, Mystery PKO, Chris Moneymaker, Online Poker, The Quattro, Crypto Poker, ScreenShield",
+        "articleBody": "SAN JOSE, Costa Rica, Nov. 9, 2026 /PRNewswire/ — ACR Poker today confirmed major enhancements to its weekly tournament lineup, introducing the Moneymaker $1 Million Guaranteed Mystery Progressive Knockout (PKO) alongside \"The Quattro\" multi-flight schedule. The Moneymaker $1M GTD event features an accessible $109 buy-in with Day 1 flights running multiple times daily, culminating in a Day 2 finale featuring a headline $100,000 top mystery bounty. In addition, ACR Poker introduced \"The Quattro,\" a recurring Sunday tournament series offering four concurrent guaranteed flight tiers designed to accommodate micro, mid, and high-roller bankrolls. The expanded tournament slate is supported by ACR Poker's latest client software release, which activates \"ScreenShield\" security technology across all network tables by default to protect game integrity and prevent unauthorized third-party overlays. \"We are continuously refining our tournament ecosystem to ensure players of all stakes have access to premier bounty action with industry-leading table security,\" said ACR Pro Chris Moneymaker. \"The Moneymaker Mystery PKO gives every grinder the shot at pulling a life-changing six-figure bounty on Day 2.\"",
+        "dateline": "SAN JOSE, Costa Rica, Nov. 9, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has ACR Poker introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ACR Poker, the flagship room on the Winning Poker Network (WPN), today announced a massive expansion of its multi-flight tournament calendar with the launch of the Moneymaker $1M GTD Mystery PKO and 'The Quattro' tournament series."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Moneymaker $1M GTD event features an accessible $109 buy-in with Day 1 flights running multiple times daily, culminating in a Day 2 finale featuring a headline $100,000 top mystery bounty."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Expands Mystery PKO Schedule with Moneymaker $1M GTD and The Quattro Following ScreenShield Rollout",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-206-acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026",
+    "slug": "acr-poker-adds-1m-moneymaker-mystery-pko-event-the-quattro-tournament-schedule-2026",
+    "title": "ACR Poker Expands Mystery PKO Schedule with Moneymaker $1M GTD and The Quattro Following ScreenShield Rollout",
+    "publishedAt": "2026-11-09T11:30:00Z",
+    "modifiedAt": "2026-11-09T11:30:00Z",
+    "dateline": "SAN JOSE, Costa Rica, Nov. 9, 2026 /PRNewswire/",
+    "company": "ACR Poker",
+    "sourceName": "PR Newswire / ACR Poker Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-poker-adds-1m-moneymaker-event-and-the-quattro-to-mystery-pko-schedule-302928387.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "ACR Poker",
+      "Mystery PKO",
+      "Chris Moneymaker",
+      "Online Poker",
+      "The Quattro",
+      "Crypto Poker",
+      "ScreenShield"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-moneymaker-mystery-pko-the-quattro-tournament-2026.jpg?v=3",
+    "excerpt": "ACR Poker has bolstered its tournament roster with the Moneymaker $1M GTD Mystery PKO and 'The Quattro' weekly series, backed by a network-wide security upgrade that enables ScreenShield table protection by default.",
+    "lede": "ACR Poker, the flagship room on the Winning Poker Network (WPN), today announced a massive expansion of its multi-flight tournament calendar with the launch of the Moneymaker $1M GTD Mystery PKO and 'The Quattro' tournament series.",
+    "body": [
+      "SAN JOSE, Costa Rica, Nov. 9, 2026 /PRNewswire/ — ACR Poker today confirmed major enhancements to its weekly tournament lineup, introducing the Moneymaker $1 Million Guaranteed Mystery Progressive Knockout (PKO) alongside \"The Quattro\" multi-flight schedule.",
+      "The Moneymaker $1M GTD event features an accessible $109 buy-in with Day 1 flights running multiple times daily, culminating in a Day 2 finale featuring a headline $100,000 top mystery bounty.",
+      "In addition, ACR Poker introduced \"The Quattro,\" a recurring Sunday tournament series offering four concurrent guaranteed flight tiers designed to accommodate micro, mid, and high-roller bankrolls.",
+      "The expanded tournament slate is supported by ACR Poker's latest client software release, which activates \"ScreenShield\" security technology across all network tables by default to protect game integrity and prevent unauthorized third-party overlays.",
+      "\"We are continuously refining our tournament ecosystem to ensure players of all stakes have access to premier bounty action with industry-leading table security,\" said ACR Pro Chris Moneymaker. \"The Moneymaker Mystery PKO gives every grinder the shot at pulling a life-changing six-figure bounty on Day 2.\""
+    ]
+  }
+}

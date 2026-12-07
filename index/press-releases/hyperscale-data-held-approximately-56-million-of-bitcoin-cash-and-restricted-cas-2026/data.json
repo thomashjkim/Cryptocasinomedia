@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026/data.json",
+  "title": "Hyperscale Data Held Approximately $56 Million of Bitcoin, Cash and Restricted Cash as of September 27, 2026, Representing Approximately 153% of the Market Capitalization of its Common Stock — CryptoCasinoMedia",
+  "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2975623&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hyperscale Data Held Approximately $56 Million of Bitcoin, Cash and Restricted Cash as of September 27, 2026, Representing Approximately 153% of the Market Capitalization of its Common Stock",
+        "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2975623&p=facebook",
+          "caption": "Hyperscale Data Held Approximately $56 Million of Bitcoin, Cash and Restricted Cash as of September 27, 2026, Representing Approximately 153% of the Market Capitalization of its Common Stock",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Based upon the closing price of the Company's common stock on September 28, 2026, the $56 million in Bitcoin, cash and restricted cash represented approximately 153% of the current market capitalization of the Company. \"We are focused on the Michigan AI data center,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"We strongly believe that the $56 million of Bitcoin, cash and restricted cash puts the Company in a strong financial position to continue delivering on our commitments to our customer and bringing the initial phase online. The Michigan AI data center is our priority, and we look forward to the near future when the facility begins generating free cash flow.\" Hyperscale Data previously announced that its subsidiary Alliance Cloud Services, LLC, entered into a long-term master services agreement related to the deployment of AI infrastructure at the Michigan AI data center. The Company continues to work toward bringing the initial contracted capacity online and commencing recurring monthly, revenue-generating operations. The Company believes the transition of the Michigan AI data center toward AI and high-performance computing represents an important milestone as it moves from the investment and development stage toward the generation of operating cash flow. For more information on Hyperscale Data and its subsidiaries, Hyperscale Data recommends that stockholders, investors and any other interested parties read Hyperscale Data's public filings and press releases available under the Investor Relations section at hyperscaledata.com&nbsp;or&nbsp;available&nbsp;at&nbsp;www.sec.gov. Through its wholly owned subsidiary Sentinum, Inc., Hyperscale Data owns and operates a data center at which it offers colocation and hosting services for the emerging AI ecosystems and other industries. Another of Hyperscale Data's wholly owned subsidiaries, Ault Capital Group, Inc. (\"ACG\"), is a hybrid private equity firm and operating company that acquires, finances, builds and actively manages businesses across financial services, digital assets, industrial services, hospitality, defense technologies and other sectors.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hyperscale introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Based upon the closing price of the Company's common stock on September 28, 2026, the $56 million in Bitcoin, cash and restricted cash represented approximately 153% of the current market capitalization of the Company."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We are focused on the Michigan AI data center,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"We strongly believe that the $56 million of Bitcoin, cash and restricted cash puts the Company in a strong financial position to continue delivering on our commitments to our customer and bringing the initial phase online. The Michigan AI data center is our priority, and we look forward to the near future when the facility begins generating free cash flow.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hyperscale Data Held Approximately $56 Million of Bitcoin, Cash and Restricted Cash as of September 27, 2026, Representing Approximately 153% of the Market Capitalization of its Common Stock",
+            "item": "https://cryptocasinomedia.com/press-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8746209",
+    "slug": "hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cas-2026",
+    "title": "Hyperscale Data Held Approximately $56 Million of Bitcoin, Cash and Restricted Cash as of September 27, 2026, Representing Approximately 153% of the Market Capitalization of its Common Stock",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hyperscale",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hyperscale-data-held-approximately-56-million-of-bitcoin-cash-and-restricted-cash-as-of-september-27-2026-representing-approximately-153-of-the-market-capitalization-of-its-common-stock-302892268.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2975623&p=facebook",
+    "excerpt": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+    "lede": "Based upon the closing price of the Company's common stock on September 28, 2026, the $56 million in Bitcoin, cash and restricted cash represented approximately 153% of the current market capitalization of the Company.",
+    "body": [
+      "Based upon the closing price of the Company's common stock on September 28, 2026, the $56 million in Bitcoin, cash and restricted cash represented approximately 153% of the current market capitalization of the Company.",
+      "\"We are focused on the Michigan AI data center,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"We strongly believe that the $56 million of Bitcoin, cash and restricted cash puts the Company in a strong financial position to continue delivering on our commitments to our customer and bringing the initial phase online. The Michigan AI data center is our priority, and we look forward to the near future when the facility begins generating free cash flow.\"",
+      "Hyperscale Data previously announced that its subsidiary Alliance Cloud Services, LLC, entered into a long-term master services agreement related to the deployment of AI infrastructure at the Michigan AI data center. The Company continues to work toward bringing the initial contracted capacity online and commencing recurring monthly, revenue-generating operations.",
+      "The Company believes the transition of the Michigan AI data center toward AI and high-performance computing represents an important milestone as it moves from the investment and development stage toward the generation of operating cash flow.",
+      "For more information on Hyperscale Data and its subsidiaries, Hyperscale Data recommends that stockholders, investors and any other interested parties read Hyperscale Data's public filings and press releases available under the Investor Relations section at hyperscaledata.com&nbsp;or&nbsp;available&nbsp;at&nbsp;www.sec.gov.",
+      "Through its wholly owned subsidiary Sentinum, Inc., Hyperscale Data owns and operates a data center at which it offers colocation and hosting services for the emerging AI ecosystems and other industries. Another of Hyperscale Data's wholly owned subsidiaries, Ault Capital Group, Inc. (\"ACG\"), is a hybrid private equity firm and operating company that acquires, finances, builds and actively manages businesses across financial services, digital assets, industrial services, hospitality, defense technologies and other sectors."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026/data.json",
+  "title": "HaystackID expands CaseBot into agentic AI case intelligence with eight Specialized Skill Agents — CryptoCasinoMedia",
+  "description": "HaystackID®, a trusted partner focused on managing complex data and workflow challenges in legal, compliance, regulatory and cybersecurity...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1202029/HaystackID-Logo.jpg?id=OA3040256&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HaystackID expands CaseBot into agentic AI case intelligence with eight Specialized Skill Agents",
+        "description": "HaystackID®, a trusted partner focused on managing complex data and workflow challenges in legal, compliance, regulatory and cybersecurity...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1202029/HaystackID-Logo.jpg?id=OA3040256&p=facebook",
+          "caption": "HaystackID expands CaseBot into agentic AI case intelligence with eight Specialized Skill Agents",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The release takes CaseBot beyond question and answer. For complex questions, CaseBot can now work through multiple steps of analysis, identifying relevant evidence, pursuing additional lines of inquiry, evaluating what it finds and synthesizing the results into an evidence-backed response. The Specialized Skill Agents apply that same agentic process to recurring legal tasks, from reconstructing a chronology to testing a witness's account against the documentary record. CaseBot first became generally available in May 2026 as a conversational assistant that answered questions about matter data with source citations, and HaystackID previewed the agentic version at ILTACON 2026 in Nashville in August. The version available today is built for the stage of a matter where understanding the record is only the beginning, and teams need to develop facts, test theories, connect evidence and turn what they find into usable work product. \"Legal teams do not need another tool that answers a question and stops,\" said Chad Pinson, chief executive officer at HaystackID. \"They need help with the work that follows: building the narrative, preparing the witness and checking the record. CaseBot moves that work closer to the evidence and keeps every finding tied to a source an attorney can examine.\" Specialized Skill Agents: Purpose-built workflows for recurring legal work The eight Specialized Skill Agents are organized into two categories. Fact development agents help attorneys understand the record, and case preparation agents turn that understanding into usable litigation work product. Each Skill Agent produces a structured deliverable that connects its findings to supporting documents and passages, so teams can examine the evidence, review context and validate the analysis before relying on it. Deliverables can be exported as formatted PDF reports.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has HaystackID introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The release takes CaseBot beyond question and answer. For complex questions, CaseBot can now work through multiple steps of analysis, identifying relevant evidence, pursuing additional lines of inquiry, evaluating what it finds and synthesizing the results into an evidence-backed response. The Specialized Skill Agents apply that same agentic process to recurring legal tasks, from reconstructing a chronology to testing a witness's account against the documentary record."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CaseBot first became generally available in May 2026 as a conversational assistant that answered questions about matter data with source citations, and HaystackID previewed the agentic version at ILTACON 2026 in Nashville in August. The version available today is built for the stage of a matter where understanding the record is only the beginning, and teams need to develop facts, test theories, connect evidence and turn what they find into usable work product."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HaystackID expands CaseBot into agentic AI case intelligence with eight Specialized Skill Agents",
+            "item": "https://cryptocasinomedia.com/press-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6093563",
+    "slug": "haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-speciali-2026",
+    "title": "HaystackID expands CaseBot into agentic AI case intelligence with eight Specialized Skill Agents",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "HaystackID",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/haystackid-expands-casebot-into-agentic-ai-case-intelligence-with-eight-specialized-skill-agents-302920652.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1202029/HaystackID-Logo.jpg?id=OA3040256&p=facebook",
+    "excerpt": "HaystackID®, a trusted partner focused on managing complex data and workflow challenges in legal, compliance, regulatory and cybersecurity...",
+    "lede": "The release takes CaseBot beyond question and answer. For complex questions, CaseBot can now work through multiple steps of analysis, identifying relevant evidence, pursuing additional lines of inquiry, evaluating what it finds and synthesizing the results into an evidence-backed response. The Specialized Skill Agents apply that same agentic process to recurring legal tasks, from reconstructing a chronology to testing a witness's account against the documentary record.",
+    "body": [
+      "The release takes CaseBot beyond question and answer. For complex questions, CaseBot can now work through multiple steps of analysis, identifying relevant evidence, pursuing additional lines of inquiry, evaluating what it finds and synthesizing the results into an evidence-backed response. The Specialized Skill Agents apply that same agentic process to recurring legal tasks, from reconstructing a chronology to testing a witness's account against the documentary record.",
+      "CaseBot first became generally available in May 2026 as a conversational assistant that answered questions about matter data with source citations, and HaystackID previewed the agentic version at ILTACON 2026 in Nashville in August. The version available today is built for the stage of a matter where understanding the record is only the beginning, and teams need to develop facts, test theories, connect evidence and turn what they find into usable work product.",
+      "\"Legal teams do not need another tool that answers a question and stops,\" said Chad Pinson, chief executive officer at HaystackID. \"They need help with the work that follows: building the narrative, preparing the witness and checking the record. CaseBot moves that work closer to the evidence and keeps every finding tied to a source an attorney can examine.\"",
+      "Specialized Skill Agents: Purpose-built workflows for recurring legal work",
+      "The eight Specialized Skill Agents are organized into two categories. Fact development agents help attorneys understand the record, and case preparation agents turn that understanding into usable litigation work product.",
+      "Each Skill Agent produces a structured deliverable that connects its findings to supporting documents and passages, so teams can examine the evidence, review context and validate the analysis before relying on it. Deliverables can be exported as formatted PDF reports."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026/data.json",
+  "title": "Cosmos Launches Partner Network to Help Financial Institutions Accelerate Tokenization and Digital Assets Initiatives — CryptoCasinoMedia",
+  "description": "Cosmos today announced the launch of the Cosmos Partner Network, bringing together leading industry service providers to help global financial...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1854557/Cosmos-Wordmark-Dark.jpg?id=OA2936501&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cosmos Launches Partner Network to Help Financial Institutions Accelerate Tokenization and Digital Assets Initiatives",
+        "description": "Cosmos today announced the launch of the Cosmos Partner Network, bringing together leading industry service providers to help global financial...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1854557/Cosmos-Wordmark-Dark.jpg?id=OA2936501&p=facebook",
+          "caption": "Cosmos Launches Partner Network to Help Financial Institutions Accelerate Tokenization and Digital Assets Initiatives",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The Cosmos Tokenization Suite enables banks and credit unions to benefit from capabilities like 24/7 payment settlement and improved treasury management. It also unlocks first-to-market use cases such as programmable escrow, programmable trade finance, and agentic commerce. At the same time, vendor coordination remains a key barrier to accessing these benefits.&nbsp; Cosmos and the Cosmos Partner Network provide a turnkey infrastructure to safely and seamlessly offer tokenized deposits to power these new digital use cases. Cosmos provides the tokenization and ledger platform, while Partner Network members deliver integrated services and products, such as KYC/KYB verification, custody, and regulatory compliance monitoring. This combined effort eliminates the friction of building multi-vendor solutions from scratch. \"Financial institutions understand the potential of tokenization, but it's difficult to move from a pilot to a high-quality, live customer experience,\" said Maghnus Mareneck, Co-CEO of Cosmos. \"The Cosmos Partner Network brings together the specialized firms that institutions need to modernize their business through tokenization and digital assets, while reducing the complexity of sourcing those providers individually.\" The Cosmos Partner Network launches with seventeen initial participants that offer a complete service suite for tokenized finance: The program recognizes partners for the value they create and allows them to scale their business through introductions across the public and private networks that use Cosmos. The ecosystem of trusted partners can also participate in tokenized deposit initiatives and use cases with the financial institutions and banks Cosmos is actively working with. This enables these banks to leverage leading blockchain companies to support their tokenized deposit and digital ledger initiatives. Furthermore, companies of every size building on Cosmos gain access to a curated group of best-in-class experts who understand Cosmos, should they wish to engage their services. Cosmos plans to grow the network with additional partners to expand financial industry players' access to the benefits of tokenization and digital assets. Visit the Partner Network homepage to learn more.&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Cosmos introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Cosmos Tokenization Suite enables banks and credit unions to benefit from capabilities like 24/7 payment settlement and improved treasury management. It also unlocks first-to-market use cases such as programmable escrow, programmable trade finance, and agentic commerce. At the same time, vendor coordination remains a key barrier to accessing these benefits.&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cosmos and the Cosmos Partner Network provide a turnkey infrastructure to safely and seamlessly offer tokenized deposits to power these new digital use cases. Cosmos provides the tokenization and ledger platform, while Partner Network members deliver integrated services and products, such as KYC/KYB verification, custody, and regulatory compliance monitoring. This combined effort eliminates the friction of building multi-vendor solutions from scratch."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cosmos Launches Partner Network to Help Financial Institutions Accelerate Tokenization and Digital Assets Initiatives",
+            "item": "https://cryptocasinomedia.com/press-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1170444",
+    "slug": "cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokeni-2026",
+    "title": "Cosmos Launches Partner Network to Help Financial Institutions Accelerate Tokenization and Digital Assets Initiatives",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Cosmos",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cosmos-launches-partner-network-to-help-financial-institutions-accelerate-tokenization-and-digital-assets-initiatives-302873087.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1854557/Cosmos-Wordmark-Dark.jpg?id=OA2936501&p=facebook",
+    "excerpt": "Cosmos today announced the launch of the Cosmos Partner Network, bringing together leading industry service providers to help global financial...",
+    "lede": "The Cosmos Tokenization Suite enables banks and credit unions to benefit from capabilities like 24/7 payment settlement and improved treasury management. It also unlocks first-to-market use cases such as programmable escrow, programmable trade finance, and agentic commerce. At the same time, vendor coordination remains a key barrier to accessing these benefits.&nbsp;",
+    "body": [
+      "The Cosmos Tokenization Suite enables banks and credit unions to benefit from capabilities like 24/7 payment settlement and improved treasury management. It also unlocks first-to-market use cases such as programmable escrow, programmable trade finance, and agentic commerce. At the same time, vendor coordination remains a key barrier to accessing these benefits.&nbsp;",
+      "Cosmos and the Cosmos Partner Network provide a turnkey infrastructure to safely and seamlessly offer tokenized deposits to power these new digital use cases. Cosmos provides the tokenization and ledger platform, while Partner Network members deliver integrated services and products, such as KYC/KYB verification, custody, and regulatory compliance monitoring. This combined effort eliminates the friction of building multi-vendor solutions from scratch.",
+      "\"Financial institutions understand the potential of tokenization, but it's difficult to move from a pilot to a high-quality, live customer experience,\" said Maghnus Mareneck, Co-CEO of Cosmos. \"The Cosmos Partner Network brings together the specialized firms that institutions need to modernize their business through tokenization and digital assets, while reducing the complexity of sourcing those providers individually.\"",
+      "The Cosmos Partner Network launches with seventeen initial participants that offer a complete service suite for tokenized finance:",
+      "The program recognizes partners for the value they create and allows them to scale their business through introductions across the public and private networks that use Cosmos. The ecosystem of trusted partners can also participate in tokenized deposit initiatives and use cases with the financial institutions and banks Cosmos is actively working with. This enables these banks to leverage leading blockchain companies to support their tokenized deposit and digital ledger initiatives. Furthermore, companies of every size building on Cosmos gain access to a curated group of best-in-class experts who understand Cosmos, should they wish to engage their services.",
+      "Cosmos plans to grow the network with additional partners to expand financial industry players' access to the benefits of tokenization and digital assets. Visit the Partner Network homepage to learn more.&nbsp;"
+    ]
+  }
+}

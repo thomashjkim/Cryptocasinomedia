@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026/data.json",
+  "title": "Cboe Expands Prediction Markets Suite to Small-Caps with Launch of Mini-Russell 2000 Index Binary Options — CryptoCasinoMedia",
+  "description": "Cboe Global Markets, Inc. (Cboe: CBOE), a leading global markets operator and pioneer in equity and index derivatives, today announced the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS454341/Cboe-GM-New-Logo.jpg?id=OA3066467&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cboe Expands Prediction Markets Suite to Small-Caps with Launch of Mini-Russell 2000 Index Binary Options",
+        "description": "Cboe Global Markets, Inc. (Cboe: CBOE), a leading global markets operator and pioneer in equity and index derivatives, today announced the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS454341/Cboe-GM-New-Logo.jpg?id=OA3066467&p=facebook",
+          "caption": "Cboe Expands Prediction Markets Suite to Small-Caps with Launch of Mini-Russell 2000 Index Binary Options",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "MRTBW are yes or no directional trades that pay $100 or $0, depending on whether the MRUT settles at, above or below the specified level. For example, an investor who makes a trade that MRUT will close above 280 will receive $100 at settlement if it closes at 280 or above, while the contract will pay $0 if the index closes below 280. Cboe will list P.M.-settled contracts expiring on the same and next trading day, and MRTBW options offerings are centrally cleared through the Options Clearing Corporation (OCC). \"Small-cap stocks are closely watched by retail investors and can play an important role in a portfolio, and Cboe's new MRUT binary options allow investors to make yes-or-no trades on a leading small-cap index,\" said JJ Kinahan, Head of Retail Expansion and Alternative Investment Products at Cboe. \"The Russell 2000 Index is traditionally more volatile than other broad measures, which is part of why demand for zero-days-to-expiry options tied to the index has grown significantly in recent years. As interest in short-dated exposure grows, Cboe continues to expand its SEC-regulated prediction markets offerings and provide investors with the ability to trade and learn more about market outcomes within the safeguards of the securities markets.\" \"The Russell 2000 Index is the leading benchmark for the U.S. small-cap equity market, providing investors with a trusted and objective measure of this important market,\" said Shawn Creighton, Director of Index Derivatives Solutions at FTSE Russell. \"Our longstanding partnership with Cboe has been instrumental in expanding access to innovative index-based products, and this latest development builds on that relationship by giving investors more ways to access U.S. small caps and manage risk.\" The Russell 2000 Index measures the performance of the small-cap segment of the U.S. equity market. The index includes approximately 2,000 of the smallest companies based on a combination of their market capitalization and current index membership. The Russell 2000 Index is a subset of the Russell 3000 Index, which is designed to represent approximately 98% of the investible U.S. equity market. Cboe has seen record demand in its traditional Russell 2000 Index (RUT) options suite, with average daily volume of 85 thousand contracts through the first three quarters. &nbsp;&nbsp; With the launch of MRUT binary options, Cboe's prediction markets suite now includes the ability to trade outcomes tied to small-cap and large-cap (S&P 500 Index) equities and will soon include certain SEC-regulated corporate earnings metrics. Cboe's prediction markets offerings are available through select retail brokers and leverage the protections of the U.S. registered securities trading environment. To learn more about Cboe's offerings, visit Cboe Prediction Markets.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MRTBW are yes or no directional trades that pay $100 or $0, depending on whether the MRUT settles at, above or below the specified level. For example, an investor who makes a trade that MRUT will close above 280 will receive $100 at settlement if it closes at 280 or above, while the contract will pay $0 if the index closes below 280. Cboe will list P.M.-settled contracts expiring on the same and next trading day, and MRTBW options offerings are centrally cleared through the Options Clearing Corporation (OCC)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Small-cap stocks are closely watched by retail investors and can play an important role in a portfolio, and Cboe's new MRUT binary options allow investors to make yes-or-no trades on a leading small-cap index,\" said JJ Kinahan, Head of Retail Expansion and Alternative Investment Products at Cboe. \"The Russell 2000 Index is traditionally more volatile than other broad measures, which is part of why demand for zero-days-to-expiry options tied to the index has grown significantly in recent years. As interest in short-dated exposure grows, Cboe continues to expand its SEC-regulated prediction markets offerings and provide investors with the ability to trade and learn more about market outcomes within the safeguards of the securities markets.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cboe Expands Prediction Markets Suite to Small-Caps with Launch of Mini-Russell 2000 Index Binary Options",
+            "item": "https://cryptocasinomedia.com/press-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-275314",
+    "slug": "cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2026",
+    "title": "Cboe Expands Prediction Markets Suite to Small-Caps with Launch of Mini-Russell 2000 Index Binary Options",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Cboe",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cboe-expands-prediction-markets-suite-to-small-caps-with-launch-of-mini-russell-2000-index-binary-options-302933501.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS454341/Cboe-GM-New-Logo.jpg?id=OA3066467&p=facebook",
+    "excerpt": "Cboe Global Markets, Inc. (Cboe: CBOE), a leading global markets operator and pioneer in equity and index derivatives, today announced the...",
+    "lede": "MRTBW are yes or no directional trades that pay $100 or $0, depending on whether the MRUT settles at, above or below the specified level. For example, an investor who makes a trade that MRUT will close above 280 will receive $100 at settlement if it closes at 280 or above, while the contract will pay $0 if the index closes below 280. Cboe will list P.M.-settled contracts expiring on the same and next trading day, and MRTBW options offerings are centrally cleared through the Options Clearing Corporation (OCC).",
+    "body": [
+      "MRTBW are yes or no directional trades that pay $100 or $0, depending on whether the MRUT settles at, above or below the specified level. For example, an investor who makes a trade that MRUT will close above 280 will receive $100 at settlement if it closes at 280 or above, while the contract will pay $0 if the index closes below 280. Cboe will list P.M.-settled contracts expiring on the same and next trading day, and MRTBW options offerings are centrally cleared through the Options Clearing Corporation (OCC).",
+      "\"Small-cap stocks are closely watched by retail investors and can play an important role in a portfolio, and Cboe's new MRUT binary options allow investors to make yes-or-no trades on a leading small-cap index,\" said JJ Kinahan, Head of Retail Expansion and Alternative Investment Products at Cboe. \"The Russell 2000 Index is traditionally more volatile than other broad measures, which is part of why demand for zero-days-to-expiry options tied to the index has grown significantly in recent years. As interest in short-dated exposure grows, Cboe continues to expand its SEC-regulated prediction markets offerings and provide investors with the ability to trade and learn more about market outcomes within the safeguards of the securities markets.\"",
+      "\"The Russell 2000 Index is the leading benchmark for the U.S. small-cap equity market, providing investors with a trusted and objective measure of this important market,\" said Shawn Creighton, Director of Index Derivatives Solutions at FTSE Russell. \"Our longstanding partnership with Cboe has been instrumental in expanding access to innovative index-based products, and this latest development builds on that relationship by giving investors more ways to access U.S. small caps and manage risk.\"",
+      "The Russell 2000 Index measures the performance of the small-cap segment of the U.S. equity market. The index includes approximately 2,000 of the smallest companies based on a combination of their market capitalization and current index membership. The Russell 2000 Index is a subset of the Russell 3000 Index, which is designed to represent approximately 98% of the investible U.S. equity market. Cboe has seen record demand in its traditional Russell 2000 Index (RUT) options suite, with average daily volume of 85 thousand contracts through the first three quarters. &nbsp;&nbsp;",
+      "With the launch of MRUT binary options, Cboe's prediction markets suite now includes the ability to trade outcomes tied to small-cap and large-cap (S&P 500 Index) equities and will soon include certain SEC-regulated corporate earnings metrics. Cboe's prediction markets offerings are available through select retail brokers and leverage the protections of the U.S. registered securities trading environment.",
+      "To learn more about Cboe's offerings, visit Cboe Prediction Markets."
+    ]
+  }
+}

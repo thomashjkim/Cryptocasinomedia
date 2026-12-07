@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026/data.json",
+  "title": "Alliance Announces Official Oracle NetSuite Partnership & Appoints Stephen Rafferty as Director in the NetSuite Practice — CryptoCasinoMedia",
+  "description": "Alliance, a national consulting firm specializing in solutions for the Office of the CFO, is proud to announce its official partnership with...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1705695/Alliance-logo.jpg?id=OA3039855&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Alliance Announces Official Oracle NetSuite Partnership & Appoints Stephen Rafferty as Director in the NetSuite Practice",
+        "description": "Alliance, a national consulting firm specializing in solutions for the Office of the CFO, is proud to announce its official partnership with...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1705695/Alliance-logo.jpg?id=OA3039855&p=facebook",
+          "caption": "Alliance Announces Official Oracle NetSuite Partnership & Appoints Stephen Rafferty as Director in the NetSuite Practice",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Strategic partnership and new leadership appointment reinforce Alliance's continued investment in ERP transformation, technology solutions, and financial operations. Alliance launched its dedicated NetSuite practice earlier this year in response to growing demand for integrated, scalable technology solutions that connect finance, accounting, and business operations. Building on the firm's established expertise in financial advisory, accounting advisory, and business transformation, the practice helps organizations navigate complex ERP initiatives with a combination of technical expertise and deep financial and operational insight. As an official NetSuite partner, Alliance is further strengthening its ability to help clients evaluate, implement, optimize, and maximize the value of their ERP investments. The partnership supports Alliance's broader commitment to delivering technology-enabled solutions that improve financial visibility, streamline business processes, and equip leadership teams with the insights needed to make informed decisions. \"Becoming an official NetSuite partner is an exciting milestone for Alliance and a natural extension of the work we already do to help finance organizations operate more effectively,\" said Ed Barrow, CEO of Alliance. \"We launched our NetSuite practice with a clear vision: to combine deep financial and accounting expertise with leading technology solutions. This partnership, along with our continued investment in exceptional talent, positions us to deliver even greater value to our clients.\" As part of its continued investment in the practice, Alliance is also pleased to announce that Stephen Rafferty has joined the firm as Director of Business Development for the NetSuite Practice. In this role, Rafferty will focus on driving new business for Alliance's NetSuite practice, building pipeline, deepening partner relationships across the NetSuite ecosystem, and expanding the firm's client base for ERP implementation, optimization, and transformation engagements.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Strategic partnership and new leadership appointment reinforce Alliance's continued investment in ERP transformation, technology solutions, and financial operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alliance launched its dedicated NetSuite practice earlier this year in response to growing demand for integrated, scalable technology solutions that connect finance, accounting, and business operations. Building on the firm's established expertise in financial advisory, accounting advisory, and business transformation, the practice helps organizations navigate complex ERP initiatives with a combination of technical expertise and deep financial and operational insight."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Alliance Announces Official Oracle NetSuite Partnership & Appoints Stephen Rafferty as Director in the NetSuite Practice",
+            "item": "https://cryptocasinomedia.com/press-releases/alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9424288",
+    "slug": "alliance-announces-official-oracle-netsuite-partnership-appoints-stephen-raffert-2026",
+    "title": "Alliance Announces Official Oracle NetSuite Partnership & Appoints Stephen Rafferty as Director in the NetSuite Practice",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/alliance-announces-official-oracle-netsuite-partnership--appoints-stephen-rafferty-as-director-in-the-netsuite-practice-302920257.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1705695/Alliance-logo.jpg?id=OA3039855&p=facebook",
+    "excerpt": "Alliance, a national consulting firm specializing in solutions for the Office of the CFO, is proud to announce its official partnership with...",
+    "lede": "Strategic partnership and new leadership appointment reinforce Alliance's continued investment in ERP transformation, technology solutions, and financial operations.",
+    "body": [
+      "Strategic partnership and new leadership appointment reinforce Alliance's continued investment in ERP transformation, technology solutions, and financial operations.",
+      "Alliance launched its dedicated NetSuite practice earlier this year in response to growing demand for integrated, scalable technology solutions that connect finance, accounting, and business operations. Building on the firm's established expertise in financial advisory, accounting advisory, and business transformation, the practice helps organizations navigate complex ERP initiatives with a combination of technical expertise and deep financial and operational insight.",
+      "As an official NetSuite partner, Alliance is further strengthening its ability to help clients evaluate, implement, optimize, and maximize the value of their ERP investments. The partnership supports Alliance's broader commitment to delivering technology-enabled solutions that improve financial visibility, streamline business processes, and equip leadership teams with the insights needed to make informed decisions.",
+      "\"Becoming an official NetSuite partner is an exciting milestone for Alliance and a natural extension of the work we already do to help finance organizations operate more effectively,\" said Ed Barrow, CEO of Alliance. \"We launched our NetSuite practice with a clear vision: to combine deep financial and accounting expertise with leading technology solutions. This partnership, along with our continued investment in exceptional talent, positions us to deliver even greater value to our clients.\"",
+      "As part of its continued investment in the practice, Alliance is also pleased to announce that Stephen Rafferty has joined the firm as Director of Business Development for the NetSuite Practice.",
+      "In this role, Rafferty will focus on driving new business for Alliance's NetSuite practice, building pipeline, deepening partner relationships across the NetSuite ecosystem, and expanding the firm's client base for ERP implementation, optimization, and transformation engagements."
+    ]
+  }
+}

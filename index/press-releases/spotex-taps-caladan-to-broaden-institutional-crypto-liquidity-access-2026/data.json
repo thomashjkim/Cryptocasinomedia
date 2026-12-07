@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026/data.json",
+  "title": "Spotex Taps Caladan to Broaden Institutional Crypto Liquidity Access — CryptoCasinoMedia",
+  "description": "Caladan, a global proprietary trading group and digital asset liquidity provider, today announced a collaboration with Spotex, an electronic...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2003044/caladan-lockup-black.jpg?id=OA3041173&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spotex Taps Caladan to Broaden Institutional Crypto Liquidity Access",
+        "description": "Caladan, a global proprietary trading group and digital asset liquidity provider, today announced a collaboration with Spotex, an electronic...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2003044/caladan-lockup-black.jpg?id=OA3041173&p=facebook",
+          "caption": "Spotex Taps Caladan to Broaden Institutional Crypto Liquidity Access",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Through the collaboration, Caladan will provide digital asset liquidity to Spotex's institutional trading network, connecting its global crypto trading capabilities with Spotex's client base of banks, brokers, hedge funds and asset managers. The integration will provide institutional market participants with additional sources of competitive digital asset pricing and execution through Spotex's sophisticated trading venue. Caladan provides liquidity across more than 110 spot, swap and CFD markets, supported by automated digital asset settlement, 24/5 fiat settlement, streamlined onboarding and post-trade workflows. Its infrastructure supports million-dollar trade sizes across major markets, enabling institutional counterparties to execute large transactions efficiently. This development builds on Spotex's established presence in institutional electronic trading and continued expansion into digital assets. Founded in 2010, Spotex has built its business around institutional electronic trading in foreign exchange and has expanded its infrastructure into digital assets. By integrating Caladan's capabilities, Spotex will further strengthen its deep liquidity pools, complementing the venue's advanced low-latency execution and comprehensive market analytics available to clients. \"Institutional participation in digital assets increasingly depends on bringing together deep crypto-native liquidity with the execution standards and infrastructure that firms already expect from traditional markets,\" said Julia Zhou, President and Co-Founder, Caladan. \"Spotex has spent years building institutional electronic trading infrastructure in FX, and its expansion into digital assets creates a natural connection between those two markets. By providing liquidity through Spotex, we can make Caladan's pricing and execution capabilities accessible to a broader base of institutional counterparties.\" \"As we expand Spotex's digital asset marketplace, the quality and depth of the liquidity available to our clients is critical,\" said John Miesner, CEO, Spotex. \"Caladan brings significant experience in digital asset markets and strengthens the institutional liquidity available through our platform. This collaboration supports our objective of giving brokers, hedge funds and asset managers access to high-quality digital asset execution through the same institutional infrastructure and workflows they expect in FX.\" \"We continue to grow our network by partnering with leading institutional firms in the digital asset industry,\" said Joe Tuccio, Head of Digital Assets, Spotex. \"Adding Caladan to the Spotex network deepens our global liquidity offering and provides greater choice to clients across a broad range of digital assets.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Spotex introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through the collaboration, Caladan will provide digital asset liquidity to Spotex's institutional trading network, connecting its global crypto trading capabilities with Spotex's client base of banks, brokers, hedge funds and asset managers. The integration will provide institutional market participants with additional sources of competitive digital asset pricing and execution through Spotex's sophisticated trading venue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Caladan provides liquidity across more than 110 spot, swap and CFD markets, supported by automated digital asset settlement, 24/5 fiat settlement, streamlined onboarding and post-trade workflows. Its infrastructure supports million-dollar trade sizes across major markets, enabling institutional counterparties to execute large transactions efficiently."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spotex Taps Caladan to Broaden Institutional Crypto Liquidity Access",
+            "item": "https://cryptocasinomedia.com/press-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4345934",
+    "slug": "spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-2026",
+    "title": "Spotex Taps Caladan to Broaden Institutional Crypto Liquidity Access",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Spotex",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/spotex-taps-caladan-to-broaden-institutional-crypto-liquidity-access-302920660.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2003044/caladan-lockup-black.jpg?id=OA3041173&p=facebook",
+    "excerpt": "Caladan, a global proprietary trading group and digital asset liquidity provider, today announced a collaboration with Spotex, an electronic...",
+    "lede": "Through the collaboration, Caladan will provide digital asset liquidity to Spotex's institutional trading network, connecting its global crypto trading capabilities with Spotex's client base of banks, brokers, hedge funds and asset managers. The integration will provide institutional market participants with additional sources of competitive digital asset pricing and execution through Spotex's sophisticated trading venue.",
+    "body": [
+      "Through the collaboration, Caladan will provide digital asset liquidity to Spotex's institutional trading network, connecting its global crypto trading capabilities with Spotex's client base of banks, brokers, hedge funds and asset managers. The integration will provide institutional market participants with additional sources of competitive digital asset pricing and execution through Spotex's sophisticated trading venue.",
+      "Caladan provides liquidity across more than 110 spot, swap and CFD markets, supported by automated digital asset settlement, 24/5 fiat settlement, streamlined onboarding and post-trade workflows. Its infrastructure supports million-dollar trade sizes across major markets, enabling institutional counterparties to execute large transactions efficiently.",
+      "This development builds on Spotex's established presence in institutional electronic trading and continued expansion into digital assets. Founded in 2010, Spotex has built its business around institutional electronic trading in foreign exchange and has expanded its infrastructure into digital assets. By integrating Caladan's capabilities, Spotex will further strengthen its deep liquidity pools, complementing the venue's advanced low-latency execution and comprehensive market analytics available to clients.",
+      "\"Institutional participation in digital assets increasingly depends on bringing together deep crypto-native liquidity with the execution standards and infrastructure that firms already expect from traditional markets,\" said Julia Zhou, President and Co-Founder, Caladan. \"Spotex has spent years building institutional electronic trading infrastructure in FX, and its expansion into digital assets creates a natural connection between those two markets. By providing liquidity through Spotex, we can make Caladan's pricing and execution capabilities accessible to a broader base of institutional counterparties.\"",
+      "\"As we expand Spotex's digital asset marketplace, the quality and depth of the liquidity available to our clients is critical,\" said John Miesner, CEO, Spotex. \"Caladan brings significant experience in digital asset markets and strengthens the institutional liquidity available through our platform. This collaboration supports our objective of giving brokers, hedge funds and asset managers access to high-quality digital asset execution through the same institutional infrastructure and workflows they expect in FX.\"",
+      "\"We continue to grow our network by partnering with leading institutional firms in the digital asset industry,\" said Joe Tuccio, Head of Digital Assets, Spotex. \"Adding Caladan to the Spotex network deepens our global liquidity offering and provides greater choice to clients across a broad range of digital assets.\""
+    ]
+  }
+}

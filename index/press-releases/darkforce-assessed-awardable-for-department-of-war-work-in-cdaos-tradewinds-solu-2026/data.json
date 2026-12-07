@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026/data.json",
+  "title": "Darkforce Assessed Awardable for Department of War Work in CDAO's Tradewinds Solutions Marketplace — CryptoCasinoMedia",
+  "description": "Darkforce™, the U.S. federal subsidiary of Darkstrike®, today announced that its cyber and AI security platform has achieved Awardable status...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2026499/darkforce-vertical-wolf-logo-final-black.jpg?id=OA3055614&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Darkforce Assessed Awardable for Department of War Work in CDAO's Tradewinds Solutions Marketplace",
+        "description": "Darkforce™, the U.S. federal subsidiary of Darkstrike®, today announced that its cyber and AI security platform has achieved Awardable status...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2026499/darkforce-vertical-wolf-logo-final-black.jpg?id=OA3055614&p=facebook",
+          "caption": "Darkforce Assessed Awardable for Department of War Work in CDAO's Tradewinds Solutions Marketplace",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The Tradewinds Solutions Marketplace&nbsp;is designed to accelerate the procurement and adoption of AI, ML, digital, and data capabilities across the Department of War (DoW). Darkforce was recognized among a competitive field of applicants whose solutions demonstrated innovation, scalability, and potential impact on national security missions. Darkforce addresses a fundamental challenge created by machine-speed cyber threats and AI. Trusted users, applications, systems, and AI agents can still initiate actions that should never occur. Rather than relying solely on access controls, policy engines, or detect-and-respond security, Darkforce evaluates actor intent and governs execution itself by using quantum-ready cryptography to determine whether protected actions are allowed to exist or execute. Darkforce provides general-purpose execution control for computing itself,&nbsp;regardless of whether the actor is AI, human, application, or system. Its actor-agnostic architecture cryptographically governs actions initiated by internal or external threat actors, AI agents, LLMs, users, applications, and systems, while its data protection platform provides ransomware resilience and renders exfiltrated data unusable. \"Every cyber or AI threat eventually becomes an attempt to execute an action, making execution the ultimate control point,\" said David Granzotti, Founder and CEO of Darkforce. \"Our approach is simple, instead of reacting to a cyberattack or waiting for an AI agent to undertake an unauthorized action, we control whether that attack or action is allowed to exist or execute. Being assessed Awardable through the Tradewinds Solutions Marketplace gives government customers a faster path to evaluate and acquire our advanced capabilities.\" Backed by a patent portfolio and operated by former senior White House cybersecurity officials, Darkforce disrupts cyberattacks, neutralizes ransomware, renders stolen data useless, and blocks unauthorized actions across protected AI agents, applications, systems, and users. Darkforce is advancing toward FedRAMP High in partnership with Knox Systems. The Tradewinds Solutions Marketplace is a digital repository of post-competition, readily Awardable solution videos that address the DoW's most significant challenges in the artificial intelligence, machine learning, digital, and data analytics space. All Awardable solution videos have been assessed through complex scoring rubrics and competitive procedures and are available to government customers with a TSM account.&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Darkforce introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Tradewinds Solutions Marketplace&nbsp;is designed to accelerate the procurement and adoption of AI, ML, digital, and data capabilities across the Department of War (DoW). Darkforce was recognized among a competitive field of applicants whose solutions demonstrated innovation, scalability, and potential impact on national security missions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Darkforce addresses a fundamental challenge created by machine-speed cyber threats and AI. Trusted users, applications, systems, and AI agents can still initiate actions that should never occur. Rather than relying solely on access controls, policy engines, or detect-and-respond security, Darkforce evaluates actor intent and governs execution itself by using quantum-ready cryptography to determine whether protected actions are allowed to exist or execute."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Darkforce Assessed Awardable for Department of War Work in CDAO's Tradewinds Solutions Marketplace",
+            "item": "https://cryptocasinomedia.com/press-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-549882",
+    "slug": "darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solu-2026",
+    "title": "Darkforce Assessed Awardable for Department of War Work in CDAO's Tradewinds Solutions Marketplace",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Darkforce",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/darkforce-assessed-awardable-for-department-of-war-work-in-cdaos-tradewinds-solutions-marketplace-302928145.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2026499/darkforce-vertical-wolf-logo-final-black.jpg?id=OA3055614&p=facebook",
+    "excerpt": "Darkforce™, the U.S. federal subsidiary of Darkstrike®, today announced that its cyber and AI security platform has achieved Awardable status...",
+    "lede": "The Tradewinds Solutions Marketplace&nbsp;is designed to accelerate the procurement and adoption of AI, ML, digital, and data capabilities across the Department of War (DoW). Darkforce was recognized among a competitive field of applicants whose solutions demonstrated innovation, scalability, and potential impact on national security missions.",
+    "body": [
+      "The Tradewinds Solutions Marketplace&nbsp;is designed to accelerate the procurement and adoption of AI, ML, digital, and data capabilities across the Department of War (DoW). Darkforce was recognized among a competitive field of applicants whose solutions demonstrated innovation, scalability, and potential impact on national security missions.",
+      "Darkforce addresses a fundamental challenge created by machine-speed cyber threats and AI. Trusted users, applications, systems, and AI agents can still initiate actions that should never occur. Rather than relying solely on access controls, policy engines, or detect-and-respond security, Darkforce evaluates actor intent and governs execution itself by using quantum-ready cryptography to determine whether protected actions are allowed to exist or execute.",
+      "Darkforce provides general-purpose execution control for computing itself,&nbsp;regardless of whether the actor is AI, human, application, or system. Its actor-agnostic architecture cryptographically governs actions initiated by internal or external threat actors, AI agents, LLMs, users, applications, and systems, while its data protection platform provides ransomware resilience and renders exfiltrated data unusable.",
+      "\"Every cyber or AI threat eventually becomes an attempt to execute an action, making execution the ultimate control point,\" said David Granzotti, Founder and CEO of Darkforce. \"Our approach is simple, instead of reacting to a cyberattack or waiting for an AI agent to undertake an unauthorized action, we control whether that attack or action is allowed to exist or execute. Being assessed Awardable through the Tradewinds Solutions Marketplace gives government customers a faster path to evaluate and acquire our advanced capabilities.\"",
+      "Backed by a patent portfolio and operated by former senior White House cybersecurity officials, Darkforce disrupts cyberattacks, neutralizes ransomware, renders stolen data useless, and blocks unauthorized actions across protected AI agents, applications, systems, and users. Darkforce is advancing toward FedRAMP High in partnership with Knox Systems.",
+      "The Tradewinds Solutions Marketplace is a digital repository of post-competition, readily Awardable solution videos that address the DoW's most significant challenges in the artificial intelligence, machine learning, digital, and data analytics space. All Awardable solution videos have been assessed through complex scoring rubrics and competitive procedures and are available to government customers with a TSM account.&nbsp;"
+    ]
+  }
+}

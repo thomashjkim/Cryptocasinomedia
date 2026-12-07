@@ -1,0 +1,167 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026/data.json",
+  "title": "CCTV4：Documentary 'OUR HOME, OUR YANGTZE' to Premiere Soon — CryptoCasinoMedia",
+  "description": "Across four episodes, Our Home, Our Yangtze tells a decade of change along the Yangtze River Economic Belt through four unusual narrators: a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039742/20261119044036EST_image_1.jpg?id=OA3093218&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CCTV4：Documentary 'OUR HOME, OUR YANGTZE' to Premiere Soon",
+        "description": "Across four episodes, Our Home, Our Yangtze tells a decade of change along the Yangtze River Economic Belt through four unusual narrators: a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039742/20261119044036EST_image_1.jpg?id=OA3093218&p=facebook",
+          "caption": "CCTV4：Documentary 'OUR HOME, OUR YANGTZE' to Premiere Soon",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "In vier Episoden erzählt Unser Zuhause, unser Jangtse ein Jahrzehnt des Wandels entlang des Wirtschaftsgürtels des Jangtse aus der Perspektive von... El legado cultural de Huaxia se ha transmitido como un hilo ininterrumpido desde hace miles de años. Enclavadas entre montañas y ríos, y resistiendo...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CCTV4：Documentary introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In vier Episoden erzählt Unser Zuhause, unser Jangtse ein Jahrzehnt des Wandels entlang des Wirtschaftsgürtels des Jangtse aus der Perspektive von..."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El legado cultural de Huaxia se ha transmitido como un hilo ininterrumpido desde hace miles de años. Enclavadas entre montañas y ríos, y resistiendo..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CCTV4：Documentary 'OUR HOME, OUR YANGTZE' to Premiere Soon",
+            "item": "https://cryptocasinomedia.com/press-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8738317",
+    "slug": "cctv4documentary-our-home-our-yangtze-to-premiere-soon-2026",
+    "title": "CCTV4：Documentary 'OUR HOME, OUR YANGTZE' to Premiere Soon",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "CCTV4：Documentary",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cctv4documentary-our-home-our-yangtze-to-premiere-soon-302946299.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039742/20261119044036EST_image_1.jpg?id=OA3093218&p=facebook",
+    "excerpt": "Across four episodes, Our Home, Our Yangtze tells a decade of change along the Yangtze River Economic Belt through four unusual narrators: a...",
+    "lede": "In vier Episoden erzählt Unser Zuhause, unser Jangtse ein Jahrzehnt des Wandels entlang des Wirtschaftsgürtels des Jangtse aus der Perspektive von...",
+    "body": [
+      "In vier Episoden erzählt Unser Zuhause, unser Jangtse ein Jahrzehnt des Wandels entlang des Wirtschaftsgürtels des Jangtse aus der Perspektive von...",
+      "El legado cultural de Huaxia se ha transmitido como un hilo ininterrumpido desde hace miles de años. Enclavadas entre montañas y ríos, y resistiendo..."
+    ]
+  }
+}

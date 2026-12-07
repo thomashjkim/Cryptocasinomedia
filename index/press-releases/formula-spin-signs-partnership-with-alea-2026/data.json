@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/data.json",
+  "title": "Formula Spin Signs Partnership with Alea — CryptoCasinoMedia",
+  "description": "Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/formula-spin-signs-partnership-with-alea-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Formula Spin Signs Partnership with Alea",
+        "description": "Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.",
+        "datePublished": "2026-12-07T15:35:00Z",
+        "dateModified": "2026-12-07T15:35:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/formula-spin-signs-partnership-with-alea-2026.jpg?v=3",
+          "caption": "Formula Spin Signs Partnership with Alea",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Formula Spin, Alea, iGaming Aggregation, Casino Games, Partnerships, Promo Tools",
+        "articleBody": "Formula Spin has partnered with the aggregator Alea. As part of the deal, all Formula Spin games are now available on Alea's solution, and operators can use Formula Spin's promo tools with them. A portfolio that brings its own promo: Formula Spin is a casino game provider that works with operators and aggregators, and its games are built around mechanics that players can understand quickly. The portfolio includes the Hold to Win series, with Coin Era, Coin Era 2, Prime Coins and Home of Gold, all at an RTP of around 96%. There are also fruit games such as 100 Prime Fruits and Sizzling Chilli. On the promo side, operators can set up tournaments for their own players, give out free rounds through the API and run daily promos. One API that leads to operators worldwide: Alea gives operators access to over 26,000 games from more than 170 providers through a single API integration. The company has built up a network of operators in international markets, which helps game providers get their content in front of new audiences. Its technology can be customized for different operators and is designed to support them as they expand into more markets. Providers work with Alea through a reverse integration model, meaning they integrate directly into Alea's API. According to Alea, this keeps integrations consistent and reliable. The company also puts security first and focuses on compliance, operational stability and ongoing support. The partnership through both companies' eyes: For operators that already work with Alea, there is no separate integration to do in order to get Formula Spin games and promo tools. Formula Spin gets access to Alea's operator network, and Alea gets new games for its catalog that already come with promo mechanics. \"International growth is our main focus right now, and every partner we add has to open new markets for Formula Spin. Alea does exactly that. Its operator network gives us a strong base to scale across new regions, and we see this partnership as a long-term part of our strategy,\" said Oleg Galushko, CEO at Formula Spin. \"Alea has built one of the most reliable aggregation solutions in the industry, and that's exactly the kind of track we want our games racing on. With our promo tools on board, their partners get not only new content, but everything they need to drive engagement from day one,\" added Yaroslav Bichenko, CCO at Formula Spin, who leads the company's commercial and partnership work. \"Formula Spin brings a solid range of games to our offering, and the promotional tools are a useful part of that,\" said Ahmed Kolagasi, Director of Aggregation at Alea. \"For operators already working with us, being able to access the games and use features like tournaments and free rounds through their existing integration keeps things simple. We're pleased to welcome Formula Spin to our network and look forward to working together.\" New Formula Spin games will also be released on Alea going forward.",
+        "dateline": "December 7, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Formula Spin introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A portfolio that brings its own promo: Formula Spin is a casino game provider that works with operators and aggregators, and its games are built around mechanics that players can understand quickly. The portfolio includes the Hold to Win series, with Coin Era, Coin Era 2, Prime Coins and Home of Gold, all at an RTP of around 96%. There are also fruit games such as 100 Prime Fruits and Sizzling Chilli."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Formula Spin Signs Partnership with Alea",
+            "item": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-304-formula-spin-signs-partnership-with-alea-2026",
+    "slug": "formula-spin-signs-partnership-with-alea-2026",
+    "title": "Formula Spin Signs Partnership with Alea",
+    "publishedAt": "2026-12-07T15:35:00Z",
+    "modifiedAt": "2026-12-07T15:35:00Z",
+    "dateline": "December 7, 2026",
+    "company": "Formula Spin",
+    "sourceName": "Formula Spin / Alea",
+    "sourceUrl": "https://cryptocasinomedia.com/press-releases/formula-spin-signs-partnership-with-alea-2026/",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Formula Spin",
+      "Alea",
+      "iGaming Aggregation",
+      "Casino Games",
+      "Partnerships",
+      "Promo Tools"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/formula-spin-signs-partnership-with-alea-2026.jpg?v=3",
+    "excerpt": "Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.",
+    "lede": "Operators who are already integrated with Alea can now add the full Formula Spin portfolio, along with the provider's promo tools.",
+    "body": [
+      "Formula Spin has partnered with the aggregator Alea. As part of the deal, all Formula Spin games are now available on Alea's solution, and operators can use Formula Spin's promo tools with them.",
+      "A portfolio that brings its own promo: Formula Spin is a casino game provider that works with operators and aggregators, and its games are built around mechanics that players can understand quickly. The portfolio includes the Hold to Win series, with Coin Era, Coin Era 2, Prime Coins and Home of Gold, all at an RTP of around 96%. There are also fruit games such as 100 Prime Fruits and Sizzling Chilli.",
+      "On the promo side, operators can set up tournaments for their own players, give out free rounds through the API and run daily promos.",
+      "One API that leads to operators worldwide: Alea gives operators access to over 26,000 games from more than 170 providers through a single API integration. The company has built up a network of operators in international markets, which helps game providers get their content in front of new audiences. Its technology can be customized for different operators and is designed to support them as they expand into more markets.",
+      "Providers work with Alea through a reverse integration model, meaning they integrate directly into Alea's API. According to Alea, this keeps integrations consistent and reliable. The company also puts security first and focuses on compliance, operational stability and ongoing support.",
+      "The partnership through both companies' eyes: For operators that already work with Alea, there is no separate integration to do in order to get Formula Spin games and promo tools. Formula Spin gets access to Alea's operator network, and Alea gets new games for its catalog that already come with promo mechanics.",
+      "\"International growth is our main focus right now, and every partner we add has to open new markets for Formula Spin. Alea does exactly that. Its operator network gives us a strong base to scale across new regions, and we see this partnership as a long-term part of our strategy,\" said Oleg Galushko, CEO at Formula Spin.",
+      "\"Alea has built one of the most reliable aggregation solutions in the industry, and that's exactly the kind of track we want our games racing on. With our promo tools on board, their partners get not only new content, but everything they need to drive engagement from day one,\" added Yaroslav Bichenko, CCO at Formula Spin, who leads the company's commercial and partnership work.",
+      "\"Formula Spin brings a solid range of games to our offering, and the promotional tools are a useful part of that,\" said Ahmed Kolagasi, Director of Aggregation at Alea. \"For operators already working with us, being able to access the games and use features like tournaments and free rounds through their existing integration keeps things simple. We're pleased to welcome Formula Spin to our network and look forward to working together.\"",
+      "New Formula Spin games will also be released on Alea going forward."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026/data.json",
+  "title": "UpGuard Launches UpGuard Labs as Dedicated Research Arm to Identify and Analyze Breach and Cybersecurity Risks — CryptoCasinoMedia",
+  "description": "UpGuard, a leader in cybersecurity and risk management, today announced the launch of UpGuard Labs, a dedicated research arm at UpGuard created...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1798412/UpGuard-Logo.jpg?id=OA3083908&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "UpGuard Launches UpGuard Labs as Dedicated Research Arm to Identify and Analyze Breach and Cybersecurity Risks",
+        "description": "UpGuard, a leader in cybersecurity and risk management, today announced the launch of UpGuard Labs, a dedicated research arm at UpGuard created...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1798412/UpGuard-Logo.jpg?id=OA3083908&p=facebook",
+          "caption": "UpGuard Launches UpGuard Labs as Dedicated Research Arm to Identify and Analyze Breach and Cybersecurity Risks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "UpGuard Labs features original content on cyber threat intelligence, analysis, and commentary. In its inaugural launch, UpGuard Labs uncovered a Mem0 data leak that shows how AI apps expose intimate details from conversations with children and the elderly. In addition, analysis of the PHP2Shell aftermath shows how vendors responded when asked to remediate their systems, and how the vulnerability has become a flashpoint in the debate over AI's impact on the future of cybersecurity. UpGuard Labs builds on the UpGuard research team's decade of experience identifying high-profile data exposures, from Cambridge Analytica to the recent systemic data exposure in Supabase apps. Guided by its mission that \"cybersecurity protects the people we care about,\" UpGuard Labs focuses on responsible storytelling to make security issues understandable and accessible to everyone.&nbsp;UpGuard Labs operates across three main areas of focus: \"Ten years ago, UpGuard started publishing research to raise awareness about data leaks. Over time, we realized that these data exposures provide insight into how vulnerable data is as it moves between people, companies, and threat actors. This is especially true in this age of AI where threats are proliferating faster than ever before,\" said Greg Pollock, director of Research and Insights at UpGuard, and head of UpGuard Labs. \"UpGuard Labs is where we share our latest findings and the human impact behind cybersecurity.\" UpGuard's research team have exposed several notable data breaches in the last few months including: To sign up to receive the latest research and trends in cybersecurity, visit the UpGuard Labs website. About UpGuardFounded in 2012, UpGuard is a leader in cybersecurity and cyber risk management. UpGuard's Risk Operations Center, the platform for Cyber Risk Posture Management (CRPM), gives security teams one centralized, actionable view of cyber risk across their vendors, attack surface, and workforce, with AI agents that do the repetitive work and provide proof that risk is going down. Trusted by thousands of organizations, UpGuard helps lean teams run cyber risk with confidence and efficiency. UpGuard is headquartered in Hobart, Australia, with US headquarters in Mountain View, California. To learn more, visit www.upguard.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has UpGuard introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UpGuard Labs features original content on cyber threat intelligence, analysis, and commentary. In its inaugural launch, UpGuard Labs uncovered a Mem0 data leak that shows how AI apps expose intimate details from conversations with children and the elderly. In addition, analysis of the PHP2Shell aftermath shows how vendors responded when asked to remediate their systems, and how the vulnerability has become a flashpoint in the debate over AI's impact on the future of cybersecurity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UpGuard Labs builds on the UpGuard research team's decade of experience identifying high-profile data exposures, from Cambridge Analytica to the recent systemic data exposure in Supabase apps. Guided by its mission that \"cybersecurity protects the people we care about,\" UpGuard Labs focuses on responsible storytelling to make security issues understandable and accessible to everyone.&nbsp;UpGuard Labs operates across three main areas of focus:"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "UpGuard Launches UpGuard Labs as Dedicated Research Arm to Identify and Analyze Breach and Cybersecurity Risks",
+            "item": "https://cryptocasinomedia.com/press-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1373573",
+    "slug": "upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-2026",
+    "title": "UpGuard Launches UpGuard Labs as Dedicated Research Arm to Identify and Analyze Breach and Cybersecurity Risks",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "UpGuard",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/upguard-launches-upguard-labs-as-dedicated-research-arm-to-identify-and-analyze-breach-and-cybersecurity-risks-302942886.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1798412/UpGuard-Logo.jpg?id=OA3083908&p=facebook",
+    "excerpt": "UpGuard, a leader in cybersecurity and risk management, today announced the launch of UpGuard Labs, a dedicated research arm at UpGuard created...",
+    "lede": "UpGuard Labs features original content on cyber threat intelligence, analysis, and commentary. In its inaugural launch, UpGuard Labs uncovered a Mem0 data leak that shows how AI apps expose intimate details from conversations with children and the elderly. In addition, analysis of the PHP2Shell aftermath shows how vendors responded when asked to remediate their systems, and how the vulnerability has become a flashpoint in the debate over AI's impact on the future of cybersecurity.",
+    "body": [
+      "UpGuard Labs features original content on cyber threat intelligence, analysis, and commentary. In its inaugural launch, UpGuard Labs uncovered a Mem0 data leak that shows how AI apps expose intimate details from conversations with children and the elderly. In addition, analysis of the PHP2Shell aftermath shows how vendors responded when asked to remediate their systems, and how the vulnerability has become a flashpoint in the debate over AI's impact on the future of cybersecurity.",
+      "UpGuard Labs builds on the UpGuard research team's decade of experience identifying high-profile data exposures, from Cambridge Analytica to the recent systemic data exposure in Supabase apps. Guided by its mission that \"cybersecurity protects the people we care about,\" UpGuard Labs focuses on responsible storytelling to make security issues understandable and accessible to everyone.&nbsp;UpGuard Labs operates across three main areas of focus:",
+      "\"Ten years ago, UpGuard started publishing research to raise awareness about data leaks. Over time, we realized that these data exposures provide insight into how vulnerable data is as it moves between people, companies, and threat actors. This is especially true in this age of AI where threats are proliferating faster than ever before,\" said Greg Pollock, director of Research and Insights at UpGuard, and head of UpGuard Labs. \"UpGuard Labs is where we share our latest findings and the human impact behind cybersecurity.\"",
+      "UpGuard's research team have exposed several notable data breaches in the last few months including:",
+      "To sign up to receive the latest research and trends in cybersecurity, visit the UpGuard Labs website.",
+      "About UpGuardFounded in 2012, UpGuard is a leader in cybersecurity and cyber risk management. UpGuard's Risk Operations Center, the platform for Cyber Risk Posture Management (CRPM), gives security teams one centralized, actionable view of cyber risk across their vendors, attack surface, and workforce, with AI agents that do the repetitive work and provide proof that risk is going down. Trusted by thousands of organizations, UpGuard helps lean teams run cyber risk with confidence and efficiency. UpGuard is headquartered in Hobart, Australia, with US headquarters in Mountain View, California. To learn more, visit www.upguard.com."
+    ]
+  }
+}

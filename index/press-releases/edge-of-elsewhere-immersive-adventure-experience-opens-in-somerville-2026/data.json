@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026/data.json",
+  "title": "Edge of Elsewhere Immersive Adventure Experience Opens in Somerville — CryptoCasinoMedia",
+  "description": "Edge of Elsewhere, a 12,000-square-foot immersive attraction from creative studio Midnight Mansion, is now open at Somernova, an innovation...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2038958/Edge-of-Elsewhere-at-Somernova.jpg?id=OA3089070&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Edge of Elsewhere Immersive Adventure Experience Opens in Somerville",
+        "description": "Edge of Elsewhere, a 12,000-square-foot immersive attraction from creative studio Midnight Mansion, is now open at Somernova, an innovation...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2038958/Edge-of-Elsewhere-at-Somernova.jpg?id=OA3089070&p=facebook",
+          "caption": "Edge of Elsewhere Immersive Adventure Experience Opens in Somerville",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Edge of Elsewhere was built in Somerville by a small crew of artists, engineers and storytellers. Guests solve puzzles, unravel storylines and explore worlds that each play by their own rules. Using personalized passcards to activate installations and unlock clues, visitors can team up to solve mysteries or follow their own curiosity. Hidden interactions and layered details offer new discoveries on return visits. Founded by MIT alumni, the Boston-area creative Midnight Mansion&nbsp;team brings experience from Netflix House, Level99's&nbsp;first location in Natick and the nationally ranked escape room Boxaroo. More than 50 local artists and creative collaborators contributed original murals, sculpture, installations, music and interactive elements, making the venue a showcase for Somerville-area creative talent. \"We wanted to create a place that gives people permission to be curious, to wander, experiment, play and discover things for themselves,\" said Victor Hung, Thea Award winner and co-founder of Midnight Mansion. \"Edge of Elsewhere has been years in the making, and Somernova gives us the opportunity to bring all of those ideas together into a real physical world people can step inside and experience.\" \"At Somernova, we believe innovation takes many forms, and Edge of Elsewhere is a perfect example of the creativity and entrepreneurial spirit we want to foster on campus,\" said Kristin Phelan, Vice President of Real Estate Development & External Affairs at Rafi, owner and operator of Somernova. \"Our vision has always been to create a place where innovators, artists, entrepreneurs, and the community come together to push boundaries and bring new ideas to life. Edge of Elsewhere brings an entirely new dimension to that vision, we're thrilled to welcome them to Somernova.\" The arrival of Edge of Elsewhere adds an arts and entertainment destination to Somernova's 7.4-acre innovation campus. Somernova brings together world-class climate and energy companies with independent businesses whose founders are building something distinctly their own, creating a campus where new ideas and unexpected collaborations can take shape. Visitors can make a day of it at Somernova, pairing a visit to Edge of Elsewhere with a climb at Bouldering Project, a meal at Mimi's Chūka Diner, a coffee at Wildgrain, a beer at Aeronaut, or a visit to the new Moki Sauna village. Tickets can be purchased at edgeofelsewhere.com or at the door.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Edge introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Edge of Elsewhere was built in Somerville by a small crew of artists, engineers and storytellers. Guests solve puzzles, unravel storylines and explore worlds that each play by their own rules. Using personalized passcards to activate installations and unlock clues, visitors can team up to solve mysteries or follow their own curiosity. Hidden interactions and layered details offer new discoveries on return visits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Founded by MIT alumni, the Boston-area creative Midnight Mansion&nbsp;team brings experience from Netflix House, Level99's&nbsp;first location in Natick and the nationally ranked escape room Boxaroo. More than 50 local artists and creative collaborators contributed original murals, sculpture, installations, music and interactive elements, making the venue a showcase for Somerville-area creative talent."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Edge of Elsewhere Immersive Adventure Experience Opens in Somerville",
+            "item": "https://cryptocasinomedia.com/press-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9824230",
+    "slug": "edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-2026",
+    "title": "Edge of Elsewhere Immersive Adventure Experience Opens in Somerville",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Edge",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/edge-of-elsewhere-immersive-adventure-experience-opens-in-somerville-302944106.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2038958/Edge-of-Elsewhere-at-Somernova.jpg?id=OA3089070&p=facebook",
+    "excerpt": "Edge of Elsewhere, a 12,000-square-foot immersive attraction from creative studio Midnight Mansion, is now open at Somernova, an innovation...",
+    "lede": "Edge of Elsewhere was built in Somerville by a small crew of artists, engineers and storytellers. Guests solve puzzles, unravel storylines and explore worlds that each play by their own rules. Using personalized passcards to activate installations and unlock clues, visitors can team up to solve mysteries or follow their own curiosity. Hidden interactions and layered details offer new discoveries on return visits.",
+    "body": [
+      "Edge of Elsewhere was built in Somerville by a small crew of artists, engineers and storytellers. Guests solve puzzles, unravel storylines and explore worlds that each play by their own rules. Using personalized passcards to activate installations and unlock clues, visitors can team up to solve mysteries or follow their own curiosity. Hidden interactions and layered details offer new discoveries on return visits.",
+      "Founded by MIT alumni, the Boston-area creative Midnight Mansion&nbsp;team brings experience from Netflix House, Level99's&nbsp;first location in Natick and the nationally ranked escape room Boxaroo. More than 50 local artists and creative collaborators contributed original murals, sculpture, installations, music and interactive elements, making the venue a showcase for Somerville-area creative talent.",
+      "\"We wanted to create a place that gives people permission to be curious, to wander, experiment, play and discover things for themselves,\" said Victor Hung, Thea Award winner and co-founder of Midnight Mansion. \"Edge of Elsewhere has been years in the making, and Somernova gives us the opportunity to bring all of those ideas together into a real physical world people can step inside and experience.\"",
+      "\"At Somernova, we believe innovation takes many forms, and Edge of Elsewhere is a perfect example of the creativity and entrepreneurial spirit we want to foster on campus,\" said Kristin Phelan, Vice President of Real Estate Development & External Affairs at Rafi, owner and operator of Somernova. \"Our vision has always been to create a place where innovators, artists, entrepreneurs, and the community come together to push boundaries and bring new ideas to life. Edge of Elsewhere brings an entirely new dimension to that vision, we're thrilled to welcome them to Somernova.\"",
+      "The arrival of Edge of Elsewhere adds an arts and entertainment destination to Somernova's 7.4-acre innovation campus. Somernova brings together world-class climate and energy companies with independent businesses whose founders are building something distinctly their own, creating a campus where new ideas and unexpected collaborations can take shape. Visitors can make a day of it at Somernova, pairing a visit to Edge of Elsewhere with a climb at Bouldering Project, a meal at Mimi's Chūka Diner, a coffee at Wildgrain, a beer at Aeronaut, or a visit to the new Moki Sauna village.",
+      "Tickets can be purchased at edgeofelsewhere.com or at the door."
+    ]
+  }
+}

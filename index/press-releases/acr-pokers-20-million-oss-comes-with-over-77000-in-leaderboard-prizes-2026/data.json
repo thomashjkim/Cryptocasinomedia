@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026/data.json",
+  "title": "ACR Poker's $20 Million OSS Comes with Over $77,000 in Leaderboard Prizes — CryptoCasinoMedia",
+  "description": "ACR Poker's $20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker's $20 Million OSS Comes with Over $77,000 in Leaderboard Prizes",
+        "description": "ACR Poker's $20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and...",
+        "datePublished": "2026-11-12T14:00:00Z",
+        "dateModified": "2026-11-12T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026.jpg?v=3",
+          "caption": "ACR Poker's $20 Million OSS Comes with Over $77,000 in Leaderboard Prizes",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "Two competitions award cash and tournament tickets to their top 10 finishers. SAN JOSE, Costa Rica, Nov. 12, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and Evening competitions award cash and tournament tickets funded by ACR Poker, in addition to tournament prize pools. The OSS runs November 8–24. Leaderboard scoring takes place November 8–23 across the 77-event Day Series and 66-event Evening Series. Players may compete on either leaderboard or both. The Day champion earns $7,500 plus a $2,650 Venom ticket. Second through fifth receive cash prizes ranging from $5,000 to $1,000, each with a Venom ticket. Sixth through tenth receive a Venom ticket each. The Evening winner receives $5,000 plus a Venom ticket. Second through fourth earn $2,500 to $500 plus a Venom ticket each, while fifth earns a Venom ticket. Sixth through tenth each receive one $630, one $215 and one $109 tournament ticket. All $2,650 Venom ticket winners will be pre-registered for January's NLH Venom.",
+        "dateline": "NEW YORK, Nov. 12, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two competitions award cash and tournament tickets to their top 10 finishers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSE, Costa Rica, Nov. 12, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and Evening competitions award cash and tournament tickets funded by ACR Poker, in addition to tournament prize pools."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker's $20 Million OSS Comes with Over $77,000 in Leaderboard Prizes",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-220-acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026",
+    "slug": "acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026",
+    "title": "ACR Poker's $20 Million OSS Comes with Over $77,000 in Leaderboard Prizes",
+    "publishedAt": "2026-11-12T14:00:00Z",
+    "modifiedAt": "2026-11-12T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 12, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-20-million-oss-comes-with-over-77-000-in-leaderboard-prizes-302937349.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-pokers-20-million-oss-comes-with-over-77000-in-leaderboard-prizes-2026.jpg?v=3",
+    "excerpt": "ACR Poker's $20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and...",
+    "lede": "Two competitions award cash and tournament tickets to their top 10 finishers.",
+    "body": [
+      "Two competitions award cash and tournament tickets to their top 10 finishers.",
+      "SAN JOSE, Costa Rica, Nov. 12, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$20 million guaranteed Online Super Series (OSS) is underway with over $77,000 in added leaderboard prizes. Separate Day and Evening competitions award cash and tournament tickets funded by ACR Poker, in addition to tournament prize pools.",
+      "The OSS runs November 8–24. Leaderboard scoring takes place November 8–23 across the 77-event Day Series and 66-event Evening Series. Players may compete on either leaderboard or both.",
+      "The Day champion earns $7,500 plus a $2,650 Venom ticket. Second through fifth receive cash prizes ranging from $5,000 to $1,000, each with a Venom ticket. Sixth through tenth receive a Venom ticket each.",
+      "The Evening winner receives $5,000 plus a Venom ticket. Second through fourth earn $2,500 to $500 plus a Venom ticket each, while fifth earns a Venom ticket. Sixth through tenth each receive one $630, one $215 and one $109 tournament ticket.",
+      "All $2,650 Venom ticket winners will be pre-registered for January's NLH Venom."
+    ]
+  }
+}

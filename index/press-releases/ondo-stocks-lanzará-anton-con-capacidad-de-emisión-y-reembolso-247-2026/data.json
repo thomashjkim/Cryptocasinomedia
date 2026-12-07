@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026/data.json",
+  "title": "Ondo Stocks lanzará ANTon con capacidad de emisión y reembolso 24/7 — CryptoCasinoMedia",
+  "description": "Ondo Global Markets ha anunciado hoy que ANTon, un token que ofrece exposición a las acciones de Anthropic, se lanzará en Ondo Stocks el mismo...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088454&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ondo Stocks lanzará ANTon con capacidad de emisión y reembolso 24/7",
+        "description": "Ondo Global Markets ha anunciado hoy que ANTon, un token que ofrece exposición a las acciones de Anthropic, se lanzará en Ondo Stocks el mismo...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088454&p=facebook",
+          "caption": "Ondo Stocks lanzará ANTon con capacidad de emisión y reembolso 24/7",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "El activo tokenizado de Anthropic (ANTon) de Ondo Stocks será la primera acción tokenizada que permitirá la emisión y el reembolso 24/7, desde el primer día de su salida a bolsa. La evolución de Anthropic, desde sus inicios como startup hasta convertirse en una de las empresas más valiosas del mundo, tuvo lugar en los mercados privados, limitando el acceso a un círculo reducido de firmas de capital de riesgo y socios estratégicos. Para la mayoría de los inversores, esta salida a bolsa (IPO) representa la primera oportunidad de adquirir una participación en la compañía. ANTon ofrecerá a los inversores elegibles fuera de EE.UU. la posibilidad de obtener exposición al rendimiento económico de Anthropic, a partir de 1 dólar, sin comisiones de emisión y con comisiones de reembolso reducidas (se aplican comisiones de red). ANTon se lanza coincidiendo con la salida a bolsa de Anthropic, permitiendo la emisión y el reembolso a través de Ondo Stocks 24/7, incluidos los fines de semana (sujeto a tareas de mantenimiento programadas y otras interrupciones ocasionales). \"El mundo ha sido testigo del crecimiento de Anthropic durante años sin tener forma de participar. En el día de la salida a bolsa, Wall Street recibe su asignación, mientras que el resto tiene que esperar\", señaló Ian De Bode, consejero delegado interino y presidente de Ondo Finance. \"Otros productos de acciones tokenizadas obligan a esperar mucho tiempo después de la salida a bolsa y, además, operan en un mercado que cierra los viernes por la tarde. ANTon está disponible desde el mismo día de la salida a bolsa, permite la emisión y el reembolso incluso fuera del horario laboral de Nueva York, y funciona igual que otros activos en la cadena de bloques (on-chain). Por este motivo creamos Ondo Stocks; es el estándar al que debería ajustarse cualquier acción tokenizada\". ANTon se suma a más de 450 acciones y ETF en Ondo Stocks, la primera plataforma de acciones tokenizadas que supera los 1.000 millones de dólares en valor total bloqueado (TVL) y la única que ofrece la emisión y el reembolso de tokens 24/7, incluidos fines de semana y festivos, a través de las redes Ethereum, Solana y BNB Chain. Ondo Global Markets no está afiliada a Anthropic ni participa en su oferta pública inicial. ANTon no ha sido emitida, patrocinada ni respaldada por Anthropic.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ondo introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El activo tokenizado de Anthropic (ANTon) de Ondo Stocks será la primera acción tokenizada que permitirá la emisión y el reembolso 24/7, desde el primer día de su salida a bolsa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La evolución de Anthropic, desde sus inicios como startup hasta convertirse en una de las empresas más valiosas del mundo, tuvo lugar en los mercados privados, limitando el acceso a un círculo reducido de firmas de capital de riesgo y socios estratégicos. Para la mayoría de los inversores, esta salida a bolsa (IPO) representa la primera oportunidad de adquirir una participación en la compañía. ANTon ofrecerá a los inversores elegibles fuera de EE.UU. la posibilidad de obtener exposición al rendimiento económico de Anthropic, a partir de 1 dólar, sin comisiones de emisión y con comisiones de reembolso reducidas (se aplican comisiones de red)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ondo Stocks lanzará ANTon con capacidad de emisión y reembolso 24/7",
+            "item": "https://cryptocasinomedia.com/press-releases/ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7837576",
+    "slug": "ondo-stocks-lanzará-anton-con-capacidad-de-emisión-y-reembolso-247-2026",
+    "title": "Ondo Stocks lanzará ANTon con capacidad de emisión y reembolso 24/7",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ondo",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ondo-stocks-lanzara-anton-con-capacidad-de-emision-y-reembolso-247-302944167.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088454&p=facebook",
+    "excerpt": "Ondo Global Markets ha anunciado hoy que ANTon, un token que ofrece exposición a las acciones de Anthropic, se lanzará en Ondo Stocks el mismo...",
+    "lede": "El activo tokenizado de Anthropic (ANTon) de Ondo Stocks será la primera acción tokenizada que permitirá la emisión y el reembolso 24/7, desde el primer día de su salida a bolsa.",
+    "body": [
+      "El activo tokenizado de Anthropic (ANTon) de Ondo Stocks será la primera acción tokenizada que permitirá la emisión y el reembolso 24/7, desde el primer día de su salida a bolsa.",
+      "La evolución de Anthropic, desde sus inicios como startup hasta convertirse en una de las empresas más valiosas del mundo, tuvo lugar en los mercados privados, limitando el acceso a un círculo reducido de firmas de capital de riesgo y socios estratégicos. Para la mayoría de los inversores, esta salida a bolsa (IPO) representa la primera oportunidad de adquirir una participación en la compañía. ANTon ofrecerá a los inversores elegibles fuera de EE.UU. la posibilidad de obtener exposición al rendimiento económico de Anthropic, a partir de 1 dólar, sin comisiones de emisión y con comisiones de reembolso reducidas (se aplican comisiones de red).",
+      "ANTon se lanza coincidiendo con la salida a bolsa de Anthropic, permitiendo la emisión y el reembolso a través de Ondo Stocks 24/7, incluidos los fines de semana (sujeto a tareas de mantenimiento programadas y otras interrupciones ocasionales).",
+      "\"El mundo ha sido testigo del crecimiento de Anthropic durante años sin tener forma de participar. En el día de la salida a bolsa, Wall Street recibe su asignación, mientras que el resto tiene que esperar\", señaló Ian De Bode, consejero delegado interino y presidente de Ondo Finance. \"Otros productos de acciones tokenizadas obligan a esperar mucho tiempo después de la salida a bolsa y, además, operan en un mercado que cierra los viernes por la tarde. ANTon está disponible desde el mismo día de la salida a bolsa, permite la emisión y el reembolso incluso fuera del horario laboral de Nueva York, y funciona igual que otros activos en la cadena de bloques (on-chain). Por este motivo creamos Ondo Stocks; es el estándar al que debería ajustarse cualquier acción tokenizada\".",
+      "ANTon se suma a más de 450 acciones y ETF en Ondo Stocks, la primera plataforma de acciones tokenizadas que supera los 1.000 millones de dólares en valor total bloqueado (TVL) y la única que ofrece la emisión y el reembolso de tokens 24/7, incluidos fines de semana y festivos, a través de las redes Ethereum, Solana y BNB Chain.",
+      "Ondo Global Markets no está afiliada a Anthropic ni participa en su oferta pública inicial. ANTon no ha sido emitida, patrocinada ni respaldada por Anthropic."
+    ]
+  }
+}

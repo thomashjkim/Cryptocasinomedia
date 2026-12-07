@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026/data.json",
+  "title": "Big Wins and Deep Runs Highlight Americas Cardroom's Venom Week — CryptoCasinoMedia",
+  "description": "Americas Cardroom's October Dual Venom Progressive Knockout tournaments concluded October 21 with Ukraine's \"Pepareg1\" reaching both final...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2019937/PR-Blog-A_Huge_Week_for_Venom.jpg?id=OA3037450&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Big Wins and Deep Runs Highlight Americas Cardroom's Venom Week",
+        "description": "Americas Cardroom's October Dual Venom Progressive Knockout tournaments concluded October 21 with Ukraine's \"Pepareg1\" reaching both final...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2019937/PR-Blog-A_Huge_Week_for_Venom.jpg?id=OA3037450&p=facebook",
+          "caption": "Big Wins and Deep Runs Highlight Americas Cardroom's Venom Week",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "From a $446K double final-table finish to an 80-cent satellite journey, standout results spanned the Dual Venoms and Specials. The $5 million guaranteed NLH event drew 2,143 entries for a $5,357,500 prize pool. The $1.5 million guaranteed PLO event drew 602 entries for $1,505,000. Both carried $2,650 buy-ins; combined pools of $6,862,500 exceeded the guarantees by $362,500. The NLH champion, \"PushLightYear,\" collected $536,577.13, while Mexico's \"tigerseyes\" won the PLO event for $239,819.45 following a heads-up deal. Both totals include bounties. Brazilian ACR Stormer Marcelo Cartana (\"CartanaPoker\") turned an $0.80 Survivor Flip Step Satellite into an NLH Venom seat through $6, $46 and $350 qualifying steps. Cartana finished 158th for approximately $8,367. Other highlights included \"RaggedRobin\" earning $60,430 across two October 19 Venom Specials final tables and Alexandre Vargas (\"ilovequeensya\") winning a $109 Venom Special for $19,347. Spain's Ignacio Morón (\"TIKITAKA11\"), runner-up in a 2021 Venom, placed ninth in NLH for approximately $78,832. The October 18 $1,050 Venom Special Sunday Banana saw Pedro Cavalieri finish second for $78,598 and Pedro Padilha fourth for $41,865.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Big introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From a $446K double final-table finish to an 80-cent satellite journey, standout results spanned the Dual Venoms and Specials."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The $5 million guaranteed NLH event drew 2,143 entries for a $5,357,500 prize pool. The $1.5 million guaranteed PLO event drew 602 entries for $1,505,000. Both carried $2,650 buy-ins; combined pools of $6,862,500 exceeded the guarantees by $362,500."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Big Wins and Deep Runs Highlight Americas Cardroom's Venom Week",
+            "item": "https://cryptocasinomedia.com/press-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8148444",
+    "slug": "big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-2026",
+    "title": "Big Wins and Deep Runs Highlight Americas Cardroom's Venom Week",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Big",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/big-wins-and-deep-runs-highlight-americas-cardrooms-venom-week-302918603.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2019937/PR-Blog-A_Huge_Week_for_Venom.jpg?id=OA3037450&p=facebook",
+    "excerpt": "Americas Cardroom's October Dual Venom Progressive Knockout tournaments concluded October 21 with Ukraine's \"Pepareg1\" reaching both final...",
+    "lede": "From a $446K double final-table finish to an 80-cent satellite journey, standout results spanned the Dual Venoms and Specials.",
+    "body": [
+      "From a $446K double final-table finish to an 80-cent satellite journey, standout results spanned the Dual Venoms and Specials.",
+      "The $5 million guaranteed NLH event drew 2,143 entries for a $5,357,500 prize pool. The $1.5 million guaranteed PLO event drew 602 entries for $1,505,000. Both carried $2,650 buy-ins; combined pools of $6,862,500 exceeded the guarantees by $362,500.",
+      "The NLH champion, \"PushLightYear,\" collected $536,577.13, while Mexico's \"tigerseyes\" won the PLO event for $239,819.45 following a heads-up deal. Both totals include bounties.",
+      "Brazilian ACR Stormer Marcelo Cartana (\"CartanaPoker\") turned an $0.80 Survivor Flip Step Satellite into an NLH Venom seat through $6, $46 and $350 qualifying steps. Cartana finished 158th for approximately $8,367.",
+      "Other highlights included \"RaggedRobin\" earning $60,430 across two October 19 Venom Specials final tables and Alexandre Vargas (\"ilovequeensya\") winning a $109 Venom Special for $19,347. Spain's Ignacio Morón (\"TIKITAKA11\"), runner-up in a 2021 Venom, placed ninth in NLH for approximately $78,832.",
+      "The October 18 $1,050 Venom Special Sunday Banana saw Pedro Cavalieri finish second for $78,598 and Pedro Padilha fourth for $41,865."
+    ]
+  }
+}

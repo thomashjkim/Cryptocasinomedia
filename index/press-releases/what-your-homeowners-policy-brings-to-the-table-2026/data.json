@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/data.json",
+  "title": "What Your Homeowners Policy Brings to the Table — CryptoCasinoMedia",
+  "description": "Mercury Insurance (NYSE/NYSE TX: MCY) has a question for anyone packing for Thanksgiving: If you pulled into a relative's driveway, went inside...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3097656&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "What Your Homeowners Policy Brings to the Table",
+        "description": "Mercury Insurance (NYSE/NYSE TX: MCY) has a question for anyone packing for Thanksgiving: If you pulled into a relative's driveway, went inside...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3097656&p=facebook",
+          "caption": "What Your Homeowners Policy Brings to the Table",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "\"When someone tells me their car was broken into, my first question is, 'What was taken?'\" said Adam Bakonis, director of property product management at Mercury Insurance. \"The broken window and the missing suitcase can be two different insurance questions. For the clothes and other belongings in that bag, I'd start with the personal property section of the homeowners policy.\" Whether you're driving across the country or pulling extra chairs up to your own table, here are five things to appreciate about homeowners coverage this Thanksgiving. Homeowners who want to check their coverage can start with the declarations page, the summary that lists their coverages, limits and deductibles. Then bring one real question to an agent: What would my policy pay toward the belongings I travel with, the building in my backyard or the piece of jewelry I'd most want to replace? For information about homeowners policies, visit the Mercury Insurance Resource Center. Coverage is subject to policy terms, conditions, exclusions, limits and applicable deductibles. Coverage and optional endorsements vary by state and policy. Mercury Insurance&nbsp;(NYSE/NYSE TX: MCY) is a multiple-line insurance carrier predominantly offering personal auto, homeowners, renters and commercial insurance through a network of independent agents in Arizona, California, Georgia, Illinois, Nevada, New Jersey, New York, Oklahoma, Texas and Virginia, as well as auto insurance in Florida. Mercury writes other lines of insurance in various states, including commercial, business owners and business auto, landlord, home-sharing, ride-hailing and mechanical protection insurance.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has What introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"When someone tells me their car was broken into, my first question is, 'What was taken?'\" said Adam Bakonis, director of property product management at Mercury Insurance. \"The broken window and the missing suitcase can be two different insurance questions. For the clothes and other belongings in that bag, I'd start with the personal property section of the homeowners policy.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Whether you're driving across the country or pulling extra chairs up to your own table, here are five things to appreciate about homeowners coverage this Thanksgiving."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "What Your Homeowners Policy Brings to the Table",
+            "item": "https://cryptocasinomedia.com/press-releases/what-your-homeowners-policy-brings-to-the-table-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8301356",
+    "slug": "what-your-homeowners-policy-brings-to-the-table-2026",
+    "title": "What Your Homeowners Policy Brings to the Table",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "What",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/what-your-homeowners-policy-brings-to-the-table-302948897.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1974983/Mercury-Insurance-Logo.jpg?id=OA3097656&p=facebook",
+    "excerpt": "Mercury Insurance (NYSE/NYSE TX: MCY) has a question for anyone packing for Thanksgiving: If you pulled into a relative's driveway, went inside...",
+    "lede": "\"When someone tells me their car was broken into, my first question is, 'What was taken?'\" said Adam Bakonis, director of property product management at Mercury Insurance. \"The broken window and the missing suitcase can be two different insurance questions. For the clothes and other belongings in that bag, I'd start with the personal property section of the homeowners policy.\"",
+    "body": [
+      "\"When someone tells me their car was broken into, my first question is, 'What was taken?'\" said Adam Bakonis, director of property product management at Mercury Insurance. \"The broken window and the missing suitcase can be two different insurance questions. For the clothes and other belongings in that bag, I'd start with the personal property section of the homeowners policy.\"",
+      "Whether you're driving across the country or pulling extra chairs up to your own table, here are five things to appreciate about homeowners coverage this Thanksgiving.",
+      "Homeowners who want to check their coverage can start with the declarations page, the summary that lists their coverages, limits and deductibles. Then bring one real question to an agent: What would my policy pay toward the belongings I travel with, the building in my backyard or the piece of jewelry I'd most want to replace?",
+      "For information about homeowners policies, visit the Mercury Insurance Resource Center.",
+      "Coverage is subject to policy terms, conditions, exclusions, limits and applicable deductibles. Coverage and optional endorsements vary by state and policy.",
+      "Mercury Insurance&nbsp;(NYSE/NYSE TX: MCY) is a multiple-line insurance carrier predominantly offering personal auto, homeowners, renters and commercial insurance through a network of independent agents in Arizona, California, Georgia, Illinois, Nevada, New Jersey, New York, Oklahoma, Texas and Virginia, as well as auto insurance in Florida. Mercury writes other lines of insurance in various states, including commercial, business owners and business auto, landlord, home-sharing, ride-hailing and mechanical protection insurance."
+    ]
+  }
+}

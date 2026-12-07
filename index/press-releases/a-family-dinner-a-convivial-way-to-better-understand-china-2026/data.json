@@ -1,0 +1,167 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/a-family-dinner-a-convivial-way-to-better-understand-china-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/a-family-dinner-a-convivial-way-to-better-understand-china-2026/data.json",
+  "title": "A Family Dinner: A Convivial Way to Better Understand China — CryptoCasinoMedia",
+  "description": "Cuisine, as a symbol of national and regional cultures, transcends languages and borders, while a family dinner has a special emotional...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2039710/20261119034012EST_image_1.jpg?id=OA3091464&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/a-family-dinner-a-convivial-way-to-better-understand-china-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "A Family Dinner: A Convivial Way to Better Understand China",
+        "description": "Cuisine, as a symbol of national and regional cultures, transcends languages and borders, while a family dinner has a special emotional...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/a-family-dinner-a-convivial-way-to-better-understand-china-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2039710/20261119034012EST_image_1.jpg?id=OA3091464&p=facebook",
+          "caption": "A Family Dinner: A Convivial Way to Better Understand China",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "La cuisine, en tant que symbole des cultures nationales et régionales, transcende les langues et les frontières, tandis qu'un dîner en famille... Die Küche als Symbol nationaler und regionaler Kulturen überwindet Sprachbarrieren und Grenzen und ein gemeinsames Abendessen mit der Familie hat...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La cuisine, en tant que symbole des cultures nationales et régionales, transcende les langues et les frontières, tandis qu'un dîner en famille..."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Küche als Symbol nationaler und regionaler Kulturen überwindet Sprachbarrieren und Grenzen und ein gemeinsames Abendessen mit der Familie hat..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A Family Dinner: A Convivial Way to Better Understand China",
+            "item": "https://cryptocasinomedia.com/press-releases/a-family-dinner-a-convivial-way-to-better-understand-china-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9592403",
+    "slug": "a-family-dinner-a-convivial-way-to-better-understand-china-2026",
+    "title": "A Family Dinner: A Convivial Way to Better Understand China",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/a-family-dinner-a-convivial-way-to-better-understand-china-302945248.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2039710/20261119034012EST_image_1.jpg?id=OA3091464&p=facebook",
+    "excerpt": "Cuisine, as a symbol of national and regional cultures, transcends languages and borders, while a family dinner has a special emotional...",
+    "lede": "La cuisine, en tant que symbole des cultures nationales et régionales, transcende les langues et les frontières, tandis qu'un dîner en famille...",
+    "body": [
+      "La cuisine, en tant que symbole des cultures nationales et régionales, transcende les langues et les frontières, tandis qu'un dîner en famille...",
+      "Die Küche als Symbol nationaler und regionaler Kulturen überwindet Sprachbarrieren und Grenzen und ein gemeinsames Abendessen mit der Familie hat..."
+    ]
+  }
+}

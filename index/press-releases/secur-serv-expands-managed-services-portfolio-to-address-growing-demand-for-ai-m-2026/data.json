@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026/data.json",
+  "title": "Secur-Serv Expands Managed Services Portfolio to Address Growing Demand for AI Management — CryptoCasinoMedia",
+  "description": "Secur-Serv, a nationwide managed IT and cybersecurity services provider, has launched Managed Intelligence Services, expanding its role in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1337587/Pickoski-Cathy.jpg?id=OA3066529&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Secur-Serv Expands Managed Services Portfolio to Address Growing Demand for AI Management",
+        "description": "Secur-Serv, a nationwide managed IT and cybersecurity services provider, has launched Managed Intelligence Services, expanding its role in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1337587/Pickoski-Cathy.jpg?id=OA3066529&p=facebook",
+          "caption": "Secur-Serv Expands Managed Services Portfolio to Address Growing Demand for AI Management",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New Managed Intelligence Services portfolio extends Secur-Serv's technology and cybersecurity expertise into AI governance, operations, and performance management. The expansion responds to growing demand from Secur-Serv customers, particularly financial institutions, and mid-market businesses, for more comprehensive AI support. Building on its established managed services and cybersecurity operations, Secur-Serv will work alongside customers beyond initial deployment, taking an active role in managing AI usage, costs, security, and performance as their needs evolve. \"AI is changing the economics of technology and how businesses compete,\" said Cathy Pickoski, CEO of Secur-Serv. \"The next competitive advantage won't come from adoption alone, but from the ability to manage AI securely, economically, and at scale in ways that create value. Managed Intelligence Services reflects where the market is heading and the discipline organizations need to confidently manage AI as a business capability.\" Secur-Serv's Managed Intelligence portfolio combines business strategy, technology infrastructure, cybersecurity, and ongoing management through four services: Each service addresses distinct operational needs, allowing organizations to engage at any stage of AI adoption. Managed AI Establishes Ongoing Operational Accountability",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Secur-Serv introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New Managed Intelligence Services portfolio extends Secur-Serv's technology and cybersecurity expertise into AI governance, operations, and performance management."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The expansion responds to growing demand from Secur-Serv customers, particularly financial institutions, and mid-market businesses, for more comprehensive AI support. Building on its established managed services and cybersecurity operations, Secur-Serv will work alongside customers beyond initial deployment, taking an active role in managing AI usage, costs, security, and performance as their needs evolve."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Secur-Serv Expands Managed Services Portfolio to Address Growing Demand for AI Management",
+            "item": "https://cryptocasinomedia.com/press-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6135787",
+    "slug": "secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-m-2026",
+    "title": "Secur-Serv Expands Managed Services Portfolio to Address Growing Demand for AI Management",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Secur-Serv",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/secur-serv-expands-managed-services-portfolio-to-address-growing-demand-for-ai-management-302933627.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1337587/Pickoski-Cathy.jpg?id=OA3066529&p=facebook",
+    "excerpt": "Secur-Serv, a nationwide managed IT and cybersecurity services provider, has launched Managed Intelligence Services, expanding its role in...",
+    "lede": "New Managed Intelligence Services portfolio extends Secur-Serv's technology and cybersecurity expertise into AI governance, operations, and performance management.",
+    "body": [
+      "New Managed Intelligence Services portfolio extends Secur-Serv's technology and cybersecurity expertise into AI governance, operations, and performance management.",
+      "The expansion responds to growing demand from Secur-Serv customers, particularly financial institutions, and mid-market businesses, for more comprehensive AI support. Building on its established managed services and cybersecurity operations, Secur-Serv will work alongside customers beyond initial deployment, taking an active role in managing AI usage, costs, security, and performance as their needs evolve.",
+      "\"AI is changing the economics of technology and how businesses compete,\" said Cathy Pickoski, CEO of Secur-Serv. \"The next competitive advantage won't come from adoption alone, but from the ability to manage AI securely, economically, and at scale in ways that create value. Managed Intelligence Services reflects where the market is heading and the discipline organizations need to confidently manage AI as a business capability.\"",
+      "Secur-Serv's Managed Intelligence portfolio combines business strategy, technology infrastructure, cybersecurity, and ongoing management through four services:",
+      "Each service addresses distinct operational needs, allowing organizations to engage at any stage of AI adoption.",
+      "Managed AI Establishes Ongoing Operational Accountability"
+    ]
+  }
+}

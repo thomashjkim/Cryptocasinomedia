@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026/data.json",
+  "title": "Bitwise Publishes Inaugural Report on How the World's Largest Institutions Are Investing in Crypto Today — CryptoCasinoMedia",
+  "description": "Bitwise Asset Management, a global crypto asset manager with $9 billion in client assets, today released Institutional Crypto Adoption, a study...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1843636/Bitwise-Logo.jpg?id=OA2965164&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bitwise Publishes Inaugural Report on How the World's Largest Institutions Are Investing in Crypto Today",
+        "description": "Bitwise Asset Management, a global crypto asset manager with $9 billion in client assets, today released Institutional Crypto Adoption, a study...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1843636/Bitwise-Logo.jpg?id=OA2965164&p=facebook",
+          "caption": "Bitwise Publishes Inaugural Report on How the World's Largest Institutions Are Investing in Crypto Today",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Not one of the 15 institutions interviewed reduced its crypto allocation through a roughly 50% drawdown, and none named price as a reason they would sell. Bitwise expects a majority of institutional investors to hold crypto within five years. Institutions rarely disclose their crypto positions, whether for competitive or reputational reasons. This study intends to break through that silence by asking allocators directly what they hold, how much, why, and what would make them sell. The findings suggest adoption is happening faster and more durably than the general public realizes, and support Bitwise's position that a majority of institutional investors will hold crypto within five years. Five key findings from the Institutional Crypto Adoption report: Institutional crypto capital proved sticky through the drawdown.&nbsp;Crypto markets fell roughly 50% between Q4 2025 and Q2 2026. Not one institution interviewed reduced its allocation over that period, and several bought more. No institution named a price decline as a reason it would sell. Bitcoin is the universal institutional conviction asset.&nbsp;Every institution interviewed that owns crypto owns bitcoin. For almost all of them it was their first, largest, and longest-held crypto asset, most often framed as a store of value and frequently paired explicitly with gold as a fiat debasement hedge.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bitwise introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not one of the 15 institutions interviewed reduced its crypto allocation through a roughly 50% drawdown, and none named price as a reason they would sell. Bitwise expects a majority of institutional investors to hold crypto within five years."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Institutions rarely disclose their crypto positions, whether for competitive or reputational reasons. This study intends to break through that silence by asking allocators directly what they hold, how much, why, and what would make them sell."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bitwise Publishes Inaugural Report on How the World's Largest Institutions Are Investing in Crypto Today",
+            "item": "https://cryptocasinomedia.com/press-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6360076",
+    "slug": "bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-in-2026",
+    "title": "Bitwise Publishes Inaugural Report on How the World's Largest Institutions Are Investing in Crypto Today",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bitwise",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bitwise-publishes-inaugural-report-on-how-the-worlds-largest-institutions-are-investing-in-crypto-today-302887075.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1843636/Bitwise-Logo.jpg?id=OA2965164&p=facebook",
+    "excerpt": "Bitwise Asset Management, a global crypto asset manager with $9 billion in client assets, today released Institutional Crypto Adoption, a study...",
+    "lede": "Not one of the 15 institutions interviewed reduced its crypto allocation through a roughly 50% drawdown, and none named price as a reason they would sell. Bitwise expects a majority of institutional investors to hold crypto within five years.",
+    "body": [
+      "Not one of the 15 institutions interviewed reduced its crypto allocation through a roughly 50% drawdown, and none named price as a reason they would sell. Bitwise expects a majority of institutional investors to hold crypto within five years.",
+      "Institutions rarely disclose their crypto positions, whether for competitive or reputational reasons. This study intends to break through that silence by asking allocators directly what they hold, how much, why, and what would make them sell.",
+      "The findings suggest adoption is happening faster and more durably than the general public realizes, and support Bitwise's position that a majority of institutional investors will hold crypto within five years.",
+      "Five key findings from the Institutional Crypto Adoption report:",
+      "Institutional crypto capital proved sticky through the drawdown.&nbsp;Crypto markets fell roughly 50% between Q4 2025 and Q2 2026. Not one institution interviewed reduced its allocation over that period, and several bought more. No institution named a price decline as a reason it would sell.",
+      "Bitcoin is the universal institutional conviction asset.&nbsp;Every institution interviewed that owns crypto owns bitcoin. For almost all of them it was their first, largest, and longest-held crypto asset, most often framed as a store of value and frequently paired explicitly with gold as a fiat debasement hedge."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026/data.json",
+  "title": "Illinois Community Health Workers Use Innovative AI to Detect Colorectal Cancer Early in Underserved Communities — CryptoCasinoMedia",
+  "description": "The Illinois Public Health Association (IPHA) is launching a statewide colorectal cancer screening initiative using a data-driven approach to...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1073601/Deloitte-Logo-v1.jpg?id=OA3073026&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Illinois Community Health Workers Use Innovative AI to Detect Colorectal Cancer Early in Underserved Communities",
+        "description": "The Illinois Public Health Association (IPHA) is launching a statewide colorectal cancer screening initiative using a data-driven approach to...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1073601/Deloitte-Logo-v1.jpg?id=OA3073026&p=facebook",
+          "caption": "Illinois Community Health Workers Use Innovative AI to Detect Colorectal Cancer Early in Underserved Communities",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Among adults under 50, colorectal is the leading cause of cancer death for men and the second leading cause for women. National trends show the number of cases continues to climb. However, the five-year survival rate is above 90% when colorectal cancer is detected early, highlighting the urgency of IPHA's new screening program. In Illinois, only 68% of adults aged 45-75 have received a recommended screening, ranking 38th among the 50 states. \"Community health workers are some of the most trusted people in the neighborhoods they serve. Pairing that human trust with smart technology enables us to direct outreach efforts where the need is greatest and connect with residents who have less access to preventative care,\" said Tom Hughes, executive director of IPHA. \"We know that early detection opens the door to a greater range of treatment options for those at highest risk, and this initiative shows that data-driven tools, in the right hands, can save lives.\" In March 2026, 11 community health workers from eight local health departments received comprehensive training on the program's central solution, HealthPrism, a predictive modeling solution developed by Deloitte to help identify community health risks. The use of HealthPrism was a key factor in IPHA securing grant funding for the initiative that enabled community health workers to build trusted relationships with local residents outside of the clinical setting. The training used real-world scenarios to prepare them to identify and address colorectal cancer risk factors, and identify the communities where rates continue to be higher than average. \"Artificial intelligence is developing rapidly, and IPHA's work with HealthPrism shows how agencies can harness these powerful advancements to improve the health of our communities,\" said Aldila Lobo, Deloitte's State, Local and Higher Education leader. \"This is a leading example of how human insight, supported by AI, gives small teams the tools they need to have a major impact.\" The HealthPrism solution leverages machine learning and curates data from more than 300 publicly available and commercial datasets, including Data USA. It is designed to resolve data gaps common in public sources, particularly where transient, rural, or historically overlooked populations are underrepresented, to accurately model and map communities at increased risk for chronic conditions. This insights-driven approach is supported by strict data controls, encryption and privacy compliance. Over the next two years, IPHA and those it works with will deploy HealthPrism in the field, monitor the program's effectiveness, evaluate screening outcomes, and document success to further demonstrate the initiative's impact.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Illinois introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Among adults under 50, colorectal is the leading cause of cancer death for men and the second leading cause for women. National trends show the number of cases continues to climb. However, the five-year survival rate is above 90% when colorectal cancer is detected early, highlighting the urgency of IPHA's new screening program. In Illinois, only 68% of adults aged 45-75 have received a recommended screening, ranking 38th among the 50 states."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Community health workers are some of the most trusted people in the neighborhoods they serve. Pairing that human trust with smart technology enables us to direct outreach efforts where the need is greatest and connect with residents who have less access to preventative care,\" said Tom Hughes, executive director of IPHA. \"We know that early detection opens the door to a greater range of treatment options for those at highest risk, and this initiative shows that data-driven tools, in the right hands, can save lives.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Illinois Community Health Workers Use Innovative AI to Detect Colorectal Cancer Early in Underserved Communities",
+            "item": "https://cryptocasinomedia.com/press-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8939170",
+    "slug": "illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-2026",
+    "title": "Illinois Community Health Workers Use Innovative AI to Detect Colorectal Cancer Early in Underserved Communities",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Illinois",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/illinois-community-health-workers-use-innovative-ai-to-detect-colorectal-cancer-early-in-underserved-communities-302936911.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1073601/Deloitte-Logo-v1.jpg?id=OA3073026&p=facebook",
+    "excerpt": "The Illinois Public Health Association (IPHA) is launching a statewide colorectal cancer screening initiative using a data-driven approach to...",
+    "lede": "Among adults under 50, colorectal is the leading cause of cancer death for men and the second leading cause for women. National trends show the number of cases continues to climb. However, the five-year survival rate is above 90% when colorectal cancer is detected early, highlighting the urgency of IPHA's new screening program. In Illinois, only 68% of adults aged 45-75 have received a recommended screening, ranking 38th among the 50 states.",
+    "body": [
+      "Among adults under 50, colorectal is the leading cause of cancer death for men and the second leading cause for women. National trends show the number of cases continues to climb. However, the five-year survival rate is above 90% when colorectal cancer is detected early, highlighting the urgency of IPHA's new screening program. In Illinois, only 68% of adults aged 45-75 have received a recommended screening, ranking 38th among the 50 states.",
+      "\"Community health workers are some of the most trusted people in the neighborhoods they serve. Pairing that human trust with smart technology enables us to direct outreach efforts where the need is greatest and connect with residents who have less access to preventative care,\" said Tom Hughes, executive director of IPHA. \"We know that early detection opens the door to a greater range of treatment options for those at highest risk, and this initiative shows that data-driven tools, in the right hands, can save lives.\"",
+      "In March 2026, 11 community health workers from eight local health departments received comprehensive training on the program's central solution, HealthPrism, a predictive modeling solution developed by Deloitte to help identify community health risks. The use of HealthPrism was a key factor in IPHA securing grant funding for the initiative that enabled community health workers to build trusted relationships with local residents outside of the clinical setting. The training used real-world scenarios to prepare them to identify and address colorectal cancer risk factors, and identify the communities where rates continue to be higher than average.",
+      "\"Artificial intelligence is developing rapidly, and IPHA's work with HealthPrism shows how agencies can harness these powerful advancements to improve the health of our communities,\" said Aldila Lobo, Deloitte's State, Local and Higher Education leader. \"This is a leading example of how human insight, supported by AI, gives small teams the tools they need to have a major impact.\"",
+      "The HealthPrism solution leverages machine learning and curates data from more than 300 publicly available and commercial datasets, including Data USA. It is designed to resolve data gaps common in public sources, particularly where transient, rural, or historically overlooked populations are underrepresented, to accurately model and map communities at increased risk for chronic conditions. This insights-driven approach is supported by strict data controls, encryption and privacy compliance.",
+      "Over the next two years, IPHA and those it works with will deploy HealthPrism in the field, monitor the program's effectiveness, evaluate screening outcomes, and document success to further demonstrate the initiative's impact."
+    ]
+  }
+}

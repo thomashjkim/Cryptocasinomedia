@@ -1,0 +1,170 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026/data.json",
+  "title": "Spoločnosť Huawei predstavuje na festivale FinTech v Singapure 2026 možnosti škálovania finančnej umelej inteligencie — CryptoCasinoMedia",
+  "description": "Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Spoločnosť Huawei predstavuje na festivale FinTech v Singapure 2026 možnosti škálovania finančnej umelej inteligencie",
+        "description": "Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj...",
+        "datePublished": "2026-11-21T14:00:00Z",
+        "dateModified": "2026-11-21T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026.jpg?v=3",
+          "caption": "Spoločnosť Huawei predstavuje na festivale FinTech v Singapure 2026 možnosti škálovania finančnej umelej inteligencie",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "SINGAPUR, 21. novembra 2026 /PRNewswire/ -- Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj agentných financií\" s globálnymi finančnými inštitúciami a priemyselnými partnermi a predstavila svoje technológie a riešenia. На Сингапурском фестивале финансовых технологий 2026 года (Singapore FinTech Festival 2026, SFF 2026) компания Huawei представила международным... Auf dem SFF 2026 tauschte sich Huawei mit globalen Finanzinstituten und Branchenpartnern über das Thema „Beschleunigung von Finanz-KI in großem...",
+        "dateline": "NEW YORK, Nov. 21, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SINGAPUR, 21. novembra 2026 /PRNewswire/ -- Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj agentných financií\" s globálnymi finančnými inštitúciami a priemyselnými partnermi a predstavila svoje technológie a riešenia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "На Сингапурском фестивале финансовых технологий 2026 года (Singapore FinTech Festival 2026, SFF 2026) компания Huawei представила международным..."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Spoločnosť Huawei predstavuje na festivale FinTech v Singapure 2026 možnosti škálovania finančnej umelej inteligencie",
+            "item": "https://cryptocasinomedia.com/press-releases/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-258-spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026",
+    "slug": "spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026",
+    "title": "Spoločnosť Huawei predstavuje na festivale FinTech v Singapure 2026 možnosti škálovania finančnej umelej inteligencie",
+    "publishedAt": "2026-11-21T14:00:00Z",
+    "modifiedAt": "2026-11-21T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 21, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/spolonos-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-monosti-kalovania-finannej-umelej-inteligencie-302947473.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/spoločnosť-huawei-predstavuje-na-festivale-fintech-v-singapure-2026-možnosti-šká-2026.jpg?v=3",
+    "excerpt": "Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj...",
+    "lede": "SINGAPUR, 21. novembra 2026 /PRNewswire/ -- Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj agentných financií\" s globálnymi finančnými inštitúciami a priemyselnými partnermi a predstavila svoje technológie a riešenia.",
+    "body": [
+      "SINGAPUR, 21. novembra 2026 /PRNewswire/ -- Na veľtrhu SFF 2026 sa spoločnosť Huawei podelila o svoje poznatky na tému „Zrýchlenie finančnej umelej inteligencie vo veľkom meradle a rozvoj agentných financií\" s globálnymi finančnými inštitúciami a priemyselnými partnermi a predstavila svoje technológie a riešenia.",
+      "На Сингапурском фестивале финансовых технологий 2026 года (Singapore FinTech Festival 2026, SFF 2026) компания Huawei представила международным...",
+      "Auf dem SFF 2026 tauschte sich Huawei mit globalen Finanzinstituten und Branchenpartnern über das Thema „Beschleunigung von Finanz-KI in großem..."
+    ]
+  }
+}

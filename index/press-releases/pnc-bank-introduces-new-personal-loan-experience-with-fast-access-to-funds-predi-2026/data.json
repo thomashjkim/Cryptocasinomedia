@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026/data.json",
+  "title": "PNC Bank Introduces New Personal Loan Experience with Fast Access to Funds, Predictable Monthly Payments — CryptoCasinoMedia",
+  "description": "PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PNC Bank Introduces New Personal Loan Experience with Fast Access to Funds, Predictable Monthly Payments",
+        "description": "PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and...",
+        "datePublished": "2026-11-19T14:00:00Z",
+        "dateModified": "2026-11-19T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026.jpg?v=3",
+          "caption": "PNC Bank Introduces New Personal Loan Experience with Fast Access to Funds, Predictable Monthly Payments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "PITTSBURGH, Nov. 19, 2026 /PRNewswire/ -- PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and convenience. Whether managing an unexpected expense, consolidating debt, funding a major purchase or pursuing other financial goals, clients can access funding through a straightforward borrowing experience designed to provide greater certainty and flexibility. PNC checking clients can borrow between $5,000 and $35,000 through a streamlined digital experience with typical access to their funds within minutes of finalizing their loan. Clients can check their rates and available loan offers through a soft credit pull, without negatively impacting their credit score. \"Financial needs don't always come with advance notice, and our clients deserve a lending solution that helps them act quickly and confidently,\" said Ronnie Allan, head of Consumer Card and Personal Lending at PNC. \"With the modernized Personal Loan experience, we're providing convenient access to funds through a simple digital experience enhanced by the guidance and support of a trusted banking relationship. Whether clients are managing an unexpected expense or pursuing an important goal, we're helping them access the funds they need with greater confidence, convenience and control.\" The launch of the modernized personal loan experience reflects PNC's continued focus on delivering simple, client-centered banking experiences. With the ability to check rates without impacting their credit score, plus a fixed interest rate and predictable monthly payment, clients know exactly what to expect throughout the life of the loan, making it easier to budget and plan. The new experience makes PNC Personal Loans available to more PNC checking clients nationwide. It is now offered in 49 states, including Washington, D.C., and is planning the launch in Florida in December. \"At PNC, we recognize every borrowing need is different,\" Allan said. \"That's why we've designed the PNC Personal Loan to be straightforward from application through repayment, with clear terms, predictable payments and the support clients expect from PNC. It's another way we're helping clients make important financial decisions with confidence.\"",
+        "dateline": "NEW YORK, Nov. 19, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has PNC Bank introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PITTSBURGH, Nov. 19, 2026 /PRNewswire/ -- PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and convenience. Whether managing an unexpected expense, consolidating debt, funding a major purchase or pursuing other financial goals, clients can access funding through a straightforward borrowing experience designed to provide greater certainty and flexibility."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PNC checking clients can borrow between $5,000 and $35,000 through a streamlined digital experience with typical access to their funds within minutes of finalizing their loan. Clients can check their rates and available loan offers through a soft credit pull, without negatively impacting their credit score."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PNC Bank Introduces New Personal Loan Experience with Fast Access to Funds, Predictable Monthly Payments",
+            "item": "https://cryptocasinomedia.com/press-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-252-pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026",
+    "slug": "pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026",
+    "title": "PNC Bank Introduces New Personal Loan Experience with Fast Access to Funds, Predictable Monthly Payments",
+    "publishedAt": "2026-11-19T14:00:00Z",
+    "modifiedAt": "2026-11-19T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 19, 2026 /PRNewswire/",
+    "company": "PNC Bank",
+    "sourceName": "PR Newswire / PNC Bank",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predictable-monthly-payments-302944285.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/pnc-bank-introduces-new-personal-loan-experience-with-fast-access-to-funds-predi-2026.jpg?v=3",
+    "excerpt": "PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and...",
+    "lede": "PITTSBURGH, Nov. 19, 2026 /PRNewswire/ -- PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and convenience. Whether managing an unexpected expense, consolidating debt, funding a major purchase or pursuing other financial goals, clients can access funding through a straightforward borrowing experience designed to provide greater certainty and flexibility.",
+    "body": [
+      "PITTSBURGH, Nov. 19, 2026 /PRNewswire/ -- PNC Bank today announced the launch of a new PNC Personal Loan experience, designed to help clients access funds with greater speed and convenience. Whether managing an unexpected expense, consolidating debt, funding a major purchase or pursuing other financial goals, clients can access funding through a straightforward borrowing experience designed to provide greater certainty and flexibility.",
+      "PNC checking clients can borrow between $5,000 and $35,000 through a streamlined digital experience with typical access to their funds within minutes of finalizing their loan. Clients can check their rates and available loan offers through a soft credit pull, without negatively impacting their credit score.",
+      "\"Financial needs don't always come with advance notice, and our clients deserve a lending solution that helps them act quickly and confidently,\" said Ronnie Allan, head of Consumer Card and Personal Lending at PNC. \"With the modernized Personal Loan experience, we're providing convenient access to funds through a simple digital experience enhanced by the guidance and support of a trusted banking relationship. Whether clients are managing an unexpected expense or pursuing an important goal, we're helping them access the funds they need with greater confidence, convenience and control.\"",
+      "The launch of the modernized personal loan experience reflects PNC's continued focus on delivering simple, client-centered banking experiences. With the ability to check rates without impacting their credit score, plus a fixed interest rate and predictable monthly payment, clients know exactly what to expect throughout the life of the loan, making it easier to budget and plan.",
+      "The new experience makes PNC Personal Loans available to more PNC checking clients nationwide. It is now offered in 49 states, including Washington, D.C., and is planning the launch in Florida in December.",
+      "\"At PNC, we recognize every borrowing need is different,\" Allan said. \"That's why we've designed the PNC Personal Loan to be straightforward from application through repayment, with clear terms, predictable payments and the support clients expect from PNC. It's another way we're helping clients make important financial decisions with confidence.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026/data.json",
+  "title": "Northern Virginia Housing Market Adjusts More Sharply Than National Market in October — CryptoCasinoMedia",
+  "description": "Northern Virginia's housing market experienced a more pronounced slowdown in October 2026 than the national market, with closed sales declining...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1636794/NVAR-Logo.jpg?id=OA3099443&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Northern Virginia Housing Market Adjusts More Sharply Than National Market in October",
+        "description": "Northern Virginia's housing market experienced a more pronounced slowdown in October 2026 than the national market, with closed sales declining...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1636794/NVAR-Logo.jpg?id=OA3099443&p=facebook",
+          "caption": "Northern Virginia Housing Market Adjusts More Sharply Than National Market in October",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The number of closed sales in Northern Virginia totaled 1,152 in October, a 19.5% decrease from October 2025. Nationally, home sales declined 8.8% to a seasonally adjusted annual rate of 3.75 million. The larger decline in Northern Virginia points to a more significant contraction in local transaction activity compared to the national market, suggesting that local sales activity faced greater headwinds during the month. \"October's numbers illustrate how Northern Virginia's housing market is adjusting at a different pace than the national market,\" said NVAR CEO Ryan T. McLaughlin. \"While higher inventory is giving buyers more opportunities than they had a year ago, specifically in the attached homes market, that additional supply has not yet translated into stronger sales activity. Even with more homes available, affordability challenges and borrowing costs may be influencing the pace of buyer activity.\" Despite the slowdown in sales, home prices remained relatively stable. Northern Virginia's median sold price was $750,500 in October, a marginal 0.07% increase from October 2025. The national median sold price was $416,700, up 0.4% year over year. Both markets recorded modest price gains, indicating that the slower pace of sales has not resulted in significant downward pressure on home values. Northern Virginia's higher median price also reflects the region's distinct housing market and price structure. Homes in Northern Virginia spent an average of 29 days on the market in October, up 3.6% from the same month last year. Nationally, days on market increased 6.0% to 35 days. Although days on market lengthened both locally and nationally, Northern Virginia homes continued to sell six days faster than the national average. This difference indicates that buyer activity in Northern Virginia, while slower than a year ago, remains more steady compared to the broader national market. Available inventory continued to be one of the most significant differences between the two markets. Northern Virginia had 3,505 active listings in October, a 30.8% increase compared to October 2025. Nationally, active listings totaled 1.59 million, representing a 4.6% year-over-year increase. The growth in Northern Virginia inventory was more than six times the national rate, demonstrating a substantially larger expansion in the number of homes available to local buyers. The increase was once again driven by townhomes and condos, creating more options for buyers in the market for an attached home. Months of supply provides another measure of the difference between local and national market conditions. Northern Virginia recorded 2.6 months of supply in October, a 30.0% increase from October 2025. Nationally, months of supply reached 5.1, up 15.9% year over year. Although supply increased at nearly twice the national rate in Northern Virginia, the region still had approximately half the inventory supply available nationally. This comparison underscores that, despite substantial local inventory gains, Northern Virginia remains a tighter market with fewer homes available relative to the pace of sales.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Northern introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The number of closed sales in Northern Virginia totaled 1,152 in October, a 19.5% decrease from October 2025. Nationally, home sales declined 8.8% to a seasonally adjusted annual rate of 3.75 million. The larger decline in Northern Virginia points to a more significant contraction in local transaction activity compared to the national market, suggesting that local sales activity faced greater headwinds during the month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"October's numbers illustrate how Northern Virginia's housing market is adjusting at a different pace than the national market,\" said NVAR CEO Ryan T. McLaughlin. \"While higher inventory is giving buyers more opportunities than they had a year ago, specifically in the attached homes market, that additional supply has not yet translated into stronger sales activity. Even with more homes available, affordability challenges and borrowing costs may be influencing the pace of buyer activity.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Northern Virginia Housing Market Adjusts More Sharply Than National Market in October",
+            "item": "https://cryptocasinomedia.com/press-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1474265",
+    "slug": "northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-oc-2026",
+    "title": "Northern Virginia Housing Market Adjusts More Sharply Than National Market in October",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Northern",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-adjusts-more-sharply-than-national-market-in-october-302949832.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1636794/NVAR-Logo.jpg?id=OA3099443&p=facebook",
+    "excerpt": "Northern Virginia's housing market experienced a more pronounced slowdown in October 2026 than the national market, with closed sales declining...",
+    "lede": "The number of closed sales in Northern Virginia totaled 1,152 in October, a 19.5% decrease from October 2025. Nationally, home sales declined 8.8% to a seasonally adjusted annual rate of 3.75 million. The larger decline in Northern Virginia points to a more significant contraction in local transaction activity compared to the national market, suggesting that local sales activity faced greater headwinds during the month.",
+    "body": [
+      "The number of closed sales in Northern Virginia totaled 1,152 in October, a 19.5% decrease from October 2025. Nationally, home sales declined 8.8% to a seasonally adjusted annual rate of 3.75 million. The larger decline in Northern Virginia points to a more significant contraction in local transaction activity compared to the national market, suggesting that local sales activity faced greater headwinds during the month.",
+      "\"October's numbers illustrate how Northern Virginia's housing market is adjusting at a different pace than the national market,\" said NVAR CEO Ryan T. McLaughlin. \"While higher inventory is giving buyers more opportunities than they had a year ago, specifically in the attached homes market, that additional supply has not yet translated into stronger sales activity. Even with more homes available, affordability challenges and borrowing costs may be influencing the pace of buyer activity.\"",
+      "Despite the slowdown in sales, home prices remained relatively stable. Northern Virginia's median sold price was $750,500 in October, a marginal 0.07% increase from October 2025. The national median sold price was $416,700, up 0.4% year over year. Both markets recorded modest price gains, indicating that the slower pace of sales has not resulted in significant downward pressure on home values. Northern Virginia's higher median price also reflects the region's distinct housing market and price structure.",
+      "Homes in Northern Virginia spent an average of 29 days on the market in October, up 3.6% from the same month last year. Nationally, days on market increased 6.0% to 35 days. Although days on market lengthened both locally and nationally, Northern Virginia homes continued to sell six days faster than the national average. This difference indicates that buyer activity in Northern Virginia, while slower than a year ago, remains more steady compared to the broader national market.",
+      "Available inventory continued to be one of the most significant differences between the two markets. Northern Virginia had 3,505 active listings in October, a 30.8% increase compared to October 2025. Nationally, active listings totaled 1.59 million, representing a 4.6% year-over-year increase. The growth in Northern Virginia inventory was more than six times the national rate, demonstrating a substantially larger expansion in the number of homes available to local buyers. The increase was once again driven by townhomes and condos, creating more options for buyers in the market for an attached home.",
+      "Months of supply provides another measure of the difference between local and national market conditions. Northern Virginia recorded 2.6 months of supply in October, a 30.0% increase from October 2025. Nationally, months of supply reached 5.1, up 15.9% year over year. Although supply increased at nearly twice the national rate in Northern Virginia, the region still had approximately half the inventory supply available nationally. This comparison underscores that, despite substantial local inventory gains, Northern Virginia remains a tighter market with fewer homes available relative to the pace of sales."
+    ]
+  }
+}

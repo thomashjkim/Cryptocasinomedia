@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026/data.json",
+  "title": "Parker Waichman LLP Announces $8.38 Million Settlement Following Jury Selection in New York County — CryptoCasinoMedia",
+  "description": "Parker Waichman LLP announces that attorney Brett Zekowski secured an $8,380,000 settlement on behalf of a 43-year-old construction worker who...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1097614/Parker-Waichman-Logo-Logo.jpg?id=OA2974818&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Parker Waichman LLP Announces $8.38 Million Settlement Following Jury Selection in New York County",
+        "description": "Parker Waichman LLP announces that attorney Brett Zekowski secured an $8,380,000 settlement on behalf of a 43-year-old construction worker who...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1097614/Parker-Waichman-Logo-Logo.jpg?id=OA2974818&p=facebook",
+          "caption": "Parker Waichman LLP Announces $8.38 Million Settlement Following Jury Selection in New York County",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Attorney Brett Zekowski Secures $8.38 Million Settlement for Construction Worker Seriously Injured by Falling Concrete The case was pending in New York County Supreme Court and reached a settlement following jury selection, opening statements, and the plaintiff's testimony at trial. According to the allegations in the lawsuit, the worker was performing his job duties at a construction site in New York, New York, when a piece of concrete fell and struck him in the back. The incident caused significant injuries to his lumbar spine, cervical spine and left knee. The worker's injuries included a lumbar fracture at L2/L3, as well as multiple lumbar and cervical disc herniations. He also sustained a horizontal tear of the posterior horn and body of the medial meniscus extending into the junction of the anterior horn of the left knee. The lawsuit alleged that the defendants failed to provide the worker with a safe place to work and adequate protection against the hazards associated with falling materials at the job site. \"Construction workers have the right to expect that appropriate safety measures will be in place when they report to a job site,\" said Brett Zekowski, a partner at Parker Waichman LLP. \"Our client suffered serious injuries while simply doing his job. We were prepared to present his case to a jury, and we are pleased that we were able to secure an $8.38 million resolution on his behalf following jury selection.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "New York",
+            "sameAs": "https://en.wikipedia.org/wiki/New_York_(state)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Parker introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Attorney Brett Zekowski Secures $8.38 Million Settlement for Construction Worker Seriously Injured by Falling Concrete"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The case was pending in New York County Supreme Court and reached a settlement following jury selection, opening statements, and the plaintiff's testimony at trial."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Parker Waichman LLP Announces $8.38 Million Settlement Following Jury Selection in New York County",
+            "item": "https://cryptocasinomedia.com/press-releases/parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-147420",
+    "slug": "parker-waichman-llp-announces-838-million-settlement-following-jury-selection-in-2026",
+    "title": "Parker Waichman LLP Announces $8.38 Million Settlement Following Jury Selection in New York County",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Parker",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/parker-waichman-llp-announces-8-38-million-settlement-following-jury-selection-in-new-york-county-302891971.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1097614/Parker-Waichman-Logo-Logo.jpg?id=OA2974818&p=facebook",
+    "excerpt": "Parker Waichman LLP announces that attorney Brett Zekowski secured an $8,380,000 settlement on behalf of a 43-year-old construction worker who...",
+    "lede": "Attorney Brett Zekowski Secures $8.38 Million Settlement for Construction Worker Seriously Injured by Falling Concrete",
+    "body": [
+      "Attorney Brett Zekowski Secures $8.38 Million Settlement for Construction Worker Seriously Injured by Falling Concrete",
+      "The case was pending in New York County Supreme Court and reached a settlement following jury selection, opening statements, and the plaintiff's testimony at trial.",
+      "According to the allegations in the lawsuit, the worker was performing his job duties at a construction site in New York, New York, when a piece of concrete fell and struck him in the back. The incident caused significant injuries to his lumbar spine, cervical spine and left knee.",
+      "The worker's injuries included a lumbar fracture at L2/L3, as well as multiple lumbar and cervical disc herniations. He also sustained a horizontal tear of the posterior horn and body of the medial meniscus extending into the junction of the anterior horn of the left knee.",
+      "The lawsuit alleged that the defendants failed to provide the worker with a safe place to work and adequate protection against the hazards associated with falling materials at the job site.",
+      "\"Construction workers have the right to expect that appropriate safety measures will be in place when they report to a job site,\" said Brett Zekowski, a partner at Parker Waichman LLP. \"Our client suffered serious injuries while simply doing his job. We were prepared to present his case to a jury, and we are pleased that we were able to secure an $8.38 million resolution on his behalf following jury selection.\""
+    ]
+  }
+}

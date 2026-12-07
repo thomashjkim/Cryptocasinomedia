@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026/data.json",
+  "title": "Robbins LLP Urges EG Shareholders to Contact the Firm for Information About the Everest Group, Ltd. Class Action Lawsuit — CryptoCasinoMedia",
+  "description": "Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Robbins LLP Urges EG Shareholders to Contact the Firm for Information About the Everest Group, Ltd. Class Action Lawsuit",
+        "description": "Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise...",
+        "datePublished": "2026-11-23T14:00:00Z",
+        "dateModified": "2026-11-23T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026.jpg?v=3",
+          "caption": "Robbins LLP Urges EG Shareholders to Contact the Firm for Information About the Everest Group, Ltd. Class Action Lawsuit",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Press Releases",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "SAN DIEGO, Nov. 23, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP&nbsp;reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, inclusive (the \"Class Period\").&nbsp;Everest is a commercial property and casualty insurer and reinsurer. The complaint arises from Everest's aggressive expansion of its U.S. casualty insurance business and defendants' false assurances that the Company had adequately managed the resulting risks. Investors who purchased Everest Group, Ltd. common stock during the Class Period and suffered significant losses should contact&nbsp;Robbins LLP before December 28, 2026 for information about the lawsuit. According to the complaint, during the Class Period, defendants failed to disclose that: (a) Everest remained materially exposed to and concentrated in casualty risks subject to escalating claim costs, including business defendants claimed Everest had reduced or exited; (b) Everest had inadequately priced portions of that business;",
+        "dateline": "NEW YORK, Nov. 23, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN DIEGO, Nov. 23, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP&nbsp;reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, inclusive (the \"Class Period\").&nbsp;Everest is a commercial property and casualty insurer and reinsurer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The complaint arises from Everest's aggressive expansion of its U.S. casualty insurance business and defendants' false assurances that the Company had adequately managed the resulting risks."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Robbins LLP Urges EG Shareholders to Contact the Firm for Information About the Everest Group, Ltd. Class Action Lawsuit",
+            "item": "https://cryptocasinomedia.com/press-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-263-robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026",
+    "slug": "robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026",
+    "title": "Robbins LLP Urges EG Shareholders to Contact the Firm for Information About the Everest Group, Ltd. Class Action Lawsuit",
+    "publishedAt": "2026-11-23T14:00:00Z",
+    "modifiedAt": "2026-11-23T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 23, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-everest-group-ltd-class-action-lawsuit-302946430.html",
+    "primaryCategory": "press-releases",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/robbins-llp-urges-eg-shareholders-to-contact-the-firm-for-information-about-the-2026.jpg?v=3",
+    "excerpt": "Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise...",
+    "lede": "SAN DIEGO, Nov. 23, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP&nbsp;reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, inclusive (the \"Class Period\").&nbsp;Everest is a commercial property and casualty insurer and reinsurer.",
+    "body": [
+      "SAN DIEGO, Nov. 23, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP&nbsp;reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Everest Group, Ltd. (NYSE: EG) common stock between February 8, 2024 and October 27, 2025, inclusive (the \"Class Period\").&nbsp;Everest is a commercial property and casualty insurer and reinsurer.",
+      "The complaint arises from Everest's aggressive expansion of its U.S. casualty insurance business and defendants' false assurances that the Company had adequately managed the resulting risks.",
+      "Investors who purchased Everest Group, Ltd. common stock during the Class Period and suffered significant losses should contact&nbsp;Robbins LLP before December 28, 2026 for information about the lawsuit.",
+      "According to the complaint, during the Class Period, defendants failed to disclose that:",
+      "(a) Everest remained materially exposed to and concentrated in casualty risks subject to escalating claim costs, including business defendants claimed Everest had reduced or exited;",
+      "(b) Everest had inadequately priced portions of that business;"
+    ]
+  }
+}

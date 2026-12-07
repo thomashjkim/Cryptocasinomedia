@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026/data.json",
+  "title": "Braavo Capital Commits Over $60MM to UA Cohort Financing Facilities — CryptoCasinoMedia",
+  "description": "Braavo Capital, the leading non-dilutive financing platform for mobile apps and games, has committed more than $60 million to UA cohort...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1563415/Braavo-Logo-Gold.jpg?id=OA3030209&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Braavo Capital Commits Over $60MM to UA Cohort Financing Facilities",
+        "description": "Braavo Capital, the leading non-dilutive financing platform for mobile apps and games, has committed more than $60 million to UA cohort...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1563415/Braavo-Logo-Gold.jpg?id=OA3030209&p=facebook",
+          "caption": "Braavo Capital Commits Over $60MM to UA Cohort Financing Facilities",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Braavo's UA Cohort Financing facilities provide committed capital for monthly user acquisition spend. Companies draw as they spend, and Braavo is repaid from the revenue each cohort generates. Each advance is scoped to its own cohort rather than to company revenue or the balance sheet. \"The mechanics of cohort financing aren't complicated. The harder part is understanding how a company can scale user acquisition, how its ROAS curves will evolve over time, and how much flexibility you can responsibly build into a facility,\" said Mark Loranger, CEO of Braavo Capital. \"Our experience lets us structure around a customer's actual economics rather than starting with a predetermined template.\" Recent UA financing commitments include $15 million for the leading children's tutoring app Buddy.ai, and $15 million for AI skincare app Lovi. Buddy.ai has worked with Braavo since 2019 and completed six previous user acquisition financing transactions. \"Even when we considered alternatives for a larger cohort financing facility, Braavo still came out on top,\" said Ivan Crewkov, CEO of Buddy.ai. \"Seven years in, I know how they work and even what to expect if something doesn't go to plan.\" \"A committed facility means we can scale user acquisition without tying up equity to do it,\" Crewkov added. \"We know the terms, we know how the cohorts have to perform, and we can plan a year of user acquisition instead of a quarter. Equity goes into the product and the team.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Braavo introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Braavo's UA Cohort Financing facilities provide committed capital for monthly user acquisition spend. Companies draw as they spend, and Braavo is repaid from the revenue each cohort generates. Each advance is scoped to its own cohort rather than to company revenue or the balance sheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"The mechanics of cohort financing aren't complicated. The harder part is understanding how a company can scale user acquisition, how its ROAS curves will evolve over time, and how much flexibility you can responsibly build into a facility,\" said Mark Loranger, CEO of Braavo Capital. \"Our experience lets us structure around a customer's actual economics rather than starting with a predetermined template.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Braavo Capital Commits Over $60MM to UA Cohort Financing Facilities",
+            "item": "https://cryptocasinomedia.com/press-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-104406",
+    "slug": "braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-2026",
+    "title": "Braavo Capital Commits Over $60MM to UA Cohort Financing Facilities",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Braavo",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/braavo-capital-commits-over-60mm-to-ua-cohort-financing-facilities-302915373.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1563415/Braavo-Logo-Gold.jpg?id=OA3030209&p=facebook",
+    "excerpt": "Braavo Capital, the leading non-dilutive financing platform for mobile apps and games, has committed more than $60 million to UA cohort...",
+    "lede": "Braavo's UA Cohort Financing facilities provide committed capital for monthly user acquisition spend. Companies draw as they spend, and Braavo is repaid from the revenue each cohort generates. Each advance is scoped to its own cohort rather than to company revenue or the balance sheet.",
+    "body": [
+      "Braavo's UA Cohort Financing facilities provide committed capital for monthly user acquisition spend. Companies draw as they spend, and Braavo is repaid from the revenue each cohort generates. Each advance is scoped to its own cohort rather than to company revenue or the balance sheet.",
+      "\"The mechanics of cohort financing aren't complicated. The harder part is understanding how a company can scale user acquisition, how its ROAS curves will evolve over time, and how much flexibility you can responsibly build into a facility,\" said Mark Loranger, CEO of Braavo Capital. \"Our experience lets us structure around a customer's actual economics rather than starting with a predetermined template.\"",
+      "Recent UA financing commitments include $15 million for the leading children's tutoring app Buddy.ai, and $15 million for AI skincare app Lovi.",
+      "Buddy.ai has worked with Braavo since 2019 and completed six previous user acquisition financing transactions.",
+      "\"Even when we considered alternatives for a larger cohort financing facility, Braavo still came out on top,\" said Ivan Crewkov, CEO of Buddy.ai. \"Seven years in, I know how they work and even what to expect if something doesn't go to plan.\"",
+      "\"A committed facility means we can scale user acquisition without tying up equity to do it,\" Crewkov added. \"We know the terms, we know how the cohorts have to perform, and we can plan a year of user acquisition instead of a quarter. Equity goes into the product and the team.\""
+    ]
+  }
+}

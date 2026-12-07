@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026/data.json",
+  "title": "APX Lending Introduces the 90/85 Standard: Zero-Fee Partial Liquidations — CryptoCasinoMedia",
+  "description": "APX Lending (\"APX\"), Canada's first regulated digital-asset credit infrastructure company, today announced the launch of its new 90/85...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1801327/APX-Lending-APX-Lending-Introduces-the-90-85-Standard-Zero-Fee.jpg?id=OA2888032&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "APX Lending Introduces the 90/85 Standard: Zero-Fee Partial Liquidations",
+        "description": "APX Lending (\"APX\"), Canada's first regulated digital-asset credit infrastructure company, today announced the launch of its new 90/85...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1801327/APX-Lending-APX-Lending-Introduces-the-90-85-Standard-Zero-Fee.jpg?id=OA2888032&p=facebook",
+          "caption": "APX Lending Introduces the 90/85 Standard: Zero-Fee Partial Liquidations",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "80% warning. 90% trigger. 85% reset. 0% liquidation fee. For Bitcoin-backed borrowers, one of the greatest fears is losing the Bitcoin they specifically chose to borrow against instead of selling. That can happen through counterparty failure, a risk APX was built to mitigate through a regulated lending model, or through liquidation when Bitcoin prices fall. The 90/85 Standard is designed to address the second. \"Borrowers choose to borrow against Bitcoin precisely because they don't want to sell it,\" said Andrei Poliakov, Founder and CEO of APX Lending. \"We believe in Bitcoin, and we want our borrowers to keep as much of it as possible. A momentary market move shouldn't unnecessarily liquidate a position someone may have spent years accumulating. Liquidation exists to protect the loan. It shouldn't sell more Bitcoin than necessary, and it shouldn't be a profit centre for lenders\" Under many crypto-backed lending models, reaching the liquidation threshold can result in most or all of a borrower's collateral being sold, either to repay the loan entirely or return it to its originating LTV. Consider a borrower with $100,000 of collateral and a $90,000 loan. Under full liquidation with no fee, $90,000 of collateral would be sold, leaving $10,000 of collateral. With a 5% liquidation fee, $94,737 of collateral would be sold, leaving just $5,263 of collateral. Under APX's 90/85 Standard, only $33,333 of collateral would be sold and applied against the loan, leaving the borrower with $66,667 of collateral and a $56,667 loan balance, resetting the loan to 85% LTV.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has APX introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "80% warning. 90% trigger. 85% reset. 0% liquidation fee."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For Bitcoin-backed borrowers, one of the greatest fears is losing the Bitcoin they specifically chose to borrow against instead of selling. That can happen through counterparty failure, a risk APX was built to mitigate through a regulated lending model, or through liquidation when Bitcoin prices fall. The 90/85 Standard is designed to address the second."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "APX Lending Introduces the 90/85 Standard: Zero-Fee Partial Liquidations",
+            "item": "https://cryptocasinomedia.com/press-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8562924",
+    "slug": "apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-2026",
+    "title": "APX Lending Introduces the 90/85 Standard: Zero-Fee Partial Liquidations",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "APX",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/apx-lending-introduces-the-9085-standard-zero-fee-partial-liquidations-302854238.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1801327/APX-Lending-APX-Lending-Introduces-the-90-85-Standard-Zero-Fee.jpg?id=OA2888032&p=facebook",
+    "excerpt": "APX Lending (\"APX\"), Canada's first regulated digital-asset credit infrastructure company, today announced the launch of its new 90/85...",
+    "lede": "80% warning. 90% trigger. 85% reset. 0% liquidation fee.",
+    "body": [
+      "80% warning. 90% trigger. 85% reset. 0% liquidation fee.",
+      "For Bitcoin-backed borrowers, one of the greatest fears is losing the Bitcoin they specifically chose to borrow against instead of selling. That can happen through counterparty failure, a risk APX was built to mitigate through a regulated lending model, or through liquidation when Bitcoin prices fall. The 90/85 Standard is designed to address the second.",
+      "\"Borrowers choose to borrow against Bitcoin precisely because they don't want to sell it,\" said Andrei Poliakov, Founder and CEO of APX Lending. \"We believe in Bitcoin, and we want our borrowers to keep as much of it as possible. A momentary market move shouldn't unnecessarily liquidate a position someone may have spent years accumulating. Liquidation exists to protect the loan. It shouldn't sell more Bitcoin than necessary, and it shouldn't be a profit centre for lenders\"",
+      "Under many crypto-backed lending models, reaching the liquidation threshold can result in most or all of a borrower's collateral being sold, either to repay the loan entirely or return it to its originating LTV.",
+      "Consider a borrower with $100,000 of collateral and a $90,000 loan. Under full liquidation with no fee, $90,000 of collateral would be sold, leaving $10,000 of collateral. With a 5% liquidation fee, $94,737 of collateral would be sold, leaving just $5,263 of collateral.",
+      "Under APX's 90/85 Standard, only $33,333 of collateral would be sold and applied against the loan, leaving the borrower with $66,667 of collateral and a $56,667 loan balance, resetting the loan to 85% LTV."
+    ]
+  }
+}

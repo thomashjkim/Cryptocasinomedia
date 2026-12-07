@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/data.json",
+  "title": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading — CryptoCasinoMedia",
+  "description": "Polymarket, the world's global prediction market, has deepened its strategic partnership with Chainlink, the standard for onchain finance, as...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2023586/Polymarket-Announcement-Banner-Custom-1920x1080.jpg?id=OA3047346&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading",
+        "description": "Polymarket, the world's global prediction market, has deepened its strategic partnership with Chainlink, the standard for onchain finance, as...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2023586/Polymarket-Announcement-Banner-Custom-1920x1080.jpg?id=OA3047346&p=facebook",
+          "caption": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Building on the more than $11 billion in trading volume already powered by Chainlink, Polymarket is now expanding its 15-minute markets to commodities, equities, and forex. This expands Polymarket's existing&nbsp;partnership with Chainlink, which has driven more than $11 billion in trading volume around 5- and 15-minute crypto price markets. Built on Chainlink's industry-standard decentralized oracle infrastructure, which has proven secure and reliable through extreme market volatility, blockchain network congestion, and major cloud infrastructure outages, Chainlink provides Polymarket with high-speed, accurate pricing at any hour through Data Streams and the Chainlink Runtime Environment. \"Polymarket traders are some of the most connected in the world. With Chainlink 24/7, they can now take positions in a growing number of equity, commodity, and FX markets at all times. Chainlink gives us the reliable, high-speed data to launch new markets at scale, and gives our users the confidence that they will resolve accurately.\" — Neal Kumar, Chief Legal Officer, Polymarket Polymarket's market makers and algo traders can now receive the same low-latency Chainlink Data Streams powering these markets through self-serve access, equipping them with the accurate data they need to price new markets the moment they go live. With its market participant ecosystem ready, Polymarket can now launch new offerings at scale as it expands across asset classes. \"Prediction markets have become one of the most powerful ways to forecast the outcomes of global events, and Polymarket is a leading platform in the category. We're excited to see Polymarket expand into traditional assets with Chainlink as its official oracle infrastructure. Our high-speed pricing data enables Polymarket to resolve these markets with the accuracy and efficiency its users expect. \" — Johann Eid, Chief Business Officer, Chainlink Labs Polymarket is the world's global prediction market platform, where participants trade on the outcomes of real-world events. By harnessing the wisdom of the crowd and the efficiency of markets, Polymarket generates real-time probability estimates that have proven to be among the most accurate forecasting tools available. Polymarket's markets span global politics, economics, science, technology, sports, culture, and more, attracting hundreds of thousands of participants worldwide. Polymarket US operates as a CFTC-regulated designated contract market under the Commodity Exchange Act. For more information, visit polymarket.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Polymarket",
+            "sameAs": "https://en.wikipedia.org/wiki/Polymarket"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Building on the more than $11 billion in trading volume already powered by Chainlink, Polymarket is now expanding its 15-minute markets to commodities, equities, and forex."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This expands Polymarket's existing&nbsp;partnership with Chainlink, which has driven more than $11 billion in trading volume around 5- and 15-minute crypto price markets. Built on Chainlink's industry-standard decentralized oracle infrastructure, which has proven secure and reliable through extreme market volatility, blockchain network congestion, and major cloud infrastructure outages, Chainlink provides Polymarket with high-speed, accurate pricing at any hour through Data Streams and the Chainlink Runtime Environment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading",
+            "item": "https://cryptocasinomedia.com/press-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3087418",
+    "slug": "polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-2026",
+    "title": "Polymarket Deepens Partnership With Chainlink as Official Oracle for High-Speed Up/Down Markets and Launches Gold and Silver Trading",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Polymarket Deepens",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/polymarket-deepens-partnership-with-chainlink-as-official-oracle-for-high-speed-updown-markets-and-launches-gold-and-silver-trading-302924082.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2023586/Polymarket-Announcement-Banner-Custom-1920x1080.jpg?id=OA3047346&p=facebook",
+    "excerpt": "Polymarket, the world's global prediction market, has deepened its strategic partnership with Chainlink, the standard for onchain finance, as...",
+    "lede": "Building on the more than $11 billion in trading volume already powered by Chainlink, Polymarket is now expanding its 15-minute markets to commodities, equities, and forex.",
+    "body": [
+      "Building on the more than $11 billion in trading volume already powered by Chainlink, Polymarket is now expanding its 15-minute markets to commodities, equities, and forex.",
+      "This expands Polymarket's existing&nbsp;partnership with Chainlink, which has driven more than $11 billion in trading volume around 5- and 15-minute crypto price markets. Built on Chainlink's industry-standard decentralized oracle infrastructure, which has proven secure and reliable through extreme market volatility, blockchain network congestion, and major cloud infrastructure outages, Chainlink provides Polymarket with high-speed, accurate pricing at any hour through Data Streams and the Chainlink Runtime Environment.",
+      "\"Polymarket traders are some of the most connected in the world. With Chainlink 24/7, they can now take positions in a growing number of equity, commodity, and FX markets at all times. Chainlink gives us the reliable, high-speed data to launch new markets at scale, and gives our users the confidence that they will resolve accurately.\" — Neal Kumar, Chief Legal Officer, Polymarket",
+      "Polymarket's market makers and algo traders can now receive the same low-latency Chainlink Data Streams powering these markets through self-serve access, equipping them with the accurate data they need to price new markets the moment they go live. With its market participant ecosystem ready, Polymarket can now launch new offerings at scale as it expands across asset classes.",
+      "\"Prediction markets have become one of the most powerful ways to forecast the outcomes of global events, and Polymarket is a leading platform in the category. We're excited to see Polymarket expand into traditional assets with Chainlink as its official oracle infrastructure. Our high-speed pricing data enables Polymarket to resolve these markets with the accuracy and efficiency its users expect. \" — Johann Eid, Chief Business Officer, Chainlink Labs",
+      "Polymarket is the world's global prediction market platform, where participants trade on the outcomes of real-world events. By harnessing the wisdom of the crowd and the efficiency of markets, Polymarket generates real-time probability estimates that have proven to be among the most accurate forecasting tools available. Polymarket's markets span global politics, economics, science, technology, sports, culture, and more, attracting hundreds of thousands of participants worldwide. Polymarket US operates as a CFTC-regulated designated contract market under the Commodity Exchange Act. For more information, visit polymarket.com."
+    ]
+  }
+}

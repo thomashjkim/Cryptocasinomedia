@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026/data.json",
+  "title": "Craft Achieves FedRAMP Class C Certification Through Partnership with Knox Systems — CryptoCasinoMedia",
+  "description": "Craft, the supplier intelligence platform helping procurement and supply chain teams make faster, better-informed vendor actions, today...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1852340/4-1-Knox-Logo.jpg?id=OA3050662&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Craft Achieves FedRAMP Class C Certification Through Partnership with Knox Systems",
+        "description": "Craft, the supplier intelligence platform helping procurement and supply chain teams make faster, better-informed vendor actions, today...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1852340/4-1-Knox-Logo.jpg?id=OA3050662&p=facebook",
+          "caption": "Craft Achieves FedRAMP Class C Certification Through Partnership with Knox Systems",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Adversaries increasingly compromise U.S. defense technology and supply chain integrity through capital rather than intrusion, using venture investment, ownership stakes, board seats, information rights, licensing deals and research partnerships to target the small and emerging companies the DoW and nation rely on for innovation. Federal agencies and defense primes vet thousands of these companies each year, and seven new federal mandates in the past year have raised the bar for how thoroughly that vetting is done and documented, requiring agencies to decide faster and more confidently than ever, without additional staff. Yet most vetting is still manual. Analysts spend weeks reaching a single defensible decision, only to see it go out of date as ownership, FOCI, financial, and cyber shift. Craft is the scalable solution to this problem. Craft replaces manual, spreadsheet-driven screening with validated, streamlined risk infrastructure built for today's acquisition requirements. Rather than simplistic risk scores, which fail to capture nuance and complexity in the supply chain, Craft delivers decision-grade, audit-ready intelligence using a best in class Data Fabric and highly configured risk frameworks. Craft enables federal teams to maintain decision accuracy at speed and scale, with verifiable, traceable evidence, ensuring compliance. With its FedRAMP Class C Certification, agencies can adopt Craft on a government-approved cloud security baseline, significantly shortening vetting, decisions, procurement and deployment. \"America and its allies' adversaries don't need to breach a supply network to compromise our national security. They can invest, buy in, or quietly influence the companies building it,\" said Ilya Levtov, Founder and CEO of Craft. \"Risk is changing faster than spreadsheets and manual research can keep up with, and global supply chain security demands analysis and decision-making that is both faster and more rigorous than before. This certification reflects our long-term commitment to the national security mission and enables Craft to serve agencies with more secure workflows, delivering intelligence they can act on and thoroughly defend if necessary.\" The rigorous and exclusive FedRAMP program is designed to standardize security assessment for cloud service offerings, accelerating the adoption of government-grade cloud solutions by federal agencies. By hosting Craft in its managed federal cloud, Knox significantly reduced the time and cost of Craft's certification, putting the platform in front of federal acquisition teams significantly faster than a traditional FedRAMP certification process. \"Agencies are now expected to know exactly who they're doing business with: who owns a company, who funds it, and whether it's stable, often on timelines manual reviews can't meet,\" said Irina Denisenko, CEO of Knox Systems. \"With its FedRAMP Class C Certification, Craft gives acquisition and security teams continuous, evidence-backed intelligence they can act on and defend, keeping the defense industrial base resilient and mission-ready.\" Agencies can learn more about Craft at global.craft.co. To learn more about FedRAMP Certification via Knox, visit knoxsystems.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Adversaries increasingly compromise U.S. defense technology and supply chain integrity through capital rather than intrusion, using venture investment, ownership stakes, board seats, information rights, licensing deals and research partnerships to target the small and emerging companies the DoW and nation rely on for innovation. Federal agencies and defense primes vet thousands of these companies each year, and seven new federal mandates in the past year have raised the bar for how thoroughly that vetting is done and documented, requiring agencies to decide faster and more confidently than ever, without additional staff. Yet most vetting is still manual. Analysts spend weeks reaching a single defensible decision, only to see it go out of date as ownership, FOCI, financial, and cyber shift. Craft is the scalable solution to this problem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Craft replaces manual, spreadsheet-driven screening with validated, streamlined risk infrastructure built for today's acquisition requirements. Rather than simplistic risk scores, which fail to capture nuance and complexity in the supply chain, Craft delivers decision-grade, audit-ready intelligence using a best in class Data Fabric and highly configured risk frameworks. Craft enables federal teams to maintain decision accuracy at speed and scale, with verifiable, traceable evidence, ensuring compliance. With its FedRAMP Class C Certification, agencies can adopt Craft on a government-approved cloud security baseline, significantly shortening vetting, decisions, procurement and deployment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Craft Achieves FedRAMP Class C Certification Through Partnership with Knox Systems",
+            "item": "https://cryptocasinomedia.com/press-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7283995",
+    "slug": "craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-syste-2026",
+    "title": "Craft Achieves FedRAMP Class C Certification Through Partnership with Knox Systems",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/craft-achieves-fedramp-class-c-certification-through-partnership-with-knox-systems-302925976.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1852340/4-1-Knox-Logo.jpg?id=OA3050662&p=facebook",
+    "excerpt": "Craft, the supplier intelligence platform helping procurement and supply chain teams make faster, better-informed vendor actions, today...",
+    "lede": "Adversaries increasingly compromise U.S. defense technology and supply chain integrity through capital rather than intrusion, using venture investment, ownership stakes, board seats, information rights, licensing deals and research partnerships to target the small and emerging companies the DoW and nation rely on for innovation. Federal agencies and defense primes vet thousands of these companies each year, and seven new federal mandates in the past year have raised the bar for how thoroughly that vetting is done and documented, requiring agencies to decide faster and more confidently than ever, without additional staff. Yet most vetting is still manual. Analysts spend weeks reaching a single defensible decision, only to see it go out of date as ownership, FOCI, financial, and cyber shift. Craft is the scalable solution to this problem.",
+    "body": [
+      "Adversaries increasingly compromise U.S. defense technology and supply chain integrity through capital rather than intrusion, using venture investment, ownership stakes, board seats, information rights, licensing deals and research partnerships to target the small and emerging companies the DoW and nation rely on for innovation. Federal agencies and defense primes vet thousands of these companies each year, and seven new federal mandates in the past year have raised the bar for how thoroughly that vetting is done and documented, requiring agencies to decide faster and more confidently than ever, without additional staff. Yet most vetting is still manual. Analysts spend weeks reaching a single defensible decision, only to see it go out of date as ownership, FOCI, financial, and cyber shift. Craft is the scalable solution to this problem.",
+      "Craft replaces manual, spreadsheet-driven screening with validated, streamlined risk infrastructure built for today's acquisition requirements. Rather than simplistic risk scores, which fail to capture nuance and complexity in the supply chain, Craft delivers decision-grade, audit-ready intelligence using a best in class Data Fabric and highly configured risk frameworks. Craft enables federal teams to maintain decision accuracy at speed and scale, with verifiable, traceable evidence, ensuring compliance. With its FedRAMP Class C Certification, agencies can adopt Craft on a government-approved cloud security baseline, significantly shortening vetting, decisions, procurement and deployment.",
+      "\"America and its allies' adversaries don't need to breach a supply network to compromise our national security. They can invest, buy in, or quietly influence the companies building it,\" said Ilya Levtov, Founder and CEO of Craft. \"Risk is changing faster than spreadsheets and manual research can keep up with, and global supply chain security demands analysis and decision-making that is both faster and more rigorous than before. This certification reflects our long-term commitment to the national security mission and enables Craft to serve agencies with more secure workflows, delivering intelligence they can act on and thoroughly defend if necessary.\"",
+      "The rigorous and exclusive FedRAMP program is designed to standardize security assessment for cloud service offerings, accelerating the adoption of government-grade cloud solutions by federal agencies. By hosting Craft in its managed federal cloud, Knox significantly reduced the time and cost of Craft's certification, putting the platform in front of federal acquisition teams significantly faster than a traditional FedRAMP certification process.",
+      "\"Agencies are now expected to know exactly who they're doing business with: who owns a company, who funds it, and whether it's stable, often on timelines manual reviews can't meet,\" said Irina Denisenko, CEO of Knox Systems. \"With its FedRAMP Class C Certification, Craft gives acquisition and security teams continuous, evidence-backed intelligence they can act on and defend, keeping the defense industrial base resilient and mission-ready.\"",
+      "Agencies can learn more about Craft at global.craft.co. To learn more about FedRAMP Certification via Knox, visit knoxsystems.com."
+    ]
+  }
+}

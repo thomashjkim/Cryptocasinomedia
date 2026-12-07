@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026/data.json",
+  "title": "The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala — CryptoCasinoMedia",
+  "description": "The Cannata Report announced the winners of its 2026 Frank Awards last night at its 41st Annual Awards & Charities Gala at The Madison Hotel in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2040475/THE-CANNATA-REPORT-Frank-Awards-Lineup.jpg?id=OA3093421&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala",
+        "description": "The Cannata Report announced the winners of its 2026 Frank Awards last night at its 41st Annual Awards & Charities Gala at The Madison Hotel in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2040475/THE-CANNATA-REPORT-Frank-Awards-Lineup.jpg?id=OA3093421&p=facebook",
+          "caption": "The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Funds Raised Support Precision Medicine for Military Veterans, a partnership between City of Hope, Translational Genomics Research Institute (TGen), and Soteria Precision Medicine Foundation. Sharp Imaging and Information Company of America earned Best Manufacturer and Best Marketing Strategy honors and shared Best Diversification Partner with Toshiba America Business Solutions. Toshiba also took home Best-in-Class and Best Technical Service Provider, while Ricoh USA received Best Production Print Manufacturer and Excellence in Innovation. Mike Marusic of Sharp was named Best Male Executive, and Laura Blackmer of Konica Minolta Business Solutions U.S.A., Inc. was named Best Female Executive. \"The Frank Awards reflect the confidence dealers place in the partners who help them build stronger businesses,\" said CJ Cannata, president and CEO. \"This year's winners are helping dealers adapt to changing customer needs, expand into new opportunities, and deliver exceptional service. Their achievements embody the resilience we celebrated at our Gala, and we congratulate each of them on this recognition from the dealer community.\" The Cannata Report&nbsp;also honored Mike Stramaglio, president of Stramaglio Consulting, with the Frank G. Cannata Philanthropy Award in recognition of his dedication to charitable causes, including his annual Patriots Pack rides supporting veterans and The Jillian Fund. Hannalora Van Nevel of U.S. Bank received the Outstanding Veteran Award, and retired U.S. Navy SEAL Captain Tom Chaby received a special recognition for his distinguished service to our country. Adam Weiss, president of Atlantic Tomorrow's Office, served as emcee of the Gala. The evening's theme, \"Resilience,\" celebrated the office technology dealer channel's durability, adaptability, and continued evolution in response to changing customer needs and market demands. This year's Gala fundraising efforts supported the Precision Medicine for Military Veterans Initiative, a partnership among City of Hope; the Translational Genomics Research Institute (TGen), part of City of Hope; and Soteria Precision Medicine Foundation. The initiative provides precision medicine navigation for veterans battling cancer, with a particular focus on Special Operations Forces veterans who may have experienced unique environmental and occupational exposures during their military service.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has The introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Funds Raised Support Precision Medicine for Military Veterans, a partnership between City of Hope, Translational Genomics Research Institute (TGen), and Soteria Precision Medicine Foundation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sharp Imaging and Information Company of America earned Best Manufacturer and Best Marketing Strategy honors and shared Best Diversification Partner with Toshiba America Business Solutions. Toshiba also took home Best-in-Class and Best Technical Service Provider, while Ricoh USA received Best Production Print Manufacturer and Excellence in Innovation. Mike Marusic of Sharp was named Best Male Executive, and Laura Blackmer of Konica Minolta Business Solutions U.S.A., Inc. was named Best Female Executive."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala",
+            "item": "https://cryptocasinomedia.com/press-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8668608",
+    "slug": "the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-ann-2026",
+    "title": "The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "The",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-cannata-report-announces-2026-office-technology-industry-frank-awards-at-annual-gala-302946963.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2040475/THE-CANNATA-REPORT-Frank-Awards-Lineup.jpg?id=OA3093421&p=facebook",
+    "excerpt": "The Cannata Report announced the winners of its 2026 Frank Awards last night at its 41st Annual Awards & Charities Gala at The Madison Hotel in...",
+    "lede": "Funds Raised Support Precision Medicine for Military Veterans, a partnership between City of Hope, Translational Genomics Research Institute (TGen), and Soteria Precision Medicine Foundation.",
+    "body": [
+      "Funds Raised Support Precision Medicine for Military Veterans, a partnership between City of Hope, Translational Genomics Research Institute (TGen), and Soteria Precision Medicine Foundation.",
+      "Sharp Imaging and Information Company of America earned Best Manufacturer and Best Marketing Strategy honors and shared Best Diversification Partner with Toshiba America Business Solutions. Toshiba also took home Best-in-Class and Best Technical Service Provider, while Ricoh USA received Best Production Print Manufacturer and Excellence in Innovation. Mike Marusic of Sharp was named Best Male Executive, and Laura Blackmer of Konica Minolta Business Solutions U.S.A., Inc. was named Best Female Executive.",
+      "\"The Frank Awards reflect the confidence dealers place in the partners who help them build stronger businesses,\" said CJ Cannata, president and CEO. \"This year's winners are helping dealers adapt to changing customer needs, expand into new opportunities, and deliver exceptional service. Their achievements embody the resilience we celebrated at our Gala, and we congratulate each of them on this recognition from the dealer community.\"",
+      "The Cannata Report&nbsp;also honored Mike Stramaglio, president of Stramaglio Consulting, with the Frank G. Cannata Philanthropy Award in recognition of his dedication to charitable causes, including his annual Patriots Pack rides supporting veterans and The Jillian Fund. Hannalora Van Nevel of U.S. Bank received the Outstanding Veteran Award, and retired U.S. Navy SEAL Captain Tom Chaby received a special recognition for his distinguished service to our country.",
+      "Adam Weiss, president of Atlantic Tomorrow's Office, served as emcee of the Gala. The evening's theme, \"Resilience,\" celebrated the office technology dealer channel's durability, adaptability, and continued evolution in response to changing customer needs and market demands.",
+      "This year's Gala fundraising efforts supported the Precision Medicine for Military Veterans Initiative, a partnership among City of Hope; the Translational Genomics Research Institute (TGen), part of City of Hope; and Soteria Precision Medicine Foundation. The initiative provides precision medicine navigation for veterans battling cancer, with a particular focus on Special Operations Forces veterans who may have experienced unique environmental and occupational exposures during their military service."
+    ]
+  }
+}

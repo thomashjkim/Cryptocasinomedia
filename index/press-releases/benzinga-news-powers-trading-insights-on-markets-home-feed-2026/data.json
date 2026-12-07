@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-2026/data.json",
+  "title": "Benzinga News Powers Trading Insights on Markets' Home Feed — CryptoCasinoMedia",
+  "description": "Benzinga, a leading provider of real-time financial news and market intelligence, today announced that Markets has added Benzinga News to its...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1992892/Benzinga-Image.jpg?id=OA2961095&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Benzinga News Powers Trading Insights on Markets' Home Feed",
+        "description": "Benzinga, a leading provider of real-time financial news and market intelligence, today announced that Markets has added Benzinga News to its...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1992892/Benzinga-Image.jpg?id=OA2961095&p=facebook",
+          "caption": "Benzinga News Powers Trading Insights on Markets' Home Feed",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Benzinga News joins the home feed of Kinetiq Markets' trading app Markets App: Stocks & Crypto is a trading platform where users execute trades directly in stocks and crypto. Benzinga News now appears within the app's home feed, putting real-time market news directly alongside the trade theses and commentary users are already posting and reading. For instance, a user might see a news article about a stock they hold in their feed, place a trade, and share their reasoning alongside it, all without leaving the app. That closes the loop between reading the news and acting on it, positioning Benzinga News to inform trading activity in the moment rather than function as a standalone research product. \"Markets App users are making trading decisions in real time, and having Benzinga News right in their home feed means the context is there the moment they need it,\" said Emily Goldvekht, Account Manager at Benzinga. \"This is exactly where we see financial news headed: woven directly into the moment someone actually acts on it, not sitting off to the side as something separate.\" \"Our traders are already living in the app all day, moving between news, thesis and execution, Benzinga just closes that loop natively,\" said Justin Greenberg, Co-founder and CTO of Markets by Kinetiq. \"Bringing institutional-grade market intelligence directly into the Markets App's home feed is exactly the kind of infrastructure that makes Markets App a genuine alternative to static, siloed research tools.\" The integration reflects a broader shift underway across trading platforms, as social, feed-based experiences increasingly replace static research tools. By putting real-time news directly inside the feed where users already share trade ideas and act on them, Markets is helping define what that shift looks like in practice.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Benzinga introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Benzinga News joins the home feed of Kinetiq Markets' trading app"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Markets App: Stocks & Crypto is a trading platform where users execute trades directly in stocks and crypto. Benzinga News now appears within the app's home feed, putting real-time market news directly alongside the trade theses and commentary users are already posting and reading."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Benzinga News Powers Trading Insights on Markets' Home Feed",
+            "item": "https://cryptocasinomedia.com/press-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7265850",
+    "slug": "benzinga-news-powers-trading-insights-on-markets-home-feed-2026",
+    "title": "Benzinga News Powers Trading Insights on Markets' Home Feed",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Benzinga",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/benzinga-news-powers-trading-insights-on-markets-home-feed-302885706.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1992892/Benzinga-Image.jpg?id=OA2961095&p=facebook",
+    "excerpt": "Benzinga, a leading provider of real-time financial news and market intelligence, today announced that Markets has added Benzinga News to its...",
+    "lede": "Benzinga News joins the home feed of Kinetiq Markets' trading app",
+    "body": [
+      "Benzinga News joins the home feed of Kinetiq Markets' trading app",
+      "Markets App: Stocks & Crypto is a trading platform where users execute trades directly in stocks and crypto. Benzinga News now appears within the app's home feed, putting real-time market news directly alongside the trade theses and commentary users are already posting and reading.",
+      "For instance, a user might see a news article about a stock they hold in their feed, place a trade, and share their reasoning alongside it, all without leaving the app. That closes the loop between reading the news and acting on it, positioning Benzinga News to inform trading activity in the moment rather than function as a standalone research product.",
+      "\"Markets App users are making trading decisions in real time, and having Benzinga News right in their home feed means the context is there the moment they need it,\" said Emily Goldvekht, Account Manager at Benzinga. \"This is exactly where we see financial news headed: woven directly into the moment someone actually acts on it, not sitting off to the side as something separate.\"",
+      "\"Our traders are already living in the app all day, moving between news, thesis and execution, Benzinga just closes that loop natively,\" said Justin Greenberg, Co-founder and CTO of Markets by Kinetiq. \"Bringing institutional-grade market intelligence directly into the Markets App's home feed is exactly the kind of infrastructure that makes Markets App a genuine alternative to static, siloed research tools.\"",
+      "The integration reflects a broader shift underway across trading platforms, as social, feed-based experiences increasingly replace static research tools. By putting real-time news directly inside the feed where users already share trade ideas and act on them, Markets is helping define what that shift looks like in practice."
+    ]
+  }
+}

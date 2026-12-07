@@ -1,0 +1,80 @@
+{
+  "url": "https://cryptocasinomedia.com/industry/crypto/",
+  "jsonUrl": "https://cryptocasinomedia.com/industry/crypto/data.json",
+  "title": "Crypto Casino Industry Overview — CryptoCasinoMedia",
+  "description": "The crypto casino industry generated $81.4B in GGR in 2024. Comprehensive industry data, key operators, regulation, and technology trends.",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "name": "Crypto Casino Industry Overview — CryptoCasinoMedia",
+        "description": "The crypto casino industry generated $81.4B in GGR in 2024. Comprehensive industry data, key operators, regulation, and technology trends.",
+        "url": "https://cryptocasinomedia.com/industry/crypto/",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://cryptocasinomedia.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Industry",
+              "item": "https://cryptocasinomedia.com/industry/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Crypto Casino Industry Overview",
+              "item": "https://cryptocasinomedia.com/industry/crypto/"
+            }
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CryptoCasinoMedia",
+          "url": "https://cryptocasinomedia.com/"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026/data.json",
+  "title": "Nearmap and Eagleview Reach Settlement in Patent Dispute — CryptoCasinoMedia",
+  "description": "Nearmap and Eagleview have reached a settlement resolving their litigation pending in the United States District Court for the District of Utah...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1696604/Nearmap-Logo.jpg?id=OA3014648",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Nearmap and Eagleview Reach Settlement in Patent Dispute",
+        "description": "Nearmap and Eagleview have reached a settlement resolving their litigation pending in the United States District Court for the District of Utah...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1696604/Nearmap-Logo.jpg?id=OA3014648",
+          "caption": "Nearmap and Eagleview Reach Settlement in Patent Dispute",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "\"This resolution allows both companies to focus on what matters most—delivering innovative solutions to our customers,\"&nbsp;said Andy Watt, CEO at Nearmap. \"We are pleased to put this matter behind us and move forward.\"&nbsp; \"We are satisfied that this matter has been resolved,\" said Piers Dormeyer, CEO at Eagleview. \"We look ahead to advancing our mission and serving our customers.\" About NearmapNearmap is a global property intelligence company redefining how organizations understand and act on the built environment. By owning the entire intelligence value chain—from high-recency geospatial capture powered by patented camera technology to accurate AI-derived analytics and guaranteed building materials data—Nearmap delivers a single, trusted source of truth for property decisions. About Eagleview Eagleview is an industry leader in geospatial intelligence (GeoAI) delivering AI-powered property intelligence solutions that enable customers across a broad range of industries to accurately explore properties and structures, identify and implement solutions today, and find tomorrow's opportunities. For more than 25 years, Eagleview has built proprietary property imaging technology earning more than 300+ patents and generating over 3.5 billion high-resolution images resulting in a library that encompasses 96% of the U.S. population. With Eagleview's trusted insights, customers can make business decisions that matter.&nbsp; Nearmap, the leading global property intelligence company, today announced an expansion of its U.S. capture program through Nearmap Reach, bringing... Nearmap, the global property intelligence company, today announced the launch of The Reality Layer, a new podcast hosted by Nearmap Chief Product...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Nearmap introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"This resolution allows both companies to focus on what matters most—delivering innovative solutions to our customers,\"&nbsp;said Andy Watt, CEO at Nearmap. \"We are pleased to put this matter behind us and move forward.\"&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"We are satisfied that this matter has been resolved,\" said Piers Dormeyer, CEO at Eagleview. \"We look ahead to advancing our mission and serving our customers.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Nearmap and Eagleview Reach Settlement in Patent Dispute",
+            "item": "https://cryptocasinomedia.com/press-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3133219",
+    "slug": "nearmap-and-eagleview-reach-settlement-in-patent-dispute-2026",
+    "title": "Nearmap and Eagleview Reach Settlement in Patent Dispute",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Nearmap",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/nearmap-and-eagleview-reach-settlement-in-patent-dispute-302783579.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1696604/Nearmap-Logo.jpg?id=OA3014648",
+    "excerpt": "Nearmap and Eagleview have reached a settlement resolving their litigation pending in the United States District Court for the District of Utah...",
+    "lede": "\"This resolution allows both companies to focus on what matters most—delivering innovative solutions to our customers,\"&nbsp;said Andy Watt, CEO at Nearmap. \"We are pleased to put this matter behind us and move forward.\"&nbsp;",
+    "body": [
+      "\"This resolution allows both companies to focus on what matters most—delivering innovative solutions to our customers,\"&nbsp;said Andy Watt, CEO at Nearmap. \"We are pleased to put this matter behind us and move forward.\"&nbsp;",
+      "\"We are satisfied that this matter has been resolved,\" said Piers Dormeyer, CEO at Eagleview. \"We look ahead to advancing our mission and serving our customers.\"",
+      "About NearmapNearmap is a global property intelligence company redefining how organizations understand and act on the built environment. By owning the entire intelligence value chain—from high-recency geospatial capture powered by patented camera technology to accurate AI-derived analytics and guaranteed building materials data—Nearmap delivers a single, trusted source of truth for property decisions.",
+      "About Eagleview Eagleview is an industry leader in geospatial intelligence (GeoAI) delivering AI-powered property intelligence solutions that enable customers across a broad range of industries to accurately explore properties and structures, identify and implement solutions today, and find tomorrow's opportunities. For more than 25 years, Eagleview has built proprietary property imaging technology earning more than 300+ patents and generating over 3.5 billion high-resolution images resulting in a library that encompasses 96% of the U.S. population. With Eagleview's trusted insights, customers can make business decisions that matter.&nbsp;",
+      "Nearmap, the leading global property intelligence company, today announced an expansion of its U.S. capture program through Nearmap Reach, bringing...",
+      "Nearmap, the global property intelligence company, today announced the launch of The Reality Layer, a new podcast hosted by Nearmap Chief Product..."
+    ]
+  }
+}

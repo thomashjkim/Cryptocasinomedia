@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/data.json",
+  "title": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan — CryptoCasinoMedia",
+  "description": "Binance today announced that eligible overseas Binance Pay users visiting Japan can now make payments at PayPay-supported merchants nationwide...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1999320/图片1.jpg?id=OA2978581&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan",
+        "description": "Binance today announced that eligible overseas Binance Pay users visiting Japan can now make payments at PayPay-supported merchants nationwide...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1999320/图片1.jpg?id=OA2978581&p=facebook",
+          "caption": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Inbound travelers to Japan can now use Binance Pay at PayPay-supported merchants nationwide for seamless travel spending Available from September 30, 2026, this interoperability enabled through HIVEX® allows approximately 48 million eligible Binance Pay users across more than 100 countries and regions to make purchases at millions of merchant locations in Japan with PayPay-supported merchants continuing to receive settlement in Japanese yen. Designed for travelers visiting Japan, the launch expands Binance Pay's presence in one of the world's most advanced cashless payment markets and supports spending across dining, shopping, accommodation and other travel-related purchases. This interoperability reflects Binance's long-term vision of making digital asset payments more accessible across everyday and cross-border transactions, while demonstrating how integration with established local payment networks bridges digital assets with familiar fiat-based payment experiences. \"As one of the world's leading travel destinations, Japan is shaping the future of connected, cashless payments. Our integration with PayPay reflects a shared vision of making payments more seamless, borderless, and accessible for travelers visiting the country,\" said Thomas Gregory, VP of Payments & Fiat at Binance. \"This integration reflects the growing convergence of traditional fiat payment systems and digital assets, giving travelers more ways to pay while enabling PayPay-supported merchants across Japan to better serve international customers.\" Through connections with established QR payment ecosystems, Binance Pay enables digital asset payments while allowing merchants to continue receiving settlement in local currency. In Japan, PayPay brings this capability to one of the world's most advanced cashless markets. The launch builds on Binance Pay's broader QR payment network across Asia's major travel corridors. Together, these rollouts broaden Binance Pay's presence across key travel markets in the region and support more seamless cross-border spending for travelers.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Binance introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inbound travelers to Japan can now use Binance Pay at PayPay-supported merchants nationwide for seamless travel spending"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Available from September 30, 2026, this interoperability enabled through HIVEX® allows approximately 48 million eligible Binance Pay users across more than 100 countries and regions to make purchases at millions of merchant locations in Japan with PayPay-supported merchants continuing to receive settlement in Japanese yen."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan",
+            "item": "https://cryptocasinomedia.com/press-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4869836",
+    "slug": "binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-2026",
+    "title": "Binance Pay Enables Payments at PayPay Merchants via HIVEX® in Japan",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Binance",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/binance-pay-enables-payments-at-paypay-merchants-via-hivex-in-japan-302893692.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1999320/图片1.jpg?id=OA2978581&p=facebook",
+    "excerpt": "Binance today announced that eligible overseas Binance Pay users visiting Japan can now make payments at PayPay-supported merchants nationwide...",
+    "lede": "Inbound travelers to Japan can now use Binance Pay at PayPay-supported merchants nationwide for seamless travel spending",
+    "body": [
+      "Inbound travelers to Japan can now use Binance Pay at PayPay-supported merchants nationwide for seamless travel spending",
+      "Available from September 30, 2026, this interoperability enabled through HIVEX® allows approximately 48 million eligible Binance Pay users across more than 100 countries and regions to make purchases at millions of merchant locations in Japan with PayPay-supported merchants continuing to receive settlement in Japanese yen.",
+      "Designed for travelers visiting Japan, the launch expands Binance Pay's presence in one of the world's most advanced cashless payment markets and supports spending across dining, shopping, accommodation and other travel-related purchases. This interoperability reflects Binance's long-term vision of making digital asset payments more accessible across everyday and cross-border transactions, while demonstrating how integration with established local payment networks bridges digital assets with familiar fiat-based payment experiences.",
+      "\"As one of the world's leading travel destinations, Japan is shaping the future of connected, cashless payments. Our integration with PayPay reflects a shared vision of making payments more seamless, borderless, and accessible for travelers visiting the country,\" said Thomas Gregory, VP of Payments & Fiat at Binance. \"This integration reflects the growing convergence of traditional fiat payment systems and digital assets, giving travelers more ways to pay while enabling PayPay-supported merchants across Japan to better serve international customers.\"",
+      "Through connections with established QR payment ecosystems, Binance Pay enables digital asset payments while allowing merchants to continue receiving settlement in local currency. In Japan, PayPay brings this capability to one of the world's most advanced cashless markets.",
+      "The launch builds on Binance Pay's broader QR payment network across Asia's major travel corridors. Together, these rollouts broaden Binance Pay's presence across key travel markets in the region and support more seamless cross-border spending for travelers."
+    ]
+  }
+}

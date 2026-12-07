@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026/data.json",
+  "title": "EDGE Markets Announces Programmatic Capital Allocation and Agentic Access for Prediction Markets — CryptoCasinoMedia",
+  "description": "EDGE Markets today announced programmatic capital allocation and agentic access for EDGE Pro, its business banking platform for market makers...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2988736&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EDGE Markets Announces Programmatic Capital Allocation and Agentic Access for Prediction Markets",
+        "description": "EDGE Markets today announced programmatic capital allocation and agentic access for EDGE Pro, its business banking platform for market makers...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2988736&p=facebook",
+          "caption": "EDGE Markets Announces Programmatic Capital Allocation and Agentic Access for Prediction Markets",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "New infrastructure- including EDGE Connect, which reduces the liquidation risks of margin calls on nights and weekends - enables money movement and controlled capital access for AI agents, execution platforms and clearing houses The new infrastructure allows institutions to establish pre-authenticated accounts with clearly defined permissions and capital limits. Trading algorithms and AI agents can then execute approved activities within those parameters without gaining unrestricted access to an institution's underlying accounts. Institutions can pre-determine how much capital to deploy, by whom and for what purpose, including setting daily transaction limits. For example, an institution could authorize an agent to allocate up to $100,000 per day, and prevent it from accessing or moving any additional funds. The capabilities will be available to all EDGE Pro users. EDGE Markets' execution routing partners - River Markets, Open Markets, ParlayX and Pikkit - will also integrate them through EDGE's APIs, so traders can execute on the partner platform of their choice while using EDGE Pro for banking and capital allocation. \"Markets are becoming increasingly automated and global, but the infrastructure for accessing and moving capital on prediction markets falls short of real-world demand,\" said Seni Thomas, Founder and CEO of EDGE Markets. \"EDGE Markets is creating a secure, programmable layer between institutional capital and the platforms, counterparties and agents authorized to use it. That allows firms to automate at scale while maintaining clear control over how much capital can move and where it can go, including nights and weekends.\" EDGE Markets has also scaled EDGE Connect - their private banking rails - to address the structural challenge for perpetual and other 24/7 markets: trading never stops, but traditional banking rails still do. When a margin call occurs overnight or during a weekend, traders are often unable to send a bank wire before the required deadline. That creates unnecessary liquidation risk for market participants and can force clearing houses to maintain substantial reserves to cover the gap until banking systems reopen. With EDGE Connect, traders can pre-authorize an approved clearing house to pull additional margin automatically, up to a predetermined limit. This allows legitimate margin obligations to be met when they arise while preserving strict controls over the amount and recipient.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Prediction Markets",
+            "sameAs": "https://en.wikipedia.org/wiki/Prediction_market"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New infrastructure- including EDGE Connect, which reduces the liquidation risks of margin calls on nights and weekends - enables money movement and controlled capital access for AI agents, execution platforms and clearing houses"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new infrastructure allows institutions to establish pre-authenticated accounts with clearly defined permissions and capital limits. Trading algorithms and AI agents can then execute approved activities within those parameters without gaining unrestricted access to an institution's underlying accounts."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EDGE Markets Announces Programmatic Capital Allocation and Agentic Access for Prediction Markets",
+            "item": "https://cryptocasinomedia.com/press-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4345157",
+    "slug": "edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-pr-2026",
+    "title": "EDGE Markets Announces Programmatic Capital Allocation and Agentic Access for Prediction Markets",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "EDGE",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/edge-markets-announces-programmatic-capital-allocation-and-agentic-access-for-prediction-markets-302899763.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1858858/EDGE-MARKETS-HORIZONTAL-RGB-2-4x.jpg?id=OA2988736&p=facebook",
+    "excerpt": "EDGE Markets today announced programmatic capital allocation and agentic access for EDGE Pro, its business banking platform for market makers...",
+    "lede": "New infrastructure- including EDGE Connect, which reduces the liquidation risks of margin calls on nights and weekends - enables money movement and controlled capital access for AI agents, execution platforms and clearing houses",
+    "body": [
+      "New infrastructure- including EDGE Connect, which reduces the liquidation risks of margin calls on nights and weekends - enables money movement and controlled capital access for AI agents, execution platforms and clearing houses",
+      "The new infrastructure allows institutions to establish pre-authenticated accounts with clearly defined permissions and capital limits. Trading algorithms and AI agents can then execute approved activities within those parameters without gaining unrestricted access to an institution's underlying accounts.",
+      "Institutions can pre-determine how much capital to deploy, by whom and for what purpose, including setting daily transaction limits. For example, an institution could authorize an agent to allocate up to $100,000 per day, and prevent it from accessing or moving any additional funds. The capabilities will be available to all EDGE Pro users. EDGE Markets' execution routing partners - River Markets, Open Markets, ParlayX and Pikkit - will also integrate them through EDGE's APIs, so traders can execute on the partner platform of their choice while using EDGE Pro for banking and capital allocation.",
+      "\"Markets are becoming increasingly automated and global, but the infrastructure for accessing and moving capital on prediction markets falls short of real-world demand,\" said Seni Thomas, Founder and CEO of EDGE Markets. \"EDGE Markets is creating a secure, programmable layer between institutional capital and the platforms, counterparties and agents authorized to use it. That allows firms to automate at scale while maintaining clear control over how much capital can move and where it can go, including nights and weekends.\"",
+      "EDGE Markets has also scaled EDGE Connect - their private banking rails - to address the structural challenge for perpetual and other 24/7 markets: trading never stops, but traditional banking rails still do. When a margin call occurs overnight or during a weekend, traders are often unable to send a bank wire before the required deadline. That creates unnecessary liquidation risk for market participants and can force clearing houses to maintain substantial reserves to cover the gap until banking systems reopen.",
+      "With EDGE Connect, traders can pre-authorize an approved clearing house to pull additional margin automatically, up to a predetermined limit. This allows legitimate margin obligations to be met when they arise while preserving strict controls over the amount and recipient."
+    ]
+  }
+}

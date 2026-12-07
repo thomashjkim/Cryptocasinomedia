@@ -1,0 +1,176 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/draftkings-80-billion-ai-expansion-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/draftkings-80-billion-ai-expansion-2026/data.json",
+  "title": "DraftKings Targets $80 Billion Industry Opportunity, Accelerates AI Deployment — CryptoCasinoMedia",
+  "description": "DraftKings targets an $80B industry opportunity by 2030 and accelerates AI platform deployment as the US iGaming battle intensifies.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/ccm_075.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/draftkings-80-billion-ai-expansion-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DraftKings Targets $80 Billion Industry Opportunity, Accelerates AI Deployment",
+        "description": "DraftKings targets an $80B industry opportunity by 2030 and accelerates AI platform deployment as the US iGaming battle intensifies.",
+        "datePublished": "2026-05-08T10:00:00Z",
+        "dateModified": "2026-05-08T10:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/draftkings-80-billion-ai-expansion-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/ccm_075.jpg?v=3",
+          "caption": "DraftKings Targets $80 Billion Industry Opportunity, Accelerates AI Deployment",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Technology, USA, Expansion",
+        "articleBody": "DraftKings outlined an expanded growth strategy targeting what management expects to be a $55 to $80 billion 2030 industry gross revenue opportunity at its 2026 Virtual Investor Day. “AI is not just a tool; it's the core driver of our personalization and operational scale,” the CEO of DraftKings remarked. “By accelerating AI integration, we can deliver a highly tailored experience for every user while expanding our profit margins.” The company is increasing deployment of AI across the platform to drive efficiency and operating leverage. The update positions DraftKings alongside BetMGM and FanDuel in a three-way battle for US iGaming dominance.",
+        "dateline": "BOSTON, MA, May 8, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "DraftKings",
+            "sameAs": "https://en.wikipedia.org/wiki/DraftKings"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has DraftKings introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DraftKings outlined a growth strategy targeting a $55 to $80 billion 2030 industry opportunity while accelerating AI deployment across the platform."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "“AI is not just a tool; it's the core driver of our personalization and operational scale,” the CEO of DraftKings remarked. “By accelerating AI integration, we can deliver a highly tailored experience for every user while expanding our profit margins.”"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DraftKings Targets $80 Billion Industry Opportunity, Accelerates AI Deployment",
+            "item": "https://cryptocasinomedia.com/press-releases/draftkings-80-billion-ai-expansion-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-28",
+    "slug": "draftkings-80-billion-ai-expansion-2026",
+    "title": "DraftKings Targets $80 Billion Industry Opportunity, Accelerates AI Deployment",
+    "publishedAt": "2026-05-08T10:00:00Z",
+    "modifiedAt": "2026-05-08T10:00:00Z",
+    "dateline": "BOSTON, MA, May 8, 2026",
+    "company": "DraftKings",
+    "sourceName": "DraftKings Inc.",
+    "sourceUrl": "https://www.draftkings.com/",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Technology",
+      "USA",
+      "Expansion"
+    ],
+    "region": "USA",
+    "imageUrl": "https://cryptocasinomedia.com/images/ccm_075.jpg?v=3",
+    "excerpt": "DraftKings targets an $80B industry opportunity by 2030 and accelerates AI platform deployment as the US iGaming battle intensifies.",
+    "lede": "DraftKings outlined a growth strategy targeting a $55 to $80 billion 2030 industry opportunity while accelerating AI deployment across the platform.",
+    "body": [
+      "DraftKings outlined an expanded growth strategy targeting what management expects to be a $55 to $80 billion 2030 industry gross revenue opportunity at its 2026 Virtual Investor Day.",
+      "“AI is not just a tool; it's the core driver of our personalization and operational scale,” the CEO of DraftKings remarked. “By accelerating AI integration, we can deliver a highly tailored experience for every user while expanding our profit margins.”",
+      "The company is increasing deployment of AI across the platform to drive efficiency and operating leverage.",
+      "The update positions DraftKings alongside BetMGM and FanDuel in a three-way battle for US iGaming dominance."
+    ]
+  }
+}

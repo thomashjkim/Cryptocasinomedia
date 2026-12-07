@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026/data.json",
+  "title": "Blue Ridge Mountain Land Grand Opening Offers a Gateway to Lake Chatuge and the North Carolina-Georgia Mountains — CryptoCasinoMedia",
+  "description": "National Land Partners will hold a one-day grand opening land sale Saturday, Nov. 7, featuring high-elevation Blue Ridge Mountain properties up...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2021688/DSC00750_s_lot.jpg?id=OA3041878&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Blue Ridge Mountain Land Grand Opening Offers a Gateway to Lake Chatuge and the North Carolina-Georgia Mountains",
+        "description": "National Land Partners will hold a one-day grand opening land sale Saturday, Nov. 7, featuring high-elevation Blue Ridge Mountain properties up...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2021688/DSC00750_s_lot.jpg?id=OA3041878&p=facebook",
+          "caption": "Blue Ridge Mountain Land Grand Opening Offers a Gateway to Lake Chatuge and the North Carolina-Georgia Mountains",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Mountaintop views, Lake Chatuge recreation and four nearby mountain communities define this North Carolina–Georgia land bargain. Buyers may reserve a private property tour before the sale by calling 877-888-0226 or visiting LandSaleNC.com. Lake Chatuge and Four Mountain Towns Shape the LifestyleLake Chatuge spans the North Carolina–Georgia line and offers more than 130 miles of shoreline for boating, fishing, swimming and other water recreation. The lake is also home to Jackrabbit Mountain Recreation Area&nbsp;in Nantahala National Forest, where visitors can access lakeside camping, swimming, hiking, mountain biking, fishing and motorized boating. The surrounding communities of Hiawassee, Hayesville, Murphy and Young Harris give owners access to restaurants, shopping, festivals, live entertainment and everyday conveniences. The broader region also includes Nottely Lake, golf, whitewater rafting and miles of trails through the national forests of western North Carolina and north Georgia. Many people first discover this corner of the Blue Ridge Mountains as visitors. Owning land here creates the opportunity to make the lake-and-mountain lifestyle part of everyday life—whether as a primary residence, retirement retreat or weekend getaway. That visitor appeal is reflected in Western North Carolina's continued mountain tourism recovery. In August, the North Carolina Department of Commerce&nbsp;reported that visitor spending in the Smoky Mountains and Cherokee region increased 4.3% in 2025, with Cherokee County recording a 13.9% gain. The figures provide current context for continued interest in the state's far-western mountain communities.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Blue introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mountaintop views, Lake Chatuge recreation and four nearby mountain communities define this North Carolina–Georgia land bargain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buyers may reserve a private property tour before the sale by calling 877-888-0226 or visiting LandSaleNC.com."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Blue Ridge Mountain Land Grand Opening Offers a Gateway to Lake Chatuge and the North Carolina-Georgia Mountains",
+            "item": "https://cryptocasinomedia.com/press-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8311456",
+    "slug": "blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-2026",
+    "title": "Blue Ridge Mountain Land Grand Opening Offers a Gateway to Lake Chatuge and the North Carolina-Georgia Mountains",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Blue",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/blue-ridge-mountain-land-grand-opening-offers-a-gateway-to-lake-chatuge-and-the-north-carolinageorgia-mountains-302920832.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2021688/DSC00750_s_lot.jpg?id=OA3041878&p=facebook",
+    "excerpt": "National Land Partners will hold a one-day grand opening land sale Saturday, Nov. 7, featuring high-elevation Blue Ridge Mountain properties up...",
+    "lede": "Mountaintop views, Lake Chatuge recreation and four nearby mountain communities define this North Carolina–Georgia land bargain.",
+    "body": [
+      "Mountaintop views, Lake Chatuge recreation and four nearby mountain communities define this North Carolina–Georgia land bargain.",
+      "Buyers may reserve a private property tour before the sale by calling 877-888-0226 or visiting LandSaleNC.com.",
+      "Lake Chatuge and Four Mountain Towns Shape the LifestyleLake Chatuge spans the North Carolina–Georgia line and offers more than 130 miles of shoreline for boating, fishing, swimming and other water recreation. The lake is also home to Jackrabbit Mountain Recreation Area&nbsp;in Nantahala National Forest, where visitors can access lakeside camping, swimming, hiking, mountain biking, fishing and motorized boating.",
+      "The surrounding communities of Hiawassee, Hayesville, Murphy and Young Harris give owners access to restaurants, shopping, festivals, live entertainment and everyday conveniences. The broader region also includes Nottely Lake, golf, whitewater rafting and miles of trails through the national forests of western North Carolina and north Georgia.",
+      "Many people first discover this corner of the Blue Ridge Mountains as visitors. Owning land here creates the opportunity to make the lake-and-mountain lifestyle part of everyday life—whether as a primary residence, retirement retreat or weekend getaway.",
+      "That visitor appeal is reflected in Western North Carolina's continued mountain tourism recovery. In August, the North Carolina Department of Commerce&nbsp;reported that visitor spending in the Smoky Mountains and Cherokee region increased 4.3% in 2025, with Cherokee County recording a 13.9% gain. The figures provide current context for continued interest in the state's far-western mountain communities."
+    ]
+  }
+}

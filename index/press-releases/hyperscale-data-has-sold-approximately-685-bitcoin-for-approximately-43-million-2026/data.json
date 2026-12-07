@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026/data.json",
+  "title": "Hyperscale Data Has Sold Approximately 685 Bitcoin for Approximately $43 Million, Reduces Debt by Approximately $30 Million and Strengthens Liquidity to Support Michigan Data Center Buildout — CryptoCasinoMedia",
+  "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2886802&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Hyperscale Data Has Sold Approximately 685 Bitcoin for Approximately $43 Million, Reduces Debt by Approximately $30 Million and Strengthens Liquidity to Support Michigan Data Center Buildout",
+        "description": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2886802&p=facebook",
+          "caption": "Hyperscale Data Has Sold Approximately 685 Bitcoin for Approximately $43 Million, Reduces Debt by Approximately $30 Million and Strengthens Liquidity to Support Michigan Data Center Buildout",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Company to Retain Approximately 275 Bitcoin, Continue Bitcoin Mining and Use Its Strengthened Balance Sheet to Support Execution of Its Michigan Data Center Strategy The Company intends to deploy the proceeds primarily toward the continued development and expansion of its Michigan data center, while also providing additional flexibility to manage its debt, equity and overall capital structure and support other strategic corporate initiatives. Following the liquidation, Hyperscale Data currently holds approximately 275 Bitcoin. Importantly, the Company's decision to monetize a portion of its Bitcoin holdings does not represent a departure from its long-term Bitcoin accumulation strategy. Hyperscale Data expects to continue mining Bitcoin and, over time and subject to market conditions, intends to allocate capital toward increasing its Bitcoin holdings. At this stage of the Company's development, however, management believes that redeploying a portion of its Bitcoin treasury into the Michigan data center and strengthening the Company's overall capital structure represents an appropriate allocation of capital. \"Bitcoin has been an important part of Hyperscale Data's strategy and we expect it to remain an important part of our strategy going forward,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"We intend to continue mining Bitcoin and, over time, expect to use mining production and available capital to rebuild and increase our Bitcoin position.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bitcoin",
+            "sameAs": "https://en.wikipedia.org/wiki/Bitcoin"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Hyperscale introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Company to Retain Approximately 275 Bitcoin, Continue Bitcoin Mining and Use Its Strengthened Balance Sheet to Support Execution of Its Michigan Data Center Strategy"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Company intends to deploy the proceeds primarily toward the continued development and expansion of its Michigan data center, while also providing additional flexibility to manage its debt, equity and overall capital structure and support other strategic corporate initiatives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Hyperscale Data Has Sold Approximately 685 Bitcoin for Approximately $43 Million, Reduces Debt by Approximately $30 Million and Strengthens Liquidity to Support Michigan Data Center Buildout",
+            "item": "https://cryptocasinomedia.com/press-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7689064",
+    "slug": "hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-2026",
+    "title": "Hyperscale Data Has Sold Approximately 685 Bitcoin for Approximately $43 Million, Reduces Debt by Approximately $30 Million and Strengthens Liquidity to Support Michigan Data Center Buildout",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Hyperscale",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hyperscale-data-has-sold-approximately-685-bitcoin-for-approximately-43-million-reduces-debt-by-approximately-30-million-and-strengthens-liquidity-to-support-michigan-data-center-buildout-302851597.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1845972/Hyperscale-Data-Registered-Mark-Logo.jpg?id=OA2886802&p=facebook",
+    "excerpt": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company anchored by Bitcoin (\"Hyperscale Data\" or...",
+    "lede": "Company to Retain Approximately 275 Bitcoin, Continue Bitcoin Mining and Use Its Strengthened Balance Sheet to Support Execution of Its Michigan Data Center Strategy",
+    "body": [
+      "Company to Retain Approximately 275 Bitcoin, Continue Bitcoin Mining and Use Its Strengthened Balance Sheet to Support Execution of Its Michigan Data Center Strategy",
+      "The Company intends to deploy the proceeds primarily toward the continued development and expansion of its Michigan data center, while also providing additional flexibility to manage its debt, equity and overall capital structure and support other strategic corporate initiatives.",
+      "Following the liquidation, Hyperscale Data currently holds approximately 275 Bitcoin.",
+      "Importantly, the Company's decision to monetize a portion of its Bitcoin holdings does not represent a departure from its long-term Bitcoin accumulation strategy. Hyperscale Data expects to continue mining Bitcoin and, over time and subject to market conditions, intends to allocate capital toward increasing its Bitcoin holdings.",
+      "At this stage of the Company's development, however, management believes that redeploying a portion of its Bitcoin treasury into the Michigan data center and strengthening the Company's overall capital structure represents an appropriate allocation of capital.",
+      "\"Bitcoin has been an important part of Hyperscale Data's strategy and we expect it to remain an important part of our strategy going forward,\" stated Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"We intend to continue mining Bitcoin and, over time, expect to use mining production and available capital to rebuild and increase our Bitcoin position."
+    ]
+  }
+}

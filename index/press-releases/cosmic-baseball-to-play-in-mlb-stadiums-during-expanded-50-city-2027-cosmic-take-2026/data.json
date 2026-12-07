@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026/data.json",
+  "title": "Cosmic Baseball to Play in MLB Stadiums During Expanded 50-City 2027 Cosmic Takeover Tour — CryptoCasinoMedia",
+  "description": "Cosmic Baseball, an immersive, blacklight entertainment baseball experience, announces that for the first time ever that it will be experienced...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2022927/A-Full-Field-Fireworks.jpg?id=OA3070679&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Cosmic Baseball to Play in MLB Stadiums During Expanded 50-City 2027 Cosmic Takeover Tour",
+        "description": "Cosmic Baseball, an immersive, blacklight entertainment baseball experience, announces that for the first time ever that it will be experienced...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2022927/A-Full-Field-Fireworks.jpg?id=OA3070679&p=facebook",
+          "caption": "Cosmic Baseball to Play in MLB Stadiums During Expanded 50-City 2027 Cosmic Takeover Tour",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Notably, 5 of the 50 stops will see Cosmic Baseball played in Major League Baseball (MLB) stadiums for the first time in its history with loanDepot Park (Miami), Globe Life Field (Arlington), Citizens Bank Park (Philadelphia), Tropicana Field (Tampa Bay), and Petco Park (San Diego)&nbsp;all joining the action. The expanded tour also includes 45 Minor League Baseball (MiLB) stadiums, up from 30 in 2026. Riding the wave of momentum seen in the massive 2026 tour that featured 74 sold out games and reaching over 750K fans, Cosmic Baseball is set to raise the bar again in 2027. Fans can look forward to experiencing a new level of enhanced production elements and in-game features, all of which will be on display for returning and new audiences across the country. \"Having seen the level of demand for tickets following the announcement of the Cosmic Takeover Tour, we had no choice but to explore adding stops so that more fans could enjoy the unique experience of watching a Cosmic Baseball game,\" said Chris Martin, Owner and Founder of Cosmic Baseball. \"Entering MLB stadiums reflects the belief in Cosmic Baseball and adds a level of credibility to the momentum our players, staff and community have built and continue to maintain.\" *All 2027 Minor League tour stops can be viewed by visiting https://chilipeppersbaseball.com Fans must join the ticket lottery&nbsp;for the chance to experience Cosmic Baseball in-person. Fans can also stay up to date on news regarding Cosmic Baseball by visiting https://chilipeppersbaseball.com,&nbsp;and following the Cosmic Chili Peppers (@gochilipeppers) and Glow Mojis (@goglowmojis) on Instagram and TikTok. To support the 2027 tour expansion, Cosmic Baseball will also be adding two new teams that will compete alongside the Cosmic Chili Peppers and the Glow Mojis.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Cosmic introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Notably, 5 of the 50 stops will see Cosmic Baseball played in Major League Baseball (MLB) stadiums for the first time in its history with loanDepot Park (Miami), Globe Life Field (Arlington), Citizens Bank Park (Philadelphia), Tropicana Field (Tampa Bay), and Petco Park (San Diego)&nbsp;all joining the action. The expanded tour also includes 45 Minor League Baseball (MiLB) stadiums, up from 30 in 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Riding the wave of momentum seen in the massive 2026 tour that featured 74 sold out games and reaching over 750K fans, Cosmic Baseball is set to raise the bar again in 2027. Fans can look forward to experiencing a new level of enhanced production elements and in-game features, all of which will be on display for returning and new audiences across the country."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cosmic Baseball to Play in MLB Stadiums During Expanded 50-City 2027 Cosmic Takeover Tour",
+            "item": "https://cryptocasinomedia.com/press-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4580881",
+    "slug": "cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-take-2026",
+    "title": "Cosmic Baseball to Play in MLB Stadiums During Expanded 50-City 2027 Cosmic Takeover Tour",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Cosmic",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cosmic-baseball-to-play-in-mlb-stadiums-during-expanded-50-city-2027-cosmic-takeover-tour-302937011.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2022927/A-Full-Field-Fireworks.jpg?id=OA3070679&p=facebook",
+    "excerpt": "Cosmic Baseball, an immersive, blacklight entertainment baseball experience, announces that for the first time ever that it will be experienced...",
+    "lede": "Notably, 5 of the 50 stops will see Cosmic Baseball played in Major League Baseball (MLB) stadiums for the first time in its history with loanDepot Park (Miami), Globe Life Field (Arlington), Citizens Bank Park (Philadelphia), Tropicana Field (Tampa Bay), and Petco Park (San Diego)&nbsp;all joining the action. The expanded tour also includes 45 Minor League Baseball (MiLB) stadiums, up from 30 in 2026.",
+    "body": [
+      "Notably, 5 of the 50 stops will see Cosmic Baseball played in Major League Baseball (MLB) stadiums for the first time in its history with loanDepot Park (Miami), Globe Life Field (Arlington), Citizens Bank Park (Philadelphia), Tropicana Field (Tampa Bay), and Petco Park (San Diego)&nbsp;all joining the action. The expanded tour also includes 45 Minor League Baseball (MiLB) stadiums, up from 30 in 2026.",
+      "Riding the wave of momentum seen in the massive 2026 tour that featured 74 sold out games and reaching over 750K fans, Cosmic Baseball is set to raise the bar again in 2027. Fans can look forward to experiencing a new level of enhanced production elements and in-game features, all of which will be on display for returning and new audiences across the country.",
+      "\"Having seen the level of demand for tickets following the announcement of the Cosmic Takeover Tour, we had no choice but to explore adding stops so that more fans could enjoy the unique experience of watching a Cosmic Baseball game,\" said Chris Martin, Owner and Founder of Cosmic Baseball. \"Entering MLB stadiums reflects the belief in Cosmic Baseball and adds a level of credibility to the momentum our players, staff and community have built and continue to maintain.\"",
+      "*All 2027 Minor League tour stops can be viewed by visiting https://chilipeppersbaseball.com",
+      "Fans must join the ticket lottery&nbsp;for the chance to experience Cosmic Baseball in-person. Fans can also stay up to date on news regarding Cosmic Baseball by visiting https://chilipeppersbaseball.com,&nbsp;and following the Cosmic Chili Peppers (@gochilipeppers) and Glow Mojis (@goglowmojis) on Instagram and TikTok.",
+      "To support the 2027 tour expansion, Cosmic Baseball will also be adding two new teams that will compete alongside the Cosmic Chili Peppers and the Glow Mojis."
+    ]
+  }
+}

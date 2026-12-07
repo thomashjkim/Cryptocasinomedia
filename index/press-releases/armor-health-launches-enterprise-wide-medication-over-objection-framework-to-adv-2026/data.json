@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026/data.json",
+  "title": "Armor Health Launches Enterprise-Wide Medication Over Objection Framework to Advance Behavioral Health Care in Correctional Settings — CryptoCasinoMedia",
+  "description": "Armor Health (Armorhealthcare.com), a leading provider of integrated correctional healthcare, today announced the development of an...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1708652/Armor-Health-RGB-Logo-Logo.jpg?id=OA3084972&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Armor Health Launches Enterprise-Wide Medication Over Objection Framework to Advance Behavioral Health Care in Correctional Settings",
+        "description": "Armor Health (Armorhealthcare.com), a leading provider of integrated correctional healthcare, today announced the development of an...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1708652/Armor-Health-RGB-Logo-Logo.jpg?id=OA3084972&p=facebook",
+          "caption": "Armor Health Launches Enterprise-Wide Medication Over Objection Framework to Advance Behavioral Health Care in Correctional Settings",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Innovative program designed to improve clinical stabilization, restore functioning, and support successful community reintegration while adapting to state-specific legal requirements The initiative, first advanced under the leadership of Armor Health's Chief Behavioral Health Officer Dr. Syretta James, represents a significant innovation in correctional behavioral health practice by creating a standardized clinical and operational framework that can be adapted to meet the legal and regulatory requirements of individual states and jurisdictions. \"Correctional facilities across the country are experiencing increasing challenges related to untreated serious mental illness, prolonged psychiatric decompensation, and lengthy wait times for state hospital admission and restoration services,\" said Dr. James. \"Our goal is to ensure that patients who meet established clinical and legal criteria for treatment receive timely, evidence-based care that improves functioning, reduces suffering, and supports public safety.\" Many correctional systems continue to experience extended delays in competency restoration, involuntary treatment proceedings, and transfers to state psychiatric facilities. These delays can result in the prolonged deterioration of individuals with severe psychiatric disorders, including schizophrenia, schizoaffective disorder, bipolar disorder, and other serious mental illnesses. Armor's Medication Over Objection Framework establishes a structured process for: A distinguishing feature of Armor's enterprise-wide model is its scalability and adaptability. The framework was intentionally designed to accommodate the wide variation in state statutes, court requirements, administrative rules, and correctional policies governing involuntary psychiatric treatment.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Armor Health introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Innovative program designed to improve clinical stabilization, restore functioning, and support successful community reintegration while adapting to state-specific legal requirements"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The initiative, first advanced under the leadership of Armor Health's Chief Behavioral Health Officer Dr. Syretta James, represents a significant innovation in correctional behavioral health practice by creating a standardized clinical and operational framework that can be adapted to meet the legal and regulatory requirements of individual states and jurisdictions."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Armor Health Launches Enterprise-Wide Medication Over Objection Framework to Advance Behavioral Health Care in Correctional Settings",
+            "item": "https://cryptocasinomedia.com/press-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4297033",
+    "slug": "armor-health-launches-enterprise-wide-medication-over-objection-framework-to-adv-2026",
+    "title": "Armor Health Launches Enterprise-Wide Medication Over Objection Framework to Advance Behavioral Health Care in Correctional Settings",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Armor Health",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/armor-health-launches-enterprise-wide-medication-over-objection-framework-to-advance-behavioral-health-care-in-correctional-settings-302942331.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1708652/Armor-Health-RGB-Logo-Logo.jpg?id=OA3084972&p=facebook",
+    "excerpt": "Armor Health (Armorhealthcare.com), a leading provider of integrated correctional healthcare, today announced the development of an...",
+    "lede": "Innovative program designed to improve clinical stabilization, restore functioning, and support successful community reintegration while adapting to state-specific legal requirements",
+    "body": [
+      "Innovative program designed to improve clinical stabilization, restore functioning, and support successful community reintegration while adapting to state-specific legal requirements",
+      "The initiative, first advanced under the leadership of Armor Health's Chief Behavioral Health Officer Dr. Syretta James, represents a significant innovation in correctional behavioral health practice by creating a standardized clinical and operational framework that can be adapted to meet the legal and regulatory requirements of individual states and jurisdictions.",
+      "\"Correctional facilities across the country are experiencing increasing challenges related to untreated serious mental illness, prolonged psychiatric decompensation, and lengthy wait times for state hospital admission and restoration services,\" said Dr. James. \"Our goal is to ensure that patients who meet established clinical and legal criteria for treatment receive timely, evidence-based care that improves functioning, reduces suffering, and supports public safety.\"",
+      "Many correctional systems continue to experience extended delays in competency restoration, involuntary treatment proceedings, and transfers to state psychiatric facilities. These delays can result in the prolonged deterioration of individuals with severe psychiatric disorders, including schizophrenia, schizoaffective disorder, bipolar disorder, and other serious mental illnesses.",
+      "Armor's Medication Over Objection Framework establishes a structured process for:",
+      "A distinguishing feature of Armor's enterprise-wide model is its scalability and adaptability. The framework was intentionally designed to accommodate the wide variation in state statutes, court requirements, administrative rules, and correctional policies governing involuntary psychiatric treatment."
+    ]
+  }
+}

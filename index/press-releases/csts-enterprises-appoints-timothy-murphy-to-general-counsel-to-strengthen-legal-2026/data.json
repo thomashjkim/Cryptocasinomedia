@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026/data.json",
+  "title": "CSTS Enterprises Appoints Timothy Murphy to General Counsel to Strengthen Legal and Corporate Governance — CryptoCasinoMedia",
+  "description": "CSTS Enterprises ('CSTS'), a New York-based sports, entertainment, integrated media and travel technology group, today announced the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2013922/20261014215713EDT_image_1.jpg?id=OA3020574&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CSTS Enterprises Appoints Timothy Murphy to General Counsel to Strengthen Legal and Corporate Governance",
+        "description": "CSTS Enterprises ('CSTS'), a New York-based sports, entertainment, integrated media and travel technology group, today announced the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2013922/20261014215713EDT_image_1.jpg?id=OA3020574&p=facebook",
+          "caption": "CSTS Enterprises Appoints Timothy Murphy to General Counsel to Strengthen Legal and Corporate Governance",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "Timothy is an experienced entrepreneur, business executive and international lawyer with more than two decades of experience advising high-growth companies across a broad range of industries. He practices in the areas of business law and intellectual property and has a broad range of experience dealing with commercial transactions and technology law matters, as well as resolution of business disputes. He acts for clients in all manners of transactions, including mergers and acquisitions, start-ups, financing, corporate governance and contract negotiations. Timothy currently serves as a director and advisor to several technology companies and is the Founding Partner of Coal Harbour Law, a leading business law firm based in Vancouver, Canada. He began his career with a national law firm in Calgary, Alberta, practiced internationally with a United Kingdom \"magic circle\" law firm, and served as in-house legal counsel with a multinational software company based in Paris, France. &nbsp;Timothy also has a masters degree (LL.M) from McGill University in International Law. Abel Zhao, Group CEO and Executive Director of CSTS Enterprises said, \"Timothy brings a combination of international legal expertise, entrepreneurial experience, and strategic business insight. His proven ability to navigate complex legal, regulatory, and compliance matters makes him a trusted adviser as CSTS expands its global footprint and enters its next chapter of being the leading experience company.\" Timothy Murphy, General Counsel of CSTS Enterprises added, \"I'm excited to join Abel and the CSTS team to support the company's strategic plans across media, entertainment, sports and travel. Having worked both as an entrepreneur and as legal counsel, I appreciate the importance of combining sound judgment with commercial momentum. My focus will be on helping CSTS build lasting partnerships, pursue new opportunities and establish strong foundations for international growth.\" CSTS Enterprises is an integrated media, entertainment, sports, and travel technology group. Headquartered in New York City, the company develops and partners with intellectual properties and brands to deliver compelling experiences that connect with audiences across the world. In addition to its own initiatives, including Generation C and PremierX, it collaborates with international IPs including FIFA World Cup, UEFA European Championship, and Formula 1. CSTS integrates experiential marketing, travel, data, and technology to deliver seamless end-to-end audience experiences. The company engages consumers across physical events and digital channels, executing at scale worldwide, turning complex activations into co-ordinated, measurable outcomes.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CSTS introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Timothy is an experienced entrepreneur, business executive and international lawyer with more than two decades of experience advising high-growth companies across a broad range of industries. He practices in the areas of business law and intellectual property and has a broad range of experience dealing with commercial transactions and technology law matters, as well as resolution of business disputes. He acts for clients in all manners of transactions, including mergers and acquisitions, start-ups, financing, corporate governance and contract negotiations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Timothy currently serves as a director and advisor to several technology companies and is the Founding Partner of Coal Harbour Law, a leading business law firm based in Vancouver, Canada. He began his career with a national law firm in Calgary, Alberta, practiced internationally with a United Kingdom \"magic circle\" law firm, and served as in-house legal counsel with a multinational software company based in Paris, France. &nbsp;Timothy also has a masters degree (LL.M) from McGill University in International Law."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CSTS Enterprises Appoints Timothy Murphy to General Counsel to Strengthen Legal and Corporate Governance",
+            "item": "https://cryptocasinomedia.com/press-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9415896",
+    "slug": "csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-2026",
+    "title": "CSTS Enterprises Appoints Timothy Murphy to General Counsel to Strengthen Legal and Corporate Governance",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "CSTS",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/csts-enterprises-appoints-timothy-murphy-to-general-counsel-to-strengthen-legal-and-corporate-governance-302909647.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2013922/20261014215713EDT_image_1.jpg?id=OA3020574&p=facebook",
+    "excerpt": "CSTS Enterprises ('CSTS'), a New York-based sports, entertainment, integrated media and travel technology group, today announced the...",
+    "lede": "Timothy is an experienced entrepreneur, business executive and international lawyer with more than two decades of experience advising high-growth companies across a broad range of industries. He practices in the areas of business law and intellectual property and has a broad range of experience dealing with commercial transactions and technology law matters, as well as resolution of business disputes. He acts for clients in all manners of transactions, including mergers and acquisitions, start-ups, financing, corporate governance and contract negotiations.",
+    "body": [
+      "Timothy is an experienced entrepreneur, business executive and international lawyer with more than two decades of experience advising high-growth companies across a broad range of industries. He practices in the areas of business law and intellectual property and has a broad range of experience dealing with commercial transactions and technology law matters, as well as resolution of business disputes. He acts for clients in all manners of transactions, including mergers and acquisitions, start-ups, financing, corporate governance and contract negotiations.",
+      "Timothy currently serves as a director and advisor to several technology companies and is the Founding Partner of Coal Harbour Law, a leading business law firm based in Vancouver, Canada. He began his career with a national law firm in Calgary, Alberta, practiced internationally with a United Kingdom \"magic circle\" law firm, and served as in-house legal counsel with a multinational software company based in Paris, France. &nbsp;Timothy also has a masters degree (LL.M) from McGill University in International Law.",
+      "Abel Zhao, Group CEO and Executive Director of CSTS Enterprises said, \"Timothy brings a combination of international legal expertise, entrepreneurial experience, and strategic business insight. His proven ability to navigate complex legal, regulatory, and compliance matters makes him a trusted adviser as CSTS expands its global footprint and enters its next chapter of being the leading experience company.\"",
+      "Timothy Murphy, General Counsel of CSTS Enterprises added, \"I'm excited to join Abel and the CSTS team to support the company's strategic plans across media, entertainment, sports and travel. Having worked both as an entrepreneur and as legal counsel, I appreciate the importance of combining sound judgment with commercial momentum. My focus will be on helping CSTS build lasting partnerships, pursue new opportunities and establish strong foundations for international growth.\"",
+      "CSTS Enterprises is an integrated media, entertainment, sports, and travel technology group. Headquartered in New York City, the company develops and partners with intellectual properties and brands to deliver compelling experiences that connect with audiences across the world. In addition to its own initiatives, including Generation C and PremierX, it collaborates with international IPs including FIFA World Cup, UEFA European Championship, and Formula 1.",
+      "CSTS integrates experiential marketing, travel, data, and technology to deliver seamless end-to-end audience experiences. The company engages consumers across physical events and digital channels, executing at scale worldwide, turning complex activations into co-ordinated, measurable outcomes."
+    ]
+  }
+}

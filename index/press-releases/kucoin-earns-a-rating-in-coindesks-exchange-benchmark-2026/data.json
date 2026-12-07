@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026/data.json",
+  "title": "KuCoin Earns A Rating in CoinDesk's Exchange Benchmark — CryptoCasinoMedia",
+  "description": "KuCoin earned an A rating and an overall score of 76 in the latest CoinDesk Exchange Benchmark, placing 12th among the centralized spot...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2042150/20261124045246EST_image_1.jpg?id=OA3098313&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "KuCoin Earns A Rating in CoinDesk's Exchange Benchmark",
+        "description": "KuCoin earned an A rating and an overall score of 76 in the latest CoinDesk Exchange Benchmark, placing 12th among the centralized spot...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2042150/20261124045246EST_image_1.jpg?id=OA3098313&p=facebook",
+          "caption": "KuCoin Earns A Rating in CoinDesk's Exchange Benchmark",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Launched in 2019, the CoinDesk Exchange Benchmark combines quantitative data and qualitative research to assess how exchanges operate and manage risk. Its spot rankings cover eight areas, including customer verification and transaction risk, legal and regulatory practices, security, data provision, team and exchange operations, negative events, market quality, and transparency. CoinDesk Indices also uses the rating as one of its criteria when selecting exchange data sources for certain digital asset reference rates. In 2026, KuCoin's Wallet Management Services achieved Level 3 Full System Certification under the CryptoCurrency Security Standard (CCSS) v8.1, advancing from Level 2. The certification builds on KuCoin's existing SOC 2 Type II assessment and ISO certifications covering information security management (ISO/IEC 27001:2022), business continuity (ISO 22301:2019), and AI management (ISO/IEC 42001:2023). With regulatory practices, customer verification, and security all contributing to the overall assessment, the move to an A rating provides an external indication of KuCoin's progress in strengthening compliance and security. The higher rating reflects KuCoin's performance across a framework that evaluates these areas alongside market quality and transparency. Founded in 2017, KuCoin is a leading global crypto platform built on trust and security, serving over 45 million users across 200+ countries and regions. Known for its reliability and user-first approach, the platform builds trust into every layer of the user experience, combining advanced technology, deep liquidity, and strong security safeguards to deliver a seamless trading experience. KuCoin provides access to 1,000+ digital assets through a broad product suite and remains committed to building a secure, transparent, compliant, and user-centric ecosystem for the future of finance, backed by SOC 2 Type II, ISO/IEC 27001:2022, ISO/IEC 27701:2019, ISO 22301:2019 and ISO/IEC 42001:2023 certifications. In recent years, KuCoin has continued to strengthen its global compliance foundation, marked by key milestones including AUSTRAC registration in Australia, a MiCA license in Europe, and regulatory progress in other markets. KuCoin, a leading global crypto platform built on trust, today announced the return of PROOF, its flagship trading competition series, with 'Tis The... As digital assets converge with traditional finance and AI, talent needs are changing. Employers increasingly value professional depth and...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has KuCoin introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Launched in 2019, the CoinDesk Exchange Benchmark combines quantitative data and qualitative research to assess how exchanges operate and manage risk. Its spot rankings cover eight areas, including customer verification and transaction risk, legal and regulatory practices, security, data provision, team and exchange operations, negative events, market quality, and transparency. CoinDesk Indices also uses the rating as one of its criteria when selecting exchange data sources for certain digital asset reference rates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In 2026, KuCoin's Wallet Management Services achieved Level 3 Full System Certification under the CryptoCurrency Security Standard (CCSS) v8.1, advancing from Level 2. The certification builds on KuCoin's existing SOC 2 Type II assessment and ISO certifications covering information security management (ISO/IEC 27001:2022), business continuity (ISO 22301:2019), and AI management (ISO/IEC 42001:2023)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "KuCoin Earns A Rating in CoinDesk's Exchange Benchmark",
+            "item": "https://cryptocasinomedia.com/press-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4354370",
+    "slug": "kucoin-earns-a-rating-in-coindesks-exchange-benchmark-2026",
+    "title": "KuCoin Earns A Rating in CoinDesk's Exchange Benchmark",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "KuCoin",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/kucoin-earns-a-rating-in-coindesks-exchange-benchmark-302949341.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2042150/20261124045246EST_image_1.jpg?id=OA3098313&p=facebook",
+    "excerpt": "KuCoin earned an A rating and an overall score of 76 in the latest CoinDesk Exchange Benchmark, placing 12th among the centralized spot...",
+    "lede": "Launched in 2019, the CoinDesk Exchange Benchmark combines quantitative data and qualitative research to assess how exchanges operate and manage risk. Its spot rankings cover eight areas, including customer verification and transaction risk, legal and regulatory practices, security, data provision, team and exchange operations, negative events, market quality, and transparency. CoinDesk Indices also uses the rating as one of its criteria when selecting exchange data sources for certain digital asset reference rates.",
+    "body": [
+      "Launched in 2019, the CoinDesk Exchange Benchmark combines quantitative data and qualitative research to assess how exchanges operate and manage risk. Its spot rankings cover eight areas, including customer verification and transaction risk, legal and regulatory practices, security, data provision, team and exchange operations, negative events, market quality, and transparency. CoinDesk Indices also uses the rating as one of its criteria when selecting exchange data sources for certain digital asset reference rates.",
+      "In 2026, KuCoin's Wallet Management Services achieved Level 3 Full System Certification under the CryptoCurrency Security Standard (CCSS) v8.1, advancing from Level 2. The certification builds on KuCoin's existing SOC 2 Type II assessment and ISO certifications covering information security management (ISO/IEC 27001:2022), business continuity (ISO 22301:2019), and AI management (ISO/IEC 42001:2023).",
+      "With regulatory practices, customer verification, and security all contributing to the overall assessment, the move to an A rating provides an external indication of KuCoin's progress in strengthening compliance and security. The higher rating reflects KuCoin's performance across a framework that evaluates these areas alongside market quality and transparency.",
+      "Founded in 2017, KuCoin is a leading global crypto platform built on trust and security, serving over 45 million users across 200+ countries and regions. Known for its reliability and user-first approach, the platform builds trust into every layer of the user experience, combining advanced technology, deep liquidity, and strong security safeguards to deliver a seamless trading experience. KuCoin provides access to 1,000+ digital assets through a broad product suite and remains committed to building a secure, transparent, compliant, and user-centric ecosystem for the future of finance, backed by SOC 2 Type II, ISO/IEC 27001:2022, ISO/IEC 27701:2019, ISO 22301:2019 and ISO/IEC 42001:2023 certifications. In recent years, KuCoin has continued to strengthen its global compliance foundation, marked by key milestones including AUSTRAC registration in Australia, a MiCA license in Europe, and regulatory progress in other markets.",
+      "KuCoin, a leading global crypto platform built on trust, today announced the return of PROOF, its flagship trading competition series, with 'Tis The...",
+      "As digital assets converge with traditional finance and AI, talent needs are changing. Employers increasingly value professional depth and..."
+    ]
+  }
+}

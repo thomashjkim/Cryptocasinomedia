@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-2026/data.json",
+  "title": "PONGBOT NAMED AS CES INNOVATION AWARDS® 2027 HONOREE — CryptoCasinoMedia",
+  "description": "Pongbot, an AI driven sports company, today announced that Aura, a light-weight coaching robot powered by a dedicated AI chip for tennis,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2034423/20261113073207EST_image_1.jpg?id=OA3077042&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "PONGBOT NAMED AS CES INNOVATION AWARDS® 2027 HONOREE",
+        "description": "Pongbot, an AI driven sports company, today announced that Aura, a light-weight coaching robot powered by a dedicated AI chip for tennis,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2034423/20261113073207EST_image_1.jpg?id=OA3077042&p=facebook",
+          "caption": "PONGBOT NAMED AS CES INNOVATION AWARDS® 2027 HONOREE",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The world-renowned CES Innovation Awards program, owned and produced by the&nbsp;Consumer Technology Association (CTA)®, is an annual competition honoring&nbsp;outstanding design and engineering in 37 tech product categories. Those with the highest score in each category receive the \"Best of Innovation\" distinction. An elite panel of industry expert judges, including members of the media, designers, engineers and more, reviewed submissions. An ultra-light multi-sport robot, Aura delivers voice-guided cues, builds customizable match-like drills, and generates individualized performance reports on technique, consistency, movement, and progress. Combining robotics, computer vision, machine learning, Aura makes data-driven coaching accessible - and is able to track every serve, spin and rally, turning each session into measurable feedback that accelerates skill development and performance. A three-sport machine, Aura's internal design accommodates three different ball types while maintaining stable performance. Pongbot reworked the hardware architecture so a single mechanical launch-wheel system can automatically adjust its spacing and acceleration parameters for each ball type. The result is a lightweight 8.9 kg machine that one person can carry, load into a car, and take straight to the court—without sacrificing its multi-sport capabilities. \"We're&nbsp;honored&nbsp;to receive this award and thank CTA and the judges for recognizing Aura's unique ability to combine adaptive ball-delivery hardware with AI-powered visual analysis and coaching into one machine able to accommodate different sports. This recognition celebrates our team's hard work and our commitment to building technology that makes a meaningful difference for our customers,\" said Haibo&nbsp;Zhang, CEO of&nbsp;Pongbot. The CES Innovation Awards class of 2027 honorees, including product descriptions and&nbsp;photos, can be found at CES.tech/innovation. More will be revealed on Jan. 4. During&nbsp;the show, attendees can explore select winning products in person at the CES Innovation Awards Showcase at the Venetian, booth #50243. Connect with the innovators behind them at CES 2027, Jan. 6-9 in Las Vegas – next starts here. Founded in 2019, Pongbot is an AI-driven sports technology company that develops intelligent training systems for tennis, pickleball and padel, with more sports to come. Our mission is to provide athletes with an intelligent training partner and world-class coach. Pongbot holds 60+ patents, is backed by Qualcomm and endorsed by Olympic champion Zhang Jike. &nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has PONGBOT introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The world-renowned CES Innovation Awards program, owned and produced by the&nbsp;Consumer Technology Association (CTA)®, is an annual competition honoring&nbsp;outstanding design and engineering in 37 tech product categories. Those with the highest score in each category receive the \"Best of Innovation\" distinction. An elite panel of industry expert judges, including members of the media, designers, engineers and more, reviewed submissions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An ultra-light multi-sport robot, Aura delivers voice-guided cues, builds customizable match-like drills, and generates individualized performance reports on technique, consistency, movement, and progress. Combining robotics, computer vision, machine learning, Aura makes data-driven coaching accessible - and is able to track every serve, spin and rally, turning each session into measurable feedback that accelerates skill development and performance."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "PONGBOT NAMED AS CES INNOVATION AWARDS® 2027 HONOREE",
+            "item": "https://cryptocasinomedia.com/press-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3242672",
+    "slug": "pongbot-named-as-ces-innovation-awards-2027-honoree-2026",
+    "title": "PONGBOT NAMED AS CES INNOVATION AWARDS® 2027 HONOREE",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "PONGBOT",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/pongbot-named-as-ces-innovation-awards-2027-honoree-302938953.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2034423/20261113073207EST_image_1.jpg?id=OA3077042&p=facebook",
+    "excerpt": "Pongbot, an AI driven sports company, today announced that Aura, a light-weight coaching robot powered by a dedicated AI chip for tennis,...",
+    "lede": "The world-renowned CES Innovation Awards program, owned and produced by the&nbsp;Consumer Technology Association (CTA)®, is an annual competition honoring&nbsp;outstanding design and engineering in 37 tech product categories. Those with the highest score in each category receive the \"Best of Innovation\" distinction. An elite panel of industry expert judges, including members of the media, designers, engineers and more, reviewed submissions.",
+    "body": [
+      "The world-renowned CES Innovation Awards program, owned and produced by the&nbsp;Consumer Technology Association (CTA)®, is an annual competition honoring&nbsp;outstanding design and engineering in 37 tech product categories. Those with the highest score in each category receive the \"Best of Innovation\" distinction. An elite panel of industry expert judges, including members of the media, designers, engineers and more, reviewed submissions.",
+      "An ultra-light multi-sport robot, Aura delivers voice-guided cues, builds customizable match-like drills, and generates individualized performance reports on technique, consistency, movement, and progress. Combining robotics, computer vision, machine learning, Aura makes data-driven coaching accessible - and is able to track every serve, spin and rally, turning each session into measurable feedback that accelerates skill development and performance.",
+      "A three-sport machine, Aura's internal design accommodates three different ball types while maintaining stable performance. Pongbot reworked the hardware architecture so a single mechanical launch-wheel system can automatically adjust its spacing and acceleration parameters for each ball type. The result is a lightweight 8.9 kg machine that one person can carry, load into a car, and take straight to the court—without sacrificing its multi-sport capabilities.",
+      "\"We're&nbsp;honored&nbsp;to receive this award and thank CTA and the judges for recognizing Aura's unique ability to combine adaptive ball-delivery hardware with AI-powered visual analysis and coaching into one machine able to accommodate different sports. This recognition celebrates our team's hard work and our commitment to building technology that makes a meaningful difference for our customers,\" said Haibo&nbsp;Zhang, CEO of&nbsp;Pongbot.",
+      "The CES Innovation Awards class of 2027 honorees, including product descriptions and&nbsp;photos, can be found at CES.tech/innovation. More will be revealed on Jan. 4. During&nbsp;the show, attendees can explore select winning products in person at the CES Innovation Awards Showcase at the Venetian, booth #50243. Connect with the innovators behind them at CES 2027, Jan. 6-9 in Las Vegas – next starts here.",
+      "Founded in 2019, Pongbot is an AI-driven sports technology company that develops intelligent training systems for tennis, pickleball and padel, with more sports to come. Our mission is to provide athletes with an intelligent training partner and world-class coach. Pongbot holds 60+ patents, is backed by Qualcomm and endorsed by Olympic champion Zhang Jike. &nbsp;"
+    ]
+  }
+}

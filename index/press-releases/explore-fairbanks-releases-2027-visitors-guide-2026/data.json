@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/data.json",
+  "title": "Explore Fairbanks Releases 2027 Visitors Guide — CryptoCasinoMedia",
+  "description": "The 2027 Official Fairbanks Visitors Guide is now available for free from Explore Fairbanks. This 72-page, full-color publication is an...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2032291/Cover-of-the-2027-Official-Fairbanks-Visitors-Guide.jpg?id=OA3070969&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Explore Fairbanks Releases 2027 Visitors Guide",
+        "description": "The 2027 Official Fairbanks Visitors Guide is now available for free from Explore Fairbanks. This 72-page, full-color publication is an...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2032291/Cover-of-the-2027-Official-Fairbanks-Visitors-Guide.jpg?id=OA3070969&p=facebook",
+          "caption": "Explore Fairbanks Releases 2027 Visitors Guide",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Fairbanks' three seasons – Midnight Sun, Aurora and Winter – are featured in the guide which encourages year-round visitation and exploration. The annual publication spotlights local attractions, unique experiences and pathways to adventure in Denali National Park and Preserve, the Arctic and Interior Alaska. Additionally, it highlights Fairbanks' vibrant downtown, local outdoor hotspots and flourishing arts and culinary scene. The guide showcases activities available throughout the year including fishing, wildlife viewing, birdwatching, hiking, visiting museums and activities on the Chena River. Other pursuits take place during the winter months, including dog mushing, mingling with reindeer, ice sculpting, snowmobiling and skiing. It also features exhibitions, attractions and performances focused on inspirational Alaska Native peoples, spirited pioneers and nature-inspired artists. Arts, entertainment and events are featured prominently including blockbuster events such as the World Eskimo-Indian Olympics, Golden Days, the Midnight Sun Festival and the World Ice Art Championships. The guide also provides comprehensive listings for lodging, dining, shopping, services and attractions, making it a one-stop resource for visitors. To receive a free copy of the 2027 Fairbanks Visitors Guide and the accompanying 2026-27 Fairbanks Winter Guide, call Explore Fairbanks at 1-800-327-5774 or (907) 456-5774. Both guides can be ordered or viewed at www.explorefairbanks.com/guide. About Explore FairbanksExplore Fairbanks is a non-profit marketing and management organization whose mission is to be an economic driver in the Fairbanks region by marketing to potential visitors, optimizing the visitor experience, and advocating for a thriving year-round visitor industry. Explore Fairbanks markets Fairbanks as a year-round destination by promoting local events, attractions and activities to independent travelers, group tour operators, travel agents, meeting planners and the media as well as by developing public policy and infrastructure to achieve marketing objectives. Find out more at&nbsp;explorefairbanks.com. Explore Fairbanks is pleased to announce the release of the complimentary 2026-27 Fairbanks Winter Guide. This 32-page, full-color booklet is an...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Explore introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fairbanks' three seasons – Midnight Sun, Aurora and Winter – are featured in the guide which encourages year-round visitation and exploration. The annual publication spotlights local attractions, unique experiences and pathways to adventure in Denali National Park and Preserve, the Arctic and Interior Alaska. Additionally, it highlights Fairbanks' vibrant downtown, local outdoor hotspots and flourishing arts and culinary scene."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The guide showcases activities available throughout the year including fishing, wildlife viewing, birdwatching, hiking, visiting museums and activities on the Chena River. Other pursuits take place during the winter months, including dog mushing, mingling with reindeer, ice sculpting, snowmobiling and skiing. It also features exhibitions, attractions and performances focused on inspirational Alaska Native peoples, spirited pioneers and nature-inspired artists."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Explore Fairbanks Releases 2027 Visitors Guide",
+            "item": "https://cryptocasinomedia.com/press-releases/explore-fairbanks-releases-2027-visitors-guide-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7930391",
+    "slug": "explore-fairbanks-releases-2027-visitors-guide-2026",
+    "title": "Explore Fairbanks Releases 2027 Visitors Guide",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Explore",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/explore-fairbanks-releases-2027-visitors-guide-302938268.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2032291/Cover-of-the-2027-Official-Fairbanks-Visitors-Guide.jpg?id=OA3070969&p=facebook",
+    "excerpt": "The 2027 Official Fairbanks Visitors Guide is now available for free from Explore Fairbanks. This 72-page, full-color publication is an...",
+    "lede": "Fairbanks' three seasons – Midnight Sun, Aurora and Winter – are featured in the guide which encourages year-round visitation and exploration. The annual publication spotlights local attractions, unique experiences and pathways to adventure in Denali National Park and Preserve, the Arctic and Interior Alaska. Additionally, it highlights Fairbanks' vibrant downtown, local outdoor hotspots and flourishing arts and culinary scene.",
+    "body": [
+      "Fairbanks' three seasons – Midnight Sun, Aurora and Winter – are featured in the guide which encourages year-round visitation and exploration. The annual publication spotlights local attractions, unique experiences and pathways to adventure in Denali National Park and Preserve, the Arctic and Interior Alaska. Additionally, it highlights Fairbanks' vibrant downtown, local outdoor hotspots and flourishing arts and culinary scene.",
+      "The guide showcases activities available throughout the year including fishing, wildlife viewing, birdwatching, hiking, visiting museums and activities on the Chena River. Other pursuits take place during the winter months, including dog mushing, mingling with reindeer, ice sculpting, snowmobiling and skiing. It also features exhibitions, attractions and performances focused on inspirational Alaska Native peoples, spirited pioneers and nature-inspired artists.",
+      "Arts, entertainment and events are featured prominently including blockbuster events such as the World Eskimo-Indian Olympics, Golden Days, the Midnight Sun Festival and the World Ice Art Championships. The guide also provides comprehensive listings for lodging, dining, shopping, services and attractions, making it a one-stop resource for visitors.",
+      "To receive a free copy of the 2027 Fairbanks Visitors Guide and the accompanying 2026-27 Fairbanks Winter Guide, call Explore Fairbanks at 1-800-327-5774 or (907) 456-5774. Both guides can be ordered or viewed at www.explorefairbanks.com/guide.",
+      "About Explore FairbanksExplore Fairbanks is a non-profit marketing and management organization whose mission is to be an economic driver in the Fairbanks region by marketing to potential visitors, optimizing the visitor experience, and advocating for a thriving year-round visitor industry. Explore Fairbanks markets Fairbanks as a year-round destination by promoting local events, attractions and activities to independent travelers, group tour operators, travel agents, meeting planners and the media as well as by developing public policy and infrastructure to achieve marketing objectives. Find out more at&nbsp;explorefairbanks.com.",
+      "Explore Fairbanks is pleased to announce the release of the complimentary 2026-27 Fairbanks Winter Guide. This 32-page, full-color booklet is an..."
+    ]
+  }
+}

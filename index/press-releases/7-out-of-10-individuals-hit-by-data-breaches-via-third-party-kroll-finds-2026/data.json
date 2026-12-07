@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026/data.json",
+  "title": "7 out of 10 Individuals Hit by Data Breaches Via Third Party, Kroll Finds — CryptoCasinoMedia",
+  "description": "Kroll, the leading independent provider of financial and risk advisory solutions, today revealed that two-thirds of organizations surveyed...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS762639/Kroll-Logo-2026.jpg?id=OA3033838&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "7 out of 10 Individuals Hit by Data Breaches Via Third Party, Kroll Finds",
+        "description": "Kroll, the leading independent provider of financial and risk advisory solutions, today revealed that two-thirds of organizations surveyed...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS762639/Kroll-Logo-2026.jpg?id=OA3033838&p=facebook",
+          "caption": "7 out of 10 Individuals Hit by Data Breaches Via Third Party, Kroll Finds",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Further analysis showed that financial services accounted for the largest share of organizations breached in Kroll's cases, at 20%, but a single breach at a technology provider can expose data belonging to customers of hundreds of businesses that use its services. Of the incidents handled by Kroll in the twelve months between June 2025 and June 2026, 69% of affected individuals were impacted by a third-party breach. 79% of those individuals were affected by a breach from the technology sector, which is significantly higher compared to the finance (9%), insurance (6%) or healthcare (5%) sectors. Breaches at technology firms accounted for the largest number of affected individuals, followed by insurers, despite ranking seventh and ninth respectively for the total number of organizations breached. Data and Trends from the Kroll Data Breach Outlook 2026 Denyl Green, Global Head of Breach Notification at Kroll says, \"Kroll handles thousands of incidents every year. Across most of the major incidents we handled over the past year, a vendor, software supplier or service provider was the link between the initial breach and the organizations affected. One incident can reach businesses and individuals who have never dealt directly with the company where the compromise began.\" \"As AI agents are given more access to systems and sensitive data, breach risk rises across both human on non-human identities. Data and identity governance are becoming even more complex, and we expect AI to feature more prominently in Kroll's Data Breach Outlook next year, both as a tool used by attackers and as a source of exposure for businesses adopting it.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Further analysis showed that financial services accounted for the largest share of organizations breached in Kroll's cases, at 20%, but a single breach at a technology provider can expose data belonging to customers of hundreds of businesses that use its services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Of the incidents handled by Kroll in the twelve months between June 2025 and June 2026, 69% of affected individuals were impacted by a third-party breach. 79% of those individuals were affected by a breach from the technology sector, which is significantly higher compared to the finance (9%), insurance (6%) or healthcare (5%) sectors."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "7 out of 10 Individuals Hit by Data Breaches Via Third Party, Kroll Finds",
+            "item": "https://cryptocasinomedia.com/press-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5427514",
+    "slug": "7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-2026",
+    "title": "7 out of 10 Individuals Hit by Data Breaches Via Third Party, Kroll Finds",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/7-out-of-10-individuals-hit-by-data-breaches-via-third-party-kroll-finds-302916295.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS762639/Kroll-Logo-2026.jpg?id=OA3033838&p=facebook",
+    "excerpt": "Kroll, the leading independent provider of financial and risk advisory solutions, today revealed that two-thirds of organizations surveyed...",
+    "lede": "Further analysis showed that financial services accounted for the largest share of organizations breached in Kroll's cases, at 20%, but a single breach at a technology provider can expose data belonging to customers of hundreds of businesses that use its services.",
+    "body": [
+      "Further analysis showed that financial services accounted for the largest share of organizations breached in Kroll's cases, at 20%, but a single breach at a technology provider can expose data belonging to customers of hundreds of businesses that use its services.",
+      "Of the incidents handled by Kroll in the twelve months between June 2025 and June 2026, 69% of affected individuals were impacted by a third-party breach. 79% of those individuals were affected by a breach from the technology sector, which is significantly higher compared to the finance (9%), insurance (6%) or healthcare (5%) sectors.",
+      "Breaches at technology firms accounted for the largest number of affected individuals, followed by insurers, despite ranking seventh and ninth respectively for the total number of organizations breached.",
+      "Data and Trends from the Kroll Data Breach Outlook 2026",
+      "Denyl Green, Global Head of Breach Notification at Kroll says, \"Kroll handles thousands of incidents every year. Across most of the major incidents we handled over the past year, a vendor, software supplier or service provider was the link between the initial breach and the organizations affected. One incident can reach businesses and individuals who have never dealt directly with the company where the compromise began.\"",
+      "\"As AI agents are given more access to systems and sensitive data, breach risk rises across both human on non-human identities. Data and identity governance are becoming even more complex, and we expect AI to feature more prominently in Kroll's Data Breach Outlook next year, both as a tool used by attackers and as a source of exposure for businesses adopting it.\""
+    ]
+  }
+}

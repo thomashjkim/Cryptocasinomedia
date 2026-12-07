@@ -1,0 +1,175 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/data.json",
+  "title": "Concrete Partners with Fypher and ether.fi to Deploy Institutional Vault Infrastructure for Asian Stablecoin fyUSD — CryptoCasinoMedia",
+  "description": "Blueprint Finance's Concrete platform partnered with Fypher and liquid restaking giant ether.fi to launch automated institutional vault infrastructure backing $10 million in initial minting for the fyUSD stablecoin.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Concrete Partners with Fypher and ether.fi to Deploy Institutional Vault Infrastructure for Asian Stablecoin fyUSD",
+        "description": "Blueprint Finance's Concrete platform partnered with Fypher and liquid restaking giant ether.fi to launch automated institutional vault infrastructure backing $10 million in initial minting for the fyUSD stablecoin.",
+        "datePublished": "2026-11-11T12:30:00Z",
+        "dateModified": "2026-11-11T12:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026.jpg?v=3",
+          "caption": "Concrete Partners with Fypher and ether.fi to Deploy Institutional Vault Infrastructure for Asian Stablecoin fyUSD",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Concrete, ether.fi, Fypher, fyUSD, Institutional Vaults, Stablecoins, DeFi Yield, Crypto Cashiers",
+        "articleBody": "SINGAPORE, Nov. 11, 2026 /PRNewswire/ — Blueprint Finance today confirmed the deployment of Concrete Vaults to support the expansion of fyUSD, an institutional stablecoin engineered for high-volume cross-border commerce across Asian financial hubs. The partnership initiates with an initial deposit and minting of $10 million in fyUSD, backed by capital supplied by ether.fi, the largest decentralized liquid restaking protocol with over $6 billion in total value locked. Concrete provides the automated on-chain risk management layer, handling collateral rebalancing, debt accounting, and automated yield routing across institutional DeFi pools. Fypher leverages Concrete's infrastructure to offer corporate cashiers and fintech platforms zero-slippage settlement and automated treasury returns without requiring manual credit operations. \"Stablecoins require sophisticated, automated risk and vault architectures to serve institutional clients safely,\" said Nic Roberts-Huntley, CEO and Co-Founder of Blueprint Finance. \"Working with ether.fi and Fypher demonstrates how Concrete's credit rails power scalable, reliable on-chain dollars.\"",
+        "dateline": "SINGAPORE, Nov. 11, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why have fiat-pegged stablecoins become the dominant transaction method for crypto casino settlement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Blueprint Finance, developers of the decentralized debt and yield protocol Concrete, today announced a landmark strategic partnership with Fypher and leading restaking protocol ether.fi to deliver institutional-grade vault infrastructure for fyUSD."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The partnership initiates with an initial deposit and minting of $10 million in fyUSD, backed by capital supplied by ether.fi, the largest decentralized liquid restaking protocol with over $6 billion in total value locked."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Concrete Partners with Fypher and ether.fi to Deploy Institutional Vault Infrastructure for Asian Stablecoin fyUSD",
+            "item": "https://cryptocasinomedia.com/press-releases/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-217-concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026",
+    "slug": "concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026",
+    "title": "Concrete Partners with Fypher and ether.fi to Deploy Institutional Vault Infrastructure for Asian Stablecoin fyUSD",
+    "publishedAt": "2026-11-11T12:30:00Z",
+    "modifiedAt": "2026-11-11T12:30:00Z",
+    "dateline": "SINGAPORE, Nov. 11, 2026 /PRNewswire/",
+    "company": "Blueprint Finance / Concrete",
+    "sourceName": "PR Newswire / Blueprint Finance",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/concrete-partners-with-fypher-and-etherfi-to-bring-institutional-vault-infrastructure-to-fyusd-302935880.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Concrete",
+      "ether.fi",
+      "Fypher",
+      "fyUSD",
+      "Institutional Vaults",
+      "Stablecoins",
+      "DeFi Yield",
+      "Crypto Cashiers"
+    ],
+    "region": "Asia-Pacific",
+    "imageUrl": "https://cryptocasinomedia.com/images/concrete-partners-fypher-etherfi-vault-infrastructure-fyusd-2026.jpg?v=3",
+    "excerpt": "Blueprint Finance's Concrete platform partnered with Fypher and liquid restaking giant ether.fi to launch automated institutional vault infrastructure backing $10 million in initial minting for the fyUSD stablecoin.",
+    "lede": "Blueprint Finance, developers of the decentralized debt and yield protocol Concrete, today announced a landmark strategic partnership with Fypher and leading restaking protocol ether.fi to deliver institutional-grade vault infrastructure for fyUSD.",
+    "body": [
+      "SINGAPORE, Nov. 11, 2026 /PRNewswire/ — Blueprint Finance today confirmed the deployment of Concrete Vaults to support the expansion of fyUSD, an institutional stablecoin engineered for high-volume cross-border commerce across Asian financial hubs.",
+      "The partnership initiates with an initial deposit and minting of $10 million in fyUSD, backed by capital supplied by ether.fi, the largest decentralized liquid restaking protocol with over $6 billion in total value locked.",
+      "Concrete provides the automated on-chain risk management layer, handling collateral rebalancing, debt accounting, and automated yield routing across institutional DeFi pools.",
+      "Fypher leverages Concrete's infrastructure to offer corporate cashiers and fintech platforms zero-slippage settlement and automated treasury returns without requiring manual credit operations.",
+      "\"Stablecoins require sophisticated, automated risk and vault architectures to serve institutional clients safely,\" said Nic Roberts-Huntley, CEO and Co-Founder of Blueprint Finance. \"Working with ether.fi and Fypher demonstrates how Concrete's credit rails power scalable, reliable on-chain dollars.\""
+    ]
+  }
+}

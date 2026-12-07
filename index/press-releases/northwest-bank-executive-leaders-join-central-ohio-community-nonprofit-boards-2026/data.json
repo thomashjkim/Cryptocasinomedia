@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/data.json",
+  "title": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards — CryptoCasinoMedia",
+  "description": "Three Northwest Bank executive leaders have been elected to nonprofit boards in Central Ohio, further strengthening the bank's commitment to...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041638/Northwest-Bank-Board-1.jpg?id=OA3096894&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards",
+        "description": "Three Northwest Bank executive leaders have been elected to nonprofit boards in Central Ohio, further strengthening the bank's commitment to...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041638/Northwest-Bank-Board-1.jpg?id=OA3096894&p=facebook",
+          "caption": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Leadership roles support the Columbus Symphony, Healthy New Albany and Gahanna Residents in Need Jim Colestro, chief retail lending and small business officer, was elected to the board of Gahanna Residents in Need (GRIN);&nbsp;T.K. Creal, chief credit officer, was elected to the Healthy New Albany&nbsp;Board of Directors; and Devin Teles-Cygnar, chief marketing and communications officer and Northwest Bank Charitable Foundation president, was elected to the Columbus Symphony Board of Trustees. Through these roles, Northwest leaders are bringing their professional expertise, local perspective, and commitment to service into the boardroom to help strengthen the organizations' reach and long-term impact. Board service is an important component of Thrive with Northwest Bank, the bank's unified community impact commitment focused on advancing economic mobility and opportunity across its four-state footprint. \"Thrive is about putting Northwest's resources, relationships and expertise to work in our neighborhoods,\" said Lou Torchio, president and CEO. \"Thank you to Jim, T.K. and Devin for committing the time and energy to serving your local communities in this way.\" Two of the new board appointments deepen Northwest's work with organizations helping put food on the table for local families in need. For Creal service on the Healthy New Albany Board of Directors builds on both a personal passion for addressing food insecurity and Northwest's growing partnership with the organization. Healthy New Albany works to improve community health through programs focused on nutrition, physical activity, education, and connection. Its food pantry has served families in the New Albany-Plain Local School District since 2009. In 2025 the pantry served nearly 250,000 meals to more than 400 households. Northwest Bank continues to support the pantry to help meet growing needs and its team members regularly volunteer to help organize donations at the pantry.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Northwest introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Leadership roles support the Columbus Symphony, Healthy New Albany and Gahanna Residents in Need"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jim Colestro, chief retail lending and small business officer, was elected to the board of Gahanna Residents in Need (GRIN);&nbsp;T.K. Creal, chief credit officer, was elected to the Healthy New Albany&nbsp;Board of Directors; and Devin Teles-Cygnar, chief marketing and communications officer and Northwest Bank Charitable Foundation president, was elected to the Columbus Symphony Board of Trustees. Through these roles, Northwest leaders are bringing their professional expertise, local perspective, and commitment to service into the boardroom to help strengthen the organizations' reach and long-term impact."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards",
+            "item": "https://cryptocasinomedia.com/press-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-1793967",
+    "slug": "northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-2026",
+    "title": "Northwest Bank Executive Leaders Join Central Ohio Community Nonprofit Boards",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Northwest",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/northwest-bank-executive-leaders-join-central-ohio-community-nonprofit-boards-302948668.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041638/Northwest-Bank-Board-1.jpg?id=OA3096894&p=facebook",
+    "excerpt": "Three Northwest Bank executive leaders have been elected to nonprofit boards in Central Ohio, further strengthening the bank's commitment to...",
+    "lede": "Leadership roles support the Columbus Symphony, Healthy New Albany and Gahanna Residents in Need",
+    "body": [
+      "Leadership roles support the Columbus Symphony, Healthy New Albany and Gahanna Residents in Need",
+      "Jim Colestro, chief retail lending and small business officer, was elected to the board of Gahanna Residents in Need (GRIN);&nbsp;T.K. Creal, chief credit officer, was elected to the Healthy New Albany&nbsp;Board of Directors; and Devin Teles-Cygnar, chief marketing and communications officer and Northwest Bank Charitable Foundation president, was elected to the Columbus Symphony Board of Trustees. Through these roles, Northwest leaders are bringing their professional expertise, local perspective, and commitment to service into the boardroom to help strengthen the organizations' reach and long-term impact.",
+      "Board service is an important component of Thrive with Northwest Bank, the bank's unified community impact commitment focused on advancing economic mobility and opportunity across its four-state footprint.",
+      "\"Thrive is about putting Northwest's resources, relationships and expertise to work in our neighborhoods,\" said Lou Torchio, president and CEO. \"Thank you to Jim, T.K. and Devin for committing the time and energy to serving your local communities in this way.\"",
+      "Two of the new board appointments deepen Northwest's work with organizations helping put food on the table for local families in need.",
+      "For Creal service on the Healthy New Albany Board of Directors builds on both a personal passion for addressing food insecurity and Northwest's growing partnership with the organization. Healthy New Albany works to improve community health through programs focused on nutrition, physical activity, education, and connection. Its food pantry has served families in the New Albany-Plain Local School District since 2009. In 2025 the pantry served nearly 250,000 meals to more than 400 households. Northwest Bank continues to support the pantry to help meet growing needs and its team members regularly volunteer to help organize donations at the pantry."
+    ]
+  }
+}

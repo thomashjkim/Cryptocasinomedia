@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026/data.json",
+  "title": "GetChkd Awarded SpaceWERX STTR Phase I Contract for Secure Data Sharing Across Allies and Partners — CryptoCasinoMedia",
+  "description": "GetChkd Inc. announces it has been awarded a Small Business Technology Transfer Phase I contract by SpaceWERX valued at $109k. The effort will...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1984818/GetChkd-Logo.jpg?id=OA2938652&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "GetChkd Awarded SpaceWERX STTR Phase I Contract for Secure Data Sharing Across Allies and Partners",
+        "description": "GetChkd Inc. announces it has been awarded a Small Business Technology Transfer Phase I contract by SpaceWERX valued at $109k. The effort will...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1984818/GetChkd-Logo.jpg?id=OA2938652&p=facebook",
+          "caption": "GetChkd Awarded SpaceWERX STTR Phase I Contract for Secure Data Sharing Across Allies and Partners",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "SpaceWERX, the U.S. Space Force's innovation arm and a division of AFWERX within the Air Force Research Laboratory, supports the Department of the Air Force's SBIR/STTR programs as part of America's Seed Fund. The programs fund feasibility studies, prototypes and technology maturation aligned with Guardian needs while supporting transition, commercialization and the U.S. defense industrial base. Work began on July 2, 2026 and is intended to advance capabilities supporting U.S. national defense. About GetChkd Inc.GetChkd is a blockchain-anchored governance infrastructure platform that connects disparate systems, enforces user-specific access and policy decisions, and provides immutable audit across domains and classifications in connected, disconnected, and air-gapped environments. About SpaceWERXSpaceWERX, the innovation arm of the U.S. Space Force and a division of AFWERX, partners with startups, small businesses and nontraditional vendors to accelerate commercial space technologies for Guardians. Headquartered in Los Angeles, SpaceWERX connects industry innovation with defense needs to deliver capabilities faster. In partnership with Space Systems Command's Commercial Space Office, SpaceWERX bridges innovation and acquisition to accelerate capability adoption. In fiscal year 2025, SpaceWERX awarded more than 300 contracts totaling $510 million. For more information, visit spacewerx.us. About AFRLThe Air Force Research Laboratory is the Department of the Air Force's primary scientific research and development center and one of six centers within Air Force Materiel Command. AFRL leads the discovery, development and delivery of technologies for air, space and the multidomain. With a workforce spanning seven mission areas at more than 40 locations worldwide, AFRL conducts research ranging from basic science to advanced technology development. For more information, visit&nbsp;afresearchlab.com.&nbsp; Company Press Contact:Michael CaplovitzFounder and CEO833-405-3335[email protected]&nbsp;",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SpaceWERX, the U.S. Space Force's innovation arm and a division of AFWERX within the Air Force Research Laboratory, supports the Department of the Air Force's SBIR/STTR programs as part of America's Seed Fund. The programs fund feasibility studies, prototypes and technology maturation aligned with Guardian needs while supporting transition, commercialization and the U.S. defense industrial base."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Work began on July 2, 2026 and is intended to advance capabilities supporting U.S. national defense."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "GetChkd Awarded SpaceWERX STTR Phase I Contract for Secure Data Sharing Across Allies and Partners",
+            "item": "https://cryptocasinomedia.com/press-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8689071",
+    "slug": "getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-a-2026",
+    "title": "GetChkd Awarded SpaceWERX STTR Phase I Contract for Secure Data Sharing Across Allies and Partners",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/getchkd-awarded-spacewerx-sttr-phase-i-contract-for-secure-data-sharing-across-allies-and-partners-302875063.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1984818/GetChkd-Logo.jpg?id=OA2938652&p=facebook",
+    "excerpt": "GetChkd Inc. announces it has been awarded a Small Business Technology Transfer Phase I contract by SpaceWERX valued at $109k. The effort will...",
+    "lede": "SpaceWERX, the U.S. Space Force's innovation arm and a division of AFWERX within the Air Force Research Laboratory, supports the Department of the Air Force's SBIR/STTR programs as part of America's Seed Fund. The programs fund feasibility studies, prototypes and technology maturation aligned with Guardian needs while supporting transition, commercialization and the U.S. defense industrial base.",
+    "body": [
+      "SpaceWERX, the U.S. Space Force's innovation arm and a division of AFWERX within the Air Force Research Laboratory, supports the Department of the Air Force's SBIR/STTR programs as part of America's Seed Fund. The programs fund feasibility studies, prototypes and technology maturation aligned with Guardian needs while supporting transition, commercialization and the U.S. defense industrial base.",
+      "Work began on July 2, 2026 and is intended to advance capabilities supporting U.S. national defense.",
+      "About GetChkd Inc.GetChkd is a blockchain-anchored governance infrastructure platform that connects disparate systems, enforces user-specific access and policy decisions, and provides immutable audit across domains and classifications in connected, disconnected, and air-gapped environments.",
+      "About SpaceWERXSpaceWERX, the innovation arm of the U.S. Space Force and a division of AFWERX, partners with startups, small businesses and nontraditional vendors to accelerate commercial space technologies for Guardians. Headquartered in Los Angeles, SpaceWERX connects industry innovation with defense needs to deliver capabilities faster. In partnership with Space Systems Command's Commercial Space Office, SpaceWERX bridges innovation and acquisition to accelerate capability adoption. In fiscal year 2025, SpaceWERX awarded more than 300 contracts totaling $510 million. For more information, visit spacewerx.us.",
+      "About AFRLThe Air Force Research Laboratory is the Department of the Air Force's primary scientific research and development center and one of six centers within Air Force Materiel Command. AFRL leads the discovery, development and delivery of technologies for air, space and the multidomain. With a workforce spanning seven mission areas at more than 40 locations worldwide, AFRL conducts research ranging from basic science to advanced technology development. For more information, visit&nbsp;afresearchlab.com.&nbsp;",
+      "Company Press Contact:Michael CaplovitzFounder and CEO833-405-3335[email protected]&nbsp;"
+    ]
+  }
+}

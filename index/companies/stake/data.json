@@ -1,0 +1,19 @@
+{
+  "url": "https://cryptocasinomedia.com/companies/stake/",
+  "jsonUrl": "https://cryptocasinomedia.com/companies/stake/data.json",
+  "title": "Stake — Entity Profile &amp; Intelligence | CryptoCasinoMedia",
+  "description": "Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stake",
+    "legalName": "Medium Rare N.V.",
+    "url": "https://cryptocasinomedia.com/companies/stake/",
+    "description": "Stake is a global cryptocurrency casino and sportsbook operator offering instant crypto deposits, live sports wagering, and exclusive slot provider partnerships.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Willemstad, Curaçao"
+    }
+  }
+}

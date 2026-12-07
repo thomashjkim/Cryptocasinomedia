@@ -1,0 +1,174 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sweepstakes-casino-availability-by-state/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sweepstakes-casino-availability-by-state/data.json",
+  "title": "Sweepstakes Casino Availability by State: 2026 U.S. Regulatory Tracker — CryptoCasinoMedia",
+  "description": "Continuously updated state-by-state tracker of U.S. sweepstakes casino availability, statutory prohibitions, attorney general enforcement, and market exits.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/sweepstakes_casino_state_availability_tracker_map.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sweepstakes-casino-availability-by-state/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Sweepstakes Casino Availability by State: 2026 U.S. Regulatory Tracker",
+        "description": "Continuously updated state-by-state tracker of U.S. sweepstakes casino availability, statutory prohibitions, attorney general enforcement, and market exits.",
+        "datePublished": "2026-08-28T16:00:00Z",
+        "dateModified": "2026-08-28T16:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sweepstakes-casino-availability-by-state/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/sweepstakes_casino_state_availability_tracker_map.jpg?v=3",
+          "caption": "Sweepstakes Casino Availability by State: 2026 U.S. Regulatory Tracker",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "CCM Research",
+        "keywords": "Sweepstakes, Regulation, Social Casino",
+        "articleBody": "Sweepstakes casino availability across the United States is determined on a state-by-state basis governed by local gambling prohibitions, promotional sweepstakes statutes, and active enforcement postures. As of late August 2026, dual-currency promotional sweepstakes casinos operate under standard availability in 24 jurisdictions, face active attorney general enforcement or high regulatory scrutiny in 11 jurisdictions, face statutory or operator restrictions in 6 states, 9 jurisdictions are classified as Prohibited / Blocked based on state-specific statutes, internet-gaming restrictions, licensing requirements, or formal regulatory enforcement (Washington, Idaho, Nevada, Utah, Michigan, Montana, New York, Indiana, and Tennessee), and have pending statutory implementation in 1 state (Oklahoma).",
+        "dateline": "WASHINGTON, D.C. — August 29, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The CryptoCasinoMedia state-by-state regulatory database tracking statutory restrictions, attorney general enforcement actions, and operator availability across all 50 U.S. states and the District of Columbia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of late August 2026, dual-currency promotional sweepstakes casinos operate under standard availability in 24 jurisdictions, face active attorney general enforcement or high regulatory scrutiny in 11 jurisdictions, face statutory or operator restrictions in 6 states, 9 jurisdictions are classified as Prohibited / Blocked based on state-specific statutes, internet-gaming restrictions, licensing requirements, or formal regulatory enforcement (Washington, Idaho, Nevada, Utah, Michigan, Montana, New York, Indiana, and Tennessee), and have pending statutory implementation in 1 state (Oklahoma)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sweepstakes Casino Availability by State: 2026 U.S. Regulatory Tracker",
+            "item": "https://cryptocasinomedia.com/press-releases/sweepstakes-casino-availability-by-state/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "sweeps-sweepstakes-casino-availability-by-state",
+    "slug": "sweepstakes-casino-availability-by-state",
+    "title": "Sweepstakes Casino Availability by State: 2026 U.S. Regulatory Tracker",
+    "publishedAt": "2026-08-28T16:00:00Z",
+    "modifiedAt": "2026-08-28T16:00:00Z",
+    "dateline": "WASHINGTON, D.C. — August 29, 2026",
+    "company": "CryptoCasinoMedia Data Desk",
+    "sourceName": "CryptoCasinoMedia Data Desk",
+    "sourceUrl": "https://cryptocasinomedia.com/sweepstakes/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "Regulation",
+      "Social Casino"
+    ],
+    "region": "United States",
+    "imageUrl": "https://cryptocasinomedia.com/images/sweepstakes_casino_state_availability_tracker_map.jpg?v=3",
+    "excerpt": "Continuously updated state-by-state tracker of U.S. sweepstakes casino availability, statutory prohibitions, attorney general enforcement, and market exits.",
+    "lede": "The CryptoCasinoMedia state-by-state regulatory database tracking statutory restrictions, attorney general enforcement actions, and operator availability across all 50 U.S. states and the District of Columbia.",
+    "body": [
+      "Sweepstakes casino availability across the United States is determined on a state-by-state basis governed by local gambling prohibitions, promotional sweepstakes statutes, and active enforcement postures.",
+      "As of late August 2026, dual-currency promotional sweepstakes casinos operate under standard availability in 24 jurisdictions, face active attorney general enforcement or high regulatory scrutiny in 11 jurisdictions, face statutory or operator restrictions in 6 states, 9 jurisdictions are classified as Prohibited / Blocked based on state-specific statutes, internet-gaming restrictions, licensing requirements, or formal regulatory enforcement (Washington, Idaho, Nevada, Utah, Michigan, Montana, New York, Indiana, and Tennessee), and have pending statutory implementation in 1 state (Oklahoma)."
+    ]
+  }
+}

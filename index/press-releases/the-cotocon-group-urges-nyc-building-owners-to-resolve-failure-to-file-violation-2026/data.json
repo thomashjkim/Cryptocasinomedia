@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026/data.json",
+  "title": "The Cotocon Group Urges NYC Building Owners to Resolve Failure-to-File Violations as 2026 Notices Are Issued — CryptoCasinoMedia",
+  "description": "The Cotocon Group, a New York City building compliance and sustainability consulting firm, is urging property owners, boards, and management...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/2723111/TCG_Logo_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "The Cotocon Group Urges NYC Building Owners to Resolve Failure-to-File Violations as 2026 Notices Are Issued",
+        "description": "The Cotocon Group, a New York City building compliance and sustainability consulting firm, is urging property owners, boards, and management...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/2723111/TCG_Logo_Logo.jpg?p=facebook",
+          "caption": "The Cotocon Group Urges NYC Building Owners to Resolve Failure-to-File Violations as 2026 Notices Are Issued",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The advisory comes as New York City building owners are already seeing failure-to-file violations issued this year across multiple compliance categories, including Article 321 prescriptive compliance, Article 320 greenhouse gas emissions reporting, and Local Law 84 benchmarking. While many owners may initially view these violations as administrative issues, unresolved filings can lead to accumulating penalties, delayed compliance acceptance, and greater uncertainty around a building's long-term regulatory position. \"Failure-to-file violations are often treated like paperwork problems, but they can quickly become asset problems,\" said Jimmy Carchietta, Founder and CEO of The Cotocon Group. \"When a building has missed filings, open penalties, or an unclear compliance status, owners need to understand what happened, what is due, and what needs to be corrected before the issue grows.\" New York City's building performance laws have become increasingly interconnected. Annual benchmarking data can influence a building's broader compliance picture. Article 320 requires covered buildings to report greenhouse gas emissions. Article 321 applies to certain buildings that may qualify for prescriptive compliance requirements. When one filing is missed, it can create confusion across emissions reporting, violation resolution, future deadlines, and ownership decision-making. The Cotocon Group is advising building stakeholders to conduct a compliance review that identifies open violations, missed filing years, penalty exposure, upcoming deadlines, and the correct pathway for resolving each issue. This is especially important for owners and property managers overseeing multiple buildings, where one overlooked property can create avoidable fines and administrative delays. Through its failure-to-file violation review process, The Cotocon Group helps owners and managers determine whether a building has outstanding obligations under Local Law 84 benchmarking, Local Law 87 energy audits and retro-commissioning, Local Law 88 lighting and sub-metering, Local Law 95 energy grades, Local Law 97 emissions reporting, or applicable Article 320 and Article 321 requirements. The firm's goal is to help owners move from uncertainty to a clear action plan. This includes identifying what filings are missing, what penalties may apply, what documentation is required, and what steps are needed to restore the building's compliance position.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has The introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The advisory comes as New York City building owners are already seeing failure-to-file violations issued this year across multiple compliance categories, including Article 321 prescriptive compliance, Article 320 greenhouse gas emissions reporting, and Local Law 84 benchmarking. While many owners may initially view these violations as administrative issues, unresolved filings can lead to accumulating penalties, delayed compliance acceptance, and greater uncertainty around a building's long-term regulatory position."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Failure-to-file violations are often treated like paperwork problems, but they can quickly become asset problems,\" said Jimmy Carchietta, Founder and CEO of The Cotocon Group. \"When a building has missed filings, open penalties, or an unclear compliance status, owners need to understand what happened, what is due, and what needs to be corrected before the issue grows.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The Cotocon Group Urges NYC Building Owners to Resolve Failure-to-File Violations as 2026 Notices Are Issued",
+            "item": "https://cryptocasinomedia.com/press-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3837363",
+    "slug": "the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violation-2026",
+    "title": "The Cotocon Group Urges NYC Building Owners to Resolve Failure-to-File Violations as 2026 Notices Are Issued",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "The",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/the-cotocon-group-urges-nyc-building-owners-to-resolve-failure-to-file-violations-as-2026-notices-are-issued-302811807.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/2723111/TCG_Logo_Logo.jpg?p=facebook",
+    "excerpt": "The Cotocon Group, a New York City building compliance and sustainability consulting firm, is urging property owners, boards, and management...",
+    "lede": "The advisory comes as New York City building owners are already seeing failure-to-file violations issued this year across multiple compliance categories, including Article 321 prescriptive compliance, Article 320 greenhouse gas emissions reporting, and Local Law 84 benchmarking. While many owners may initially view these violations as administrative issues, unresolved filings can lead to accumulating penalties, delayed compliance acceptance, and greater uncertainty around a building's long-term regulatory position.",
+    "body": [
+      "The advisory comes as New York City building owners are already seeing failure-to-file violations issued this year across multiple compliance categories, including Article 321 prescriptive compliance, Article 320 greenhouse gas emissions reporting, and Local Law 84 benchmarking. While many owners may initially view these violations as administrative issues, unresolved filings can lead to accumulating penalties, delayed compliance acceptance, and greater uncertainty around a building's long-term regulatory position.",
+      "\"Failure-to-file violations are often treated like paperwork problems, but they can quickly become asset problems,\" said Jimmy Carchietta, Founder and CEO of The Cotocon Group. \"When a building has missed filings, open penalties, or an unclear compliance status, owners need to understand what happened, what is due, and what needs to be corrected before the issue grows.\"",
+      "New York City's building performance laws have become increasingly interconnected. Annual benchmarking data can influence a building's broader compliance picture. Article 320 requires covered buildings to report greenhouse gas emissions. Article 321 applies to certain buildings that may qualify for prescriptive compliance requirements. When one filing is missed, it can create confusion across emissions reporting, violation resolution, future deadlines, and ownership decision-making.",
+      "The Cotocon Group is advising building stakeholders to conduct a compliance review that identifies open violations, missed filing years, penalty exposure, upcoming deadlines, and the correct pathway for resolving each issue. This is especially important for owners and property managers overseeing multiple buildings, where one overlooked property can create avoidable fines and administrative delays.",
+      "Through its failure-to-file violation review process, The Cotocon Group helps owners and managers determine whether a building has outstanding obligations under Local Law 84 benchmarking, Local Law 87 energy audits and retro-commissioning, Local Law 88 lighting and sub-metering, Local Law 95 energy grades, Local Law 97 emissions reporting, or applicable Article 320 and Article 321 requirements.",
+      "The firm's goal is to help owners move from uncertainty to a clear action plan. This includes identifying what filings are missing, what penalties may apply, what documentation is required, and what steps are needed to restore the building's compliance position."
+    ]
+  }
+}

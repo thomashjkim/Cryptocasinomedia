@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026/data.json",
+  "title": "BMO Real Financial Progress Index: U.S. Latinos Cut Holiday Spending by Nearly $1,000, Shoulder Dual-Holiday Burden — CryptoCasinoMedia",
+  "description": "The BMO Real Financial Progress Index finds U.S. Latinos plan to spend more than $1,800 on average this holiday season, about one-third less than 2025 71% of U....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1846278/BMO-US-BMO-Real-Financial-Progress-Index-U-S-Latinos-Cut-Holid.jpg?id=OA3090692&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "BMO Real Financial Progress Index: U.S. Latinos Cut Holiday Spending by Nearly $1,000, Shoulder Dual-Holiday Burden",
+        "description": "The BMO Real Financial Progress Index finds U.S. Latinos plan to spend more than $1,800 on average this holiday season, about one-third less than 2025 71% of U....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1846278/BMO-US-BMO-Real-Financial-Progress-Index-U-S-Latinos-Cut-Holid.jpg?id=OA3090692&p=facebook",
+          "caption": "BMO Real Financial Progress Index: U.S. Latinos Cut Holiday Spending by Nearly $1,000, Shoulder Dual-Holiday Burden",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "To bridge the gap between lighter wallets and cherished traditions, more than half (56%) of U.S. Latinos plan to rely primarily on debt to fund holiday purchases– and they anticipate carrying at least some of that holiday spending debt into 2027 at a significantly higher rate than the general U.S. population (74% vs 59%). U.S. Latinos expect to carry an average of $763 in holiday debt into the new year yet are approaching holiday spending with discipline: those carrying debt plan to spend nearly $500 less than those who aren't ($1,695 vs. $2,175), and an encouraging 71% plan to pay it off within six months. Still, the financial strain is taking a toll, with seasonal spending stress climbing from 57% in 2025 to 60% this year. &nbsp;\"Holiday traditions mean a lot to Latino families, but keeping up with seasonal costs can be stressful,\" said Lizzy Diaz-Ortiz, Vice President of Hispanic/Latino Banking at BMO. \"Small steps can make a difference: talk with loved ones about gift budgets, set aside some money for the extra seasonal grocery expenses, and make a plan to pay down holiday debt. That can help you ring in 2027 feeling more confident about your finances.\" To protect household budgets and gift-giving without dimming the festive spirit, U.S. Latino families are being strategic about where they pull back. U.S. Latinos report decreased spending on entertaining, down to $152 from $215 in 2025. This year, celebrations are more about the people than the party fixings, with décor and drinks seeing the steepest cuts: The holiday spending pull-back also extends to several other categories:&nbsp; Yet when it came to showering loved ones with los regalos, budgets prove far more resilient:",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has BMO introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To bridge the gap between lighter wallets and cherished traditions, more than half (56%) of U.S. Latinos plan to rely primarily on debt to fund holiday purchases– and they anticipate carrying at least some of that holiday spending debt into 2027 at a significantly higher rate than the general U.S. population (74% vs 59%)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "U.S. Latinos expect to carry an average of $763 in holiday debt into the new year yet are approaching holiday spending with discipline: those carrying debt plan to spend nearly $500 less than those who aren't ($1,695 vs. $2,175), and an encouraging 71% plan to pay it off within six months. Still, the financial strain is taking a toll, with seasonal spending stress climbing from 57% in 2025 to 60% this year."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BMO Real Financial Progress Index: U.S. Latinos Cut Holiday Spending by Nearly $1,000, Shoulder Dual-Holiday Burden",
+            "item": "https://cryptocasinomedia.com/press-releases/bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4493796",
+    "slug": "bmo-real-financial-progress-index-us-latinos-cut-holiday-spending-by-nearly-1000-2026",
+    "title": "BMO Real Financial Progress Index: U.S. Latinos Cut Holiday Spending by Nearly $1,000, Shoulder Dual-Holiday Burden",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "BMO",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bmo-real-financial-progress-index-u-s-latinos-cut-holiday-spending-by-nearly-1-000-shoulder-dual-holiday-burden-887417451.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1846278/BMO-US-BMO-Real-Financial-Progress-Index-U-S-Latinos-Cut-Holid.jpg?id=OA3090692&p=facebook",
+    "excerpt": "The BMO Real Financial Progress Index finds U.S. Latinos plan to spend more than $1,800 on average this holiday season, about one-third less than 2025 71% of U....",
+    "lede": "To bridge the gap between lighter wallets and cherished traditions, more than half (56%) of U.S. Latinos plan to rely primarily on debt to fund holiday purchases– and they anticipate carrying at least some of that holiday spending debt into 2027 at a significantly higher rate than the general U.S. population (74% vs 59%).",
+    "body": [
+      "To bridge the gap between lighter wallets and cherished traditions, more than half (56%) of U.S. Latinos plan to rely primarily on debt to fund holiday purchases– and they anticipate carrying at least some of that holiday spending debt into 2027 at a significantly higher rate than the general U.S. population (74% vs 59%).",
+      "U.S. Latinos expect to carry an average of $763 in holiday debt into the new year yet are approaching holiday spending with discipline: those carrying debt plan to spend nearly $500 less than those who aren't ($1,695 vs. $2,175), and an encouraging 71% plan to pay it off within six months. Still, the financial strain is taking a toll, with seasonal spending stress climbing from 57% in 2025 to 60% this year.",
+      "&nbsp;\"Holiday traditions mean a lot to Latino families, but keeping up with seasonal costs can be stressful,\" said Lizzy Diaz-Ortiz, Vice President of Hispanic/Latino Banking at BMO. \"Small steps can make a difference: talk with loved ones about gift budgets, set aside some money for the extra seasonal grocery expenses, and make a plan to pay down holiday debt. That can help you ring in 2027 feeling more confident about your finances.\"",
+      "To protect household budgets and gift-giving without dimming the festive spirit, U.S. Latino families are being strategic about where they pull back. U.S. Latinos report decreased spending on entertaining, down to $152 from $215 in 2025. This year, celebrations are more about the people than the party fixings, with décor and drinks seeing the steepest cuts:",
+      "The holiday spending pull-back also extends to several other categories:&nbsp;",
+      "Yet when it came to showering loved ones with los regalos, budgets prove far more resilient:"
+    ]
+  }
+}

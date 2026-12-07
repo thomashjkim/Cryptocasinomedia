@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026/data.json",
+  "title": "Ontario Superior Court Orders Missingwealth Asset Verification Report in Estate Administration — CryptoCasinoMedia",
+  "description": "Missingwealth, an independent estate asset verification firm based in Toronto, announced today that the Ontario Superior Court of Justice has...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2036550/Missingwealth-Riyaz-Dharamshi.jpg?id=OA3081372&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ontario Superior Court Orders Missingwealth Asset Verification Report in Estate Administration",
+        "description": "Missingwealth, an independent estate asset verification firm based in Toronto, announced today that the Ontario Superior Court of Justice has...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2036550/Missingwealth-Riyaz-Dharamshi.jpg?id=OA3081372&p=facebook",
+          "caption": "Ontario Superior Court Orders Missingwealth Asset Verification Report in Estate Administration",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Believed to be the first Ontario Judgment of its kind Under the Judgment, dated June 1, 2026, the Succeeding Estate Trustee must commission the report within 14 days to search for and identify all estate assets and liabilities, and produce the Initial and Final Reports to the beneficiaries, at the estate's cost. The Judgment is available at: https://missingwealth.com/articles/CV-25-00747114-00ES.pdf Missingwealth believes the order is the first of its kind in Ontario and sees it as a signal that a fiduciary's duty to make reasonable inquiries increasingly calls for diligence that is documented, not assumed. The inclusion of the Missingwealth Report in the Judgment was supported by counsel involved in the proceeding, including Aly Virani of Blaney McMurtry LLP and Naaila Sangrar of RZCD Law Firm LLP. The Judgment appoints Michele Follows of Executor Duties on Demand as the neutral Succeeding Estate Trustee. Further reading: Aly Virani, \"Is Independent Asset Verification Becoming Part of an Estate Trustee's Duty of Inquiry?\" Law360 Canada, October 30, 2026, republished at: https://www.blaney.com/in-the-media/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-administration",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ontario introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Believed to be the first Ontario Judgment of its kind"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the Judgment, dated June 1, 2026, the Succeeding Estate Trustee must commission the report within 14 days to search for and identify all estate assets and liabilities, and produce the Initial and Final Reports to the beneficiaries, at the estate's cost. The Judgment is available at: https://missingwealth.com/articles/CV-25-00747114-00ES.pdf"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ontario Superior Court Orders Missingwealth Asset Verification Report in Estate Administration",
+            "item": "https://cryptocasinomedia.com/press-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7885906",
+    "slug": "ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-2026",
+    "title": "Ontario Superior Court Orders Missingwealth Asset Verification Report in Estate Administration",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ontario",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-administration-302942796.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2036550/Missingwealth-Riyaz-Dharamshi.jpg?id=OA3081372&p=facebook",
+    "excerpt": "Missingwealth, an independent estate asset verification firm based in Toronto, announced today that the Ontario Superior Court of Justice has...",
+    "lede": "Believed to be the first Ontario Judgment of its kind",
+    "body": [
+      "Believed to be the first Ontario Judgment of its kind",
+      "Under the Judgment, dated June 1, 2026, the Succeeding Estate Trustee must commission the report within 14 days to search for and identify all estate assets and liabilities, and produce the Initial and Final Reports to the beneficiaries, at the estate's cost. The Judgment is available at: https://missingwealth.com/articles/CV-25-00747114-00ES.pdf",
+      "Missingwealth believes the order is the first of its kind in Ontario and sees it as a signal that a fiduciary's duty to make reasonable inquiries increasingly calls for diligence that is documented, not assumed.",
+      "The inclusion of the Missingwealth Report in the Judgment was supported by counsel involved in the proceeding, including Aly Virani of Blaney McMurtry LLP and Naaila Sangrar of RZCD Law Firm LLP.",
+      "The Judgment appoints Michele Follows of Executor Duties on Demand as the neutral Succeeding Estate Trustee.",
+      "Further reading: Aly Virani, \"Is Independent Asset Verification Becoming Part of an Estate Trustee's Duty of Inquiry?\" Law360 Canada, October 30, 2026, republished at: https://www.blaney.com/in-the-media/ontario-superior-court-orders-missingwealth-asset-verification-report-in-estate-administration"
+    ]
+  }
+}

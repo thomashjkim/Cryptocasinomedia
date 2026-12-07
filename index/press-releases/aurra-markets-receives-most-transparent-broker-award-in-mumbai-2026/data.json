@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/data.json",
+  "title": "Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai — CryptoCasinoMedia",
+  "description": "Aurra Markets Wins 'Most Transparent Broker' Award at Money Expo Mumbai Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1980155/20260901230808EDT_image_1.jpg?id=OA2925091&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai",
+        "description": "Aurra Markets Wins 'Most Transparent Broker' Award at Money Expo Mumbai Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1980155/20260901230808EDT_image_1.jpg?id=OA2925091&p=facebook",
+          "caption": "Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Aurra Markets wins the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Read about our MT5 infrastructure and Aurra Wallet. Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Participating as a Diamond Sponsor at the Jio World Convention Centre, the brokerage presented its institutional-grade trading infrastructure and partnership models to the Indian financial community. Receiving this award reflects the company's focus on maintaining secure trading conditions. In active financial markets, reliability is a primary requirement for retail and institutional traders. By integrating direct Tier-1 liquidity and holding fully segregated client funds, Aurra Markets provides a stable environment for trading forex, precious metals, and indices. The team demonstrated its MetaTrader 5 (MT5) framework at Booth 33, highlighting the 12ms execution speed that supports algorithmic and day traders. The exhibition also served as a platform to detail the company's advanced funding infrastructure. Clients can manage their capital using the Aurra Wallet. This unified system bridges fiat and digital assets, allowing traders to handle deposits and withdrawals efficiently. Integrating this technology reduces banking delays and provides rapid market access. \"We are honored to receive the Most Transparent Broker award in Mumbai,\" a senior spokesperson for Aurra Markets stated. \"This recognition validates our infrastructural investments designed to lower trading costs and maintain security. Engaging with affiliates and traders in India confirms the demand for high-performance trading solutions. We provide market participants with the stability needed to trade macroeconomic shifts.\" Aurra Global Markets Limited is authorized and regulated by the Mauritius Financial Services Commission (FSC) under License No. GB25204837. Aurra Markets provides a global community of traders with the direct infrastructure and technical resources needed to operate in dynamic financial markets. For more information, visit www.aurra.markets.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Aurra introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aurra Markets wins the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Read about our MT5 infrastructure and Aurra Wallet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Participating as a Diamond Sponsor at the Jio World Convention Centre, the brokerage presented its institutional-grade trading infrastructure and partnership models to the Indian financial community."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai",
+            "item": "https://cryptocasinomedia.com/press-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7180681",
+    "slug": "aurra-markets-receives-most-transparent-broker-award-in-mumbai-2026",
+    "title": "Aurra Markets Receives 'Most Transparent Broker' Award in Mumbai",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Aurra",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/aurra-markets-receives-most-transparent-broker-award-in-mumbai-302868741.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1980155/20260901230808EDT_image_1.jpg?id=OA2925091&p=facebook",
+    "excerpt": "Aurra Markets Wins 'Most Transparent Broker' Award at Money Expo Mumbai Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent...",
+    "lede": "Aurra Markets wins the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Read about our MT5 infrastructure and Aurra Wallet.",
+    "body": [
+      "Aurra Markets wins the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Read about our MT5 infrastructure and Aurra Wallet.",
+      "Aurra Markets, a multi-asset CFD broker, received the 'Most Transparent Broker' award at Money Expo Mumbai 2026. Participating as a Diamond Sponsor at the Jio World Convention Centre, the brokerage presented its institutional-grade trading infrastructure and partnership models to the Indian financial community.",
+      "Receiving this award reflects the company's focus on maintaining secure trading conditions. In active financial markets, reliability is a primary requirement for retail and institutional traders. By integrating direct Tier-1 liquidity and holding fully segregated client funds, Aurra Markets provides a stable environment for trading forex, precious metals, and indices. The team demonstrated its MetaTrader 5 (MT5) framework at Booth 33, highlighting the 12ms execution speed that supports algorithmic and day traders.",
+      "The exhibition also served as a platform to detail the company's advanced funding infrastructure. Clients can manage their capital using the Aurra Wallet. This unified system bridges fiat and digital assets, allowing traders to handle deposits and withdrawals efficiently. Integrating this technology reduces banking delays and provides rapid market access.",
+      "\"We are honored to receive the Most Transparent Broker award in Mumbai,\" a senior spokesperson for Aurra Markets stated. \"This recognition validates our infrastructural investments designed to lower trading costs and maintain security. Engaging with affiliates and traders in India confirms the demand for high-performance trading solutions. We provide market participants with the stability needed to trade macroeconomic shifts.\"",
+      "Aurra Global Markets Limited is authorized and regulated by the Mauritius Financial Services Commission (FSC) under License No. GB25204837. Aurra Markets provides a global community of traders with the direct infrastructure and technical resources needed to operate in dynamic financial markets. For more information, visit www.aurra.markets."
+    ]
+  }
+}

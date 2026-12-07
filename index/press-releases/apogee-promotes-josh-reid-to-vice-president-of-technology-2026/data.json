@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-2026/data.json",
+  "title": "Apogee Promotes Josh Reid to Vice President of Technology — CryptoCasinoMedia",
+  "description": "Apogee Engineering LLC announced the promotion of Josh Reid to Vice President of Technology. Reid will lead Apogee's enterprise technology...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1472380/Apogee-Engineering-LLC-Logo.jpg?id=OA3035008&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Apogee Promotes Josh Reid to Vice President of Technology",
+        "description": "Apogee Engineering LLC announced the promotion of Josh Reid to Vice President of Technology. Reid will lead Apogee's enterprise technology...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1472380/Apogee-Engineering-LLC-Logo.jpg?id=OA3035008&p=facebook",
+          "caption": "Apogee Promotes Josh Reid to Vice President of Technology",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Longtime technology leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence missions \"Josh helped build the secure technology foundation behind Apogee's growth and is shaping how we use AI to improve our business,\" said Frank Varga, President and CEO of Apogee. \"Our customers need to convert data into impactful and faster decision-making with confidence. Josh's leadership brings together executable innovation in a secure environment with an in-depth understanding of how technology is employed to serve the mission.\" Tech leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence A longtime technology leader at Apogee, Reid has guided critical initiatives to modernize the company's infrastructure and strengthen its security posture. He led Apogee's implementation of secure cloud architectures and its Cybersecurity Maturity Model Certification (CMMC) Level 2 program, positioning Apogee among the first defense contractors to achieve certification. Additionally, his leadership contributed to the company's achievement of a Commendable security rating from the Defense Counterintelligence and Security Agency in 2026. Reid will oversee efforts to streamline business processes, improve how employees access and use information, and expand automation that allows teams to focus their expertise on higher-value work. His expanded role will also connect enterprise modernization with the growing data challenges facing defense and intelligence customers. Reid will work with Apogee's mission leaders to advance capabilities that help customers securely ingest, integrate and analyze increasing volumes of complex information, supporting timely analysis and informed decisions. \"I'm grateful to Apogee's leadership for their confidence, and even more to the team that has helped build what we have today. My focus hasn't changed; making sure our employees and our customers have what they need to succeed and faster than they ask for it.\" said Josh Reid, Apogee's new Vice President of Technology.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Apogee introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Longtime technology leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence missions"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Josh helped build the secure technology foundation behind Apogee's growth and is shaping how we use AI to improve our business,\" said Frank Varga, President and CEO of Apogee. \"Our customers need to convert data into impactful and faster decision-making with confidence. Josh's leadership brings together executable innovation in a secure environment with an in-depth understanding of how technology is employed to serve the mission.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Apogee Promotes Josh Reid to Vice President of Technology",
+            "item": "https://cryptocasinomedia.com/press-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6158623",
+    "slug": "apogee-promotes-josh-reid-to-vice-president-of-technology-2026",
+    "title": "Apogee Promotes Josh Reid to Vice President of Technology",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Apogee",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/apogee-promotes-josh-reid-to-vice-president-of-technology-302917264.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1472380/Apogee-Engineering-LLC-Logo.jpg?id=OA3035008&p=facebook",
+    "excerpt": "Apogee Engineering LLC announced the promotion of Josh Reid to Vice President of Technology. Reid will lead Apogee's enterprise technology...",
+    "lede": "Longtime technology leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence missions",
+    "body": [
+      "Longtime technology leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence missions",
+      "\"Josh helped build the secure technology foundation behind Apogee's growth and is shaping how we use AI to improve our business,\" said Frank Varga, President and CEO of Apogee. \"Our customers need to convert data into impactful and faster decision-making with confidence. Josh's leadership brings together executable innovation in a secure environment with an in-depth understanding of how technology is employed to serve the mission.\"",
+      "Tech leader will advance secure AI adoption, business modernization and capabilities supporting defense and intelligence",
+      "A longtime technology leader at Apogee, Reid has guided critical initiatives to modernize the company's infrastructure and strengthen its security posture. He led Apogee's implementation of secure cloud architectures and its Cybersecurity Maturity Model Certification (CMMC) Level 2 program, positioning Apogee among the first defense contractors to achieve certification. Additionally, his leadership contributed to the company's achievement of a Commendable security rating from the Defense Counterintelligence and Security Agency in 2026.",
+      "Reid will oversee efforts to streamline business processes, improve how employees access and use information, and expand automation that allows teams to focus their expertise on higher-value work. His expanded role will also connect enterprise modernization with the growing data challenges facing defense and intelligence customers. Reid will work with Apogee's mission leaders to advance capabilities that help customers securely ingest, integrate and analyze increasing volumes of complex information, supporting timely analysis and informed decisions.",
+      "\"I'm grateful to Apogee's leadership for their confidence, and even more to the team that has helped build what we have today. My focus hasn't changed; making sure our employees and our customers have what they need to succeed and faster than they ask for it.\" said Josh Reid, Apogee's new Vice President of Technology."
+    ]
+  }
+}

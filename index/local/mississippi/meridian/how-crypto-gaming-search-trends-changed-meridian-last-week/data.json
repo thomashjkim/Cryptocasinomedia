@@ -1,0 +1,58 @@
+{
+  "url": "https://cryptocasinomedia.com/local/mississippi/meridian/how-crypto-gaming-search-trends-changed-meridian-last-week/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/mississippi/meridian/how-crypto-gaming-search-trends-changed-meridian-last-week/data.json",
+  "title": "How crypto gaming search trends changed in Meridian this week — CryptoCasinoMedia",
+  "description": "Meridian recorded a CCM Crypto Gaming Attention Index of 0 / 100 this week.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "How crypto gaming search trends changed in Meridian this week — CryptoCasinoMedia",
+      "description": "Meridian recorded a CCM Crypto Gaming Attention Index of 0 / 100 this week.",
+      "url": "https://cryptocasinomedia.com/local/mississippi/meridian/how-crypto-gaming-search-trends-changed-meridian-last-week/",
+      "datePublished": "2026-08-20T09:00:00Z",
+      "dateModified": "2026-09-17T09:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/mississippi/meridian/how-crypto-gaming-search-trends-changed-meridian-last-week/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Legal Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "12-Week Search Attention Index: Meridian, Mississippi",
+      "description": "Weekly normalized search attention index (June 21 - September 12, 2026) for crypto gambling and casino queries in Meridian, Mississippi, benchmarked against U.S. national averages.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Research",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "temporalCoverage": "2026-06-21/2026-09-12",
+      "spatialCoverage": "Meridian, Mississippi",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Market Score",
+          "description": "Normalized search attention index for Meridian, Mississippi (0-100)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "U.S. Benchmark",
+          "description": "National baseline search attention index (0-100)"
+        }
+      ]
+    }
+  ]
+}

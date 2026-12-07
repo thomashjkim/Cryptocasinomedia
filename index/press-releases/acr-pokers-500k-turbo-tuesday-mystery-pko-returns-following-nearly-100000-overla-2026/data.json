@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026/data.json",
+  "title": "ACR Poker's $500K Turbo Tuesday Mystery PKO Returns Following Nearly $100,000 Overlay — CryptoCasinoMedia",
+  "description": "ACR Poker's $500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker's $500K Turbo Tuesday Mystery PKO Returns Following Nearly $100,000 Overlay",
+        "description": "ACR Poker's $500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The...",
+        "datePublished": "2026-11-18T14:00:00Z",
+        "dateModified": "2026-11-18T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026.jpg?v=3",
+          "caption": "ACR Poker's $500K Turbo Tuesday Mystery PKO Returns Following Nearly $100,000 Overlay",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "November 17 brings a $50,000 top mystery bounty and more than 40 Turbo tournaments. SAN JOSÉ, Costa Rica, Nov. 18, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The event attracted 679 total entrants, with ACR Poker funding the shortfall, creating big value for players. The $630 buy-in tournament's final two Day 1 flights begin today at 10:30am and 10:45am ET. Day 2 starts at 3:30pm ET, when bounties become active and the tournament plays to completion. Last week's winner, SuubZer0, earned $120,501 overall. The total included $39,176 for first place and $81,325 in bounties. Each weekly cycle offers 16 Day 1 flights from Wednesday through Tuesday. Players advancing through more than one flight can combine their eligible qualifying stacks for Day 2. This week's event again features a $50,000 top mystery bounty. Half of each revealed mystery prize is paid immediately, and half is added to the revealing player's visible bounty. The top prize therefore pays $25,000 immediately and adds $25,000 to that player's bounty. Accumulated progressive bounties are also split the same way.",
+        "dateline": "NEW YORK, Nov. 18, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "November 17 brings a $50,000 top mystery bounty and more than 40 Turbo tournaments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSÉ, Costa Rica, Nov. 18, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The event attracted 679 total entrants, with ACR Poker funding the shortfall, creating big value for players."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker's $500K Turbo Tuesday Mystery PKO Returns Following Nearly $100,000 Overlay",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-245-acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026",
+    "slug": "acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026",
+    "title": "ACR Poker's $500K Turbo Tuesday Mystery PKO Returns Following Nearly $100,000 Overlay",
+    "publishedAt": "2026-11-18T14:00:00Z",
+    "modifiedAt": "2026-11-18T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 18, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100-000-overlay-302943239.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-pokers-500k-turbo-tuesday-mystery-pko-returns-following-nearly-100000-overla-2026.jpg?v=3",
+    "excerpt": "ACR Poker's $500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The...",
+    "lede": "November 17 brings a $50,000 top mystery bounty and more than 40 Turbo tournaments.",
+    "body": [
+      "November 17 brings a $50,000 top mystery bounty and more than 40 Turbo tournaments.",
+      "SAN JOSÉ, Costa Rica, Nov. 18, 2026 /PRNewswire/ -- ACR Poker's&nbsp;$500,000 guaranteed Turbo Tuesday Mystery PKO returns today after last week's tournament produced almost a $100,000 overlay. The event attracted 679 total entrants, with ACR Poker funding the shortfall, creating big value for players.",
+      "The $630 buy-in tournament's final two Day 1 flights begin today at 10:30am and 10:45am ET. Day 2 starts at 3:30pm ET, when bounties become active and the tournament plays to completion.",
+      "Last week's winner, SuubZer0, earned $120,501 overall. The total included $39,176 for first place and $81,325 in bounties.",
+      "Each weekly cycle offers 16 Day 1 flights from Wednesday through Tuesday. Players advancing through more than one flight can combine their eligible qualifying stacks for Day 2.",
+      "This week's event again features a $50,000 top mystery bounty. Half of each revealed mystery prize is paid immediately, and half is added to the revealing player's visible bounty. The top prize therefore pays $25,000 immediately and adds $25,000 to that player's bounty. Accumulated progressive bounties are also split the same way."
+    ]
+  }
+}

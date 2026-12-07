@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026/data.json",
+  "title": "American Heritage Credit Union Launches BNPL on Debit Cards for Members to Split Purchases Into Installments — CryptoCasinoMedia",
+  "description": "American Heritage Credit Union (\"American Heritage\"), a member-owned financial cooperative with more than $5 billion in assets and more than...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2033890/American-Heritage-BNPL-program.jpg?id=OA3075485&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "American Heritage Credit Union Launches BNPL on Debit Cards for Members to Split Purchases Into Installments",
+        "description": "American Heritage Credit Union (\"American Heritage\"), a member-owned financial cooperative with more than $5 billion in assets and more than...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2033890/American-Heritage-BNPL-program.jpg?id=OA3075485&p=facebook",
+          "caption": "American Heritage Credit Union Launches BNPL on Debit Cards for Members to Split Purchases Into Installments",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Philadelphia credit union serving more than 300,000 members adds a pay-over-time option to everyday debit card spending, managed in its digital banking With the launch of a Buy Now, Pay Later (BNPL) program, members can continue using their American Heritage debit card as they normally would. Members can find and select their eligible purchases in their digital banking, choose an installment plan, and repay the amount over time from their American Heritage account. The BNPL program is offered by American Heritage directly, as part of the member's existing relationship with the credit union. \"Our mission is to enhance the lives of our members by building trusted relationships, and that includes giving them more control over how they manage their spending,\" said Bruce. K Foulke, President & CEO of American Heritage Credit Union. \"With this new option, members who use their American Heritage debit card can pay over time on eligible purchases, with clear terms and from a credit union they already know and trust.\" American Heritage partnered with equipifi, a BNPL platform for banks and credit unions, to power this program. \"Pay-over-time options have become an important part of how consumers manage their budgets, and members want that flexibility from a financial partner they trust,\" said Bryce Deeney, CEO and co-founder of equipifi. \"Giving them the option to pay over time on a debit card purchase puts that flexibility inside a relationship they already value. American Heritage's investment in BNPL for its members reflects its commitment to its members and communities, and we're proud to help them deliver it.\" About American Heritage Credit UnionAmerican Heritage Credit Union is a member-owned financial cooperative with more than $5.3 billion in assets serving more than 800 Workplace Partners and more than 325,000 members, with more than 35 locations Bucks, Delaware, Lehigh, Montgomery, and Philadelphia Counties in Pennsylvania and Burlington and Camden Counties in New Jersey. Founded in 1948, American Heritage Credit Union is now one of the top 75 largest credit unions in the United States and was named a Best-in-State Credit Union by Forbes. For more information about American Heritage Credit Union, please visit AmericanHeritageCU.org.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has American Heritage Credit Union introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Philadelphia credit union serving more than 300,000 members adds a pay-over-time option to everyday debit card spending, managed in its digital banking"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With the launch of a Buy Now, Pay Later (BNPL) program, members can continue using their American Heritage debit card as they normally would. Members can find and select their eligible purchases in their digital banking, choose an installment plan, and repay the amount over time from their American Heritage account. The BNPL program is offered by American Heritage directly, as part of the member's existing relationship with the credit union."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "American Heritage Credit Union Launches BNPL on Debit Cards for Members to Split Purchases Into Installments",
+            "item": "https://cryptocasinomedia.com/press-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9132184",
+    "slug": "american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-2026",
+    "title": "American Heritage Credit Union Launches BNPL on Debit Cards for Members to Split Purchases Into Installments",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "American Heritage Credit Union",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/american-heritage-credit-union-launches-bnpl-on-debit-cards-for-members-to-split-purchases-into-installments-302939218.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2033890/American-Heritage-BNPL-program.jpg?id=OA3075485&p=facebook",
+    "excerpt": "American Heritage Credit Union (\"American Heritage\"), a member-owned financial cooperative with more than $5 billion in assets and more than...",
+    "lede": "Philadelphia credit union serving more than 300,000 members adds a pay-over-time option to everyday debit card spending, managed in its digital banking",
+    "body": [
+      "Philadelphia credit union serving more than 300,000 members adds a pay-over-time option to everyday debit card spending, managed in its digital banking",
+      "With the launch of a Buy Now, Pay Later (BNPL) program, members can continue using their American Heritage debit card as they normally would. Members can find and select their eligible purchases in their digital banking, choose an installment plan, and repay the amount over time from their American Heritage account. The BNPL program is offered by American Heritage directly, as part of the member's existing relationship with the credit union.",
+      "\"Our mission is to enhance the lives of our members by building trusted relationships, and that includes giving them more control over how they manage their spending,\" said Bruce. K Foulke, President & CEO of American Heritage Credit Union. \"With this new option, members who use their American Heritage debit card can pay over time on eligible purchases, with clear terms and from a credit union they already know and trust.\"",
+      "American Heritage partnered with equipifi, a BNPL platform for banks and credit unions, to power this program.",
+      "\"Pay-over-time options have become an important part of how consumers manage their budgets, and members want that flexibility from a financial partner they trust,\" said Bryce Deeney, CEO and co-founder of equipifi. \"Giving them the option to pay over time on a debit card purchase puts that flexibility inside a relationship they already value. American Heritage's investment in BNPL for its members reflects its commitment to its members and communities, and we're proud to help them deliver it.\"",
+      "About American Heritage Credit UnionAmerican Heritage Credit Union is a member-owned financial cooperative with more than $5.3 billion in assets serving more than 800 Workplace Partners and more than 325,000 members, with more than 35 locations Bucks, Delaware, Lehigh, Montgomery, and Philadelphia Counties in Pennsylvania and Burlington and Camden Counties in New Jersey. Founded in 1948, American Heritage Credit Union is now one of the top 75 largest credit unions in the United States and was named a Best-in-State Credit Union by Forbes. For more information about American Heritage Credit Union, please visit AmericanHeritageCU.org."
+    ]
+  }
+}

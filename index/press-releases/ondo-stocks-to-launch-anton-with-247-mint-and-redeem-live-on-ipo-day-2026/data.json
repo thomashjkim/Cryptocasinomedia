@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/data.json",
+  "title": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day — CryptoCasinoMedia",
+  "description": "Ondo Global Markets today announced that ANTon, a token providing exposure to Anthropic stock, will launch on Ondo Stocks on the day Anthropic...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088412&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day",
+        "description": "Ondo Global Markets today announced that ANTon, a token providing exposure to Anthropic stock, will launch on Ondo Stocks on the day Anthropic...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088412&p=facebook",
+          "caption": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Anthropic's rise from startup to one of the most valuable companies in the world played out in private markets, limiting access to a small circle of venture firms and strategic partners. For most investors, this IPO is the first chance to own a piece of it. ANTon will provide eligible investors outside the U.S. exposure to the economic performance of Anthropic, starting at $1, with zero mint and lowered redemption fees (network fees apply).&nbsp; ANTon launches on Anthropic's IPO day with minting and redemption on Ondo Stocks 24/7, weekends included (subject to scheduled maintenance and other occasional downtimes).&nbsp; \"The world has watched Anthropic grow for years with no way to participate. On IPO day, Wall Street gets its allocation and everyone else waits,\" said Ian De Bode, Acting CEO and President of Ondo Finance. \"Other tokenized stock products would have you waiting long after the IPO and then hand you a market that shuts on Friday afternoon. ANTon is live on IPO day, it mints and redeems after New York goes home, and it works like other assets onchain. This is why we built Ondo Stocks, and it is the standard every tokenized stock should be held to.\" ANTon joins more than 450 stocks and ETFs on Ondo Stocks, the first tokenized stock platform to pass $1 billion in TVL and the only one offering 24/7 minting and redemption, including weekends and holidays, across Ethereum, Solana, and BNB Chain. Ondo Global Markets is not affiliated with Anthropic and is not a participant in Anthropic's initial public offering. ANTon is not issued, sponsored, or endorsed by Anthropic. About Ondo StocksOndo Stocks is an issuance and redemption platform for tokenized publicly traded U.S. stocks and ETFs. It enables investors outside the United States to gain economic exposure to these assets by minting, transferring, and redeeming securities-backed tokens. Each token is fully backed by the corresponding stock or ETF (together with cash in transit).",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ondo introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anthropic's rise from startup to one of the most valuable companies in the world played out in private markets, limiting access to a small circle of venture firms and strategic partners. For most investors, this IPO is the first chance to own a piece of it. ANTon will provide eligible investors outside the U.S. exposure to the economic performance of Anthropic, starting at $1, with zero mint and lowered redemption fees (network fees apply).&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ANTon launches on Anthropic's IPO day with minting and redemption on Ondo Stocks 24/7, weekends included (subject to scheduled maintenance and other occasional downtimes).&nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day",
+            "item": "https://cryptocasinomedia.com/press-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2514784",
+    "slug": "ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-2026",
+    "title": "Ondo Stocks to Launch ANTon with 24/7 Mint and Redeem, Live on IPO Day",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ondo",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ondo-stocks-to-launch-anton-with-247-mint-and-redeem-live-on-ipo-day-302943756.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA3088412&p=facebook",
+    "excerpt": "Ondo Global Markets today announced that ANTon, a token providing exposure to Anthropic stock, will launch on Ondo Stocks on the day Anthropic...",
+    "lede": "Anthropic's rise from startup to one of the most valuable companies in the world played out in private markets, limiting access to a small circle of venture firms and strategic partners. For most investors, this IPO is the first chance to own a piece of it. ANTon will provide eligible investors outside the U.S. exposure to the economic performance of Anthropic, starting at $1, with zero mint and lowered redemption fees (network fees apply).&nbsp;",
+    "body": [
+      "Anthropic's rise from startup to one of the most valuable companies in the world played out in private markets, limiting access to a small circle of venture firms and strategic partners. For most investors, this IPO is the first chance to own a piece of it. ANTon will provide eligible investors outside the U.S. exposure to the economic performance of Anthropic, starting at $1, with zero mint and lowered redemption fees (network fees apply).&nbsp;",
+      "ANTon launches on Anthropic's IPO day with minting and redemption on Ondo Stocks 24/7, weekends included (subject to scheduled maintenance and other occasional downtimes).&nbsp;",
+      "\"The world has watched Anthropic grow for years with no way to participate. On IPO day, Wall Street gets its allocation and everyone else waits,\" said Ian De Bode, Acting CEO and President of Ondo Finance. \"Other tokenized stock products would have you waiting long after the IPO and then hand you a market that shuts on Friday afternoon. ANTon is live on IPO day, it mints and redeems after New York goes home, and it works like other assets onchain. This is why we built Ondo Stocks, and it is the standard every tokenized stock should be held to.\"",
+      "ANTon joins more than 450 stocks and ETFs on Ondo Stocks, the first tokenized stock platform to pass $1 billion in TVL and the only one offering 24/7 minting and redemption, including weekends and holidays, across Ethereum, Solana, and BNB Chain.",
+      "Ondo Global Markets is not affiliated with Anthropic and is not a participant in Anthropic's initial public offering. ANTon is not issued, sponsored, or endorsed by Anthropic.",
+      "About Ondo StocksOndo Stocks is an issuance and redemption platform for tokenized publicly traded U.S. stocks and ETFs. It enables investors outside the United States to gain economic exposure to these assets by minting, transferring, and redeeming securities-backed tokens. Each token is fully backed by the corresponding stock or ETF (together with cash in transit)."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026/data.json",
+  "title": "Roma-Verwaltung in Den Haag offiziell als Lösung für fehlende Quelldokumentation vorgestellt — CryptoCasinoMedia",
+  "description": "Die Roma Identity & Archive Infrastructure wurde in Den Haag als administrative Lösung für Roma vorgestellt, die ihre Identität, Herkunft oder...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1878790/Photo-1-ROMA-Paramici-Proclamation.jpg?id=OA2753169&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Roma-Verwaltung in Den Haag offiziell als Lösung für fehlende Quelldokumentation vorgestellt",
+        "description": "Die Roma Identity & Archive Infrastructure wurde in Den Haag als administrative Lösung für Roma vorgestellt, die ihre Identität, Herkunft oder...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1878790/Photo-1-ROMA-Paramici-Proclamation.jpg?id=OA2753169&p=facebook",
+          "caption": "Roma-Verwaltung in Den Haag offiziell als Lösung für fehlende Quelldokumentation vorgestellt",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Die erste Umsetzung in den Niederlanden konzentriert sich auf Roma, die anhand bestehender staatlicher Verwaltungsunterlagen nicht ausreichend identifiziert werden können. Die RIAA erstellt ein solides Roma-Bevölkerungsregister, das es ermöglicht, die persönlichen Daten von Roma zu überprüfen und nach der Registrierung, Überprüfung und Archivierung offizielle Urkunden auszustellen. Offizielle Regierungsbehörden, darunter die niederländischen Einwanderungs- und Identifizierungsbehörden, können diese Informationen nutzen, um Personen mit Roma-Herkunft zu identifizieren. Das Fehlen einer zuverlässigen und soliden Erfassung der Roma-Bevölkerung stellt seit Jahrzehnten eine praktische Herausforderung dar, von der nicht nur die betroffenen Personen, sondern auch Regierungen und Identifizierungsbehörden betroffen sind. Nach der Umsetzung in den Niederlanden besteht das Ziel darin, diese Methodik schrittweise Roma-Gemeinschaften weltweit und auch ausländischen Behörden zur Verfügung zu stellen, die für die Feststellung von Identität, Staatsangehörigkeit, Herkunft oder Familiengeschichte zuständig sind, darunter Einwanderungs- und Einbürgerungsbehörden, Identifizierungsbehörden, Botschaften, Konsulate und Standesämter. Langfristig soll die Infrastruktur Roma freiwillig zur Verfügung stehen, die ihre Identität, Familiengeschichte und ihr kulturelles Erbe dokumentieren, verifizieren und nachhaltig bewahren möchten. Während der Veranstaltung im Grand Hotel Amrâth Kurhaus wurde das Thema aus verschiedenen Perspektiven beleuchtet. &nbsp;Milutin Pavlovic, Teilnehmer am niederländischen Verifizierungsprogramm für Roma ohne Ausweisdokumente, beschrieb in der begleitenden Videodokumentation die persönlichen Auswirkungen: „Jeder hat einen Reisepass oder ein Land, mit dem er sich identifiziert – ich jedoch nicht. Selbst nachdem ich nun schon fast fünfzig Jahre hier lebe, habe ich immer noch das Gefühl, auf der Suche zu sein. Gehöre ich wirklich hierher?\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Roma-Verwaltung introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die erste Umsetzung in den Niederlanden konzentriert sich auf Roma, die anhand bestehender staatlicher Verwaltungsunterlagen nicht ausreichend identifiziert werden können. Die RIAA erstellt ein solides Roma-Bevölkerungsregister, das es ermöglicht, die persönlichen Daten von Roma zu überprüfen und nach der Registrierung, Überprüfung und Archivierung offizielle Urkunden auszustellen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Offizielle Regierungsbehörden, darunter die niederländischen Einwanderungs- und Identifizierungsbehörden, können diese Informationen nutzen, um Personen mit Roma-Herkunft zu identifizieren."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Roma-Verwaltung in Den Haag offiziell als Lösung für fehlende Quelldokumentation vorgestellt",
+            "item": "https://cryptocasinomedia.com/press-releases/roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4235616",
+    "slug": "roma-verwaltung-in-den-haag-offiziell-als-lösung-für-fehlende-quelldokumentation-2026",
+    "title": "Roma-Verwaltung in Den Haag offiziell als Lösung für fehlende Quelldokumentation vorgestellt",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Roma-Verwaltung",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/roma-verwaltung-in-den-haag-offiziell-als-losung-fur-fehlende-quelldokumentation-vorgestellt-302820722.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1878790/Photo-1-ROMA-Paramici-Proclamation.jpg?id=OA2753169&p=facebook",
+    "excerpt": "Die Roma Identity & Archive Infrastructure wurde in Den Haag als administrative Lösung für Roma vorgestellt, die ihre Identität, Herkunft oder...",
+    "lede": "Die erste Umsetzung in den Niederlanden konzentriert sich auf Roma, die anhand bestehender staatlicher Verwaltungsunterlagen nicht ausreichend identifiziert werden können. Die RIAA erstellt ein solides Roma-Bevölkerungsregister, das es ermöglicht, die persönlichen Daten von Roma zu überprüfen und nach der Registrierung, Überprüfung und Archivierung offizielle Urkunden auszustellen.",
+    "body": [
+      "Die erste Umsetzung in den Niederlanden konzentriert sich auf Roma, die anhand bestehender staatlicher Verwaltungsunterlagen nicht ausreichend identifiziert werden können. Die RIAA erstellt ein solides Roma-Bevölkerungsregister, das es ermöglicht, die persönlichen Daten von Roma zu überprüfen und nach der Registrierung, Überprüfung und Archivierung offizielle Urkunden auszustellen.",
+      "Offizielle Regierungsbehörden, darunter die niederländischen Einwanderungs- und Identifizierungsbehörden, können diese Informationen nutzen, um Personen mit Roma-Herkunft zu identifizieren.",
+      "Das Fehlen einer zuverlässigen und soliden Erfassung der Roma-Bevölkerung stellt seit Jahrzehnten eine praktische Herausforderung dar, von der nicht nur die betroffenen Personen, sondern auch Regierungen und Identifizierungsbehörden betroffen sind.",
+      "Nach der Umsetzung in den Niederlanden besteht das Ziel darin, diese Methodik schrittweise Roma-Gemeinschaften weltweit und auch ausländischen Behörden zur Verfügung zu stellen, die für die Feststellung von Identität, Staatsangehörigkeit, Herkunft oder Familiengeschichte zuständig sind, darunter Einwanderungs- und Einbürgerungsbehörden, Identifizierungsbehörden, Botschaften, Konsulate und Standesämter. Langfristig soll die Infrastruktur Roma freiwillig zur Verfügung stehen, die ihre Identität, Familiengeschichte und ihr kulturelles Erbe dokumentieren, verifizieren und nachhaltig bewahren möchten.",
+      "Während der Veranstaltung im Grand Hotel Amrâth Kurhaus wurde das Thema aus verschiedenen Perspektiven beleuchtet. &nbsp;Milutin Pavlovic, Teilnehmer am niederländischen Verifizierungsprogramm für Roma ohne Ausweisdokumente, beschrieb in der begleitenden Videodokumentation die persönlichen Auswirkungen:",
+      "„Jeder hat einen Reisepass oder ein Land, mit dem er sich identifiziert – ich jedoch nicht. Selbst nachdem ich nun schon fast fünfzig Jahre hier lebe, habe ich immer noch das Gefühl, auf der Suche zu sein. Gehöre ich wirklich hierher?\""
+    ]
+  }
+}

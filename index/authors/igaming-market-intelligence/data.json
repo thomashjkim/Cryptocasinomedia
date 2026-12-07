@@ -1,0 +1,75 @@
+{
+  "url": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/",
+  "jsonUrl": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/data.json",
+  "title": "iGaming Market Intelligence — Industry Trends & Valuation Desk | CryptoCasinoMedia",
+  "description": "The iGaming Market Intelligence team tracks commercial partnerships, studio software integrations, B2B supplier distribution, and operator valuation t...",
+  "type": "website",
+  "image": "https://cryptocasinomedia.com/og-image.jpg",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/#webpage",
+        "url": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/",
+        "name": "iGaming Market Intelligence — Industry Trends & Valuation Desk | CryptoCasinoMedia",
+        "description": "The iGaming Market Intelligence team tracks commercial partnerships, studio software integrations, B2B supplier distribution, and operator valuation t...",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/#webpage",
+        "url": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/",
+        "name": "iGaming Market Intelligence — Industry Trends & Valuation Desk | CryptoCasinoMedia",
+        "description": "The iGaming Market Intelligence team tracks commercial partnerships, studio software integrations, B2B supplier distribution, and operator valuation t...",
+        "mainEntity": {
+          "@type": "Organization",
+          "name": "iGaming Market Intelligence",
+          "description": "The iGaming Market Intelligence team tracks commercial partnerships, studio software integrations, B2B supplier distribution, and operator valuation trends across real-money and social gaming markets.",
+          "url": "https://cryptocasinomedia.com/authors/igaming-market-intelligence/",
+          "parentOrganization": {
+            "@id": "https://cryptocasinomedia.com/#organization"
+          }
+        }
+      }
+    ]
+  }
+}

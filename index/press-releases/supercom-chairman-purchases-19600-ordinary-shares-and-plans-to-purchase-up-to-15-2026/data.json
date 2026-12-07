@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026/data.json",
+  "title": "SuperCom Chairman Purchases 19,600 Ordinary Shares and Plans to Purchase Up to 150,000 Shares in Total — CryptoCasinoMedia",
+  "description": "SuperCom Ltd. (NASDAQ: SPCB), a global provider of secured solutions for the IoT, cybersecurity and digital identity sectors, today announced...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1318685/SuperCom-Logo.jpg?id=OA3079997&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "SuperCom Chairman Purchases 19,600 Ordinary Shares and Plans to Purchase Up to 150,000 Shares in Total",
+        "description": "SuperCom Ltd. (NASDAQ: SPCB), a global provider of secured solutions for the IoT, cybersecurity and digital identity sectors, today announced...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1318685/SuperCom-Logo.jpg?id=OA3079997&p=facebook",
+          "caption": "SuperCom Chairman Purchases 19,600 Ordinary Shares and Plans to Purchase Up to 150,000 Shares in Total",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "The Chairman also informed SuperCom that he intends to purchase up to 150,000 ordinary shares in total, including the shares purchased on November 13, 2026. The Chairman indicated that he views his personal investment as a vote of confidence in SuperCom's business and growth strategy. The timing and amount of any additional open-market purchases will be at the Chairman's sole discretion, subject to market conditions, applicable law and SuperCom's insider trading policy. There is no assurance that he will purchase any additional shares. The purchases are for the Chairman's personal account. No SuperCom funds have been or will be used for these purchases. Founded in 1988, SuperCom (NASDAQ: SPCB) is a global provider of IoT, cybersecurity, and digital identity solutions for governments and enterprises worldwide. SuperCom's IoT solutions combine proprietary wearable devices, communications technology, and monitoring software to deliver real-time electronic monitoring for public safety. Its PureSecurity suite, including the PureOne GPS monitoring solution and the PureProtect domestic violence monitoring solution, is deployed in government programs across Europe and North America. Through its wholly owned cybersecurity subsidiary Safend, SuperCom provides endpoint data protection, data loss prevention, encryption, and device and port control solutions, helping organizations protect sensitive information and prevent unauthorized data access and transfer. SuperCom has also introduced SafeGenie, a suite for the real-time monitoring and control of AI agents. SuperCom also delivers e-Government solutions for secure identification, biometric enrollment, document issuance, and border control.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has SuperCom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Chairman also informed SuperCom that he intends to purchase up to 150,000 ordinary shares in total, including the shares purchased on November 13, 2026. The Chairman indicated that he views his personal investment as a vote of confidence in SuperCom's business and growth strategy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The timing and amount of any additional open-market purchases will be at the Chairman's sole discretion, subject to market conditions, applicable law and SuperCom's insider trading policy. There is no assurance that he will purchase any additional shares. The purchases are for the Chairman's personal account. No SuperCom funds have been or will be used for these purchases."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SuperCom Chairman Purchases 19,600 Ordinary Shares and Plans to Purchase Up to 150,000 Shares in Total",
+            "item": "https://cryptocasinomedia.com/press-releases/supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5381752",
+    "slug": "supercom-chairman-purchases-19600-ordinary-shares-and-plans-to-purchase-up-to-15-2026",
+    "title": "SuperCom Chairman Purchases 19,600 Ordinary Shares and Plans to Purchase Up to 150,000 Shares in Total",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "SuperCom",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/supercom-chairman-purchases-19-600-ordinary-shares-and-plans-to-purchase-up-to-150-000-shares-in-total-302940379.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1318685/SuperCom-Logo.jpg?id=OA3079997&p=facebook",
+    "excerpt": "SuperCom Ltd. (NASDAQ: SPCB), a global provider of secured solutions for the IoT, cybersecurity and digital identity sectors, today announced...",
+    "lede": "The Chairman also informed SuperCom that he intends to purchase up to 150,000 ordinary shares in total, including the shares purchased on November 13, 2026. The Chairman indicated that he views his personal investment as a vote of confidence in SuperCom's business and growth strategy.",
+    "body": [
+      "The Chairman also informed SuperCom that he intends to purchase up to 150,000 ordinary shares in total, including the shares purchased on November 13, 2026. The Chairman indicated that he views his personal investment as a vote of confidence in SuperCom's business and growth strategy.",
+      "The timing and amount of any additional open-market purchases will be at the Chairman's sole discretion, subject to market conditions, applicable law and SuperCom's insider trading policy. There is no assurance that he will purchase any additional shares. The purchases are for the Chairman's personal account. No SuperCom funds have been or will be used for these purchases.",
+      "Founded in 1988, SuperCom (NASDAQ: SPCB) is a global provider of IoT, cybersecurity, and digital identity solutions for governments and enterprises worldwide.",
+      "SuperCom's IoT solutions combine proprietary wearable devices, communications technology, and monitoring software to deliver real-time electronic monitoring for public safety. Its PureSecurity suite, including the PureOne GPS monitoring solution and the PureProtect domestic violence monitoring solution, is deployed in government programs across Europe and North America.",
+      "Through its wholly owned cybersecurity subsidiary Safend, SuperCom provides endpoint data protection, data loss prevention, encryption, and device and port control solutions, helping organizations protect sensitive information and prevent unauthorized data access and transfer. SuperCom has also introduced SafeGenie, a suite for the real-time monitoring and control of AI agents.",
+      "SuperCom also delivers e-Government solutions for secure identification, biometric enrollment, document issuance, and border control."
+    ]
+  }
+}

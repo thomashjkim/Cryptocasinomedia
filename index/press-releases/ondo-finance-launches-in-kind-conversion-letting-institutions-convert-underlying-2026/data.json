@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026/data.json",
+  "title": "Ondo Finance Launches In-Kind Conversion, Letting Institutions Convert Underlying Shares Directly Into Tokenized Stocks — CryptoCasinoMedia",
+  "description": "Ondo Finance today announced that Ondo Stocks now supports in-kind conversion between underlying shares and tokenized stocks and ETFs, adding a...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA2960351&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ondo Finance Launches In-Kind Conversion, Letting Institutions Convert Underlying Shares Directly Into Tokenized Stocks",
+        "description": "Ondo Finance today announced that Ondo Stocks now supports in-kind conversion between underlying shares and tokenized stocks and ETFs, adding a...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA2960351&p=facebook",
+          "caption": "Ondo Finance Launches In-Kind Conversion, Letting Institutions Convert Underlying Shares Directly Into Tokenized Stocks",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "New primary market route, built with Alpaca's Instant Tokenization Network, allows approved institutions to mint and redeem Ondo Stocks using existing share inventory instead of cash, supporting tighter spreads and deeper secondary market liquidity The addition allows institutions to convert existing share inventory directly into onchain liquidity, supporting tighter spreads and deeper liquidity for Ondo Stocks across secondary markets. The integration automates the conversion process, removing the need for manual approval on each transaction and allowing institutions to move quickly between traditional share inventory and tokenized positions. To mint, an approved institution transfers underlying shares from its Alpaca account to Ondo's Alpaca account via an internal book transfer; the corresponding Ondo Stocks tokens are then issued on the supported blockchain. Redemption reverses the process, returning the underlying shares to the institution's Alpaca account in exchange for the tokens. Ondo Stocks connects tokenized stocks and ETFs to the liquidity of traditional markets, including Nasdaq and NYSE, through a just-in-time minting and redemption model. This integration extends that model by making it more capital-efficient for institutions to supply liquidity across secondary markets. Under the cash-funded model, an institution holding underlying shares must source separate cash to mint tokens — a step that can introduce financing costs and a timing mismatch between its share inventory and tokenized positions. Direct access to Alpaca's ITN removes that step, making it easier for market makers to replenish token inventory, manage exposure, and respond to demand across trading venues. As a result, institutional capital becomes a more readily available source of tokenized stock liquidity in secondary markets — supporting tighter spreads and greater depth across the exchanges, wallets, and DeFi applications connected to the Ondo Stocks ecosystem.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ondo Finance introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New primary market route, built with Alpaca's Instant Tokenization Network, allows approved institutions to mint and redeem Ondo Stocks using existing share inventory instead of cash, supporting tighter spreads and deeper secondary market liquidity"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The addition allows institutions to convert existing share inventory directly into onchain liquidity, supporting tighter spreads and deeper liquidity for Ondo Stocks across secondary markets."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ondo Finance Launches In-Kind Conversion, Letting Institutions Convert Underlying Shares Directly Into Tokenized Stocks",
+            "item": "https://cryptocasinomedia.com/press-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6027025",
+    "slug": "ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-2026",
+    "title": "Ondo Finance Launches In-Kind Conversion, Letting Institutions Convert Underlying Shares Directly Into Tokenized Stocks",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ondo Finance",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ondo-finance-launches-in-kind-conversion-letting-institutions-convert-underlying-shares-directly-into-tokenized-stocks-302884764.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1345482/New-Ondo-Logo.jpg?id=OA2960351&p=facebook",
+    "excerpt": "Ondo Finance today announced that Ondo Stocks now supports in-kind conversion between underlying shares and tokenized stocks and ETFs, adding a...",
+    "lede": "New primary market route, built with Alpaca's Instant Tokenization Network, allows approved institutions to mint and redeem Ondo Stocks using existing share inventory instead of cash, supporting tighter spreads and deeper secondary market liquidity",
+    "body": [
+      "New primary market route, built with Alpaca's Instant Tokenization Network, allows approved institutions to mint and redeem Ondo Stocks using existing share inventory instead of cash, supporting tighter spreads and deeper secondary market liquidity",
+      "The addition allows institutions to convert existing share inventory directly into onchain liquidity, supporting tighter spreads and deeper liquidity for Ondo Stocks across secondary markets.",
+      "The integration automates the conversion process, removing the need for manual approval on each transaction and allowing institutions to move quickly between traditional share inventory and tokenized positions.",
+      "To mint, an approved institution transfers underlying shares from its Alpaca account to Ondo's Alpaca account via an internal book transfer; the corresponding Ondo Stocks tokens are then issued on the supported blockchain. Redemption reverses the process, returning the underlying shares to the institution's Alpaca account in exchange for the tokens.",
+      "Ondo Stocks connects tokenized stocks and ETFs to the liquidity of traditional markets, including Nasdaq and NYSE, through a just-in-time minting and redemption model. This integration extends that model by making it more capital-efficient for institutions to supply liquidity across secondary markets.",
+      "Under the cash-funded model, an institution holding underlying shares must source separate cash to mint tokens — a step that can introduce financing costs and a timing mismatch between its share inventory and tokenized positions. Direct access to Alpaca's ITN removes that step, making it easier for market makers to replenish token inventory, manage exposure, and respond to demand across trading venues. As a result, institutional capital becomes a more readily available source of tokenized stock liquidity in secondary markets — supporting tighter spreads and greater depth across the exchanges, wallets, and DeFi applications connected to the Ondo Stocks ecosystem."
+    ]
+  }
+}

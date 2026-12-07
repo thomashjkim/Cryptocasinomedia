@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradars-unified-odds-feed-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradars-unified-odds-feed-2026/data.json",
+  "title": "DATA.BET Now Powers Sportradar's Unified Odds Feed for Real-Time Esports Betting — CryptoCasinoMedia",
+  "description": "DATA.BET has officially integrated its specialized esports betting data and pricing engine into Sportradar's global Unified Odds Feed (UOF), servicing hundreds of licensed sportsbooks.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/databet-now-powers-sportradars-unified-odds-feed-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradars-unified-odds-feed-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "DATA.BET Now Powers Sportradar's Unified Odds Feed for Real-Time Esports Betting",
+        "description": "DATA.BET has officially integrated its specialized esports betting data and pricing engine into Sportradar's global Unified Odds Feed (UOF), servicing hundreds of licensed sportsbooks.",
+        "datePublished": "2026-11-15T15:00:00Z",
+        "dateModified": "2026-11-15T15:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradars-unified-odds-feed-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/databet-now-powers-sportradars-unified-odds-feed-2026.jpg?v=3",
+          "caption": "DATA.BET Now Powers Sportradar's Unified Odds Feed for Real-Time Esports Betting",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Esports Betting, Sportradar, Odds Feeds, Crypto Sportsbook",
+        "articleBody": "Esports betting solutions provider DATA.BET has formed a strategic technical integration with global sports technology giant Sportradar to deliver premium esports data via the Unified Odds Feed (UOF). Under the partnership, Sportradar clients gain turnkey access to DATA.BET's comprehensive esports portfolio, covering over 30 titles including CS2, Dota 2, League of Legends, and Valorant. The integration features sub-second odds recalculation, advanced scoreboards, and automated bet delays designed to protect operator margins from latency arbitrage. Operators utilizing Sportradar's single API can immediately activate DATA.BET's pre-match and in-play markets without custom protocol engineering. This technical collaboration significantly elevates the standard of algorithmic odds creation for sportsbooks handling high-frequency crypto wagering.",
+        "dateline": "ST. GALLEN, Switzerland, Nov. 15, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has DATA.BET introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DATA.BET expanded its institutional distribution footprint by integrating its proprietary esports betting odds directly into Sportradar's worldwide Unified Odds Feed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the partnership, Sportradar clients gain turnkey access to DATA.BET's comprehensive esports portfolio, covering over 30 titles including CS2, Dota 2, League of Legends, and Valorant."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DATA.BET Now Powers Sportradar's Unified Odds Feed for Real-Time Esports Betting",
+            "item": "https://cryptocasinomedia.com/press-releases/databet-now-powers-sportradars-unified-odds-feed-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-233-databet-now-powers-sportradars-unified-odds-feed-2026",
+    "slug": "databet-now-powers-sportradars-unified-odds-feed-2026",
+    "title": "DATA.BET Now Powers Sportradar's Unified Odds Feed for Real-Time Esports Betting",
+    "publishedAt": "2026-11-15T15:00:00Z",
+    "modifiedAt": "2026-11-15T15:00:00Z",
+    "dateline": "ST. GALLEN, Switzerland, Nov. 15, 2026 /PRNewswire/",
+    "company": "DATA.BET",
+    "sourceName": "PR Newswire / DATA.BET",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/databet-now-powers-sportradars-unified-odds-feed-302938369.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Esports Betting",
+      "Sportradar",
+      "Odds Feeds",
+      "Crypto Sportsbook"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/databet-now-powers-sportradars-unified-odds-feed-2026.jpg?v=3",
+    "excerpt": "DATA.BET has officially integrated its specialized esports betting data and pricing engine into Sportradar's global Unified Odds Feed (UOF), servicing hundreds of licensed sportsbooks.",
+    "lede": "DATA.BET expanded its institutional distribution footprint by integrating its proprietary esports betting odds directly into Sportradar's worldwide Unified Odds Feed.",
+    "body": [
+      "Esports betting solutions provider DATA.BET has formed a strategic technical integration with global sports technology giant Sportradar to deliver premium esports data via the Unified Odds Feed (UOF).",
+      "Under the partnership, Sportradar clients gain turnkey access to DATA.BET's comprehensive esports portfolio, covering over 30 titles including CS2, Dota 2, League of Legends, and Valorant.",
+      "The integration features sub-second odds recalculation, advanced scoreboards, and automated bet delays designed to protect operator margins from latency arbitrage.",
+      "Operators utilizing Sportradar's single API can immediately activate DATA.BET's pre-match and in-play markets without custom protocol engineering.",
+      "This technical collaboration significantly elevates the standard of algorithmic odds creation for sportsbooks handling high-frequency crypto wagering."
+    ]
+  }
+}

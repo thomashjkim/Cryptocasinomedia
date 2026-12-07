@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/data.json",
+  "title": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability — CryptoCasinoMedia",
+  "description": "New research commissioned by the American Gaming Association (AGA) finds that gamblers display a higher rate of financial literacy compared to...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1326688/AGA-Primary-Color-CMYK-Logo.jpg?id=OA2970793&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability",
+        "description": "New research commissioned by the American Gaming Association (AGA) finds that gamblers display a higher rate of financial literacy compared to...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1326688/AGA-Primary-Color-CMYK-Logo.jpg?id=OA2970793&p=facebook",
+          "caption": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "\"This study shows that, contrary to popular belief, gamblers are financially savvy entertainment consumers – especially sports bettors who demonstrate a particularly high level of financial literacy and mathematical capability,\" said David Forman, American Gaming Association's Vice President of Research.&nbsp;\"Prediction market\" users tend to overestimate their mathematical skillset, often thinking they are better at mathematical reasoning than they actually are, unlike traditional sports bettors who have a more accurate self-assessment. \"The research highlights the risks of \"prediction markets\" marketing sports betting as investing against \"peers\" and the dangers of misleading consumers into thinking they just have to be smart to win,\" Forman stated. The gap between \"prediction market\" users' confidence and demonstrated mathematical ability raises significant consumer-protection concerns. Consumers who are led to believe they have an analytical \"trading\" advantage may underestimate or misjudge the risks. Presenting sports wagers as investments and a money-making strategy compound the danger by encouraging users to believe they can outsmart what are often sophisticated counterparties they are led to view as peers. \"As we close out another Responsible Gaming Education month, this research also identifies a potential link between responsible gaming and financial literacy, laying the groundwork for future research into this important topic,\" said Forman.&nbsp;\"It reinforces the principle that gambling must be promoted – and approached – as what it is: a form of entertainment, not a financial strategy.\" The researchers conducted a national online survey of 3,201 U.S. adults through Prolific from July 15–21, 2026. Following data-quality screening, the final sample included 3,149 participants: 537 sports bettors, 574 prediction market users, 557 casino players, 495 iGaming users and 986 non-gamblers. The survey has a margin of error of plus or minus two percentage points at the 95 percent confidence level. The American Gaming Association commissioned the research. Colin López, Ph.D., founder and principal of IN Research & Analytics LLC, and Jackson Sears, Ph.D., founder and principal of Matrix Consulting Group of North Carolina, conducted the research and analysis. Both are co-founders of the Betting, Experience, and Trading in Sports (BETS) Research Center and an assistant professors at the University of North Carolina at Chapel Hill.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are sports event contracts in prediction markets facing regulatory challenges under U.S. financial frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"This study shows that, contrary to popular belief, gamblers are financially savvy entertainment consumers – especially sports bettors who demonstrate a particularly high level of financial literacy and mathematical capability,\" said David Forman, American Gaming Association's Vice President of Research.&nbsp;\"Prediction market\" users tend to overestimate their mathematical skillset, often thinking they are better at mathematical reasoning than they actually are, unlike traditional sports bettors who have a more accurate self-assessment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"The research highlights the risks of \"prediction markets\" marketing sports betting as investing against \"peers\" and the dangers of misleading consumers into thinking they just have to be smart to win,\" Forman stated."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability",
+            "item": "https://cryptocasinomedia.com/press-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2940059",
+    "slug": "new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gam-2026",
+    "title": "New Study Finds Gamblers Display Higher Rates of Financial Literacy Than Non-Gamblers; Prediction Market Users Overestimate Their Mathematical Ability",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "New",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/new-study-finds-gamblers-display-higher-rates-of-financial-literacy-than-non-gamblers-prediction-market-users-overestimate-their-mathematical-ability-302889902.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1326688/AGA-Primary-Color-CMYK-Logo.jpg?id=OA2970793&p=facebook",
+    "excerpt": "New research commissioned by the American Gaming Association (AGA) finds that gamblers display a higher rate of financial literacy compared to...",
+    "lede": "\"This study shows that, contrary to popular belief, gamblers are financially savvy entertainment consumers – especially sports bettors who demonstrate a particularly high level of financial literacy and mathematical capability,\" said David Forman, American Gaming Association's Vice President of Research.&nbsp;\"Prediction market\" users tend to overestimate their mathematical skillset, often thinking they are better at mathematical reasoning than they actually are, unlike traditional sports bettors who have a more accurate self-assessment.",
+    "body": [
+      "\"This study shows that, contrary to popular belief, gamblers are financially savvy entertainment consumers – especially sports bettors who demonstrate a particularly high level of financial literacy and mathematical capability,\" said David Forman, American Gaming Association's Vice President of Research.&nbsp;\"Prediction market\" users tend to overestimate their mathematical skillset, often thinking they are better at mathematical reasoning than they actually are, unlike traditional sports bettors who have a more accurate self-assessment.",
+      "\"The research highlights the risks of \"prediction markets\" marketing sports betting as investing against \"peers\" and the dangers of misleading consumers into thinking they just have to be smart to win,\" Forman stated.",
+      "The gap between \"prediction market\" users' confidence and demonstrated mathematical ability raises significant consumer-protection concerns. Consumers who are led to believe they have an analytical \"trading\" advantage may underestimate or misjudge the risks. Presenting sports wagers as investments and a money-making strategy compound the danger by encouraging users to believe they can outsmart what are often sophisticated counterparties they are led to view as peers.",
+      "\"As we close out another Responsible Gaming Education month, this research also identifies a potential link between responsible gaming and financial literacy, laying the groundwork for future research into this important topic,\" said Forman.&nbsp;\"It reinforces the principle that gambling must be promoted – and approached – as what it is: a form of entertainment, not a financial strategy.\"",
+      "The researchers conducted a national online survey of 3,201 U.S. adults through Prolific from July 15–21, 2026. Following data-quality screening, the final sample included 3,149 participants: 537 sports bettors, 574 prediction market users, 557 casino players, 495 iGaming users and 986 non-gamblers. The survey has a margin of error of plus or minus two percentage points at the 95 percent confidence level.",
+      "The American Gaming Association commissioned the research. Colin López, Ph.D., founder and principal of IN Research & Analytics LLC, and Jackson Sears, Ph.D., founder and principal of Matrix Consulting Group of North Carolina, conducted the research and analysis. Both are co-founders of the Betting, Experience, and Trading in Sports (BETS) Research Center and an assistant professors at the University of North Carolina at Chapel Hill."
+    ]
+  }
+}

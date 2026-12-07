@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026/data.json",
+  "title": "Oxford Computer Group, a MajorKey Technologies Company, Recognized as a Finalist of 2026 Microsoft Secure Access and Defense and Intelligence Partner of the Year Awards — CryptoCasinoMedia",
+  "description": "Oxford Computer Group, a MajorKey Technologies company, today announced it has been named a finalist of both the Secure Access 2026 Microsoft...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1845447/MajorKey-Technologies-OCG-Color-Logos.jpg?id=OA3067632&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Oxford Computer Group, a MajorKey Technologies Company, Recognized as a Finalist of 2026 Microsoft Secure Access and Defense and Intelligence Partner of the Year Awards",
+        "description": "Oxford Computer Group, a MajorKey Technologies company, today announced it has been named a finalist of both the Secure Access 2026 Microsoft...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1845447/MajorKey-Technologies-OCG-Color-Logos.jpg?id=OA3067632&p=facebook",
+          "caption": "Oxford Computer Group, a MajorKey Technologies Company, Recognized as a Finalist of 2026 Microsoft Secure Access and Defense and Intelligence Partner of the Year Awards",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "\"Being named a finalist in both Secure Access and Defense and Intelligence is a great honor and a testament to our team's identity expertise,\" said Michael Yario, CEO of MajorKey Technologies. \"Our purpose-built solutions, including HorizonID and IDProof+, accelerate Microsoft Entra adoption and unify identity and network access across complex environments. The recognition as a Defense and Intelligence finalist for the fourth consecutive year reflects the impact of our NomadID solution, which secures identity services and mission resilience for federal agencies when connectivity cannot be assumed.\" This marks the fourth consecutive year that the company has been named a Defense and Intelligence finalist. The Microsoft Partner of the Year Awards celebrate partners delivering exceptional customer outcomes through Microsoft Cloud, AI, services, and devices. This year's winners and finalists were selected from more than 4,500 nominations submitted worldwide across a diverse range of categories and geographies. Oxford Computer Group was recognized for providing outstanding solutions and services in two categories: Secure Access and Defense and Intelligence. The Secure Access Partner of the Year Award recognizes partners that deliver innovative Microsoft Entra solutions to protect identities, govern access, and enable Zero Trust across hybrid, multicloud, and AI-driven environments. The award honors measurable customer impact achieved through end-to-end services spanning strategy, deployment, and managed secure access. Honoring partners that deliver innovative, mission-focused Microsoft solutions, the Defense and Intelligence Partner of the Year Award highlights work addressing complex operational, security, and national security challenges. The award recognizes deep industry expertise, measurable customer impact, scalable offerings, and successful adoption of Microsoft cloud, AI, and security technologies. \"Congratulations to the winners and finalists of the 2026 Microsoft Partner of the Year Awards,\" said Nicole Dezen, Chief Partner Officer and Corporate Vice President at Microsoft. \"This year's honorees are harnessing the power of Microsoft Cloud and AI to deliver transformative solutions, accelerate customer success, and expand what's possible. Their ingenuity and impact inspire us, demonstrating what can be achieved when bold vision and technology come together to empower organizations around the world.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Oxford introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Being named a finalist in both Secure Access and Defense and Intelligence is a great honor and a testament to our team's identity expertise,\" said Michael Yario, CEO of MajorKey Technologies. \"Our purpose-built solutions, including HorizonID and IDProof+, accelerate Microsoft Entra adoption and unify identity and network access across complex environments. The recognition as a Defense and Intelligence finalist for the fourth consecutive year reflects the impact of our NomadID solution, which secures identity services and mission resilience for federal agencies when connectivity cannot be assumed.\""
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This marks the fourth consecutive year that the company has been named a Defense and Intelligence finalist."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Oxford Computer Group, a MajorKey Technologies Company, Recognized as a Finalist of 2026 Microsoft Secure Access and Defense and Intelligence Partner of the Year Awards",
+            "item": "https://cryptocasinomedia.com/press-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7464952",
+    "slug": "oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-o-2026",
+    "title": "Oxford Computer Group, a MajorKey Technologies Company, Recognized as a Finalist of 2026 Microsoft Secure Access and Defense and Intelligence Partner of the Year Awards",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Oxford",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/oxford-computer-group-a-majorkey-technologies-company-recognized-as-a-finalist-of-2026-microsoft-secure-access-and-defense-and-intelligence-partner-of-the-year-awards-302936065.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1845447/MajorKey-Technologies-OCG-Color-Logos.jpg?id=OA3067632&p=facebook",
+    "excerpt": "Oxford Computer Group, a MajorKey Technologies company, today announced it has been named a finalist of both the Secure Access 2026 Microsoft...",
+    "lede": "\"Being named a finalist in both Secure Access and Defense and Intelligence is a great honor and a testament to our team's identity expertise,\" said Michael Yario, CEO of MajorKey Technologies. \"Our purpose-built solutions, including HorizonID and IDProof+, accelerate Microsoft Entra adoption and unify identity and network access across complex environments. The recognition as a Defense and Intelligence finalist for the fourth consecutive year reflects the impact of our NomadID solution, which secures identity services and mission resilience for federal agencies when connectivity cannot be assumed.\"",
+    "body": [
+      "\"Being named a finalist in both Secure Access and Defense and Intelligence is a great honor and a testament to our team's identity expertise,\" said Michael Yario, CEO of MajorKey Technologies. \"Our purpose-built solutions, including HorizonID and IDProof+, accelerate Microsoft Entra adoption and unify identity and network access across complex environments. The recognition as a Defense and Intelligence finalist for the fourth consecutive year reflects the impact of our NomadID solution, which secures identity services and mission resilience for federal agencies when connectivity cannot be assumed.\"",
+      "This marks the fourth consecutive year that the company has been named a Defense and Intelligence finalist.",
+      "The Microsoft Partner of the Year Awards celebrate partners delivering exceptional customer outcomes through Microsoft Cloud, AI, services, and devices. This year's winners and finalists were selected from more than 4,500 nominations submitted worldwide across a diverse range of categories and geographies. Oxford Computer Group was recognized for providing outstanding solutions and services in two categories: Secure Access and Defense and Intelligence.",
+      "The Secure Access Partner of the Year Award recognizes partners that deliver innovative Microsoft Entra solutions to protect identities, govern access, and enable Zero Trust across hybrid, multicloud, and AI-driven environments. The award honors measurable customer impact achieved through end-to-end services spanning strategy, deployment, and managed secure access.",
+      "Honoring partners that deliver innovative, mission-focused Microsoft solutions, the Defense and Intelligence Partner of the Year Award highlights work addressing complex operational, security, and national security challenges. The award recognizes deep industry expertise, measurable customer impact, scalable offerings, and successful adoption of Microsoft cloud, AI, and security technologies.",
+      "\"Congratulations to the winners and finalists of the 2026 Microsoft Partner of the Year Awards,\" said Nicole Dezen, Chief Partner Officer and Corporate Vice President at Microsoft. \"This year's honorees are harnessing the power of Microsoft Cloud and AI to deliver transformative solutions, accelerate customer success, and expand what's possible. Their ingenuity and impact inspire us, demonstrating what can be achieved when bold vision and technology come together to empower organizations around the world.\""
+    ]
+  }
+}

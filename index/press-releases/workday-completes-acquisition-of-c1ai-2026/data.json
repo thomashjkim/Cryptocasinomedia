@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/workday-completes-acquisition-of-c1ai-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/workday-completes-acquisition-of-c1ai-2026/data.json",
+  "title": "Workday Completes Acquisition of C1.ai — CryptoCasinoMedia",
+  "description": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, today announced it has completed its acquisition of C1.ai,...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3094571&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/workday-completes-acquisition-of-c1ai-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Workday Completes Acquisition of C1.ai",
+        "description": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, today announced it has completed its acquisition of C1.ai,...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/workday-completes-acquisition-of-c1ai-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3094571&p=facebook",
+          "caption": "Workday Completes Acquisition of C1.ai",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Every new hire, job change, and exit is already a Workday event. With C1.ai, Workday extends its role as the identity governance layer for people and AI agents, helping organizations manage access to business systems from applications to cloud infrastructure. The acquisition strengthens Workday's ability to help customers govern access for both human workers and autonomous AI agents from permissioning, to monitoring to real-time security enforcement. This will enable Workday customers to manage their hybrid workforce across its full lifecycle with confidence. As organizations adopt AI agents at an accelerating pace, they need a dynamic way to manage who and what has access to critical systems and data with the ability to apply security when AI agents perform tasks. By combining Workday's trusted employee data with C1.ai's identity governance capabilities, organizations can simplify access management, reduce manual processes, and apply policy-driven controls across employees and agents. \"Companies need trusted AI,\" said Gerrit Kazmaier, president, product and technology, Workday. \"Today's combined workforce of people and AI agents requires a new approach to identity governance and security. Our acquisition of C1.ai is a deliberate investment in that future, bringing together the capabilities to govern access, monitor and enforce policies, to help ensure every person and agent operates securely and within the right enterprise guardrails.\" \"Joining Workday takes C1.ai's agentic identity platform to global scale on day one,\" said Alex Bovee, CEO and co-founder, C1.ai. \"Embedded at the operational heart of the enterprise, we're positioned to help secure access for every person and AI agent across the enterprise in real time, at the speed modern business demands.\" Workday&nbsp;operates at the heart of the enterprise – HR, finance, and IT – where the margin for error is effectively zero. By tightly coupling AI with the context, guardrails, and trusted processes that run the business, Workday goes beyond AI that assists with work to agents that are capable of driving measurable outcomes. More than 11,500 organizations worldwide, including more than 65% of the Fortune 500, trust Workday to deliver. For more information about Workday, visit&nbsp;workday.com. C1.ai, a Workday company, is the identity platform for the AI era. Our platform connects humans and agents to enterprise systems with scoped access, enforced policies, human approval, and a record of every action. With C1.ai, the fastest path to AI adoption at scale is the governed path, giving organizations visibility and control without sacrificing security or slowing innovation.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Workday introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every new hire, job change, and exit is already a Workday event. With C1.ai, Workday extends its role as the identity governance layer for people and AI agents, helping organizations manage access to business systems from applications to cloud infrastructure. The acquisition strengthens Workday's ability to help customers govern access for both human workers and autonomous AI agents from permissioning, to monitoring to real-time security enforcement. This will enable Workday customers to manage their hybrid workforce across its full lifecycle with confidence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As organizations adopt AI agents at an accelerating pace, they need a dynamic way to manage who and what has access to critical systems and data with the ability to apply security when AI agents perform tasks. By combining Workday's trusted employee data with C1.ai's identity governance capabilities, organizations can simplify access management, reduce manual processes, and apply policy-driven controls across employees and agents."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Workday Completes Acquisition of C1.ai",
+            "item": "https://cryptocasinomedia.com/press-releases/workday-completes-acquisition-of-c1ai-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7483143",
+    "slug": "workday-completes-acquisition-of-c1ai-2026",
+    "title": "Workday Completes Acquisition of C1.ai",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Workday",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1321030/Workday-Logo-1.jpg?id=OA3094571&p=facebook",
+    "excerpt": "Workday, Inc. (NASDAQ: WDAY), the trusted agentic platform for HR, finance, and IT, today announced it has completed its acquisition of C1.ai,...",
+    "lede": "Every new hire, job change, and exit is already a Workday event. With C1.ai, Workday extends its role as the identity governance layer for people and AI agents, helping organizations manage access to business systems from applications to cloud infrastructure. The acquisition strengthens Workday's ability to help customers govern access for both human workers and autonomous AI agents from permissioning, to monitoring to real-time security enforcement. This will enable Workday customers to manage their hybrid workforce across its full lifecycle with confidence.",
+    "body": [
+      "Every new hire, job change, and exit is already a Workday event. With C1.ai, Workday extends its role as the identity governance layer for people and AI agents, helping organizations manage access to business systems from applications to cloud infrastructure. The acquisition strengthens Workday's ability to help customers govern access for both human workers and autonomous AI agents from permissioning, to monitoring to real-time security enforcement. This will enable Workday customers to manage their hybrid workforce across its full lifecycle with confidence.",
+      "As organizations adopt AI agents at an accelerating pace, they need a dynamic way to manage who and what has access to critical systems and data with the ability to apply security when AI agents perform tasks. By combining Workday's trusted employee data with C1.ai's identity governance capabilities, organizations can simplify access management, reduce manual processes, and apply policy-driven controls across employees and agents.",
+      "\"Companies need trusted AI,\" said Gerrit Kazmaier, president, product and technology, Workday. \"Today's combined workforce of people and AI agents requires a new approach to identity governance and security. Our acquisition of C1.ai is a deliberate investment in that future, bringing together the capabilities to govern access, monitor and enforce policies, to help ensure every person and agent operates securely and within the right enterprise guardrails.\"",
+      "\"Joining Workday takes C1.ai's agentic identity platform to global scale on day one,\" said Alex Bovee, CEO and co-founder, C1.ai. \"Embedded at the operational heart of the enterprise, we're positioned to help secure access for every person and AI agent across the enterprise in real time, at the speed modern business demands.\"",
+      "Workday&nbsp;operates at the heart of the enterprise – HR, finance, and IT – where the margin for error is effectively zero. By tightly coupling AI with the context, guardrails, and trusted processes that run the business, Workday goes beyond AI that assists with work to agents that are capable of driving measurable outcomes. More than 11,500 organizations worldwide, including more than 65% of the Fortune 500, trust Workday to deliver. For more information about Workday, visit&nbsp;workday.com.",
+      "C1.ai, a Workday company, is the identity platform for the AI era. Our platform connects humans and agents to enterprise systems with scoped access, enforced policies, human approval, and a record of every action. With C1.ai, the fastest path to AI adoption at scale is the governed path, giving organizations visibility and control without sacrificing security or slowing innovation."
+    ]
+  }
+}

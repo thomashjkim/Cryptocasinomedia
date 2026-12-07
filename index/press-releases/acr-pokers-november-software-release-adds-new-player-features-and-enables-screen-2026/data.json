@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026/data.json",
+  "title": "ACR Poker's November Software Release Adds New Player Features and Enables ScreenShield by Default — CryptoCasinoMedia",
+  "description": "ACR Poker has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN),...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker's November Software Release Adds New Player Features and Enables ScreenShield by Default",
+        "description": "ACR Poker has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN),...",
+        "datePublished": "2026-11-14T14:00:00Z",
+        "dateModified": "2026-11-14T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026.jpg?v=3",
+          "caption": "ACR Poker's November Software Release Adds New Player Features and Enables ScreenShield by Default",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "November 4 release expands client assistance, mobile game discovery, tournament entry and card choices. SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/ -- ACR Poker&nbsp;has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN), alongside improvements to the poker client's assistance, mobile navigation, tournament-entry features and table customization. A new in-client assistant helps desktop and mobile players find information about software features without leaving the client. On mobile, a refreshed home screen organizes destinations under Fast Lane, Poker Central and Action Central, while expanded cash-game filters let players search by game type, betting structure, table size and stakes. The assistant can also guide players to software preferences, including language settings. The release also integrates Spin 2 Get In XL into participating tournament lobbies, including a compact panel players can view while a poker table is open. A new Ace card-deck design joins Classic, alongside existing two-color, four-color and full-color appearances and different card backs. ScreenShield is designed to prevent protected table information, including hole cards, from appearing through supported screen-capture and screen-sharing methods. Players continue to view their cards and play normally. Previously activated for selected players or by request to Support, the feature now applies automatically across the entire network without requiring a separate request. The change follows concerns about remote-access software exposing table information on compromised devices. Players who stream, record sessions or share their screens with coaches may disable ScreenShield when necessary. It remains an additional safeguard, not a comprehensive defense against cybersecurity threats, and works alongside WPN's broader security and Game Integrity measures.",
+        "dateline": "NEW YORK, Nov. 14, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "November 4 release expands client assistance, mobile game discovery, tournament entry and card choices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/ -- ACR Poker&nbsp;has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN), alongside improvements to the poker client's assistance, mobile navigation, tournament-entry features and table customization."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker's November Software Release Adds New Player Features and Enables ScreenShield by Default",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-230-acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026",
+    "slug": "acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026",
+    "title": "ACR Poker's November Software Release Adds New Player Features and Enables ScreenShield by Default",
+    "publishedAt": "2026-11-14T14:00:00Z",
+    "modifiedAt": "2026-11-14T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 14, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-pokers-november-software-release-adds-new-player-features-and-enables-screenshield-by-default-302930242.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-pokers-november-software-release-adds-new-player-features-and-enables-screen-2026.jpg?v=3",
+    "excerpt": "ACR Poker has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN),...",
+    "lede": "November 4 release expands client assistance, mobile game discovery, tournament entry and card choices.",
+    "body": [
+      "November 4 release expands client assistance, mobile game discovery, tournament entry and card choices.",
+      "SAN JOSE, Costa Rica, Nov. 5, 2026 /PRNewswire/ -- ACR Poker&nbsp;has released a November 4 software update that enables ScreenShield by default for every player across Winning Poker Network (WPN), alongside improvements to the poker client's assistance, mobile navigation, tournament-entry features and table customization.",
+      "A new in-client assistant helps desktop and mobile players find information about software features without leaving the client. On mobile, a refreshed home screen organizes destinations under Fast Lane, Poker Central and Action Central, while expanded cash-game filters let players search by game type, betting structure, table size and stakes. The assistant can also guide players to software preferences, including language settings.",
+      "The release also integrates Spin 2 Get In XL into participating tournament lobbies, including a compact panel players can view while a poker table is open. A new Ace card-deck design joins Classic, alongside existing two-color, four-color and full-color appearances and different card backs.",
+      "ScreenShield is designed to prevent protected table information, including hole cards, from appearing through supported screen-capture and screen-sharing methods. Players continue to view their cards and play normally. Previously activated for selected players or by request to Support, the feature now applies automatically across the entire network without requiring a separate request. The change follows concerns about remote-access software exposing table information on compromised devices.",
+      "Players who stream, record sessions or share their screens with coaches may disable ScreenShield when necessary. It remains an additional safeguard, not a comprehensive defense against cybersecurity threats, and works alongside WPN's broader security and Game Integrity measures."
+    ]
+  }
+}

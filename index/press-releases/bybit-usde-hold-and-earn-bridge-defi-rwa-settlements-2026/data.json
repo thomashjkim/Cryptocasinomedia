@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/data.json",
+  "title": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement — CryptoCasinoMedia",
+  "description": "Bybit has expanded its institutional wealth and cashier infrastructure with USDe Hold & Earn, enabling traders and digital entertainment platforms to capture delta-neutral yields alongside instant margin settlement.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
+        "description": "Bybit has expanded its institutional wealth and cashier infrastructure with USDe Hold & Earn, enabling traders and digital entertainment platforms to capture delta-neutral yields alongside instant margin settlement.",
+        "datePublished": "2026-11-17T14:30:00Z",
+        "dateModified": "2026-11-17T14:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026.jpg?v=3",
+          "caption": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Synthetic Dollars, Bybit, Ethena USDe, DeFi Yield, Crypto Cashier",
+        "articleBody": "Bybit has introduced USDe Hold & Earn across its institutional portal, giving account holders direct access to synthetic dollar returns backed by delta-neutral spot and futures hedging. The feature allows high-frequency traders and licensed iGaming operators to hold USDe balances as collateral while automatically accruing native staking yields without locking capital. By integrating USDe into Bybit's Unified Trading Account (UTA), participants can deploy stable collateral across spot, perpetuals, and options without incurrence of transfer fees. Ethena's protocol maintains peg stability through automated short futures positions offsetting physical spot token reserves, mitigating single-counterparty banking exposure. The program reflects surging demand among corporate crypto balance sheets for yield-bearing transactional cashiers.",
+        "dateline": "DUBAI, UAE, Nov. 17, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bybit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, announced the rollout of USDe Hold & Earn, connecting Ethena's synthetic dollar architecture directly to its unified trading cashier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The feature allows high-frequency traders and licensed iGaming operators to hold USDe balances as collateral while automatically accruing native staking yields without locking capital."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
+            "item": "https://cryptocasinomedia.com/press-releases/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-242-bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026",
+    "slug": "bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026",
+    "title": "Bybit Launches USDe Hold & Earn Integrating Synthetic Dollar Yields with Institutional RWA Settlement",
+    "publishedAt": "2026-11-17T14:30:00Z",
+    "modifiedAt": "2026-11-17T14:30:00Z",
+    "dateline": "DUBAI, UAE, Nov. 17, 2026 /PRNewswire/",
+    "company": "Bybit",
+    "sourceName": "PR Newswire / Bybit",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bybit-usde-hold--earn-usde-as-a-bridge-between-defi-and-rwa-302942301.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Synthetic Dollars",
+      "Bybit",
+      "Ethena USDe",
+      "DeFi Yield",
+      "Crypto Cashier"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/bybit-usde-hold-and-earn-bridge-defi-rwa-settlements-2026.jpg?v=3",
+    "excerpt": "Bybit has expanded its institutional wealth and cashier infrastructure with USDe Hold & Earn, enabling traders and digital entertainment platforms to capture delta-neutral yields alongside instant margin settlement.",
+    "lede": "Bybit, the world's second-largest cryptocurrency exchange by trading volume, announced the rollout of USDe Hold & Earn, connecting Ethena's synthetic dollar architecture directly to its unified trading cashier.",
+    "body": [
+      "Bybit has introduced USDe Hold & Earn across its institutional portal, giving account holders direct access to synthetic dollar returns backed by delta-neutral spot and futures hedging.",
+      "The feature allows high-frequency traders and licensed iGaming operators to hold USDe balances as collateral while automatically accruing native staking yields without locking capital.",
+      "By integrating USDe into Bybit's Unified Trading Account (UTA), participants can deploy stable collateral across spot, perpetuals, and options without incurrence of transfer fees.",
+      "Ethena's protocol maintains peg stability through automated short futures positions offsetting physical spot token reserves, mitigating single-counterparty banking exposure.",
+      "The program reflects surging demand among corporate crypto balance sheets for yield-bearing transactional cashiers."
+    ]
+  }
+}

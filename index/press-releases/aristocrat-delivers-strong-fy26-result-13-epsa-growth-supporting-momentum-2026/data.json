@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026/data.json",
+  "title": "Aristocrat Delivers Strong FY26 Results with 13% EPSA Growth Driven by Digital Gaming and North American Expansion — CryptoCasinoMedia",
+  "description": "Aristocrat Leisure Limited delivered outstanding fiscal year 2026 financial performance, posting 13% EPSA growth driven by land-based machine installations and Interactive digital scaling.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Aristocrat Delivers Strong FY26 Results with 13% EPSA Growth Driven by Digital Gaming and North American Expansion",
+        "description": "Aristocrat Leisure Limited delivered outstanding fiscal year 2026 financial performance, posting 13% EPSA growth driven by land-based machine installations and Interactive digital scaling.",
+        "datePublished": "2026-11-15T16:00:00Z",
+        "dateModified": "2026-11-15T16:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026.jpg?v=3",
+          "caption": "Aristocrat Delivers Strong FY26 Results with 13% EPSA Growth Driven by Digital Gaming and North American Expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Aristocrat, Gaming Hardware, iGaming Software, FY26 Financials, Casino Slots",
+        "articleBody": "Aristocrat Leisure Limited reported comprehensive annual results for the period ended September 30, 2026, delivering normalized net profit after tax and before amortization (NPATA) of $1.56 billion. Operating revenue expanded 11.2% year-over-year, bolstered by accelerated penetration of Class III premium gaming operations across tribal and commercial casinos in North America. Aristocrat Interactive, the company's real-money iGaming division, experienced robust adoption across regulated online casino channels, licensing premier game franchises to major digital operators. Investment in design and development (D&D) totaled 12.4% of revenue, sustaining the industry's most successful pipeline of licensed entertainment cabinet titles. Management declared a final dividend increase and affirmed strong capital allocation flexibility, supported by a net cash balance sheet and ongoing share repurchase programs.",
+        "dateline": "SYDNEY, Nov. 15, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Aristocrat Leisure Limited introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aristocrat Leisure Limited announced its audited fiscal year 2026 financial results, achieving 13% growth in normalized EPSA backed by market share gains across North American casino floors and digital iGaming distribution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operating revenue expanded 11.2% year-over-year, bolstered by accelerated penetration of Class III premium gaming operations across tribal and commercial casinos in North America."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Aristocrat Delivers Strong FY26 Results with 13% EPSA Growth Driven by Digital Gaming and North American Expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-234-aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026",
+    "slug": "aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026",
+    "title": "Aristocrat Delivers Strong FY26 Results with 13% EPSA Growth Driven by Digital Gaming and North American Expansion",
+    "publishedAt": "2026-11-15T16:00:00Z",
+    "modifiedAt": "2026-11-15T16:00:00Z",
+    "dateline": "SYDNEY, Nov. 15, 2026 /PRNewswire/",
+    "company": "Aristocrat Leisure Limited",
+    "sourceName": "PR Newswire / Aristocrat Leisure Limited",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/aristocrat-delivers-strong-fy26-result-with-13epsa-growth-exceptional-execution-supporting-momentum-into-fy27-302937053.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Aristocrat",
+      "Gaming Hardware",
+      "iGaming Software",
+      "FY26 Financials",
+      "Casino Slots"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/aristocrat-delivers-strong-fy26-result-13-epsa-growth-supporting-momentum-2026.jpg?v=3",
+    "excerpt": "Aristocrat Leisure Limited delivered outstanding fiscal year 2026 financial performance, posting 13% EPSA growth driven by land-based machine installations and Interactive digital scaling.",
+    "lede": "Aristocrat Leisure Limited announced its audited fiscal year 2026 financial results, achieving 13% growth in normalized EPSA backed by market share gains across North American casino floors and digital iGaming distribution.",
+    "body": [
+      "Aristocrat Leisure Limited reported comprehensive annual results for the period ended September 30, 2026, delivering normalized net profit after tax and before amortization (NPATA) of $1.56 billion.",
+      "Operating revenue expanded 11.2% year-over-year, bolstered by accelerated penetration of Class III premium gaming operations across tribal and commercial casinos in North America.",
+      "Aristocrat Interactive, the company's real-money iGaming division, experienced robust adoption across regulated online casino channels, licensing premier game franchises to major digital operators.",
+      "Investment in design and development (D&D) totaled 12.4% of revenue, sustaining the industry's most successful pipeline of licensed entertainment cabinet titles.",
+      "Management declared a final dividend increase and affirmed strong capital allocation flexibility, supported by a net cash balance sheet and ongoing share repurchase programs."
+    ]
+  }
+}

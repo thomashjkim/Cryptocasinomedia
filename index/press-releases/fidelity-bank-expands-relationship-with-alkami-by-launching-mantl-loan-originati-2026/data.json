@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026/data.json",
+  "title": "Fidelity Bank Expands Relationship with Alkami by Launching MANTL Loan Origination — CryptoCasinoMedia",
+  "description": "Alkami Technology, Inc. (Nasdaq: ALKT) (\"Alkami\"), a digital sales and service platform provider for financial institutions in the U.S., today...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1172644/Alkami-Logov1.jpg?id=OA3058069&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Fidelity Bank Expands Relationship with Alkami by Launching MANTL Loan Origination",
+        "description": "Alkami Technology, Inc. (Nasdaq: ALKT) (\"Alkami\"), a digital sales and service platform provider for financial institutions in the U.S., today...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1172644/Alkami-Logov1.jpg?id=OA3058069&p=facebook",
+          "caption": "Fidelity Bank Expands Relationship with Alkami by Launching MANTL Loan Origination",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "As an existing Alkami Digital Banking&nbsp;customer, Fidelity Bank expanded its relationship with Alkami by implementing MANTL Loan Origination to modernize consumer lending. As the bank evaluated a new loan origination system, it prioritized automation and operational efficiency while also seeking the ability to deliver a connected online borrowing experience for the first time. By replacing siloed legacy systems with MANTL Loan Origination, Fidelity Bank streamlined underwriting, fraud prevention, and credit decisioning while creating a seamless lending experience regardless of where borrowers choose to apply. \"MANTL delivers a faster, more seamless lending experience while preserving the personalized service that defines Fidelity Bank. This investment strengthens both the client experience and our operational efficiency,\" said Daniel J. Santaniello, president and chief executive officer of Fidelity Bank. Ruth Turkington, executive vice president and chief banking officer at Fidelity Bank, added, \"Service equates to speed when delivering an exceptional client experience. By unifying our digital and in-person lending experience, we're making it easier for clients to access financing while allowing our bankers to focus on building relationships.\" With MANTL Loan Origination, Fidelity Bank can automate decisioning, enable straight-through processing, and reduce manual work through configurable workflows, integrated identity verification, and intelligent credit decisioning. These capabilities give branch teams more time to build relationships instead of entering data, while enabling Bank Secrecy Act (BSA) and underwriting teams to work more efficiently and confidently, ultimately accelerating loan processing. \"Fidelity Bank's implementation reflects the accelerating momentum behind MANTL Loan Origination as more financial institutions seek to modernize consumer lending rather than navigate the complexity of legacy systems,\" said Benjamin Conant, chief product and technology officer at Alkami. \"Going live in a few months demonstrates how motivated and engaged financial institutions can rapidly deploy a modern lending platform that improves operational efficiency while delivering a modern digital experience borrowers don't often get from regional and community financial institutions—creating a meaningful competitive differentiator in a market increasingly shaped by digital-first&nbsp;expectations.\" To learn how MANTL can modernize lending and empower your team, or to schedule a demo, click here.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Fidelity Bank introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As an existing Alkami Digital Banking&nbsp;customer, Fidelity Bank expanded its relationship with Alkami by implementing MANTL Loan Origination to modernize consumer lending. As the bank evaluated a new loan origination system, it prioritized automation and operational efficiency while also seeking the ability to deliver a connected online borrowing experience for the first time. By replacing siloed legacy systems with MANTL Loan Origination, Fidelity Bank streamlined underwriting, fraud prevention, and credit decisioning while creating a seamless lending experience regardless of where borrowers choose to apply."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"MANTL delivers a faster, more seamless lending experience while preserving the personalized service that defines Fidelity Bank. This investment strengthens both the client experience and our operational efficiency,\" said Daniel J. Santaniello, president and chief executive officer of Fidelity Bank."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fidelity Bank Expands Relationship with Alkami by Launching MANTL Loan Origination",
+            "item": "https://cryptocasinomedia.com/press-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-802929",
+    "slug": "fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-originati-2026",
+    "title": "Fidelity Bank Expands Relationship with Alkami by Launching MANTL Loan Origination",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Fidelity Bank",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/fidelity-bank-expands-relationship-with-alkami-by-launching-mantl-loan-origination-302929699.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1172644/Alkami-Logov1.jpg?id=OA3058069&p=facebook",
+    "excerpt": "Alkami Technology, Inc. (Nasdaq: ALKT) (\"Alkami\"), a digital sales and service platform provider for financial institutions in the U.S., today...",
+    "lede": "As an existing Alkami Digital Banking&nbsp;customer, Fidelity Bank expanded its relationship with Alkami by implementing MANTL Loan Origination to modernize consumer lending. As the bank evaluated a new loan origination system, it prioritized automation and operational efficiency while also seeking the ability to deliver a connected online borrowing experience for the first time. By replacing siloed legacy systems with MANTL Loan Origination, Fidelity Bank streamlined underwriting, fraud prevention, and credit decisioning while creating a seamless lending experience regardless of where borrowers choose to apply.",
+    "body": [
+      "As an existing Alkami Digital Banking&nbsp;customer, Fidelity Bank expanded its relationship with Alkami by implementing MANTL Loan Origination to modernize consumer lending. As the bank evaluated a new loan origination system, it prioritized automation and operational efficiency while also seeking the ability to deliver a connected online borrowing experience for the first time. By replacing siloed legacy systems with MANTL Loan Origination, Fidelity Bank streamlined underwriting, fraud prevention, and credit decisioning while creating a seamless lending experience regardless of where borrowers choose to apply.",
+      "\"MANTL delivers a faster, more seamless lending experience while preserving the personalized service that defines Fidelity Bank. This investment strengthens both the client experience and our operational efficiency,\" said Daniel J. Santaniello, president and chief executive officer of Fidelity Bank.",
+      "Ruth Turkington, executive vice president and chief banking officer at Fidelity Bank, added, \"Service equates to speed when delivering an exceptional client experience. By unifying our digital and in-person lending experience, we're making it easier for clients to access financing while allowing our bankers to focus on building relationships.\"",
+      "With MANTL Loan Origination, Fidelity Bank can automate decisioning, enable straight-through processing, and reduce manual work through configurable workflows, integrated identity verification, and intelligent credit decisioning. These capabilities give branch teams more time to build relationships instead of entering data, while enabling Bank Secrecy Act (BSA) and underwriting teams to work more efficiently and confidently, ultimately accelerating loan processing.",
+      "\"Fidelity Bank's implementation reflects the accelerating momentum behind MANTL Loan Origination as more financial institutions seek to modernize consumer lending rather than navigate the complexity of legacy systems,\" said Benjamin Conant, chief product and technology officer at Alkami. \"Going live in a few months demonstrates how motivated and engaged financial institutions can rapidly deploy a modern lending platform that improves operational efficiency while delivering a modern digital experience borrowers don't often get from regional and community financial institutions—creating a meaningful competitive differentiator in a market increasingly shaped by digital-first&nbsp;expectations.\"",
+      "To learn how MANTL can modernize lending and empower your team, or to schedule a demo, click here."
+    ]
+  }
+}

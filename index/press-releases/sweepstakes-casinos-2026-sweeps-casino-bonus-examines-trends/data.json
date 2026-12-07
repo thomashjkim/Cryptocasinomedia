@@ -1,0 +1,181 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends/data.json",
+  "title": "Chumba Casino Hits Milestone with 1 Million Daily Active Users, Announces Sweepstakes Expansion — CryptoCasinoMedia",
+  "description": "Chumba Casino commands the US social casino space with over 1 million daily active users and a rolling library update.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/ccm_083.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Chumba Casino Hits Milestone with 1 Million Daily Active Users, Announces Sweepstakes Expansion",
+        "description": "Chumba Casino commands the US social casino space with over 1 million daily active users and a rolling library update.",
+        "datePublished": "2026-02-19T09:00:00Z",
+        "dateModified": "2026-02-19T09:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/ccm_083.jpg?v=3",
+          "caption": "Chumba Casino Hits Milestone with 1 Million Daily Active Users, Announces Sweepstakes Expansion",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sweepstakes",
+        "genre": "Submitted Press Release",
+        "keywords": "Sweepstakes, USA, Market Updates",
+        "articleBody": "Chumba Casino has surpassed a milestone of 1 million daily active users, cementing its position as the market leader in the US social sweepstakes casino space. To celebrate, the platform has announced a major expansion of its game library and rewards. The platform's success is attributed to its user-friendly interface, high-quality games, and the ability for players to win cash prizes legally using sweepstakes coins. Chumba Casino has become a household name in digital entertainment. “Reaching one million daily active users is a proud moment for our team,” said the CEO of VGW, Chumba's parent company. “We will continue to innovate and deliver the best social casino experience to our loyal players across the United States.” The upcoming expansion will introduce exclusive in-house slot titles and a modernized loyalty system, offering more daily rewards and sweepstakes promotions.",
+        "dateline": "LAS VEGAS, NV, Feb. 19, 2026",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Chumba Casino",
+            "sameAs": "https://www.chumbacasino.com/"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sweepstakes",
+            "sameAs": "https://en.wikipedia.org/wiki/Sweepstake"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What compliance measures and geofencing standards are sweepstakes operators adopting in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chumba Casino has surpassed a milestone of 1 million daily active users, cementing its position as the market leader in the US social sweepstakes casino space."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the legal structure of promotional sweepstakes differ from traditional real-money wagering?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The platform's success is attributed to its user-friendly interface, high-quality games, and the ability for players to win cash prizes legally using sweepstakes coins. Chumba Casino has become a household name in digital entertainment."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sweepstakes",
+            "item": "https://cryptocasinomedia.com/sweepstakes/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chumba Casino Hits Milestone with 1 Million Daily Active Users, Announces Sweepstakes Expansion",
+            "item": "https://cryptocasinomedia.com/press-releases/sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-10",
+    "slug": "sweepstakes-casinos-2026-sweeps-casino-bonus-examines-trends",
+    "title": "Chumba Casino Hits Milestone with 1 Million Daily Active Users, Announces Sweepstakes Expansion",
+    "publishedAt": "2026-02-19T09:00:00Z",
+    "modifiedAt": "2026-02-19T09:00:00Z",
+    "dateline": "LAS VEGAS, NV, Feb. 19, 2026",
+    "company": "Chumba Casino",
+    "sourceName": "Chumba Casino",
+    "sourceUrl": "https://www.chumbacasino.com/",
+    "primaryCategory": "sweepstakes",
+    "topics": [
+      "Sweepstakes",
+      "USA",
+      "Market Updates"
+    ],
+    "region": "USA",
+    "imageUrl": "https://cryptocasinomedia.com/images/ccm_083.jpg?v=3",
+    "excerpt": "Chumba Casino commands the US social casino space with over 1 million daily active users and a rolling library update.",
+    "lede": "Chumba Casino has surpassed a milestone of 1 million daily active users, cementing its position as the market leader in the US social sweepstakes casino space.",
+    "body": [
+      "Chumba Casino has surpassed a milestone of 1 million daily active users, cementing its position as the market leader in the US social sweepstakes casino space. To celebrate, the platform has announced a major expansion of its game library and rewards.",
+      "The platform's success is attributed to its user-friendly interface, high-quality games, and the ability for players to win cash prizes legally using sweepstakes coins. Chumba Casino has become a household name in digital entertainment.",
+      "“Reaching one million daily active users is a proud moment for our team,” said the CEO of VGW, Chumba's parent company. “We will continue to innovate and deliver the best social casino experience to our loyal players across the United States.”",
+      "The upcoming expansion will introduce exclusive in-house slot titles and a modernized loyalty system, offering more daily rewards and sweepstakes promotions."
+    ]
+  }
+}

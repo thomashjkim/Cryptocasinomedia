@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/data.json",
+  "title": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November — CryptoCasinoMedia",
+  "description": "Webull (NASDAQ: BULL) an online investment platform, today announced it will offer perpetual futures to eligible U.S. customers starting in...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1063752/Webull-Logo-Logo.jpg?id=OA3027172&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November",
+        "description": "Webull (NASDAQ: BULL) an online investment platform, today announced it will offer perpetual futures to eligible U.S. customers starting in...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1063752/Webull-Logo-Logo.jpg?id=OA3027172&p=facebook",
+          "caption": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Perpetual futures, or \"perps,\" are futures contracts that provide continuous exposure to an underlying asset without a fixed expiration date. Unlike traditional futures, perps eliminate the need to manage contract expirations or roll positions into new contracts. Instead, a periodic funding mechanism helps keep the contract price aligned with the underlying asset, allowing traders to maintain exposure for as long as their position remains open and applicable margin requirements are met. \"Perpetual futures have become a significant part of global derivatives markets, with annual volume reaching more than $90 trillion in 2025,\" said Anthony Denier, Group President and U.S. CEO of Webull. \"As this market continues to grow, we believe U.S. investors should have access to perpetual futures through a regulated platform they already know and trust, bringing a product with significant global adoption into the U.S. regulated futures market.\" Webull's perpetual futures will be listed on KalshiEX LLC, a CFTC-regulated Designated Contract Market (DCM), and cleared through Kalshi Klear LLC, a CFTC-regulated Derivatives Clearing Organization (DCO). Webull will begin rolling out perpetual futures in November, with broader availability anticipated before year-end. The initial offering will include Bitcoin and other crypto assets, with additional products to follow, subject to applicable regulatory review and exchange listing requirements. \"As the U.S. market evolves to accommodate new derivatives products, bringing more activity into a regulated, onshore framework is an important step forward,\" said Tanmay Sheth, Managing Director of the FCM, Futures and Prediction Markets at Webull. \"We see an opportunity to combine the accessibility of a modern brokerage platform with the infrastructure and risk controls required for leveraged derivatives. That means giving users clear visibility into margin requirements, funding rates, leverage and liquidation levels, while providing seamless access to a broader range of markets through a single platform.\" Webull customers will be able to access perpetual futures through their existing Webull Futures accounts, alongside other futures products, while continuing to access stocks, options, crypto, and prediction markets through the broader Webull platform. Perpetual futures will initially be available to eligible U.S. customers approved for futures trading. Positions are subject to periodic funding payments and automatic liquidation if margin falls below maintenance requirements. Perpetual futures involve significant risk and are not suitable for all investors.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Webull introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Perpetual futures, or \"perps,\" are futures contracts that provide continuous exposure to an underlying asset without a fixed expiration date. Unlike traditional futures, perps eliminate the need to manage contract expirations or roll positions into new contracts. Instead, a periodic funding mechanism helps keep the contract price aligned with the underlying asset, allowing traders to maintain exposure for as long as their position remains open and applicable margin requirements are met."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"Perpetual futures have become a significant part of global derivatives markets, with annual volume reaching more than $90 trillion in 2025,\" said Anthony Denier, Group President and U.S. CEO of Webull. \"As this market continues to grow, we believe U.S. investors should have access to perpetual futures through a regulated platform they already know and trust, bringing a product with significant global adoption into the U.S. regulated futures market.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November",
+            "item": "https://cryptocasinomedia.com/press-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9589446",
+    "slug": "webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-2026",
+    "title": "Webull Puts a Date on Perpetual Futures: US Rollout Begins in November",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Webull",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/webull-puts-a-date-on-perpetual-futures-us-rollout-begins-in-november-302914044.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1063752/Webull-Logo-Logo.jpg?id=OA3027172&p=facebook",
+    "excerpt": "Webull (NASDAQ: BULL) an online investment platform, today announced it will offer perpetual futures to eligible U.S. customers starting in...",
+    "lede": "Perpetual futures, or \"perps,\" are futures contracts that provide continuous exposure to an underlying asset without a fixed expiration date. Unlike traditional futures, perps eliminate the need to manage contract expirations or roll positions into new contracts. Instead, a periodic funding mechanism helps keep the contract price aligned with the underlying asset, allowing traders to maintain exposure for as long as their position remains open and applicable margin requirements are met.",
+    "body": [
+      "Perpetual futures, or \"perps,\" are futures contracts that provide continuous exposure to an underlying asset without a fixed expiration date. Unlike traditional futures, perps eliminate the need to manage contract expirations or roll positions into new contracts. Instead, a periodic funding mechanism helps keep the contract price aligned with the underlying asset, allowing traders to maintain exposure for as long as their position remains open and applicable margin requirements are met.",
+      "\"Perpetual futures have become a significant part of global derivatives markets, with annual volume reaching more than $90 trillion in 2025,\" said Anthony Denier, Group President and U.S. CEO of Webull. \"As this market continues to grow, we believe U.S. investors should have access to perpetual futures through a regulated platform they already know and trust, bringing a product with significant global adoption into the U.S. regulated futures market.\"",
+      "Webull's perpetual futures will be listed on KalshiEX LLC, a CFTC-regulated Designated Contract Market (DCM), and cleared through Kalshi Klear LLC, a CFTC-regulated Derivatives Clearing Organization (DCO). Webull will begin rolling out perpetual futures in November, with broader availability anticipated before year-end. The initial offering will include Bitcoin and other crypto assets, with additional products to follow, subject to applicable regulatory review and exchange listing requirements.",
+      "\"As the U.S. market evolves to accommodate new derivatives products, bringing more activity into a regulated, onshore framework is an important step forward,\" said Tanmay Sheth, Managing Director of the FCM, Futures and Prediction Markets at Webull. \"We see an opportunity to combine the accessibility of a modern brokerage platform with the infrastructure and risk controls required for leveraged derivatives. That means giving users clear visibility into margin requirements, funding rates, leverage and liquidation levels, while providing seamless access to a broader range of markets through a single platform.\"",
+      "Webull customers will be able to access perpetual futures through their existing Webull Futures accounts, alongside other futures products, while continuing to access stocks, options, crypto, and prediction markets through the broader Webull platform. Perpetual futures will initially be available to eligible U.S. customers approved for futures trading.",
+      "Positions are subject to periodic funding payments and automatic liquidation if margin falls below maintenance requirements. Perpetual futures involve significant risk and are not suitable for all investors."
+    ]
+  }
+}

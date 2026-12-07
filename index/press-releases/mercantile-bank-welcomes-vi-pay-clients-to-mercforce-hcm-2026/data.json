@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/data.json",
+  "title": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM — CryptoCasinoMedia",
+  "description": "Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM",
+        "description": "Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving...",
+        "datePublished": "2026-12-01T14:00:00Z",
+        "dateModified": "2026-12-01T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026.jpg?v=3",
+          "caption": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "GRAND RAPIDS, Mich., Dec. 1, 2026 /PRNewswire/ -- Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving businesses throughout the United States. Beginning in January 2027, VI Pay clients will receive payroll services through MercForce, Mercantile Bank's human capital management (HCM) solution. The agreement marks continued growth for MercForce, which has provided payroll and workforce management services for 25 years. In addition to payroll processing, MercForce brings together tools and services designed to help businesses manage their workforce, including benefits management, time and attendance, and talent acquisition and management. \"Payroll is personal. Businesses are trusting us with something that directly affects their employees and their livelihoods, and we don't take that responsibility lightly,\" said Jennifer Harris, HCM Solutions Director at Mercantile Bank. \"As we welcome VI Pay clients to MercForce, our focus is on earning that same trust while giving them a local team they can turn to and expanded technology and services to support their workforce as their needs grow.\" Mercantile and VI Pay teams are working closely to coordinate the move to MercForce, with clients expected to begin processing payroll through the platform in January. Mercantile's Michigan-based HCM team will support them throughout the process. \"Our clients have trusted VI Pay with their payroll for many years, so choosing who would serve them moving forward was an important decision. Mercantile stood out because of its people and the importance they place on relationships,\" said Denny Bergsma, owner and President of VI Pay. \"With MercForce, our clients have a dedicated team and access to additional capabilities and resources to support their businesses.\" MercForce offers businesses the ability to manage payroll and broader workforce needs through one HCM solution, with additional capabilities available as their organizations grow.",
+        "dateline": "NEW YORK, Dec. 01, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GRAND RAPIDS, Mich., Dec. 1, 2026 /PRNewswire/ -- Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving businesses throughout the United States. Beginning in January 2027, VI Pay clients will receive payroll services through MercForce, Mercantile Bank's human capital management (HCM) solution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The agreement marks continued growth for MercForce, which has provided payroll and workforce management services for 25 years. In addition to payroll processing, MercForce brings together tools and services designed to help businesses manage their workforce, including benefits management, time and attendance, and talent acquisition and management."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM",
+            "item": "https://cryptocasinomedia.com/press-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-283-mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026",
+    "slug": "mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026",
+    "title": "Mercantile Bank Welcomes VI Pay Clients to MercForce HCM",
+    "publishedAt": "2026-12-01T14:00:00Z",
+    "modifiedAt": "2026-12-01T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 01, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-302953008.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-2026.jpg?v=3",
+    "excerpt": "Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving...",
+    "lede": "GRAND RAPIDS, Mich., Dec. 1, 2026 /PRNewswire/ -- Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving businesses throughout the United States. Beginning in January 2027, VI Pay clients will receive payroll services through MercForce, Mercantile Bank's human capital management (HCM) solution.",
+    "body": [
+      "GRAND RAPIDS, Mich., Dec. 1, 2026 /PRNewswire/ -- Mercantile Bank has reached an agreement to acquire the client relationships of VI Pay, a West Michigan-based payroll services provider serving businesses throughout the United States. Beginning in January 2027, VI Pay clients will receive payroll services through MercForce, Mercantile Bank's human capital management (HCM) solution.",
+      "The agreement marks continued growth for MercForce, which has provided payroll and workforce management services for 25 years. In addition to payroll processing, MercForce brings together tools and services designed to help businesses manage their workforce, including benefits management, time and attendance, and talent acquisition and management.",
+      "\"Payroll is personal. Businesses are trusting us with something that directly affects their employees and their livelihoods, and we don't take that responsibility lightly,\" said Jennifer Harris, HCM Solutions Director at Mercantile Bank. \"As we welcome VI Pay clients to MercForce, our focus is on earning that same trust while giving them a local team they can turn to and expanded technology and services to support their workforce as their needs grow.\"",
+      "Mercantile and VI Pay teams are working closely to coordinate the move to MercForce, with clients expected to begin processing payroll through the platform in January. Mercantile's Michigan-based HCM team will support them throughout the process.",
+      "\"Our clients have trusted VI Pay with their payroll for many years, so choosing who would serve them moving forward was an important decision. Mercantile stood out because of its people and the importance they place on relationships,\" said Denny Bergsma, owner and President of VI Pay. \"With MercForce, our clients have a dedicated team and access to additional capabilities and resources to support their businesses.\"",
+      "MercForce offers businesses the ability to manage payroll and broader workforce needs through one HCM solution, with additional capabilities available as their organizations grow."
+    ]
+  }
+}

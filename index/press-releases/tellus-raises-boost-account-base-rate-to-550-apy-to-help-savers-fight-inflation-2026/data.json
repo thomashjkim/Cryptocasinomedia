@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026/data.json",
+  "title": "Tellus Raises Boost Account Base Rate to 5.50% APY to Help Savers Fight Inflation — CryptoCasinoMedia",
+  "description": "Tellus App, Inc. (\"Tellus\"), the proptech company behind the Tellus savings app, today raised the base annual percentage yield (APY) on its...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1997656/Tellus-Logo.jpg?id=OA3099080&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Tellus Raises Boost Account Base Rate to 5.50% APY to Help Savers Fight Inflation",
+        "description": "Tellus App, Inc. (\"Tellus\"), the proptech company behind the Tellus savings app, today raised the base annual percentage yield (APY) on its...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1997656/Tellus-Logo.jpg?id=OA3099080&p=facebook",
+          "caption": "Tellus Raises Boost Account Base Rate to 5.50% APY to Help Savers Fight Inflation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The new base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%. It follows the Reserve Account's rise to 8.00% APY on Nov. 12. Consumer prices rose 3.7% in the 12 months to September, and 0.4% in October alone, according to the U.S. Bureau of Labor Statistics. The new Boost Account base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%. On Nov. 12, Tellus raised its Reserve Account rate to 8.00% APY. Savers earn that rate up to a limit that starts at $2,500, and the Boost base rate on money above it. \"Earlier this month we said you can't control what prices do, but you can control what you save,\" said Jeromee (JJ) Johnson, President of Tellus. \"Reserve was the first step. Now every Boost saver starts at a 5.50% APY base rate and can raise it with Boosts, like those from our daily personal finance quiz. With rewards paid daily, you also earn on your rewards. Set money aside every payday and keep fighting rising prices.\" Tellus is on the App Store and Google Play, and on the web at web.tellusapp.com.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Base",
+            "sameAs": "https://en.wikipedia.org/wiki/Coinbase#Base"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Tellus introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The new base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%. It follows the Reserve Account's rise to 8.00% APY on Nov. 12."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Consumer prices rose 3.7% in the 12 months to September, and 0.4% in October alone, according to the U.S. Bureau of Labor Statistics."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Tellus Raises Boost Account Base Rate to 5.50% APY to Help Savers Fight Inflation",
+            "item": "https://cryptocasinomedia.com/press-releases/tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5101603",
+    "slug": "tellus-raises-boost-account-base-rate-to-550-apy-to-help-savers-fight-inflation-2026",
+    "title": "Tellus Raises Boost Account Base Rate to 5.50% APY to Help Savers Fight Inflation",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Tellus",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/tellus-raises-boost-account-base-rate-to-5-50-apy-to-help-savers-fight-inflation-302949705.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1997656/Tellus-Logo.jpg?id=OA3099080&p=facebook",
+    "excerpt": "Tellus App, Inc. (\"Tellus\"), the proptech company behind the Tellus savings app, today raised the base annual percentage yield (APY) on its...",
+    "lede": "The new base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%. It follows the Reserve Account's rise to 8.00% APY on Nov. 12.",
+    "body": [
+      "The new base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%. It follows the Reserve Account's rise to 8.00% APY on Nov. 12.",
+      "Consumer prices rose 3.7% in the 12 months to September, and 0.4% in October alone, according to the U.S. Bureau of Labor Statistics.",
+      "The new Boost Account base rate is 1.8 percentage points above the latest 12-month inflation rate of 3.7%.",
+      "On Nov. 12, Tellus raised its Reserve Account rate to 8.00% APY. Savers earn that rate up to a limit that starts at $2,500, and the Boost base rate on money above it.",
+      "\"Earlier this month we said you can't control what prices do, but you can control what you save,\" said Jeromee (JJ) Johnson, President of Tellus. \"Reserve was the first step. Now every Boost saver starts at a 5.50% APY base rate and can raise it with Boosts, like those from our daily personal finance quiz. With rewards paid daily, you also earn on your rewards. Set money aside every payday and keep fighting rising prices.\"",
+      "Tellus is on the App Store and Google Play, and on the web at web.tellusapp.com."
+    ]
+  }
+}

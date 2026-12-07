@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026/data.json",
+  "title": "Dallas Firm Hamilton Wingo Files Wrongful Death Lawsuit in Oak Cliff Apartment Building Explosion, Fire — CryptoCasinoMedia",
+  "description": "The nationally recognized plaintiffs' attorneys from Dallas' Hamilton Wingo have filed the first wrongful death lawsuit resulting from last...",
+  "type": "article",
+  "image": "https://mma.prnewswire.com/media/2513218/hw_logo__800_x_300_px_Logo.jpg?p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Dallas Firm Hamilton Wingo Files Wrongful Death Lawsuit in Oak Cliff Apartment Building Explosion, Fire",
+        "description": "The nationally recognized plaintiffs' attorneys from Dallas' Hamilton Wingo have filed the first wrongful death lawsuit resulting from last...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mma.prnewswire.com/media/2513218/hw_logo__800_x_300_px_Logo.jpg?p=facebook",
+          "caption": "Dallas Firm Hamilton Wingo Files Wrongful Death Lawsuit in Oak Cliff Apartment Building Explosion, Fire",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Hamilton Wingo's Chris Hamilton filed the claims against Atmos Energy Corporation and several other defendants on behalf of Michelle Collins, the daughter of Sylvia Collins, 81, a longtime community activist and friend of Hamilton Wingo. The elder Ms. Collins and two other residents of The Clyde apartment complex were killed in an explosion and fire resulting from a leak in an Atmos gas line. Work was being performed in the area around the time of the event. However, residents reportedly detected the smell of gas in the days leading up to deadly explosion, which leveled the two-story, 22-unit building. \"This terrible, preventable tragedy will not go unpunished,\" says Mr. Hamilton. \"We have already collected crucial evidence that will ultimately help produce a clear picture of exactly who's responsible, as well as the magnitude of the harm and suffering caused by this inexcusable gross negligence. We intend to hold the responsible parties fully accountable for all the harm they have caused, so that this never happens again.\" The firm filed Ms. Collins' lawsuit overnight in Dallas County Court at Law. Hamilton Wingo's Mike Kaeske, Brad Jackson, Barrett Robin, and Allie Hallmark also represent the Collins family. In addition to Atmos Energy, the filing includes claims against Barba Drilling Co. LLC, the operator of the drilling rig; Sir Julian LLC, and Samuel A. Aflalo, who are listed as The Clyde's owners and operators; Revival Property Company LLC, the property manager for The Clyde; and O-SDA Industries LLC, which was working with the drilling company while trying to purchase the property. The lawsuit also identifies the engineering firm ECS Companies as a potential defendant that may be added later under court procedures. Mr. Hamilton is authorized to release the following statement on behalf of the Collins family:",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Dallas introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hamilton Wingo's Chris Hamilton filed the claims against Atmos Energy Corporation and several other defendants on behalf of Michelle Collins, the daughter of Sylvia Collins, 81, a longtime community activist and friend of Hamilton Wingo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The elder Ms. Collins and two other residents of The Clyde apartment complex were killed in an explosion and fire resulting from a leak in an Atmos gas line. Work was being performed in the area around the time of the event. However, residents reportedly detected the smell of gas in the days leading up to deadly explosion, which leveled the two-story, 22-unit building."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dallas Firm Hamilton Wingo Files Wrongful Death Lawsuit in Oak Cliff Apartment Building Explosion, Fire",
+            "item": "https://cryptocasinomedia.com/press-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-2986060",
+    "slug": "dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-b-2026",
+    "title": "Dallas Firm Hamilton Wingo Files Wrongful Death Lawsuit in Oak Cliff Apartment Building Explosion, Fire",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Dallas",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/dallas-firm-hamilton-wingo-files-wrongful-death-lawsuit-in-oak-cliff-apartment-building-explosion-fire-302787726.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mma.prnewswire.com/media/2513218/hw_logo__800_x_300_px_Logo.jpg?p=facebook",
+    "excerpt": "The nationally recognized plaintiffs' attorneys from Dallas' Hamilton Wingo have filed the first wrongful death lawsuit resulting from last...",
+    "lede": "Hamilton Wingo's Chris Hamilton filed the claims against Atmos Energy Corporation and several other defendants on behalf of Michelle Collins, the daughter of Sylvia Collins, 81, a longtime community activist and friend of Hamilton Wingo.",
+    "body": [
+      "Hamilton Wingo's Chris Hamilton filed the claims against Atmos Energy Corporation and several other defendants on behalf of Michelle Collins, the daughter of Sylvia Collins, 81, a longtime community activist and friend of Hamilton Wingo.",
+      "The elder Ms. Collins and two other residents of The Clyde apartment complex were killed in an explosion and fire resulting from a leak in an Atmos gas line. Work was being performed in the area around the time of the event. However, residents reportedly detected the smell of gas in the days leading up to deadly explosion, which leveled the two-story, 22-unit building.",
+      "\"This terrible, preventable tragedy will not go unpunished,\" says Mr. Hamilton. \"We have already collected crucial evidence that will ultimately help produce a clear picture of exactly who's responsible, as well as the magnitude of the harm and suffering caused by this inexcusable gross negligence. We intend to hold the responsible parties fully accountable for all the harm they have caused, so that this never happens again.\"",
+      "The firm filed Ms. Collins' lawsuit overnight in Dallas County Court at Law. Hamilton Wingo's Mike Kaeske, Brad Jackson, Barrett Robin, and Allie Hallmark also represent the Collins family.",
+      "In addition to Atmos Energy, the filing includes claims against Barba Drilling Co. LLC, the operator of the drilling rig; Sir Julian LLC, and Samuel A. Aflalo, who are listed as The Clyde's owners and operators; Revival Property Company LLC, the property manager for The Clyde; and O-SDA Industries LLC, which was working with the drilling company while trying to purchase the property. The lawsuit also identifies the engineering firm ECS Companies as a potential defendant that may be added later under court procedures.",
+      "Mr. Hamilton is authorized to release the following statement on behalf of the Collins family:"
+    ]
+  }
+}

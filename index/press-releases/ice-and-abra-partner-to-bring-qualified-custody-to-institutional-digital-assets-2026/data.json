@@ -1,0 +1,172 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/data.json",
+  "title": "ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies — CryptoCasinoMedia",
+  "description": "Intercontinental Exchange (ICE) and Abra have joined forces to deliver qualified institutional custody and lending infrastructure for digital asset treasuries and corporate balance sheets.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies",
+        "description": "Intercontinental Exchange (ICE) and Abra have joined forces to deliver qualified institutional custody and lending infrastructure for digital asset treasuries and corporate balance sheets.",
+        "datePublished": "2026-11-16T14:30:00Z",
+        "dateModified": "2026-11-16T14:30:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026.jpg?v=3",
+          "caption": "ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Digital Assets, Institutional Custody, ICE, Abra, Crypto Treasury",
+        "articleBody": "Intercontinental Exchange (NYSE: ICE), a leading operator of global exchanges and clearing houses, has partnered with wealth and prime services platform Abra to deploy qualified custody rails for institutional digital asset portfolios. The combined architecture enables corporate treasuries, asset managers, and licensed crypto enterprises to secure collateral within bankruptcy-remote, state-chartered trust structures. Abra Prime will integrate ICE's custody settlement systems to offer institutional credit lines, collateral management, and real-time on-chain risk modeling. The alliance directly addresses regulatory mandates for segregated client funds, providing verifiable proof-of-reserves and automated daily audit feeds for corporate participants. By marrying Wall Street exchange safeguards with agile digital asset rails, the partnership provides a trusted blueprint for corporate cryptocurrency management.",
+        "dateline": "NEW YORK and SAN FRANCISCO, Nov. 16, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Intercontinental Exchange (ICE) / Abra introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Intercontinental Exchange (ICE), owner of the New York Stock Exchange, announced a strategic collaboration with digital asset prime services firm Abra to provide bankruptcy-remote qualified custody solutions for institutional collateral."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The combined architecture enables corporate treasuries, asset managers, and licensed crypto enterprises to secure collateral within bankruptcy-remote, state-chartered trust structures."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies",
+            "item": "https://cryptocasinomedia.com/press-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-237-ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026",
+    "slug": "ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026",
+    "title": "ICE and Abra Partner to Deliver Qualified Custody for Institutional Digital Asset Loans and Yield Strategies",
+    "publishedAt": "2026-11-16T14:30:00Z",
+    "modifiedAt": "2026-11-16T14:30:00Z",
+    "dateline": "NEW YORK and SAN FRANCISCO, Nov. 16, 2026 /PRNewswire/",
+    "company": "Intercontinental Exchange (ICE) / Abra",
+    "sourceName": "PR Newswire / Abra",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-asset-loans-and-investment-strategies-302940730.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Digital Assets",
+      "Institutional Custody",
+      "ICE",
+      "Abra",
+      "Crypto Treasury"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/ice-and-abra-partner-to-bring-qualified-custody-to-institutional-digital-assets-2026.jpg?v=3",
+    "excerpt": "Intercontinental Exchange (ICE) and Abra have joined forces to deliver qualified institutional custody and lending infrastructure for digital asset treasuries and corporate balance sheets.",
+    "lede": "Intercontinental Exchange (ICE), owner of the New York Stock Exchange, announced a strategic collaboration with digital asset prime services firm Abra to provide bankruptcy-remote qualified custody solutions for institutional collateral.",
+    "body": [
+      "Intercontinental Exchange (NYSE: ICE), a leading operator of global exchanges and clearing houses, has partnered with wealth and prime services platform Abra to deploy qualified custody rails for institutional digital asset portfolios.",
+      "The combined architecture enables corporate treasuries, asset managers, and licensed crypto enterprises to secure collateral within bankruptcy-remote, state-chartered trust structures.",
+      "Abra Prime will integrate ICE's custody settlement systems to offer institutional credit lines, collateral management, and real-time on-chain risk modeling.",
+      "The alliance directly addresses regulatory mandates for segregated client funds, providing verifiable proof-of-reserves and automated daily audit feeds for corporate participants.",
+      "By marrying Wall Street exchange safeguards with agile digital asset rails, the partnership provides a trusted blueprint for corporate cryptocurrency management."
+    ]
+  }
+}

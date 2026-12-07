@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026/data.json",
+  "title": "Shainin's Red X® ASH Room at Yamaha Brazil Wins Bronze for Best Implementation — CryptoCasinoMedia",
+  "description": "Shainin, the developer of the Red X® structured problem-solving methodology, won the Bronze Trophy at The Customer Summit Awards 2026 in the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041825/Shainin-Rafael-Pavão-Cardoso-and-Peter-Karl-Steinhauser-Image.jpg?id=OA3097451&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Shainin's Red X® ASH Room at Yamaha Brazil Wins Bronze for Best Implementation",
+        "description": "Shainin, the developer of the Red X® structured problem-solving methodology, won the Bronze Trophy at The Customer Summit Awards 2026 in the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041825/Shainin-Rafael-Pavão-Cardoso-and-Peter-Karl-Steinhauser-Image.jpg?id=OA3097451&p=facebook",
+          "caption": "Shainin's Red X® ASH Room at Yamaha Brazil Wins Bronze for Best Implementation",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "The program's Analysis & Solution Hub cut average root cause time from 120 days to 30. Before Red X, tracing the cause of an issue could take Yamaha Brazil months, and in some cases years, and the same issues often returned. After training its teams in Red X, Yamaha Brazil built the ASH room as a dedicated space where they apply the methodology to complex problems across the plant, from foundry and machining to final motorcycle inspection. Results include 22 Red X projects completed across 2024 and 2025, encompassing many problems that had persisted for one to five years, with no recurrence of the problems solved, and some root causes found in less than a week. The work has also earned Yamaha Motor da Amazônia three Dorian Awards, Shainin's annual honors for problem-solving excellence: the Bottom Line&nbsp;Improvement Company Award in 2025, the Field Reliability Project of the Year, and Rolling Top 5 Leadership Excellence in 2026. \"The convergent analysis approach ensures no time or resources are wasted on hypotheses,\" said Marco Beleti, Quality Assurance Manager, Yamaha Brazil. \"Over time, the results become the strongest promoters of change.\" The Customer Summit Awards recognize customer and employee experience initiatives in Brazil and Portugal. The program recognizes real-world case studies that improve the customer and employee journey and shares them as benchmarks for the market. Cases were scored by a panel of about 25 executives and academics from companies including Microsoft, PayPal, and DHL, with 2026 finalists from 66 companies. \"This award reflects the commitment of the Yamaha team, who saw what Red X could do and chose to take it further by building an escalation strategy using Red X for the more complex problems, which speeds solutions and reduces overall costs,\" said Rafael Pavão Cardoso, Director of Operations, South America, Shainin. \"We are proud to support them. Our goal is to help customers change the way they face problems, not only in a crisis.\" The Shainin South America team on the project includes Cardoso, Peter Karl Steinhauser, Waldir dos Santos and Debora Rondinelli.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Shainin's introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The program's Analysis & Solution Hub cut average root cause time from 120 days to 30."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before Red X, tracing the cause of an issue could take Yamaha Brazil months, and in some cases years, and the same issues often returned. After training its teams in Red X, Yamaha Brazil built the ASH room as a dedicated space where they apply the methodology to complex problems across the plant, from foundry and machining to final motorcycle inspection."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Shainin's Red X® ASH Room at Yamaha Brazil Wins Bronze for Best Implementation",
+            "item": "https://cryptocasinomedia.com/press-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-936011",
+    "slug": "shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-2026",
+    "title": "Shainin's Red X® ASH Room at Yamaha Brazil Wins Bronze for Best Implementation",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Shainin's",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/shainins-red-x-ash-room-at-yamaha-brazil-wins-bronze-for-best-implementation-302948787.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041825/Shainin-Rafael-Pavão-Cardoso-and-Peter-Karl-Steinhauser-Image.jpg?id=OA3097451&p=facebook",
+    "excerpt": "Shainin, the developer of the Red X® structured problem-solving methodology, won the Bronze Trophy at The Customer Summit Awards 2026 in the...",
+    "lede": "The program's Analysis & Solution Hub cut average root cause time from 120 days to 30.",
+    "body": [
+      "The program's Analysis & Solution Hub cut average root cause time from 120 days to 30.",
+      "Before Red X, tracing the cause of an issue could take Yamaha Brazil months, and in some cases years, and the same issues often returned. After training its teams in Red X, Yamaha Brazil built the ASH room as a dedicated space where they apply the methodology to complex problems across the plant, from foundry and machining to final motorcycle inspection.",
+      "Results include 22 Red X projects completed across 2024 and 2025, encompassing many problems that had persisted for one to five years, with no recurrence of the problems solved, and some root causes found in less than a week. The work has also earned Yamaha Motor da Amazônia three Dorian Awards, Shainin's annual honors for problem-solving excellence: the Bottom Line&nbsp;Improvement Company Award in 2025, the Field Reliability Project of the Year, and Rolling Top 5 Leadership Excellence in 2026.",
+      "\"The convergent analysis approach ensures no time or resources are wasted on hypotheses,\" said Marco Beleti, Quality Assurance Manager, Yamaha Brazil. \"Over time, the results become the strongest promoters of change.\"",
+      "The Customer Summit Awards recognize customer and employee experience initiatives in Brazil and Portugal. The program recognizes real-world case studies that improve the customer and employee journey and shares them as benchmarks for the market. Cases were scored by a panel of about 25 executives and academics from companies including Microsoft, PayPal, and DHL, with 2026 finalists from 66 companies.",
+      "\"This award reflects the commitment of the Yamaha team, who saw what Red X could do and chose to take it further by building an escalation strategy using Red X for the more complex problems, which speeds solutions and reduces overall costs,\" said Rafael Pavão Cardoso, Director of Operations, South America, Shainin. \"We are proud to support them. Our goal is to help customers change the way they face problems, not only in a crisis.\" The Shainin South America team on the project includes Cardoso, Peter Karl Steinhauser, Waldir dos Santos and Debora Rondinelli."
+    ]
+  }
+}

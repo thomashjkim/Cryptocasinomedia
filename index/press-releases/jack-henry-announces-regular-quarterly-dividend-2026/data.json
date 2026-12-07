@@ -1,0 +1,169 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/jack-henry-announces-regular-quarterly-dividend-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/jack-henry-announces-regular-quarterly-dividend-2026/data.json",
+  "title": "Jack Henry Announces Regular Quarterly Dividend — CryptoCasinoMedia",
+  "description": "Jack Henry & Associates, Inc. (NASDAQ: JKHY) today announced its Board of Directors maintained its quarterly cash dividend of $.61 per share....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3096607&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/jack-henry-announces-regular-quarterly-dividend-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Jack Henry Announces Regular Quarterly Dividend",
+        "description": "Jack Henry & Associates, Inc. (NASDAQ: JKHY) today announced its Board of Directors maintained its quarterly cash dividend of $.61 per share....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/jack-henry-announces-regular-quarterly-dividend-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3096607&p=facebook",
+          "caption": "Jack Henry Announces Regular Quarterly Dividend",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "About Jack Henry & Associates, Inc.®Jack Henry® (Nasdaq: JKHY) is a well-rounded financial technology company that strengthens connections between financial institutions and the people and businesses they serve. We are an S&P 500 company that prioritizes openness, collaboration, and user centricity – offering banks and credit unions a vibrant ecosystem of internally developed modern capabilities as well as the ability to integrate with leading fintechs. For 50 years, Jack Henry has provided technology solutions to enable clients to innovate faster, strategically differentiate, and successfully compete while serving the evolving needs of their accountholders. We empower approximately 7,200 clients with people-inspired innovation, personal service, and insight-driven solutions that help reduce the barriers to financial health. Additional information is available at jackhenry.com. Statements made in this news release that are not historical facts are \"forward-looking statements.\" Because forward-looking statements relate to the future, they are subject to inherent risks and uncertainties that could cause actual results to differ materially from those expressed or implied by such statements. Such risks and uncertainties include, but are not limited to, those discussed in the Company's Securities and Exchange Commission filings, including the Company's most recent reports on Form 10-K and Form 10-Q, particularly under the heading \"Risk Factors.\" Any forward-looking statement made in this news release speaks only as of the date of the news release, and the Company expressly disclaims any obligation to publicly update or revise any forward-looking statement, whether because of new information, future events or otherwise. Jack Henry® (Nasdaq: JKHY) has been included in Forbes' 2027 Best Companies in America list, ranking 179 out of 500 top-performing companies. This... Jack Henry® (Nasdaq: JKHY) has once again been named to the 2026 America's Top 100 Most Loved Workplaces® list, developed by Best Practice Institute. ...",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Jack introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About Jack Henry & Associates, Inc.®Jack Henry® (Nasdaq: JKHY) is a well-rounded financial technology company that strengthens connections between financial institutions and the people and businesses they serve. We are an S&P 500 company that prioritizes openness, collaboration, and user centricity – offering banks and credit unions a vibrant ecosystem of internally developed modern capabilities as well as the ability to integrate with leading fintechs. For 50 years, Jack Henry has provided technology solutions to enable clients to innovate faster, strategically differentiate, and successfully compete while serving the evolving needs of their accountholders. We empower approximately 7,200 clients with people-inspired innovation, personal service, and insight-driven solutions that help reduce the barriers to financial health. Additional information is available at jackhenry.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Statements made in this news release that are not historical facts are \"forward-looking statements.\" Because forward-looking statements relate to the future, they are subject to inherent risks and uncertainties that could cause actual results to differ materially from those expressed or implied by such statements. Such risks and uncertainties include, but are not limited to, those discussed in the Company's Securities and Exchange Commission filings, including the Company's most recent reports on Form 10-K and Form 10-Q, particularly under the heading \"Risk Factors.\" Any forward-looking statement made in this news release speaks only as of the date of the news release, and the Company expressly disclaims any obligation to publicly update or revise any forward-looking statement, whether because of new information, future events or otherwise."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Jack Henry Announces Regular Quarterly Dividend",
+            "item": "https://cryptocasinomedia.com/press-releases/jack-henry-announces-regular-quarterly-dividend-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8994758",
+    "slug": "jack-henry-announces-regular-quarterly-dividend-2026",
+    "title": "Jack Henry Announces Regular Quarterly Dividend",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Jack",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/jack-henry-announces-regular-quarterly-dividend-302948462.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS615368/Jack-Henry-and-Associates-Logo.jpg?id=OA3096607&p=facebook",
+    "excerpt": "Jack Henry & Associates, Inc. (NASDAQ: JKHY) today announced its Board of Directors maintained its quarterly cash dividend of $.61 per share....",
+    "lede": "About Jack Henry & Associates, Inc.®Jack Henry® (Nasdaq: JKHY) is a well-rounded financial technology company that strengthens connections between financial institutions and the people and businesses they serve. We are an S&P 500 company that prioritizes openness, collaboration, and user centricity – offering banks and credit unions a vibrant ecosystem of internally developed modern capabilities as well as the ability to integrate with leading fintechs. For 50 years, Jack Henry has provided technology solutions to enable clients to innovate faster, strategically differentiate, and successfully compete while serving the evolving needs of their accountholders. We empower approximately 7,200 clients with people-inspired innovation, personal service, and insight-driven solutions that help reduce the barriers to financial health. Additional information is available at jackhenry.com.",
+    "body": [
+      "About Jack Henry & Associates, Inc.®Jack Henry® (Nasdaq: JKHY) is a well-rounded financial technology company that strengthens connections between financial institutions and the people and businesses they serve. We are an S&P 500 company that prioritizes openness, collaboration, and user centricity – offering banks and credit unions a vibrant ecosystem of internally developed modern capabilities as well as the ability to integrate with leading fintechs. For 50 years, Jack Henry has provided technology solutions to enable clients to innovate faster, strategically differentiate, and successfully compete while serving the evolving needs of their accountholders. We empower approximately 7,200 clients with people-inspired innovation, personal service, and insight-driven solutions that help reduce the barriers to financial health. Additional information is available at jackhenry.com.",
+      "Statements made in this news release that are not historical facts are \"forward-looking statements.\" Because forward-looking statements relate to the future, they are subject to inherent risks and uncertainties that could cause actual results to differ materially from those expressed or implied by such statements. Such risks and uncertainties include, but are not limited to, those discussed in the Company's Securities and Exchange Commission filings, including the Company's most recent reports on Form 10-K and Form 10-Q, particularly under the heading \"Risk Factors.\" Any forward-looking statement made in this news release speaks only as of the date of the news release, and the Company expressly disclaims any obligation to publicly update or revise any forward-looking statement, whether because of new information, future events or otherwise.",
+      "Jack Henry® (Nasdaq: JKHY) has been included in Forbes' 2027 Best Companies in America list, ranking 179 out of 500 top-performing companies. This...",
+      "Jack Henry® (Nasdaq: JKHY) has once again been named to the 2026 America's Top 100 Most Loved Workplaces® list, developed by Best Practice Institute. ..."
+    ]
+  }
+}

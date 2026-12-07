@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026/data.json",
+  "title": "CFG: EUROPAS UNREGULIERTE GLÜCKSSPIELWIRTSCHAFT IM WERT VON 91,6 MILLIARDEN EURO — CryptoCasinoMedia",
+  "description": "Eine neue Analyse für die EU-27 ergab, dass 72 % der Online-Glücksspielumsätze unreguliert sind – während 91 % der Inhalte, auf die Verbraucher...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1646249/CFG-Logo.jpg?id=OA2957796&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "CFG: EUROPAS UNREGULIERTE GLÜCKSSPIELWIRTSCHAFT IM WERT VON 91,6 MILLIARDEN EURO",
+        "description": "Eine neue Analyse für die EU-27 ergab, dass 72 % der Online-Glücksspielumsätze unreguliert sind – während 91 % der Inhalte, auf die Verbraucher...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1646249/CFG-Logo.jpg?id=OA2957796&p=facebook",
+          "caption": "CFG: EUROPAS UNREGULIERTE GLÜCKSSPIELWIRTSCHAFT IM WERT VON 91,6 MILLIARDEN EURO",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "Aufgrund von Durchsetzungslücken in der EU-27 entfallen 72 % der Online-Glücksspielumsätze (GGR) außerhalb des lokalen Regulierungsrahmens. Der neue Bericht&nbsp;„Online-Glücksspiel 2024–2025: EU 27 Europe\", der von Gaming Compliance International (GCI) für die Campaign for Fairer Gambling (CFG) erstellt wurde, kommt zu dem Ergebnis, dass der unregulierte Online-GGR von 52,6 Milliarden Euro 2023 auf 91,6 Milliarden Euro im Jahr 2025 gestiegen ist – ein Anstieg von 74 % innerhalb von zwei Jahren. 2025 erzielten unregulierte Online-Glücksspielanbieter mit Verbrauchern aus der EU-27 einen geschätzten Bruttospielertrag (GGR) von 91,6 Milliarden Euro – das entspricht 72 % des europäischen Online-Glücksspielmarktes mit einem Gesamtvolumen von 128,0 Milliarden Euro. Diese Aktivitäten fanden außerhalb des lokalen Regulierungsrahmens statt, was Risiken für den Verbraucherschutz, die Besteuerung, die Lizenzvergabe und die behördliche Aufsicht mit sich bringt. Die Durchsetzungslücke beginnt schon vor dem Einsatz Die 91,6 Milliarden Euro verdeutlichen das Ausmaß der Aktivitäten außerhalb des regulatorischen Rahmens. Die größere Warnung betrifft jedoch das, was geschieht, bevor Geld den Besitzer wechselt. 2025 wurden 121 Millionen Europäer von Online-Glücksspielinhalten erreicht, 88 Millionen davon durch Inhalte unregulierter Anbieter. Unter den Verbrauchern, die aktiv mit Online-Glücksspielen interagierten, war 91 % der Inhalte, auf die sie stießen, Werbung für den unregulierten Sektor.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has CFG: introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aufgrund von Durchsetzungslücken in der EU-27 entfallen 72 % der Online-Glücksspielumsätze (GGR) außerhalb des lokalen Regulierungsrahmens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der neue Bericht&nbsp;„Online-Glücksspiel 2024–2025: EU 27 Europe\", der von Gaming Compliance International (GCI) für die Campaign for Fairer Gambling (CFG) erstellt wurde, kommt zu dem Ergebnis, dass der unregulierte Online-GGR von 52,6 Milliarden Euro 2023 auf 91,6 Milliarden Euro im Jahr 2025 gestiegen ist – ein Anstieg von 74 % innerhalb von zwei Jahren."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CFG: EUROPAS UNREGULIERTE GLÜCKSSPIELWIRTSCHAFT IM WERT VON 91,6 MILLIARDEN EURO",
+            "item": "https://cryptocasinomedia.com/press-releases/cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4466049",
+    "slug": "cfg-europas-unregulierte-glücksspielwirtschaft-im-wert-von-916-milliarden-euro-2026",
+    "title": "CFG: EUROPAS UNREGULIERTE GLÜCKSSPIELWIRTSCHAFT IM WERT VON 91,6 MILLIARDEN EURO",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "CFG:",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/cfg-europas-unregulierte-glucksspielwirtschaft-im-wert-von-91-6-milliarden-euro-302886117.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1646249/CFG-Logo.jpg?id=OA2957796&p=facebook",
+    "excerpt": "Eine neue Analyse für die EU-27 ergab, dass 72 % der Online-Glücksspielumsätze unreguliert sind – während 91 % der Inhalte, auf die Verbraucher...",
+    "lede": "Aufgrund von Durchsetzungslücken in der EU-27 entfallen 72 % der Online-Glücksspielumsätze (GGR) außerhalb des lokalen Regulierungsrahmens.",
+    "body": [
+      "Aufgrund von Durchsetzungslücken in der EU-27 entfallen 72 % der Online-Glücksspielumsätze (GGR) außerhalb des lokalen Regulierungsrahmens.",
+      "Der neue Bericht&nbsp;„Online-Glücksspiel 2024–2025: EU 27 Europe\", der von Gaming Compliance International (GCI) für die Campaign for Fairer Gambling (CFG) erstellt wurde, kommt zu dem Ergebnis, dass der unregulierte Online-GGR von 52,6 Milliarden Euro 2023 auf 91,6 Milliarden Euro im Jahr 2025 gestiegen ist – ein Anstieg von 74 % innerhalb von zwei Jahren.",
+      "2025 erzielten unregulierte Online-Glücksspielanbieter mit Verbrauchern aus der EU-27 einen geschätzten Bruttospielertrag (GGR) von 91,6 Milliarden Euro – das entspricht 72 % des europäischen Online-Glücksspielmarktes mit einem Gesamtvolumen von 128,0 Milliarden Euro. Diese Aktivitäten fanden außerhalb des lokalen Regulierungsrahmens statt, was Risiken für den Verbraucherschutz, die Besteuerung, die Lizenzvergabe und die behördliche Aufsicht mit sich bringt.",
+      "Die Durchsetzungslücke beginnt schon vor dem Einsatz",
+      "Die 91,6 Milliarden Euro verdeutlichen das Ausmaß der Aktivitäten außerhalb des regulatorischen Rahmens. Die größere Warnung betrifft jedoch das, was geschieht, bevor Geld den Besitzer wechselt.",
+      "2025 wurden 121 Millionen Europäer von Online-Glücksspielinhalten erreicht, 88 Millionen davon durch Inhalte unregulierter Anbieter. Unter den Verbrauchern, die aktiv mit Online-Glücksspielen interagierten, war 91 % der Inhalte, auf die sie stießen, Werbung für den unregulierten Sektor."
+    ]
+  }
+}

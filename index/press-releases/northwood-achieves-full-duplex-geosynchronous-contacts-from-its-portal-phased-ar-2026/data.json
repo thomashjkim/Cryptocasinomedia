@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026/data.json",
+  "title": "Northwood Achieves Full-Duplex Geosynchronous Contacts from Its Portal Phased Array, Completing Key Milestone of Space Force Prototype Contract — CryptoCasinoMedia",
+  "description": "Northwood Space Corp. (\"Northwood\") today announced completion of the key technical milestone of a prototype contract with the U.S. Space...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2041690/Northwood-Portal-Phased-Arrays.jpg?id=OA3097062&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Northwood Achieves Full-Duplex Geosynchronous Contacts from Its Portal Phased Array, Completing Key Milestone of Space Force Prototype Contract",
+        "description": "Northwood Space Corp. (\"Northwood\") today announced completion of the key technical milestone of a prototype contract with the U.S. Space...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2041690/Northwood-Portal-Phased-Arrays.jpg?id=OA3097062&p=facebook",
+          "caption": "Northwood Achieves Full-Duplex Geosynchronous Contacts from Its Portal Phased Array, Completing Key Milestone of Space Force Prototype Contract",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "The company's commercial phased array delivered a mission-grade telemetry, tracking, and control (TT&C) link to a U.S. Government satellite in GEO, via the Joint Antenna Marketplace The key milestone involved a series of full-duplex TT&C contacts with a U.S. Government satellite in geosynchronous orbit (GEO), using Northwood's Portal phased array antenna. Northwood's network met the program's technical objectives within a year of award, with receive and transmit performance sufficient to command and control the spacecraft. Previous milestones included live-sky, full-duplex communications with a satellite in low Earth orbit (LEO). Under the award with BMC3I, Northwood delivered advanced, assured connectivity services on its network, supporting the Space Force's augmentation from the Satellite Control Network (SCN) toward next-generation ground architecture. The operations for the key milestone ran through BMC3I's Joint Antenna Marketplace (JAM), a cloud-based system that improves satellite scheduling, resiliency and scalability through competitive prototyping. The combined commercial and government team onboarded the new site and the mission partner's configuration into the system in a matter of hours. \"GEO satellites carry some of the most critical government and commercial missions, and they're some of the hardest links to close,\" said Bridgit Mendler, co-founder and CEO of Northwood. \"Our Portal system has now closed those links, building on earlier demonstrated capability in LEO. We engineered it for these hard, high-stakes missions, where government and commercial operators need assured TT&C across orbits, and we're proud to support Space Force PAE BMC3I and SSC's System Delta 85 in delivering this capability.\" Northwood's global ground station network, consisting of multi-beam phased array and high-throughput parabolic antennas, is purpose-built for diverse missions in contested operating environments, enabling simultaneous connections across LEO, medium Earth orbit (MEO), and GEO while delivering scalable capacity through commercial service agreements. This lets government and commercial operators add ground capacity quickly, as missions need it. With the prototype complete, Northwood is eligible for a transition from prototype to production. Northwood is building the network connecting spacecraft to Earth, starting with satellite ground stations. The software-defined, shared network lets customers connect with their entire fleet in hours instead of the years it would take to build their own ground network. Trusted by organizations and programs across commercial and U.S. and allied government space operators, Northwood delivers reliable, resilient, high-throughput links so operators are free to execute any mission and go further and faster.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Northwood introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The company's commercial phased array delivered a mission-grade telemetry, tracking, and control (TT&C) link to a U.S. Government satellite in GEO, via the Joint Antenna Marketplace"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The key milestone involved a series of full-duplex TT&C contacts with a U.S. Government satellite in geosynchronous orbit (GEO), using Northwood's Portal phased array antenna. Northwood's network met the program's technical objectives within a year of award, with receive and transmit performance sufficient to command and control the spacecraft. Previous milestones included live-sky, full-duplex communications with a satellite in low Earth orbit (LEO)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Northwood Achieves Full-Duplex Geosynchronous Contacts from Its Portal Phased Array, Completing Key Milestone of Space Force Prototype Contract",
+            "item": "https://cryptocasinomedia.com/press-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-6597247",
+    "slug": "northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-ar-2026",
+    "title": "Northwood Achieves Full-Duplex Geosynchronous Contacts from Its Portal Phased Array, Completing Key Milestone of Space Force Prototype Contract",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Northwood",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/northwood-achieves-full-duplex-geosynchronous-contacts-from-its-portal-phased-array-completing-key-milestone-of-space-force-prototype-contract-302948627.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2041690/Northwood-Portal-Phased-Arrays.jpg?id=OA3097062&p=facebook",
+    "excerpt": "Northwood Space Corp. (\"Northwood\") today announced completion of the key technical milestone of a prototype contract with the U.S. Space...",
+    "lede": "The company's commercial phased array delivered a mission-grade telemetry, tracking, and control (TT&C) link to a U.S. Government satellite in GEO, via the Joint Antenna Marketplace",
+    "body": [
+      "The company's commercial phased array delivered a mission-grade telemetry, tracking, and control (TT&C) link to a U.S. Government satellite in GEO, via the Joint Antenna Marketplace",
+      "The key milestone involved a series of full-duplex TT&C contacts with a U.S. Government satellite in geosynchronous orbit (GEO), using Northwood's Portal phased array antenna. Northwood's network met the program's technical objectives within a year of award, with receive and transmit performance sufficient to command and control the spacecraft. Previous milestones included live-sky, full-duplex communications with a satellite in low Earth orbit (LEO).",
+      "Under the award with BMC3I, Northwood delivered advanced, assured connectivity services on its network, supporting the Space Force's augmentation from the Satellite Control Network (SCN) toward next-generation ground architecture. The operations for the key milestone ran through BMC3I's Joint Antenna Marketplace (JAM), a cloud-based system that improves satellite scheduling, resiliency and scalability through competitive prototyping. The combined commercial and government team onboarded the new site and the mission partner's configuration into the system in a matter of hours.",
+      "\"GEO satellites carry some of the most critical government and commercial missions, and they're some of the hardest links to close,\" said Bridgit Mendler, co-founder and CEO of Northwood. \"Our Portal system has now closed those links, building on earlier demonstrated capability in LEO. We engineered it for these hard, high-stakes missions, where government and commercial operators need assured TT&C across orbits, and we're proud to support Space Force PAE BMC3I and SSC's System Delta 85 in delivering this capability.\"",
+      "Northwood's global ground station network, consisting of multi-beam phased array and high-throughput parabolic antennas, is purpose-built for diverse missions in contested operating environments, enabling simultaneous connections across LEO, medium Earth orbit (MEO), and GEO while delivering scalable capacity through commercial service agreements. This lets government and commercial operators add ground capacity quickly, as missions need it. With the prototype complete, Northwood is eligible for a transition from prototype to production.",
+      "Northwood is building the network connecting spacecraft to Earth, starting with satellite ground stations. The software-defined, shared network lets customers connect with their entire fleet in hours instead of the years it would take to build their own ground network. Trusted by organizations and programs across commercial and U.S. and allied government space operators, Northwood delivers reliable, resilient, high-throughput links so operators are free to execute any mission and go further and faster."
+    ]
+  }
+}

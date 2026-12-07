@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026/data.json",
+  "title": "Orca and Loopscale Merge to Build Capital Markets for AI and the Frontier Economy — CryptoCasinoMedia",
+  "description": "Orca and Loopscale today announced their merger, bringing together Orca's trading and liquidity infrastructure with Loopscale's credit and...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2004696/Formation-Orca-and-Loopscale.jpg?id=OA2993656&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Orca and Loopscale Merge to Build Capital Markets for AI and the Frontier Economy",
+        "description": "Orca and Loopscale today announced their merger, bringing together Orca's trading and liquidity infrastructure with Loopscale's credit and...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2004696/Formation-Orca-and-Loopscale.jpg?id=OA2993656&p=facebook",
+          "caption": "Orca and Loopscale Merge to Build Capital Markets for AI and the Frontier Economy",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Operating as Formation, the combined team brings together two leading crypto platforms spanning trading, credit and vault infrastructure to expand access to capital across AI, robotics and other frontier industries. AI, energy, robotics and defense companies are driving a new wave of capital demand. Apollo estimates that nearly $3 trillion will be needed for AI infrastructure alone through 2028. Many of the companies behind that demand do not fit neatly into traditional capital market boxes, where fixed underwriting, legal, servicing and distribution costs favor larger, standardized deals. Formation broadens access to capital by reducing the cost and complexity of structuring, distributing and financing assets. \"The frontier economy is creating new business models and financing needs more rapidly than traditional market infrastructure is evolving to serve them,\" said Luke Truitt, CEO of Formation. \"Every major technological revolution has been paired with a financial one. We're at an inflection point that requires capital markets to keep pace with the industries reshaping the economy.\" Orca has processed more than $550 billion in trading volume since 2021. Loopscale has more than $150 million in deposits and has facilitated more than $2 billion in loans. Together, they bring a battle-tested platform and decade of operating history across trading, credit and vault strategies.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Orca introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operating as Formation, the combined team brings together two leading crypto platforms spanning trading, credit and vault infrastructure to expand access to capital across AI, robotics and other frontier industries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI, energy, robotics and defense companies are driving a new wave of capital demand. Apollo estimates that nearly $3 trillion will be needed for AI infrastructure alone through 2028."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Orca and Loopscale Merge to Build Capital Markets for AI and the Frontier Economy",
+            "item": "https://cryptocasinomedia.com/press-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5566035",
+    "slug": "orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-econom-2026",
+    "title": "Orca and Loopscale Merge to Build Capital Markets for AI and the Frontier Economy",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Orca",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/orca-and-loopscale-merge-to-build-capital-markets-for-ai-and-the-frontier-economy-302901726.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2004696/Formation-Orca-and-Loopscale.jpg?id=OA2993656&p=facebook",
+    "excerpt": "Orca and Loopscale today announced their merger, bringing together Orca's trading and liquidity infrastructure with Loopscale's credit and...",
+    "lede": "Operating as Formation, the combined team brings together two leading crypto platforms spanning trading, credit and vault infrastructure to expand access to capital across AI, robotics and other frontier industries.",
+    "body": [
+      "Operating as Formation, the combined team brings together two leading crypto platforms spanning trading, credit and vault infrastructure to expand access to capital across AI, robotics and other frontier industries.",
+      "AI, energy, robotics and defense companies are driving a new wave of capital demand. Apollo estimates that nearly $3 trillion will be needed for AI infrastructure alone through 2028.",
+      "Many of the companies behind that demand do not fit neatly into traditional capital market boxes, where fixed underwriting, legal, servicing and distribution costs favor larger, standardized deals.",
+      "Formation broadens access to capital by reducing the cost and complexity of structuring, distributing and financing assets.",
+      "\"The frontier economy is creating new business models and financing needs more rapidly than traditional market infrastructure is evolving to serve them,\" said Luke Truitt, CEO of Formation. \"Every major technological revolution has been paired with a financial one. We're at an inflection point that requires capital markets to keep pace with the industries reshaping the economy.\"",
+      "Orca has processed more than $550 billion in trading volume since 2021. Loopscale has more than $150 million in deposits and has facilitated more than $2 billion in loans. Together, they bring a battle-tested platform and decade of operating history across trading, credit and vault strategies."
+    ]
+  }
+}

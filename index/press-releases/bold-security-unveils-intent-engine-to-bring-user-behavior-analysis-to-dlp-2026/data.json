@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026/data.json",
+  "title": "Bold Security Unveils Intent Engine to Bring User Behavior Analysis to DLP — CryptoCasinoMedia",
+  "description": "Bold Security, the AI-powered data loss prevention (DLP) company, today unveiled Intent Engine, a new capability that helps companies...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1961062/Bold-Security-Logo.jpg?id=OA3075286&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bold Security Unveils Intent Engine to Bring User Behavior Analysis to DLP",
+        "description": "Bold Security, the AI-powered data loss prevention (DLP) company, today unveiled Intent Engine, a new capability that helps companies...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1961062/Bold-Security-Logo.jpg?id=OA3075286&p=facebook",
+          "caption": "Bold Security Unveils Intent Engine to Bring User Behavior Analysis to DLP",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Existing DLP tools rely heavily on regex rules and predefined policies, generating false positives while missing sensitive data that employees have renamed, compressed, or otherwise disguised. They often lack visibility into what people are doing with data as it moves between files, applications, and destinations. Separate insider risk tools can identify unusual behavior, but an action that falls outside someone's normal routine does not necessarily pose a security risk. An employee using a new application for the first time, for example, may trigger an anomaly without putting any sensitive information at risk. Security teams need to understand what data is involved, how it is being used, and whether the activity serves a legitimate business purpose before determining whether an incident requires attention. Bold addresses these problems through AI that runs directly on the endpoint. Its Data Classification Engine uses small language models to understand sensitive information based on meaning and context. The new Intent Engine builds on that capability by tracking how data moves, identifying attempts to disguise sensitive information, and analyzing user activity against established behavioral patterns. It evaluates these signals alongside data sensitivity, business context, and the potential consequences of an action to determine whether an activity presents a meaningful risk, whether it results from legitimate work, employee negligence, or deliberate misuse. \"DLP has always struggled to distinguish between someone doing their job and someone putting sensitive data at risk,\" said Nati Hazut, Co-Founder and CEO of Bold Security. \"An employee can do something unusual without creating a security problem, while another employee can follow a familiar workflow that exposes confidential information. AI gives us the ability to understand the data and the circumstances surrounding an action, so security teams can focus on activity that actually matters. Intent Engine brings that context together in a single DLP solution.\" Intent Engine introduces three capabilities that work together with Bold's existing on-device AI data classification technology. Together, these capabilities allow Bold to assess risk based on the data involved, the actions taken, and the context in which they occur. A user might accidentally expose sensitive information through an otherwise routine workflow, while another might deliberately disguise confidential data before transferring it outside the organization. Intent Engine helps identify both scenarios without treating every deviation from normal behavior as evidence of malicious intent. Security teams can review incidents with the relevant data classification, file history, user context, and explanation of the risk, rather than piecing together evidence from separate DLP and insider risk management systems. \"An unusual action doesn't necessarily mean someone is stealing data, and a routine action doesn't mean the data is safe,\" said Hadar Krasner, Co-Founder and Chief Product Officer of Bold Security. \"Someone might deliberately try to hide sensitive information, accidentally send it somewhere they shouldn't, or simply use a new tool to get their work done. Those situations carry very different levels of risk. Intent Engine looks at the data, the behavior, and the business context together so security teams can understand what actually requires their attention.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bold Security introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Existing DLP tools rely heavily on regex rules and predefined policies, generating false positives while missing sensitive data that employees have renamed, compressed, or otherwise disguised. They often lack visibility into what people are doing with data as it moves between files, applications, and destinations. Separate insider risk tools can identify unusual behavior, but an action that falls outside someone's normal routine does not necessarily pose a security risk. An employee using a new application for the first time, for example, may trigger an anomaly without putting any sensitive information at risk. Security teams need to understand what data is involved, how it is being used, and whether the activity serves a legitimate business purpose before determining whether an incident requires attention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bold addresses these problems through AI that runs directly on the endpoint. Its Data Classification Engine uses small language models to understand sensitive information based on meaning and context. The new Intent Engine builds on that capability by tracking how data moves, identifying attempts to disguise sensitive information, and analyzing user activity against established behavioral patterns. It evaluates these signals alongside data sensitivity, business context, and the potential consequences of an action to determine whether an activity presents a meaningful risk, whether it results from legitimate work, employee negligence, or deliberate misuse."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bold Security Unveils Intent Engine to Bring User Behavior Analysis to DLP",
+            "item": "https://cryptocasinomedia.com/press-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-8443280",
+    "slug": "bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-2026",
+    "title": "Bold Security Unveils Intent Engine to Bring User Behavior Analysis to DLP",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bold Security",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bold-security-unveils-intent-engine-to-bring-user-behavior-analysis-to-dlp-302937918.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1961062/Bold-Security-Logo.jpg?id=OA3075286&p=facebook",
+    "excerpt": "Bold Security, the AI-powered data loss prevention (DLP) company, today unveiled Intent Engine, a new capability that helps companies...",
+    "lede": "Existing DLP tools rely heavily on regex rules and predefined policies, generating false positives while missing sensitive data that employees have renamed, compressed, or otherwise disguised. They often lack visibility into what people are doing with data as it moves between files, applications, and destinations. Separate insider risk tools can identify unusual behavior, but an action that falls outside someone's normal routine does not necessarily pose a security risk. An employee using a new application for the first time, for example, may trigger an anomaly without putting any sensitive information at risk. Security teams need to understand what data is involved, how it is being used, and whether the activity serves a legitimate business purpose before determining whether an incident requires attention.",
+    "body": [
+      "Existing DLP tools rely heavily on regex rules and predefined policies, generating false positives while missing sensitive data that employees have renamed, compressed, or otherwise disguised. They often lack visibility into what people are doing with data as it moves between files, applications, and destinations. Separate insider risk tools can identify unusual behavior, but an action that falls outside someone's normal routine does not necessarily pose a security risk. An employee using a new application for the first time, for example, may trigger an anomaly without putting any sensitive information at risk. Security teams need to understand what data is involved, how it is being used, and whether the activity serves a legitimate business purpose before determining whether an incident requires attention.",
+      "Bold addresses these problems through AI that runs directly on the endpoint. Its Data Classification Engine uses small language models to understand sensitive information based on meaning and context. The new Intent Engine builds on that capability by tracking how data moves, identifying attempts to disguise sensitive information, and analyzing user activity against established behavioral patterns. It evaluates these signals alongside data sensitivity, business context, and the potential consequences of an action to determine whether an activity presents a meaningful risk, whether it results from legitimate work, employee negligence, or deliberate misuse.",
+      "\"DLP has always struggled to distinguish between someone doing their job and someone putting sensitive data at risk,\" said Nati Hazut, Co-Founder and CEO of Bold Security. \"An employee can do something unusual without creating a security problem, while another employee can follow a familiar workflow that exposes confidential information. AI gives us the ability to understand the data and the circumstances surrounding an action, so security teams can focus on activity that actually matters. Intent Engine brings that context together in a single DLP solution.\"",
+      "Intent Engine introduces three capabilities that work together with Bold's existing on-device AI data classification technology.",
+      "Together, these capabilities allow Bold to assess risk based on the data involved, the actions taken, and the context in which they occur. A user might accidentally expose sensitive information through an otherwise routine workflow, while another might deliberately disguise confidential data before transferring it outside the organization. Intent Engine helps identify both scenarios without treating every deviation from normal behavior as evidence of malicious intent. Security teams can review incidents with the relevant data classification, file history, user context, and explanation of the risk, rather than piecing together evidence from separate DLP and insider risk management systems.",
+      "\"An unusual action doesn't necessarily mean someone is stealing data, and a routine action doesn't mean the data is safe,\" said Hadar Krasner, Co-Founder and Chief Product Officer of Bold Security. \"Someone might deliberately try to hide sensitive information, accidentally send it somewhere they shouldn't, or simply use a new tool to get their work done. Those situations carry very different levels of risk. Intent Engine looks at the data, the behavior, and the business context together so security teams can understand what actually requires their attention.\""
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://cryptocasinomedia.com/local/minnesota/minneapolis-st-paul/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/minnesota/minneapolis-st-paul/data.json",
+  "title": "Minneapolis St Paul Crypto Casino Search Trends & Market Data (2026) — CryptoCasinoMedia",
+  "description": "2026 crypto casino search trends, market demand index, and regulatory compliance intelligence for Minneapolis St Paul, Minnesota.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Minneapolis-St. Paul Local — CryptoCasinoMedia",
+      "description": "Metropolitan search-trend, legal regulatory analysis, and market coverage for Minneapolis-St. Paul.",
+      "url": "https://cryptocasinomedia.com/local/minnesota/minneapolis-st-paul/",
+      "datePublished": "2026-08-20T09:00:00Z",
+      "dateModified": "2026-08-20T09:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/minnesota/minneapolis-st-paul/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Legal Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "12-Week Search Attention Index: Minneapolis St Paul, Minnesota",
+      "description": "Weekly normalized search attention index (June 21 - September 12, 2026) for crypto gambling and casino queries in Minneapolis St Paul, Minnesota, benchmarked against U.S. national averages.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Research",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "temporalCoverage": "2026-06-21/2026-09-12",
+      "spatialCoverage": "Minneapolis St Paul, Minnesota",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Market Score",
+          "description": "Normalized search attention index for Minneapolis St Paul, Minnesota (0-100)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "U.S. Benchmark",
+          "description": "National baseline search attention index (0-100)"
+        }
+      ]
+    }
+  ]
+}

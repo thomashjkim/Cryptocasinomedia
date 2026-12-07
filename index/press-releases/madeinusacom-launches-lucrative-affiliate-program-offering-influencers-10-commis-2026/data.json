@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026/data.json",
+  "title": "MadeInUSA.com Launches Lucrative Affiliate Program Offering Influencers 10% Commissions and Their Followers 10% Discounts on 180,000 American-Made Products — CryptoCasinoMedia",
+  "description": "MadeInUSA.com, a national online marketplace dedicated exclusively to American-made products, today announced the launch of its affiliate...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1413750/MadeInUSA-Logo.jpg?id=OA3096491&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "MadeInUSA.com Launches Lucrative Affiliate Program Offering Influencers 10% Commissions and Their Followers 10% Discounts on 180,000 American-Made Products",
+        "description": "MadeInUSA.com, a national online marketplace dedicated exclusively to American-made products, today announced the launch of its affiliate...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1413750/MadeInUSA-Logo.jpg?id=OA3096491&p=facebook",
+          "caption": "MadeInUSA.com Launches Lucrative Affiliate Program Offering Influencers 10% Commissions and Their Followers 10% Discounts on 180,000 American-Made Products",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Sportsbook, Micro-Betting, Market Intelligence",
+        "articleBody": "New national program features 30-day referral commissions, weekly payouts, and access to more than 1,000 brands from 600 American manufacturers. The program combines competitive commissions, consumer discounts, 30-day referral attribution, and weekly payouts with access to more than 180,000 products from over 1,000 brands and 600 American manufacturers. MadeInUSA.com Launches New Lucrative 10% Affiliate Program for Influencers and Their Followers Influencers, bloggers, and content creators can apply directly at https://madeinusa.com/affiliates. Earn 10%, Give Followers 10%, and Keep Earning for 30 Days Unlike affiliate programs that compensate creators only for an initial purchase, MadeInUSA.com allows participating affiliates to earn commissions on qualifying purchases made by referred customers during a 30-day attribution period.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has MadeInUSA.com introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New national program features 30-day referral commissions, weekly payouts, and access to more than 1,000 brands from 600 American manufacturers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The program combines competitive commissions, consumer discounts, 30-day referral attribution, and weekly payouts with access to more than 180,000 products from over 1,000 brands and 600 American manufacturers."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "MadeInUSA.com Launches Lucrative Affiliate Program Offering Influencers 10% Commissions and Their Followers 10% Discounts on 180,000 American-Made Products",
+            "item": "https://cryptocasinomedia.com/press-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7697667",
+    "slug": "madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commis-2026",
+    "title": "MadeInUSA.com Launches Lucrative Affiliate Program Offering Influencers 10% Commissions and Their Followers 10% Discounts on 180,000 American-Made Products",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "MadeInUSA.com",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/madeinusacom-launches-lucrative-affiliate-program-offering-influencers-10-commissions-and-their-followers-10-discounts-on-180-000-american-made-products-302948393.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Sportsbook",
+      "Micro-Betting",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1413750/MadeInUSA-Logo.jpg?id=OA3096491&p=facebook",
+    "excerpt": "MadeInUSA.com, a national online marketplace dedicated exclusively to American-made products, today announced the launch of its affiliate...",
+    "lede": "New national program features 30-day referral commissions, weekly payouts, and access to more than 1,000 brands from 600 American manufacturers.",
+    "body": [
+      "New national program features 30-day referral commissions, weekly payouts, and access to more than 1,000 brands from 600 American manufacturers.",
+      "The program combines competitive commissions, consumer discounts, 30-day referral attribution, and weekly payouts with access to more than 180,000 products from over 1,000 brands and 600 American manufacturers.",
+      "MadeInUSA.com Launches New Lucrative 10% Affiliate Program for Influencers and Their Followers",
+      "Influencers, bloggers, and content creators can apply directly at https://madeinusa.com/affiliates.",
+      "Earn 10%, Give Followers 10%, and Keep Earning for 30 Days",
+      "Unlike affiliate programs that compensate creators only for an initial purchase, MadeInUSA.com allows participating affiliates to earn commissions on qualifying purchases made by referred customers during a 30-day attribution period."
+    ]
+  }
+}

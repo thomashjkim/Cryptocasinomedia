@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-2026/data.json",
+  "title": "Bit Digital, Inc. Announces Second Quarter 2026 Financial Results — CryptoCasinoMedia",
+  "description": "Bit Digital, Inc. (Nasdaq: BTBT) (the \"Company\"), a publicly listed Strategic Asset Company focused on Ethereum (\"ETH\") strategies and AI/HPC...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1843653/Bit-Digital-New-Logo.jpg?id=OA2873105&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Bit Digital, Inc. Announces Second Quarter 2026 Financial Results",
+        "description": "Bit Digital, Inc. (Nasdaq: BTBT) (the \"Company\"), a publicly listed Strategic Asset Company focused on Ethereum (\"ETH\") strategies and AI/HPC...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1843653/Bit-Digital-New-Logo.jpg?id=OA2873105&p=facebook",
+          "caption": "Bit Digital, Inc. Announces Second Quarter 2026 Financial Results",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Financial Highlights for the Second Quarter of 2026 The Company's second quarter results reflected revenue growth across its infrastructure businesses, improved operating cash flow, and the execution of a treasury-backed financing that funded development of WhiteFiber's NC-1 data center campus without selling ETH or issuing equity at either company. Results for the second quarter of 2026 include the consolidated financial performance of WhiteFiber Inc. (Nasdaq: WYFI), with a portion of results attributable to non-controlling interests. As of June 30, 2026, the Company held approximately 164,310.5 ETH,[1] with a market value based on a closing ETH price of approximately $1,569 on that date. LsETH is accounted for separately from ETH under different guidance and is carried at cost less impairment rather than fair value. The reclassification changed where the position appears on the balance sheet without changing the Company's underlying economic exposure. The Company recorded a non-cash impairment of $46.0 million on LsETH during the quarter, which does not represent a realized loss. Bit Digital operates as a Strategic Asset Company, allocating capital across two core areas: Ethereum as economic infrastructure, and AI infrastructure through its majority ownership stake in WhiteFiber.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Bit introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Financial Highlights for the Second Quarter of 2026"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Company's second quarter results reflected revenue growth across its infrastructure businesses, improved operating cash flow, and the execution of a treasury-backed financing that funded development of WhiteFiber's NC-1 data center campus without selling ETH or issuing equity at either company."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Bit Digital, Inc. Announces Second Quarter 2026 Financial Results",
+            "item": "https://cryptocasinomedia.com/press-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7942035",
+    "slug": "bit-digital-inc-announces-second-quarter-2026-financial-results-2026",
+    "title": "Bit Digital, Inc. Announces Second Quarter 2026 Financial Results",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Bit",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/bit-digital-inc-announces-second-quarter-2026-financial-results-302850765.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1843653/Bit-Digital-New-Logo.jpg?id=OA2873105&p=facebook",
+    "excerpt": "Bit Digital, Inc. (Nasdaq: BTBT) (the \"Company\"), a publicly listed Strategic Asset Company focused on Ethereum (\"ETH\") strategies and AI/HPC...",
+    "lede": "Financial Highlights for the Second Quarter of 2026",
+    "body": [
+      "Financial Highlights for the Second Quarter of 2026",
+      "The Company's second quarter results reflected revenue growth across its infrastructure businesses, improved operating cash flow, and the execution of a treasury-backed financing that funded development of WhiteFiber's NC-1 data center campus without selling ETH or issuing equity at either company.",
+      "Results for the second quarter of 2026 include the consolidated financial performance of WhiteFiber Inc. (Nasdaq: WYFI), with a portion of results attributable to non-controlling interests.",
+      "As of June 30, 2026, the Company held approximately 164,310.5 ETH,[1] with a market value based on a closing ETH price of approximately $1,569 on that date.",
+      "LsETH is accounted for separately from ETH under different guidance and is carried at cost less impairment rather than fair value. The reclassification changed where the position appears on the balance sheet without changing the Company's underlying economic exposure. The Company recorded a non-cash impairment of $46.0 million on LsETH during the quarter, which does not represent a realized loss.",
+      "Bit Digital operates as a Strategic Asset Company, allocating capital across two core areas: Ethereum as economic infrastructure, and AI infrastructure through its majority ownership stake in WhiteFiber."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026/data.json",
+  "title": "Global Talent PR Launches Final Merits Service for EB-1A Petitioners Responding to Requests for Evidence — CryptoCasinoMedia",
+  "description": "Global Talent PR, a public relations firm specializing in earned, organic editorial coverage for extraordinary ability visa petitioners, today...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1862299/Global_Talent_PR.jpg?id=OA2698068&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Global Talent PR Launches Final Merits Service for EB-1A Petitioners Responding to Requests for Evidence",
+        "description": "Global Talent PR, a public relations firm specializing in earned, organic editorial coverage for extraordinary ability visa petitioners, today...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1862299/Global_Talent_PR.jpg?id=OA2698068&p=facebook",
+          "caption": "Global Talent PR Launches Final Merits Service for EB-1A Petitioners Responding to Requests for Evidence",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Expedited earned media helps EB-1A, O-1, and National Interest Waiver applicants strengthen the evidentiary record at the final merits stage amid heightened USCIS scrutiny The service responds to a marked shift in adjudication. U.S. Citizenship and Immigration Services data shows the EB-1A approval rate fell to approximately 53% in the fourth quarter of fiscal year 2025, down from roughly 67% for the full year. Immigration attorneys report a parallel rise in RFEs and closer examination of evidence at the final merits stage, with officers placing greater weight on whether an applicant's recognition is selective, independently validated, and sustained. Global Talent PR secures coverage exclusively through earned media, working directly with editors and reporters at established trade and industry outlets. The firm does not pay for placements. Because coverage is organic, it reflects genuine editorial interest rather than payment. Paid or sponsored coverage has never been accepted by USCIS, and applicants who have drawn an RFE face closer examination of the provenance of their evidence, making the distinction between earned and paid coverage more consequential at this stage than at any other point in the process. \"An RFE means an officer is looking closely, and the evidence in a response has to hold up to that scrutiny,\" said Kristen Hoff, co-founder of Global Talent PR. \"Earned coverage carries weight precisely because it cannot be bought. We identify where an applicant's expertise genuinely meets editorial interest and work on an accelerated timeline so the placements are in hand when the response is due.\" \"When a petition receives an RFE, the response should contain independent, objective, and verifiable evidence of the applicant's recognition and impact within the field. Particularly compelling are materials that objectively demonstrate the applicant's influence outside of their own institution, such as industry publications, conference presentations, invitations to speak, or other third-party materials that specifically identify the applicant by name and discuss their contributions. In our experience, the ability to document multiple independent sources referencing the applicant by name carries significant weight in demonstrating sustained acclaim,\" said Radu C. Vasilescu of The Vasilescu Law Firm. The Final Merits service follows the same standards as the firm's standard engagements, with placements aligned to each applicant's petition and coordinated with their immigration counsel before publication.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Global Talent PR introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expedited earned media helps EB-1A, O-1, and National Interest Waiver applicants strengthen the evidentiary record at the final merits stage amid heightened USCIS scrutiny"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The service responds to a marked shift in adjudication. U.S. Citizenship and Immigration Services data shows the EB-1A approval rate fell to approximately 53% in the fourth quarter of fiscal year 2025, down from roughly 67% for the full year. Immigration attorneys report a parallel rise in RFEs and closer examination of evidence at the final merits stage, with officers placing greater weight on whether an applicant's recognition is selective, independently validated, and sustained."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Global Talent PR Launches Final Merits Service for EB-1A Petitioners Responding to Requests for Evidence",
+            "item": "https://cryptocasinomedia.com/press-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3805457",
+    "slug": "global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-2026",
+    "title": "Global Talent PR Launches Final Merits Service for EB-1A Petitioners Responding to Requests for Evidence",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Global Talent PR",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/global-talent-pr-launches-final-merits-service-for-eb-1a-petitioners-responding-to-requests-for-evidence-302798071.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1862299/Global_Talent_PR.jpg?id=OA2698068&p=facebook",
+    "excerpt": "Global Talent PR, a public relations firm specializing in earned, organic editorial coverage for extraordinary ability visa petitioners, today...",
+    "lede": "Expedited earned media helps EB-1A, O-1, and National Interest Waiver applicants strengthen the evidentiary record at the final merits stage amid heightened USCIS scrutiny",
+    "body": [
+      "Expedited earned media helps EB-1A, O-1, and National Interest Waiver applicants strengthen the evidentiary record at the final merits stage amid heightened USCIS scrutiny",
+      "The service responds to a marked shift in adjudication. U.S. Citizenship and Immigration Services data shows the EB-1A approval rate fell to approximately 53% in the fourth quarter of fiscal year 2025, down from roughly 67% for the full year. Immigration attorneys report a parallel rise in RFEs and closer examination of evidence at the final merits stage, with officers placing greater weight on whether an applicant's recognition is selective, independently validated, and sustained.",
+      "Global Talent PR secures coverage exclusively through earned media, working directly with editors and reporters at established trade and industry outlets. The firm does not pay for placements. Because coverage is organic, it reflects genuine editorial interest rather than payment. Paid or sponsored coverage has never been accepted by USCIS, and applicants who have drawn an RFE face closer examination of the provenance of their evidence, making the distinction between earned and paid coverage more consequential at this stage than at any other point in the process.",
+      "\"An RFE means an officer is looking closely, and the evidence in a response has to hold up to that scrutiny,\" said Kristen Hoff, co-founder of Global Talent PR. \"Earned coverage carries weight precisely because it cannot be bought. We identify where an applicant's expertise genuinely meets editorial interest and work on an accelerated timeline so the placements are in hand when the response is due.\"",
+      "\"When a petition receives an RFE, the response should contain independent, objective, and verifiable evidence of the applicant's recognition and impact within the field. Particularly compelling are materials that objectively demonstrate the applicant's influence outside of their own institution, such as industry publications, conference presentations, invitations to speak, or other third-party materials that specifically identify the applicant by name and discuss their contributions. In our experience, the ability to document multiple independent sources referencing the applicant by name carries significant weight in demonstrating sustained acclaim,\" said Radu C. Vasilescu of The Vasilescu Law Firm.",
+      "The Final Merits service follows the same standards as the firm's standard engagements, with placements aligned to each applicant's petition and coordinated with their immigration counsel before publication."
+    ]
+  }
+}

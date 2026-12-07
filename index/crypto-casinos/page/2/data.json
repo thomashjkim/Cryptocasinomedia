@@ -1,0 +1,55 @@
+{
+  "url": "https://cryptocasinomedia.com/crypto-casinos/page/2/",
+  "jsonUrl": "https://cryptocasinomedia.com/crypto-casinos/page/2/data.json",
+  "title": "Crypto Casino News & Reviews — Page 2 — CryptoCasinoMedia",
+  "description": "Latest updates, compliance standards, and operator launches in the crypto casino sector.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "legalName": "CryptoCasinoMedia Group LLC",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "cryptocasinomedia@gmail.com",
+          "contactType": "editorial",
+          "availableLanguage": "English"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://cryptocasinomedia.com/crypto-casinos/page/2/#collectionpage",
+        "name": "Crypto Casino News & Reviews",
+        "description": "Latest updates, compliance standards, and operator launches in the crypto casino sector.",
+        "url": "https://cryptocasinomedia.com/crypto-casinos/page/2/",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        }
+      }
+    ]
+  }
+}

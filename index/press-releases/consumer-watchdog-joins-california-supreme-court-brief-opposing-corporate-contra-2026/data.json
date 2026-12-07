@@ -1,0 +1,178 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026/data.json",
+  "title": "Consumer Watchdog Joins California Supreme Court Brief Opposing Corporate Contract \"Trap\" That Strips Consumers of Unwaivable Rights — CryptoCasinoMedia",
+  "description": "Consumer Watchdog announced today that it has joined an amicus curiae brief, filed July 27 together with seven other public interest and legal...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS499512/Consumer-Watchdog-Logo.jpg?id=OA2800294&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Consumer Watchdog Joins California Supreme Court Brief Opposing Corporate Contract \"Trap\" That Strips Consumers of Unwaivable Rights",
+        "description": "Consumer Watchdog announced today that it has joined an amicus curiae brief, filed July 27 together with seven other public interest and legal...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS499512/Consumer-Watchdog-Logo.jpg?id=OA2800294&p=facebook",
+          "caption": "Consumer Watchdog Joins California Supreme Court Brief Opposing Corporate Contract \"Trap\" That Strips Consumers of Unwaivable Rights",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The brief in&nbsp;Kenneth W. Lathrop, et al. v. Thor Motor Coach, et al., supports consumers challenging provisions in a Thor Motor Coach warranty that directed disputes to Indiana and selected Indiana law. The Court of Appeal, Second Appellate District, Division Seven, refused to enforce those provisions in a published 2024 decision, and Thor sought review in the Supreme Court. After the consumers challenged those provisions, Thor offered not to oppose the application of two California statutes — the Song-Beverly Consumer Warranty Act and the Consumers Legal Remedies Act — in the Indiana proceeding while continuing to insist that the case be sent there. The consumers objected to the proposed stipulation and never signed it. The brief argues that companies should not be allowed to insert unlawful terms into consumer contracts and then offer to abandon only part of those terms in the rare case where a consumer successfully challenges them. \"Companies should not be allowed to bury illegal terms in a form contract, count on consumers to follow them, and then retreat only when the rare consumer has the resources to fight back,\" said&nbsp;William Pletcher, Litigation Director for Consumer Watchdog. \"A right the Legislature has declared unwaivable must be real for every consumer—not just those savvy enough to disregard the contract, hire California counsel and challenge it in court.\" California's Song-Beverly Consumer Warranty Act and Consumers Legal Remedies Act provide important warranty and consumer-protection rights. Both laws declare that any contractual waiver of the rights and remedies they confer is contrary to public policy and void. The brief argues that Thor's proposed approach would leave behind the consumers most likely to be harmed by unlawful contract terms: those who believe what the contract says. Consumers may file in the designated out-of-state forum without asserting their California rights, or may abandon relatively small claims because litigating across the country appears too difficult or expensive. In this specific case, Indiana's lemon law does not cover motor homes, so a California buyer who follows the contract to Indiana may find no comparable remedy there — and may never learn that California law guaranteed one. \"Thor's proposed rule would turn unlawful contract drafting into a largely risk-free strategy,\" Pletcher said. \"Most consumers will believe the contract or simply give up. The company changes course only when someone catches it—and even then wants to keep the benefit of forcing the case across the country. California law should not reward that kind of trap.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "California",
+            "sameAs": "https://en.wikipedia.org/wiki/California"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Consumer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The brief in&nbsp;Kenneth W. Lathrop, et al. v. Thor Motor Coach, et al., supports consumers challenging provisions in a Thor Motor Coach warranty that directed disputes to Indiana and selected Indiana law. The Court of Appeal, Second Appellate District, Division Seven, refused to enforce those provisions in a published 2024 decision, and Thor sought review in the Supreme Court."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After the consumers challenged those provisions, Thor offered not to oppose the application of two California statutes — the Song-Beverly Consumer Warranty Act and the Consumers Legal Remedies Act — in the Indiana proceeding while continuing to insist that the case be sent there. The consumers objected to the proposed stipulation and never signed it. The brief argues that companies should not be allowed to insert unlawful terms into consumer contracts and then offer to abandon only part of those terms in the rare case where a consumer successfully challenges them."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Consumer Watchdog Joins California Supreme Court Brief Opposing Corporate Contract \"Trap\" That Strips Consumers of Unwaivable Rights",
+            "item": "https://cryptocasinomedia.com/press-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-4846064",
+    "slug": "consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contra-2026",
+    "title": "Consumer Watchdog Joins California Supreme Court Brief Opposing Corporate Contract \"Trap\" That Strips Consumers of Unwaivable Rights",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Consumer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/consumer-watchdog-joins-california-supreme-court-brief-opposing-corporate-contract-trap-that-strips-consumers-of-unwaivable-rights-302838024.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS499512/Consumer-Watchdog-Logo.jpg?id=OA2800294&p=facebook",
+    "excerpt": "Consumer Watchdog announced today that it has joined an amicus curiae brief, filed July 27 together with seven other public interest and legal...",
+    "lede": "The brief in&nbsp;Kenneth W. Lathrop, et al. v. Thor Motor Coach, et al., supports consumers challenging provisions in a Thor Motor Coach warranty that directed disputes to Indiana and selected Indiana law. The Court of Appeal, Second Appellate District, Division Seven, refused to enforce those provisions in a published 2024 decision, and Thor sought review in the Supreme Court.",
+    "body": [
+      "The brief in&nbsp;Kenneth W. Lathrop, et al. v. Thor Motor Coach, et al., supports consumers challenging provisions in a Thor Motor Coach warranty that directed disputes to Indiana and selected Indiana law. The Court of Appeal, Second Appellate District, Division Seven, refused to enforce those provisions in a published 2024 decision, and Thor sought review in the Supreme Court.",
+      "After the consumers challenged those provisions, Thor offered not to oppose the application of two California statutes — the Song-Beverly Consumer Warranty Act and the Consumers Legal Remedies Act — in the Indiana proceeding while continuing to insist that the case be sent there. The consumers objected to the proposed stipulation and never signed it. The brief argues that companies should not be allowed to insert unlawful terms into consumer contracts and then offer to abandon only part of those terms in the rare case where a consumer successfully challenges them.",
+      "\"Companies should not be allowed to bury illegal terms in a form contract, count on consumers to follow them, and then retreat only when the rare consumer has the resources to fight back,\" said&nbsp;William Pletcher, Litigation Director for Consumer Watchdog. \"A right the Legislature has declared unwaivable must be real for every consumer—not just those savvy enough to disregard the contract, hire California counsel and challenge it in court.\"",
+      "California's Song-Beverly Consumer Warranty Act and Consumers Legal Remedies Act provide important warranty and consumer-protection rights. Both laws declare that any contractual waiver of the rights and remedies they confer is contrary to public policy and void.",
+      "The brief argues that Thor's proposed approach would leave behind the consumers most likely to be harmed by unlawful contract terms: those who believe what the contract says. Consumers may file in the designated out-of-state forum without asserting their California rights, or may abandon relatively small claims because litigating across the country appears too difficult or expensive. In this specific case, Indiana's lemon law does not cover motor homes, so a California buyer who follows the contract to Indiana may find no comparable remedy there — and may never learn that California law guaranteed one.",
+      "\"Thor's proposed rule would turn unlawful contract drafting into a largely risk-free strategy,\" Pletcher said. \"Most consumers will believe the contract or simply give up. The company changes course only when someone catches it—and even then wants to keep the benefit of forcing the case across the country. California law should not reward that kind of trap.\""
+    ]
+  }
+}

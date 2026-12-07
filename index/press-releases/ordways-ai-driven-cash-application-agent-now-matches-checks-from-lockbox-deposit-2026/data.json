@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026/data.json",
+  "title": "Ordway's AI-Driven Cash Application Agent Now Matches Checks from Lockbox Deposits — CryptoCasinoMedia",
+  "description": "Ordway, the AI finance platform for innovative business models, today announced an enhanced version of its cash application agent that now...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2037760/lockbox-cash-application-screenshots-narrow.jpg?id=OA3084933&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Ordway's AI-Driven Cash Application Agent Now Matches Checks from Lockbox Deposits",
+        "description": "Ordway, the AI finance platform for innovative business models, today announced an enhanced version of its cash application agent that now...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2037760/lockbox-cash-application-screenshots-narrow.jpg?id=OA3084933&p=facebook",
+          "caption": "Ordway's AI-Driven Cash Application Agent Now Matches Checks from Lockbox Deposits",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "Check deposits received through bank lockbox services can be challenging to match as the collections are often batched together and then presented as a single lump sum deposit on an account statement. The new version of&nbsp;Ordway's AI Cash Application Agent will analyze individual check images and detailed lockbox reports from a bank, to match each deposit with the associated invoice. The agent frees up hours, days, or weeks of accounting time by avoiding the need for staff to manually reconcile the dates, amounts, and customer names on checks and invoices. \"It's amazing that in today's AI-powered economy, paper checks remain such a meaningful percentage of B2B payment volume and the pain it causes is real. Our customers spend days every month trying to reconcile lockbox deposits with open invoices,\" said Sameer Gulati, CEO and Founder of Ordway. \"Our mission with Ordway is to free up our customers from these types of low-value, time-consuming tasks so they can focus on higher impact projects that move their businesses forward.\" Ordway's agent excels at reconciling \"no match\" payments, for which no corresponding invoice is found with the same amounts, dates, and customer names. Examples include: Ordway's AI agent operates in supervised mode, sharing the details of its reasoning with accounting teams who can oversee the process and can manually override reconciliations as necessary. Ordway's AI cash agent now supports the full breadth of collections channels used in Western markets, including credit and debit cards, digital wallets and P2P, domestic and international wires, checks and lockbox deposits, and bank transfers via ACH, SEPA, and BACS. When paired with&nbsp;Ordway's recurring billing, revenue recognition, and payments services, the cash application agent enables finance organizations to use a single system to manage invoicing, payments, collections, and disputes. Ordway is an AI finance and accounting platform designed for technology-centric companies with innovative business models. With&nbsp;Ordway you can implement a wide range of monetization strategies to maximize revenue growth and sales win rate. Ordway's billing, revenue recognition, and metrics reporting supports subscription, usage, and outcome-based pricing models and contract structures with ramp ups, monthly minimums, and credit drawdowns. Businesses can use the&nbsp;Ordway's platform and agents directly through the application or in headless mode with MCP and APIs.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Ordway's introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check deposits received through bank lockbox services can be challenging to match as the collections are often batched together and then presented as a single lump sum deposit on an account statement. The new version of&nbsp;Ordway's AI Cash Application Agent will analyze individual check images and detailed lockbox reports from a bank, to match each deposit with the associated invoice. The agent frees up hours, days, or weeks of accounting time by avoiding the need for staff to manually reconcile the dates, amounts, and customer names on checks and invoices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"It's amazing that in today's AI-powered economy, paper checks remain such a meaningful percentage of B2B payment volume and the pain it causes is real. Our customers spend days every month trying to reconcile lockbox deposits with open invoices,\" said Sameer Gulati, CEO and Founder of Ordway. \"Our mission with Ordway is to free up our customers from these types of low-value, time-consuming tasks so they can focus on higher impact projects that move their businesses forward.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Ordway's AI-Driven Cash Application Agent Now Matches Checks from Lockbox Deposits",
+            "item": "https://cryptocasinomedia.com/press-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-9850155",
+    "slug": "ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposit-2026",
+    "title": "Ordway's AI-Driven Cash Application Agent Now Matches Checks from Lockbox Deposits",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Ordway's",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ordways-ai-driven-cash-application-agent-now-matches-checks-from-lockbox-deposits-302942321.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2037760/lockbox-cash-application-screenshots-narrow.jpg?id=OA3084933&p=facebook",
+    "excerpt": "Ordway, the AI finance platform for innovative business models, today announced an enhanced version of its cash application agent that now...",
+    "lede": "Check deposits received through bank lockbox services can be challenging to match as the collections are often batched together and then presented as a single lump sum deposit on an account statement. The new version of&nbsp;Ordway's AI Cash Application Agent will analyze individual check images and detailed lockbox reports from a bank, to match each deposit with the associated invoice. The agent frees up hours, days, or weeks of accounting time by avoiding the need for staff to manually reconcile the dates, amounts, and customer names on checks and invoices.",
+    "body": [
+      "Check deposits received through bank lockbox services can be challenging to match as the collections are often batched together and then presented as a single lump sum deposit on an account statement. The new version of&nbsp;Ordway's AI Cash Application Agent will analyze individual check images and detailed lockbox reports from a bank, to match each deposit with the associated invoice. The agent frees up hours, days, or weeks of accounting time by avoiding the need for staff to manually reconcile the dates, amounts, and customer names on checks and invoices.",
+      "\"It's amazing that in today's AI-powered economy, paper checks remain such a meaningful percentage of B2B payment volume and the pain it causes is real. Our customers spend days every month trying to reconcile lockbox deposits with open invoices,\" said Sameer Gulati, CEO and Founder of Ordway. \"Our mission with Ordway is to free up our customers from these types of low-value, time-consuming tasks so they can focus on higher impact projects that move their businesses forward.\"",
+      "Ordway's agent excels at reconciling \"no match\" payments, for which no corresponding invoice is found with the same amounts, dates, and customer names. Examples include:",
+      "Ordway's AI agent operates in supervised mode, sharing the details of its reasoning with accounting teams who can oversee the process and can manually override reconciliations as necessary.",
+      "Ordway's AI cash agent now supports the full breadth of collections channels used in Western markets, including credit and debit cards, digital wallets and P2P, domestic and international wires, checks and lockbox deposits, and bank transfers via ACH, SEPA, and BACS. When paired with&nbsp;Ordway's recurring billing, revenue recognition, and payments services, the cash application agent enables finance organizations to use a single system to manage invoicing, payments, collections, and disputes.",
+      "Ordway is an AI finance and accounting platform designed for technology-centric companies with innovative business models. With&nbsp;Ordway you can implement a wide range of monetization strategies to maximize revenue growth and sales win rate. Ordway's billing, revenue recognition, and metrics reporting supports subscription, usage, and outcome-based pricing models and contract structures with ramp ups, monthly minimums, and credit drawdowns. Businesses can use the&nbsp;Ordway's platform and agents directly through the application or in headless mode with MCP and APIs."
+    ]
+  }
+}

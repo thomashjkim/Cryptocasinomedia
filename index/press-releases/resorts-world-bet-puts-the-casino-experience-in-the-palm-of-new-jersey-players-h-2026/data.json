@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/data.json",
+  "title": "Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands — CryptoCasinoMedia",
+  "description": "As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet today announced the launch of its new mobile app,...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands",
+        "description": "As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet today announced the launch of its new mobile app,...",
+        "datePublished": "2026-12-02T14:00:00Z",
+        "dateModified": "2026-12-02T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026.jpg?v=3",
+          "caption": "Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "New mobile app brings seamless online casino gaming to eligible players across the Garden State NEWARK, N.J., Dec. 1, 2026 /PRNewswire/ -- As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet&nbsp;today announced the launch of its new mobile app, giving eligible players throughout New Jersey seamless access to a premium online casino experience directly from their smartphones. Available now for iOS and Android devices, the app extends Resorts World Bet's digital gaming platform beyond desktop, making it easier than ever for players to enjoy their favorite online casino games wherever they are within the Garden State. The mobile app represents the next evolution of Resorts World Bet's digital gaming experience, combining intuitive design, industry-leading technology and the trusted reputation of one of the world's premier gaming and hospitality brands. By putting a secure, world-class online casino experience directly into players' hands, Resorts World Bet continues to expand access to premium digital entertainment while reinforcing its commitment to innovation, convenience and responsible gaming. \"Mobile is increasingly how consumers expect to engage with entertainment, and this launch reflects our long-term investment in creating a best-in-class online casino experience for New Jersey players. We're meeting our guests where they are while staying true to the premium service, innovation and integrity that define the Resorts World brand,\" said Anika Kimble-Huntley, Chief Marketing Officer for Resorts World East. Designed with convenience at its core, the Resorts World Bet app allows players to register in minutes, securely manage their accounts, access exclusive promotions and explore an extensive library of online casino games—all through a streamlined mobile interface built for speed and ease of use. The platform also incorporates advanced security measures, responsible gaming tools and a frictionless user experience from registration through gameplay. Backed by the global Resorts World brand, the mobile app reflects the company's longstanding commitment to innovation, exceptional customer service and responsible gaming while continuing to elevate the online casino experience for New Jersey players. Eligible new players can also take advantage of introductory promotions available through the mobile app, with additional features, exclusive offers and platform enhancements planned throughout the year.",
+        "dateline": "NEW YORK, Dec. 02, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "New mobile app brings seamless online casino gaming to eligible players across the Garden State"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NEWARK, N.J., Dec. 1, 2026 /PRNewswire/ -- As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet&nbsp;today announced the launch of its new mobile app, giving eligible players throughout New Jersey seamless access to a premium online casino experience directly from their smartphones. Available now for iOS and Android devices, the app extends Resorts World Bet's digital gaming platform beyond desktop, making it easier than ever for players to enjoy their favorite online casino games wherever they are within the Garden State."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands",
+            "item": "https://cryptocasinomedia.com/press-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-286-resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026",
+    "slug": "resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026",
+    "title": "Resorts World Bet Puts the Casino Experience in the Palm of New Jersey Players' Hands",
+    "publishedAt": "2026-12-02T14:00:00Z",
+    "modifiedAt": "2026-12-02T14:00:00Z",
+    "dateline": "NEW YORK, Dec. 02, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-hands-302950170.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/resorts-world-bet-puts-the-casino-experience-in-the-palm-of-new-jersey-players-h-2026.jpg?v=3",
+    "excerpt": "As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet today announced the launch of its new mobile app,...",
+    "lede": "New mobile app brings seamless online casino gaming to eligible players across the Garden State",
+    "body": [
+      "New mobile app brings seamless online casino gaming to eligible players across the Garden State",
+      "NEWARK, N.J., Dec. 1, 2026 /PRNewswire/ -- As mobile-first entertainment continues to reshape how consumers play, Resorts World Bet&nbsp;today announced the launch of its new mobile app, giving eligible players throughout New Jersey seamless access to a premium online casino experience directly from their smartphones. Available now for iOS and Android devices, the app extends Resorts World Bet's digital gaming platform beyond desktop, making it easier than ever for players to enjoy their favorite online casino games wherever they are within the Garden State.",
+      "The mobile app represents the next evolution of Resorts World Bet's digital gaming experience, combining intuitive design, industry-leading technology and the trusted reputation of one of the world's premier gaming and hospitality brands. By putting a secure, world-class online casino experience directly into players' hands, Resorts World Bet continues to expand access to premium digital entertainment while reinforcing its commitment to innovation, convenience and responsible gaming.",
+      "\"Mobile is increasingly how consumers expect to engage with entertainment, and this launch reflects our long-term investment in creating a best-in-class online casino experience for New Jersey players. We're meeting our guests where they are while staying true to the premium service, innovation and integrity that define the Resorts World brand,\" said Anika Kimble-Huntley, Chief Marketing Officer for Resorts World East.",
+      "Designed with convenience at its core, the Resorts World Bet app allows players to register in minutes, securely manage their accounts, access exclusive promotions and explore an extensive library of online casino games—all through a streamlined mobile interface built for speed and ease of use. The platform also incorporates advanced security measures, responsible gaming tools and a frictionless user experience from registration through gameplay.",
+      "Backed by the global Resorts World brand, the mobile app reflects the company's longstanding commitment to innovation, exceptional customer service and responsible gaming while continuing to elevate the online casino experience for New Jersey players. Eligible new players can also take advantage of introductory promotions available through the mobile app, with additional features, exclusive offers and platform enhancements planned throughout the year."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026/data.json",
+  "title": "ALWAYS BEST CARE APPOINTS KATRINA GARNER AS FIRST CHIEF PARTNERSHIP OFFICER — CryptoCasinoMedia",
+  "description": "Always Best Care Senior Services, a leading provider of non-medical in-home care and senior living referral services, has appointed Katrina...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2042525/Always-Best-Care-Katrina-Garner.jpg?id=OA3099464&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ALWAYS BEST CARE APPOINTS KATRINA GARNER AS FIRST CHIEF PARTNERSHIP OFFICER",
+        "description": "Always Best Care Senior Services, a leading provider of non-medical in-home care and senior living referral services, has appointed Katrina...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2042525/Always-Best-Care-Katrina-Garner.jpg?id=OA3099464&p=facebook",
+          "caption": "ALWAYS BEST CARE APPOINTS KATRINA GARNER AS FIRST CHIEF PARTNERSHIP OFFICER",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Garner brings more than 18 years of healthcare experience across home health, post-acute care and durable medical equipment, most recently serving as Vice President of Strategic Partnerships at AccentCare. Her roots in the industry go back even further. She grew up in her father's durable medical equipment business, which grew to five locations across Texas, and helped run it alongside her sister. The experience shaped her entrepreneurial mindset and her belief in putting people first. Garner's approach to building partnerships is grounded in trust. \"Growing up in my father's business, I learned early that nothing is given. You work hard to better yourself and the people around you,\" said Garner. \"How you treat people becomes your legacy, and it's what drives your growth. Trust is the foundation of every relationship in this industry, and it's what health systems, franchise owners and families all need to feel when they work with us.\" In her new role, Garner will develop relationships with health systems, skilled home health agencies, accountable care organizations and Medicare Advantage plans. She will create partnership models that can be scaled across multiple markets while supporting local owners as they build stronger referral relationships in their communities. \"I've seen firsthand what can happen when patients return home without the right support,\" said Garner. \"There can be gaps that make recovery more difficult and put additional strain on families. Always Best Care's locally owned model is uniquely positioned to help close those gaps because franchise owners know their communities and can respond in ways that large systems often cannot.\"",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Wire Issuer introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Garner brings more than 18 years of healthcare experience across home health, post-acute care and durable medical equipment, most recently serving as Vice President of Strategic Partnerships at AccentCare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the transition toward frictionless mobile and in-app messaging reshaping player acquisition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her roots in the industry go back even further. She grew up in her father's durable medical equipment business, which grew to five locations across Texas, and helped run it alongside her sister. The experience shaped her entrepreneurial mindset and her belief in putting people first."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ALWAYS BEST CARE APPOINTS KATRINA GARNER AS FIRST CHIEF PARTNERSHIP OFFICER",
+            "item": "https://cryptocasinomedia.com/press-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7319070",
+    "slug": "always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-2026",
+    "title": "ALWAYS BEST CARE APPOINTS KATRINA GARNER AS FIRST CHIEF PARTNERSHIP OFFICER",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Wire Issuer",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/always-best-care-appoints-katrina-garner-as-first-chief-partnership-officer-302949846.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2042525/Always-Best-Care-Katrina-Garner.jpg?id=OA3099464&p=facebook",
+    "excerpt": "Always Best Care Senior Services, a leading provider of non-medical in-home care and senior living referral services, has appointed Katrina...",
+    "lede": "Garner brings more than 18 years of healthcare experience across home health, post-acute care and durable medical equipment, most recently serving as Vice President of Strategic Partnerships at AccentCare.",
+    "body": [
+      "Garner brings more than 18 years of healthcare experience across home health, post-acute care and durable medical equipment, most recently serving as Vice President of Strategic Partnerships at AccentCare.",
+      "Her roots in the industry go back even further. She grew up in her father's durable medical equipment business, which grew to five locations across Texas, and helped run it alongside her sister. The experience shaped her entrepreneurial mindset and her belief in putting people first.",
+      "Garner's approach to building partnerships is grounded in trust.",
+      "\"Growing up in my father's business, I learned early that nothing is given. You work hard to better yourself and the people around you,\" said Garner. \"How you treat people becomes your legacy, and it's what drives your growth. Trust is the foundation of every relationship in this industry, and it's what health systems, franchise owners and families all need to feel when they work with us.\"",
+      "In her new role, Garner will develop relationships with health systems, skilled home health agencies, accountable care organizations and Medicare Advantage plans. She will create partnership models that can be scaled across multiple markets while supporting local owners as they build stronger referral relationships in their communities.",
+      "\"I've seen firsthand what can happen when patients return home without the right support,\" said Garner. \"There can be gaps that make recovery more difficult and put additional strain on families. Always Best Care's locally owned model is uniquely positioned to help close those gaps because franchise owners know their communities and can respond in ways that large systems often cannot.\""
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026/data.json",
+  "title": "AI-NATIVE SOFTWARE COMPANIES LEAD ON GROWTH, BUT STRONGER ECONOMICS HAVE NOT YET FOLLOWED — CryptoCasinoMedia",
+  "description": "KeyBanc Capital Markets Inc., the corporate and investment banking unit of KeyCorp (NYSE: KEY), today released results from its 17th annual AI...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS577605/KeyBanc-Capital-Markets-Logo.jpg?id=OA3077544&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "AI-NATIVE SOFTWARE COMPANIES LEAD ON GROWTH, BUT STRONGER ECONOMICS HAVE NOT YET FOLLOWED",
+        "description": "KeyBanc Capital Markets Inc., the corporate and investment banking unit of KeyCorp (NYSE: KEY), today released results from its 17th annual AI...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS577605/KeyBanc-Capital-Markets-Logo.jpg?id=OA3077544&p=facebook",
+          "caption": "AI-NATIVE SOFTWARE COMPANIES LEAD ON GROWTH, BUT STRONGER ECONOMICS HAVE NOT YET FOLLOWED",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "This year's findings show that companies selling AI as their primary product are growing significantly faster than their peers, but they also report weaker profitability and revenue productivity than software companies embedding AI into existing products. AI adoption is widespread; monetization and measurable financial impact remain early. \"For 17 years, this benchmark has given software operators and investors a clear view of how the industry is performing. This year, the central question is whether AI is creating a durable advantage,\" said Scott Peterson, Managing Director, Software Investment Banking at KeyBanc Capital Markets. \" AI is accelerating growth and compressing development cycles, but AI spend is running ahead of budget and the economics are still catching up. 2026 is a proving year for AI-driven revenue.\" \"Developer headcount has historically been one of the biggest constraints for software development. AI coding tools are loosening that constraint as developer productivity improves,\" added Peterson. \"But rather than let those gains drop to the bottom line, companies are reinvesting them to ship more product faster.\" AI-native companies lead on growth, while embedded AI leads on economics AI revenue is small but poised to accelerate quickly AI spend is outpacing budgets and showing up in margins before growth",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has AI-NATIVE introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This year's findings show that companies selling AI as their primary product are growing significantly faster than their peers, but they also report weaker profitability and revenue productivity than software companies embedding AI into existing products. AI adoption is widespread; monetization and measurable financial impact remain early."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"For 17 years, this benchmark has given software operators and investors a clear view of how the industry is performing. This year, the central question is whether AI is creating a durable advantage,\" said Scott Peterson, Managing Director, Software Investment Banking at KeyBanc Capital Markets. \" AI is accelerating growth and compressing development cycles, but AI spend is running ahead of budget and the economics are still catching up. 2026 is a proving year for AI-driven revenue.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AI-NATIVE SOFTWARE COMPANIES LEAD ON GROWTH, BUT STRONGER ECONOMICS HAVE NOT YET FOLLOWED",
+            "item": "https://cryptocasinomedia.com/press-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7595683",
+    "slug": "ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-2026",
+    "title": "AI-NATIVE SOFTWARE COMPANIES LEAD ON GROWTH, BUT STRONGER ECONOMICS HAVE NOT YET FOLLOWED",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "AI-NATIVE",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS577605/KeyBanc-Capital-Markets-Logo.jpg?id=OA3077544&p=facebook",
+    "excerpt": "KeyBanc Capital Markets Inc., the corporate and investment banking unit of KeyCorp (NYSE: KEY), today released results from its 17th annual AI...",
+    "lede": "This year's findings show that companies selling AI as their primary product are growing significantly faster than their peers, but they also report weaker profitability and revenue productivity than software companies embedding AI into existing products. AI adoption is widespread; monetization and measurable financial impact remain early.",
+    "body": [
+      "This year's findings show that companies selling AI as their primary product are growing significantly faster than their peers, but they also report weaker profitability and revenue productivity than software companies embedding AI into existing products. AI adoption is widespread; monetization and measurable financial impact remain early.",
+      "\"For 17 years, this benchmark has given software operators and investors a clear view of how the industry is performing. This year, the central question is whether AI is creating a durable advantage,\" said Scott Peterson, Managing Director, Software Investment Banking at KeyBanc Capital Markets. \" AI is accelerating growth and compressing development cycles, but AI spend is running ahead of budget and the economics are still catching up. 2026 is a proving year for AI-driven revenue.\"",
+      "\"Developer headcount has historically been one of the biggest constraints for software development. AI coding tools are loosening that constraint as developer productivity improves,\" added Peterson. \"But rather than let those gains drop to the bottom line, companies are reinvesting them to ship more product faster.\"",
+      "AI-native companies lead on growth, while embedded AI leads on economics",
+      "AI revenue is small but poised to accelerate quickly",
+      "AI spend is outpacing budgets and showing up in margins before growth"
+    ]
+  }
+}

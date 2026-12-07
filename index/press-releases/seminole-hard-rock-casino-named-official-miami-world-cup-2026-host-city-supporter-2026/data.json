@@ -1,0 +1,180 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026/data.json",
+  "title": "Seminole Hard Rock Casino Named Official Miami Host City Supporter for FIFA World Cup 2026 — CryptoCasinoMedia",
+  "description": "Seminole Hard Rock Hotel & Casino has been designated an Official Host City Supporter for the FIFA World Cup 2026 in Miami, providing event mobility, fan festival pavilions, and international entertainment.",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Seminole Hard Rock Casino Named Official Miami Host City Supporter for FIFA World Cup 2026",
+        "description": "Seminole Hard Rock Hotel & Casino has been designated an Official Host City Supporter for the FIFA World Cup 2026 in Miami, providing event mobility, fan festival pavilions, and international entertainment.",
+        "datePublished": "2026-11-04T13:00:00Z",
+        "dateModified": "2026-11-04T13:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026.jpg?v=3",
+          "caption": "Seminole Hard Rock Casino Named Official Miami Host City Supporter for FIFA World Cup 2026",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Seminole Hard Rock, FIFA World Cup 2026, Miami Host Committee, Sports Sponsorship, Hard Rock Stadium, Tribal Gaming",
+        "articleBody": "MIAMI, Nov. 4, 2026 /PRNewswire/ — The FIFA World Cup 2026™ Miami Host Committee today announced that Seminole Hard Rock Hotel & Casino Hollywood has been named an Official Miami Host City Supporter for the world's greatest sporting event. As an official supporter, Seminole Hard Rock will play an integral role in welcoming hundreds of thousands of international visitors to South Florida, anchoring fan activations at the official FIFA Fan Festival™ at Bayfront Park in downtown Miami. The resort will also host official team galas, VIP watch parties, and specialized transit corridors linking the Hollywood property directly to Hard Rock Stadium in Miami Gardens, where seven tournament matches will be staged. \"This is a historic moment for South Florida and our enterprise,\" said Jim Allen, Chairman of Hard Rock International. \"Welcoming the world to Miami for the FIFA World Cup 2026 is an incredible honor, and Seminole Hard Rock is prepared to deliver an unforgettable hospitality and entertainment experience.\" Rodney Barreto, Co-Chair of the Miami Host Committee, added: 'Seminole Hard Rock is synonymous with world-class entertainment. Their partnership ensures that Miami's World Cup festivities will be unmatched anywhere on the globe.'",
+        "dateline": "MIAMI, Nov. 4, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "FIFA World Cup",
+            "sameAs": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Seminole Hard Rock introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FIFA World Cup 2026™ Miami Host Committee and Seminole Hard Rock Hotel & Casino Hollywood today officially announced a historic collaboration designating Seminole Hard Rock as an Official Miami Host City Supporter for the upcoming tournament."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As an official supporter, Seminole Hard Rock will play an integral role in welcoming hundreds of thousands of international visitors to South Florida, anchoring fan activations at the official FIFA Fan Festival™ at Bayfront Park in downtown Miami."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Seminole Hard Rock Casino Named Official Miami Host City Supporter for FIFA World Cup 2026",
+            "item": "https://cryptocasinomedia.com/press-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-189-seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026",
+    "slug": "seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026",
+    "title": "Seminole Hard Rock Casino Named Official Miami Host City Supporter for FIFA World Cup 2026",
+    "publishedAt": "2026-11-04T13:00:00Z",
+    "modifiedAt": "2026-11-04T13:00:00Z",
+    "dateline": "MIAMI, Nov. 4, 2026 /PRNewswire/",
+    "company": "Seminole Hard Rock",
+    "sourceName": "PR Newswire / Hard Rock International & Miami Host Committee",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-302929340.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Seminole Hard Rock",
+      "FIFA World Cup 2026",
+      "Miami Host Committee",
+      "Sports Sponsorship",
+      "Hard Rock Stadium",
+      "Tribal Gaming"
+    ],
+    "region": "North America",
+    "imageUrl": "https://cryptocasinomedia.com/images/seminole-hard-rock-casino-named-official-miami-world-cup-2026-host-city-supporter-2026.jpg?v=3",
+    "excerpt": "Seminole Hard Rock Hotel & Casino has been designated an Official Host City Supporter for the FIFA World Cup 2026 in Miami, providing event mobility, fan festival pavilions, and international entertainment.",
+    "lede": "The FIFA World Cup 2026™ Miami Host Committee and Seminole Hard Rock Hotel & Casino Hollywood today officially announced a historic collaboration designating Seminole Hard Rock as an Official Miami Host City Supporter for the upcoming tournament.",
+    "body": [
+      "MIAMI, Nov. 4, 2026 /PRNewswire/ — The FIFA World Cup 2026™ Miami Host Committee today announced that Seminole Hard Rock Hotel & Casino Hollywood has been named an Official Miami Host City Supporter for the world's greatest sporting event.",
+      "As an official supporter, Seminole Hard Rock will play an integral role in welcoming hundreds of thousands of international visitors to South Florida, anchoring fan activations at the official FIFA Fan Festival™ at Bayfront Park in downtown Miami.",
+      "The resort will also host official team galas, VIP watch parties, and specialized transit corridors linking the Hollywood property directly to Hard Rock Stadium in Miami Gardens, where seven tournament matches will be staged.",
+      "\"This is a historic moment for South Florida and our enterprise,\" said Jim Allen, Chairman of Hard Rock International. \"Welcoming the world to Miami for the FIFA World Cup 2026 is an incredible honor, and Seminole Hard Rock is prepared to deliver an unforgettable hospitality and entertainment experience.\"",
+      "Rodney Barreto, Co-Chair of the Miami Host Committee, added: 'Seminole Hard Rock is synonymous with world-class entertainment. Their partnership ensures that Miami's World Cup festivities will be unmatched anywhere on the globe.'"
+    ]
+  }
+}

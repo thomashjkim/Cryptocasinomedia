@@ -1,0 +1,58 @@
+{
+  "url": "https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/",
+  "jsonUrl": "https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/data.json",
+  "title": "Rochester Mason City Austin Crypto Casino Search Trends & Market Data (2026) — CryptoCasinoMedia",
+  "description": "2026 crypto casino search trends, market demand index, and regulatory compliance intelligence for Rochester Mason City Austin, Minnesota.",
+  "publisher": "CryptoCasinoMedia",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Rochester-Mason City-Austin Local — CryptoCasinoMedia",
+      "description": "Metropolitan search-trend, legal regulatory analysis, and market coverage for Rochester-Mason City-Austin.",
+      "url": "https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/",
+      "datePublished": "2026-08-20T09:00:00Z",
+      "dateModified": "2026-08-20T09:00:00Z",
+      "mainEntityOfPage": "https://cryptocasinomedia.com/local/minnesota/rochester-mason-city-austin/",
+      "author": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Legal Desk",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "12-Week Search Attention Index: Rochester Mason City Austin, Minnesota",
+      "description": "Weekly normalized search attention index (June 21 - September 12, 2026) for crypto gambling and casino queries in Rochester Mason City Austin, Minnesota, benchmarked against U.S. national averages.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CryptoCasinoMedia Research",
+        "url": "https://cryptocasinomedia.com"
+      },
+      "temporalCoverage": "2026-06-21/2026-09-12",
+      "spatialCoverage": "Rochester Mason City Austin, Minnesota",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Market Score",
+          "description": "Normalized search attention index for Rochester Mason City Austin, Minnesota (0-100)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "U.S. Benchmark",
+          "description": "National baseline search attention index (0-100)"
+        }
+      ]
+    }
+  ]
+}

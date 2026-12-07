@@ -1,0 +1,173 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/data.json",
+  "title": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday — CryptoCasinoMedia",
+  "description": "ACR Poker will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million...",
+  "type": "article",
+  "image": "https://cryptocasinomedia.com/images/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026.jpg?v=3",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday",
+        "description": "ACR Poker will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million...",
+        "datePublished": "2026-11-27T14:00:00Z",
+        "dateModified": "2026-11-27T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cryptocasinomedia.com/images/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026.jpg?v=3",
+          "caption": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Sportsbook",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Industry News, Press Release, Web3 Gaming",
+        "articleBody": "Bounties go live December 28, and the final table starts December 29. SAN JOSE, Costa Rica, Nov. 27, 2026 /PRNewswire/ -- ACR Poker&nbsp;will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million and features a $250,000 top mystery bounty. The schedule includes 155 Day 1 flights, running through the morning of Monday, December 28, before Day 2 begins. Most individual flights last about two hours and 20 minutes. Players can advance from more than one starting flight and carry the combined total of their eligible stacks into Day 2. The featured Day 1 flight runs Sundays at 4:30 p.m. ET, with two $33 Sunday Mega satellites each guaranteeing 100 seats into featured flights. Day 2 starts Monday, December 28, at 1:05 p.m. ET, when bounties go live. Day 2 plays down to the final table, which starts Tuesday, December 29, at 2:05 p.m. ET. On an eligible knockout, the player who scores it receives half of the mystery prize immediately. The other half is added to that player's visible progressive bounty. Any progressive bounty already on the eliminated player is split the same way.",
+        "dateline": "NEW YORK, Nov. 27, 2026 /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Industry Newsroom introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bounties go live December 28, and the final table starts December 29."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are digital sportsbooks managing market volatility, liquidity pools, and live in-play wagering demand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAN JOSE, Costa Rica, Nov. 27, 2026 /PRNewswire/ -- ACR Poker&nbsp;will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million and features a $250,000 top mystery bounty."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook",
+            "item": "https://cryptocasinomedia.com/sportsbook/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday",
+            "item": "https://cryptocasinomedia.com/press-releases/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "pr-274-acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026",
+    "slug": "acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026",
+    "title": "ACR Poker Opens $2.5 Million Anniversary Grand Finale This Thursday",
+    "publishedAt": "2026-11-27T14:00:00Z",
+    "modifiedAt": "2026-11-27T14:00:00Z",
+    "dateline": "NEW YORK, Nov. 27, 2026 /PRNewswire/",
+    "company": "Industry Newsroom",
+    "sourceName": "PR Newswire / Industry Newsroom",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/acr-poker-opens-2-5-million-anniversary-grand-finale-this-thursday-302950762.html",
+    "primaryCategory": "sportsbook",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Industry News",
+      "Press Release",
+      "Web3 Gaming"
+    ],
+    "region": "Global",
+    "imageUrl": "https://cryptocasinomedia.com/images/acr-poker-opens-25-million-anniversary-grand-finale-this-thursday-2026.jpg?v=3",
+    "excerpt": "ACR Poker will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million...",
+    "lede": "Bounties go live December 28, and the final table starts December 29.",
+    "body": [
+      "Bounties go live December 28, and the final table starts December 29.",
+      "SAN JOSE, Costa Rica, Nov. 27, 2026 /PRNewswire/ -- ACR Poker&nbsp;will open its 25th Anniversary Grand Finale on Thursday, November 26. The $250 buy-in Mystery PKO tournament guarantees $2.5 million and features a $250,000 top mystery bounty.",
+      "The schedule includes 155 Day 1 flights, running through the morning of Monday, December 28, before Day 2 begins. Most individual flights last about two hours and 20 minutes. Players can advance from more than one starting flight and carry the combined total of their eligible stacks into Day 2.",
+      "The featured Day 1 flight runs Sundays at 4:30 p.m. ET, with two $33 Sunday Mega satellites each guaranteeing 100 seats into featured flights.",
+      "Day 2 starts Monday, December 28, at 1:05 p.m. ET, when bounties go live. Day 2 plays down to the final table, which starts Tuesday, December 29, at 2:05 p.m. ET.",
+      "On an eligible knockout, the player who scores it receives half of the mystery prize immediately. The other half is added to that player's visible progressive bounty. Any progressive bounty already on the eliminated player is split the same way."
+    ]
+  }
+}

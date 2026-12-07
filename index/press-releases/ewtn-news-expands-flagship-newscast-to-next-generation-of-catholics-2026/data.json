@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026/data.json",
+  "title": "EWTN News Expands Flagship Newscast to Next Generation of Catholics — CryptoCasinoMedia",
+  "description": "EWTN News today announced a bold expansion of its flagship broadcast EWTN News Nightly and named a new generation of on-air talent to lead it....",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS2037876/EWTN-News-Nightly-the-global-Catholic-networks-flagship-daily-show-increases-airtime-to-hour-long.jpg?id=OA3085257&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "EWTN News Expands Flagship Newscast to Next Generation of Catholics",
+        "description": "EWTN News today announced a bold expansion of its flagship broadcast EWTN News Nightly and named a new generation of on-air talent to lead it....",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS2037876/EWTN-News-Nightly-the-global-Catholic-networks-flagship-daily-show-increases-airtime-to-hour-long.jpg?id=OA3085257&p=facebook",
+          "caption": "EWTN News Expands Flagship Newscast to Next Generation of Catholics",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Crypto Casinos",
+        "genre": "Submitted Press Release",
+        "keywords": "Crypto Casinos, iGaming, Market Intelligence",
+        "articleBody": "Building on a year of digital growth, EWTN increases EWTN News Nightly to hour-long broadcast, increases pro-life digital offerings, and brings its Spanish-language news show to Washington&nbsp; EWTN increases airtime for daily news and pro-life digital offerings, and moves Spanish-language show to Washington EWTN News award-winning reporters Catherine Hadro and Mark Irons&nbsp;will lead the newscast for the new hour-long&nbsp;EWTN News Nightly, bringing extensive experience covering the Church, the Vatican, public policy and the most consequential stories affecting Catholics in the United States and around the world. International journalist Colm Flynn&nbsp;will join the expanded program as foreign correspondent, with a particular focus on investigative reporting, the life of the global Church, and the people and communities often overlooked. \"EWTN News is focusing the resources entrusted to us on our flagship daily broadcast that reaches the widest possible audience with trusted journalism through the lens of the Catholic faith,\" said Michael Warsaw, Board Chairman and CEO of EWTN. \"EWTN News Nightly&nbsp;has continued to build and sustain its audience since the election of Pope Leo XIV. By bringing together some of our most experienced next-generation journalistic talent, we can produce a stronger newscast, invest more deeply in original reporting and bring that work to audiences wherever they are and on whatever platform they choose to watch.\" The expanded&nbsp;News Nightly&nbsp;will provide comprehensive coverage of the Church, the Holy Father, the United States, and the world. Pro-life reporting will remain an essential part of the program's daily editorial agenda, ensuring that questions concerning the dignity of human life continue to receive serious, consistent and informed coverage.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has EWTN News introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Building on a year of digital growth, EWTN increases EWTN News Nightly to hour-long broadcast, increases pro-life digital offerings, and brings its Spanish-language news show to Washington&nbsp;"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this industry progression influence broader market adoption and consumer trust across crypto casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EWTN increases airtime for daily news and pro-life digital offerings, and moves Spanish-language show to Washington"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Crypto Casinos",
+            "item": "https://cryptocasinomedia.com/crypto-casinos/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "EWTN News Expands Flagship Newscast to Next Generation of Catholics",
+            "item": "https://cryptocasinomedia.com/press-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-7425399",
+    "slug": "ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-2026",
+    "title": "EWTN News Expands Flagship Newscast to Next Generation of Catholics",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "EWTN News",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ewtn-news-expands-flagship-newscast-to-next-generation-of-catholics-302942481.html",
+    "primaryCategory": "crypto-casinos",
+    "topics": [
+      "Crypto Casinos",
+      "iGaming",
+      "Market Intelligence"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS2037876/EWTN-News-Nightly-the-global-Catholic-networks-flagship-daily-show-increases-airtime-to-hour-long.jpg?id=OA3085257&p=facebook",
+    "excerpt": "EWTN News today announced a bold expansion of its flagship broadcast EWTN News Nightly and named a new generation of on-air talent to lead it....",
+    "lede": "Building on a year of digital growth, EWTN increases EWTN News Nightly to hour-long broadcast, increases pro-life digital offerings, and brings its Spanish-language news show to Washington&nbsp;",
+    "body": [
+      "Building on a year of digital growth, EWTN increases EWTN News Nightly to hour-long broadcast, increases pro-life digital offerings, and brings its Spanish-language news show to Washington&nbsp;",
+      "EWTN increases airtime for daily news and pro-life digital offerings, and moves Spanish-language show to Washington",
+      "EWTN News award-winning reporters Catherine Hadro and Mark Irons&nbsp;will lead the newscast for the new hour-long&nbsp;EWTN News Nightly, bringing extensive experience covering the Church, the Vatican, public policy and the most consequential stories affecting Catholics in the United States and around the world.",
+      "International journalist Colm Flynn&nbsp;will join the expanded program as foreign correspondent, with a particular focus on investigative reporting, the life of the global Church, and the people and communities often overlooked.",
+      "\"EWTN News is focusing the resources entrusted to us on our flagship daily broadcast that reaches the widest possible audience with trusted journalism through the lens of the Catholic faith,\" said Michael Warsaw, Board Chairman and CEO of EWTN. \"EWTN News Nightly&nbsp;has continued to build and sustain its audience since the election of Pope Leo XIV. By bringing together some of our most experienced next-generation journalistic talent, we can produce a stronger newscast, invest more deeply in original reporting and bring that work to audiences wherever they are and on whatever platform they choose to watch.\"",
+      "The expanded&nbsp;News Nightly&nbsp;will provide comprehensive coverage of the Church, the Holy Father, the United States, and the world. Pro-life reporting will remain an essential part of the program's daily editorial agenda, ensuring that questions concerning the dignity of human life continue to receive serious, consistent and informed coverage."
+    ]
+  }
+}

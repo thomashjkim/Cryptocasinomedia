@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026/data.json",
+  "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alibaba Group Holding Limited of Class Action Lawsuit and Upcoming Deadlines - BABA — CryptoCasinoMedia",
+  "description": "Pomerantz LLP announces that a class action lawsuit has been filed against Alibaba Group Holding Limited (\"Alibaba\" or the \"Company\") (NYSE:...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS651528/Pomerantz-V3-Logo.jpg?id=OA2953460&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alibaba Group Holding Limited of Class Action Lawsuit and Upcoming Deadlines - BABA",
+        "description": "Pomerantz LLP announces that a class action lawsuit has been filed against Alibaba Group Holding Limited (\"Alibaba\" or the \"Company\") (NYSE:...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS651528/Pomerantz-V3-Logo.jpg?id=OA2953460&p=facebook",
+          "caption": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alibaba Group Holding Limited of Class Action Lawsuit and Upcoming Deadlines - BABA",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "The class action concerns whether Alibaba and certain of its officers and/or directors have engaged in securities fraud or other unlawful business practices. You have until October 5, 2026, to ask the Court to appoint you as Lead Plaintiff for the class if you purchased or otherwise acquired Alibaba securities during the Class Period. A copy of the Complaint can be obtained at www.pomerantzlaw.com.&nbsp; On June 8, 2026, after market hours, the U.S. Department of Defense released an updated list identifying Chinese military companies. &nbsp;Alibaba was included in the list due to its direct or indirect control by or affiliation with the Chinese Ministry of Industry and Information Technology.&nbsp; On this news, Alibaba's American Depositary Receipt (\"ADR\") price fell $4.69 per ADR, or 39%, over two trading days, to close at $115.38 per ADR on June 10, 2026.&nbsp; Then, on June 24, 2026, media outlets reported that Anthropic has accused Alibaba using fraudulent accounts in a large-scale effort to gain illicit access to Anthropic's Claude AI model, thereby undermining Anthropic's decision to keep tis products out of China.&nbsp; On this news, Alibaba's ADR price fell $7.53 per ADR, or 7.34%, over the following two trading sessions, to close at $95.07 per ADR on June 25, 2026.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has INVESTOR introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The class action concerns whether Alibaba and certain of its officers and/or directors have engaged in securities fraud or other unlawful business practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You have until October 5, 2026, to ask the Court to appoint you as Lead Plaintiff for the class if you purchased or otherwise acquired Alibaba securities during the Class Period. A copy of the Complaint can be obtained at www.pomerantzlaw.com.&nbsp;"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alibaba Group Holding Limited of Class Action Lawsuit and Upcoming Deadlines - BABA",
+            "item": "https://cryptocasinomedia.com/press-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-5020187",
+    "slug": "investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investm-2026",
+    "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Alibaba Group Holding Limited of Class Action Lawsuit and Upcoming Deadlines - BABA",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "INVESTOR",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-alibaba-group-holding-limited-of-class-action-lawsuit-and-upcoming-deadlines--baba-302881610.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS651528/Pomerantz-V3-Logo.jpg?id=OA2953460&p=facebook",
+    "excerpt": "Pomerantz LLP announces that a class action lawsuit has been filed against Alibaba Group Holding Limited (\"Alibaba\" or the \"Company\") (NYSE:...",
+    "lede": "The class action concerns whether Alibaba and certain of its officers and/or directors have engaged in securities fraud or other unlawful business practices.",
+    "body": [
+      "The class action concerns whether Alibaba and certain of its officers and/or directors have engaged in securities fraud or other unlawful business practices.",
+      "You have until October 5, 2026, to ask the Court to appoint you as Lead Plaintiff for the class if you purchased or otherwise acquired Alibaba securities during the Class Period. A copy of the Complaint can be obtained at www.pomerantzlaw.com.&nbsp;",
+      "On June 8, 2026, after market hours, the U.S. Department of Defense released an updated list identifying Chinese military companies. &nbsp;Alibaba was included in the list due to its direct or indirect control by or affiliation with the Chinese Ministry of Industry and Information Technology.&nbsp;",
+      "On this news, Alibaba's American Depositary Receipt (\"ADR\") price fell $4.69 per ADR, or 39%, over two trading days, to close at $115.38 per ADR on June 10, 2026.&nbsp;",
+      "Then, on June 24, 2026, media outlets reported that Anthropic has accused Alibaba using fraudulent accounts in a large-scale effort to gain illicit access to Anthropic's Claude AI model, thereby undermining Anthropic's decision to keep tis products out of China.&nbsp;",
+      "On this news, Alibaba's ADR price fell $7.53 per ADR, or 7.34%, over the following two trading sessions, to close at $95.07 per ADR on June 25, 2026."
+    ]
+  }
+}

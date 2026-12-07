@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026/data.json",
+  "title": "HashKey Settlement Platform (HSP) and ONERWAY Announce Strategic Partnership to Shape the Future of On-Chain Payments and Support Cross-Border Commerce Development — CryptoCasinoMedia",
+  "description": "HashKey On-Chain's settlement protocol, HSP, and cross-border payment service provider ONERWAY have announced a strategic partnership. ONERWAY...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS1638114/HashKey-Group-Logo.jpg?id=OA2928043&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "HashKey Settlement Platform (HSP) and ONERWAY Announce Strategic Partnership to Shape the Future of On-Chain Payments and Support Cross-Border Commerce Development",
+        "description": "HashKey On-Chain's settlement protocol, HSP, and cross-border payment service provider ONERWAY have announced a strategic partnership. ONERWAY...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Marcus Vance",
+          "url": "https://cryptocasinomedia.com/authors/marcus-vance/",
+          "jobTitle": "Senior iGaming Analyst",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS1638114/HashKey-Group-Logo.jpg?id=OA2928043&p=facebook",
+          "caption": "HashKey Settlement Platform (HSP) and ONERWAY Announce Strategic Partnership to Shape the Future of On-Chain Payments and Support Cross-Border Commerce Development",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Payments",
+        "genre": "Submitted Press Release",
+        "keywords": "Payments, Web3 Infrastructure, Settlement",
+        "articleBody": "This partnership introduces the first Web3 digital currency settlement protocol to ONERWAY that provides merchants with new choices for digital currency settlement while retaining its fiat settlement advantages—backed by its multiple payment licenses, including UK EMI, European PI, Hong Kong MSO, US MSB, and Singapore MPI, as well as principal membership qualifications with major credit cards such as Visa, Mastercard, UnionPay International, and Discover, and PCI DSS Level 1 security certification. For HSP, ONERWAY is the first traditional Web2 payment partner. Through strategic integration with a licensed payment institution, HSP extends its on-chain settlement capabilities to ONERWAY's existing network of over 2,000 merchants spanning multiple vertical sectors including cross-border e-commerce, gaming and entertainment, digital content subscriptions, and SaaS, achieving a shift from the protocol layer to real-world commercial scenarios. Problems in cross-border payments have persisted for a long time such as long settlement cycles, exchange losses, and complex multi-currency accounting. For cross-border e-commerce and digital service enterprises, these issues directly impact operational efficiency and cash flow turnover. Stablecoins offer a potential path to a solution—on-chain settlement is near-real-time while cross-border flows require few to no intermediaries, and exchange rate risks can be controlled through lock-up mechanisms. However, the issue for most merchants is how to convert funds into local fiat currency that can be used to pay suppliers, employee salaries, or meet tax compliance requirements after receiving stablecoins. There is a strong need to improve the utilization of on-chain assets and capital efficiency. This partnership aims to provide a blockchain bridge. HSP is driven by two core modules: the Master Account, which handles intelligent aggregation and distribution of merchants' on-chain funds, and the Settlement Protocol, which provides the foundation for transaction authorization verification standards to ensure that every transaction is auditable. HashKey Group's licensed entities provide custody and OTC services, utilizing the HSP protocol as the technical pathway to connect with ONERWAY's licensed fiat channels. After completing on-chain stablecoin settlement, ONERWAY merchants can leverage its own licensed fiat channels and the technical circulation path with HSP to convert the funds into local fiat currency, which can be used to pay suppliers or distribute employee salaries, while also facilitating merchants in meeting their own tax reporting requirements. Compliance as pillar to Accelerate the Adoption of Stablecoin Payments Licensed entities under HashKey Group hold relevant digital asset service licenses in Hong Kong and are among the few institutions in Asia capable of providing digital asset services within a complete regulatory framework. The HSP settlement protocol natively integrates on-chain AML mechanisms to ensure transactions are secure and auditable. Meanwhile, ONERWAY's multi-jurisdictional licensing ensures the compliant operation of fiat channels across major markets. Both companies support the large-scale adoption of stablecoin payments with compliant infrastructure.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has and ONERWAY Announce Strategic introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This partnership introduces the first Web3 digital currency settlement protocol to ONERWAY that provides merchants with new choices for digital currency settlement while retaining its fiat settlement advantages—backed by its multiple payment licenses, including UK EMI, European PI, Hong Kong MSO, US MSB, and Singapore MPI, as well as principal membership qualifications with major credit cards such as Visa, Mastercard, UnionPay International, and Discover, and PCI DSS Level 1 security certification. For HSP, ONERWAY is the first traditional Web2 payment partner. Through strategic integration with a licensed payment institution, HSP extends its on-chain settlement capabilities to ONERWAY's existing network of over 2,000 merchants spanning multiple vertical sectors including cross-border e-commerce, gaming and entertainment, digital content subscriptions, and SaaS, achieving a shift from the protocol layer to real-world commercial scenarios."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security, AML, and settlement benefits do blockchain transactions provide over legacy banking rails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Problems in cross-border payments have persisted for a long time such as long settlement cycles, exchange losses, and complex multi-currency accounting. For cross-border e-commerce and digital service enterprises, these issues directly impact operational efficiency and cash flow turnover."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Payments",
+            "item": "https://cryptocasinomedia.com/payments/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "HashKey Settlement Platform (HSP) and ONERWAY Announce Strategic Partnership to Shape the Future of On-Chain Payments and Support Cross-Border Commerce Development",
+            "item": "https://cryptocasinomedia.com/press-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-3312318",
+    "slug": "hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-sh-2026",
+    "title": "HashKey Settlement Platform (HSP) and ONERWAY Announce Strategic Partnership to Shape the Future of On-Chain Payments and Support Cross-Border Commerce Development",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "and ONERWAY Announce Strategic",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/hashkey-settlement-platform-hsp-and-onerway-announce-strategic-partnership-to-shape-the-future-of-on-chain-payments-and-support-cross-border-commerce-development-302868883.html",
+    "primaryCategory": "payments",
+    "topics": [
+      "Payments",
+      "Web3 Infrastructure",
+      "Settlement"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS1638114/HashKey-Group-Logo.jpg?id=OA2928043&p=facebook",
+    "excerpt": "HashKey On-Chain's settlement protocol, HSP, and cross-border payment service provider ONERWAY have announced a strategic partnership. ONERWAY...",
+    "lede": "This partnership introduces the first Web3 digital currency settlement protocol to ONERWAY that provides merchants with new choices for digital currency settlement while retaining its fiat settlement advantages—backed by its multiple payment licenses, including UK EMI, European PI, Hong Kong MSO, US MSB, and Singapore MPI, as well as principal membership qualifications with major credit cards such as Visa, Mastercard, UnionPay International, and Discover, and PCI DSS Level 1 security certification. For HSP, ONERWAY is the first traditional Web2 payment partner. Through strategic integration with a licensed payment institution, HSP extends its on-chain settlement capabilities to ONERWAY's existing network of over 2,000 merchants spanning multiple vertical sectors including cross-border e-commerce, gaming and entertainment, digital content subscriptions, and SaaS, achieving a shift from the protocol layer to real-world commercial scenarios.",
+    "body": [
+      "This partnership introduces the first Web3 digital currency settlement protocol to ONERWAY that provides merchants with new choices for digital currency settlement while retaining its fiat settlement advantages—backed by its multiple payment licenses, including UK EMI, European PI, Hong Kong MSO, US MSB, and Singapore MPI, as well as principal membership qualifications with major credit cards such as Visa, Mastercard, UnionPay International, and Discover, and PCI DSS Level 1 security certification. For HSP, ONERWAY is the first traditional Web2 payment partner. Through strategic integration with a licensed payment institution, HSP extends its on-chain settlement capabilities to ONERWAY's existing network of over 2,000 merchants spanning multiple vertical sectors including cross-border e-commerce, gaming and entertainment, digital content subscriptions, and SaaS, achieving a shift from the protocol layer to real-world commercial scenarios.",
+      "Problems in cross-border payments have persisted for a long time such as long settlement cycles, exchange losses, and complex multi-currency accounting. For cross-border e-commerce and digital service enterprises, these issues directly impact operational efficiency and cash flow turnover.",
+      "Stablecoins offer a potential path to a solution—on-chain settlement is near-real-time while cross-border flows require few to no intermediaries, and exchange rate risks can be controlled through lock-up mechanisms. However, the issue for most merchants is how to convert funds into local fiat currency that can be used to pay suppliers, employee salaries, or meet tax compliance requirements after receiving stablecoins. There is a strong need to improve the utilization of on-chain assets and capital efficiency.",
+      "This partnership aims to provide a blockchain bridge. HSP is driven by two core modules: the Master Account, which handles intelligent aggregation and distribution of merchants' on-chain funds, and the Settlement Protocol, which provides the foundation for transaction authorization verification standards to ensure that every transaction is auditable. HashKey Group's licensed entities provide custody and OTC services, utilizing the HSP protocol as the technical pathway to connect with ONERWAY's licensed fiat channels. After completing on-chain stablecoin settlement, ONERWAY merchants can leverage its own licensed fiat channels and the technical circulation path with HSP to convert the funds into local fiat currency, which can be used to pay suppliers or distribute employee salaries, while also facilitating merchants in meeting their own tax reporting requirements.",
+      "Compliance as pillar to Accelerate the Adoption of Stablecoin Payments",
+      "Licensed entities under HashKey Group hold relevant digital asset service licenses in Hong Kong and are among the few institutions in Asia capable of providing digital asset services within a complete regulatory framework. The HSP settlement protocol natively integrates on-chain AML mechanisms to ensure transactions are secure and auditable. Meanwhile, ONERWAY's multi-jurisdictional licensing ensures the compliant operation of fiat channels across major markets. Both companies support the large-scale adoption of stablecoin payments with compliant infrastructure."
+    ]
+  }
+}

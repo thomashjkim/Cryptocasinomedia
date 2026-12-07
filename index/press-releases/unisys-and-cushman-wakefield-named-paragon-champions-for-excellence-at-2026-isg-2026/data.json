@@ -1,0 +1,171 @@
+{
+  "url": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/",
+  "jsonUrl": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/data.json",
+  "title": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™ — CryptoCasinoMedia",
+  "description": "Unisys (NYSE: UIS) and client Cushman & Wakefield, a global commercial real estate services leader, have been named Paragon Champions in the...",
+  "type": "article",
+  "image": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3045006&p=facebook",
+  "publisher": "CryptoCasinoMedia",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://cryptocasinomedia.com/#organization",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://cryptocasinomedia.com/#logo",
+          "url": "https://cryptocasinomedia.com/favicon.ico",
+          "caption": "CryptoCasinoMedia Logo"
+        },
+        "sameAs": [
+          "https://x.com/CryptoCasinoM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://cryptocasinomedia.com/#website",
+        "name": "CryptoCasinoMedia",
+        "url": "https://cryptocasinomedia.com/",
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://cryptocasinomedia.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "NewsArticle",
+        "@id": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/#article",
+        "isPartOf": {
+          "@id": "https://cryptocasinomedia.com/#website"
+        },
+        "headline": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™",
+        "description": "Unisys (NYSE: UIS) and client Cushman & Wakefield, a global commercial real estate services leader, have been named Paragon Champions in the...",
+        "datePublished": "2026-11-24T14:00:00Z",
+        "dateModified": "2026-11-24T14:00:00Z",
+        "inLanguage": "en-US",
+        "mainEntityOfPage": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/",
+        "author": {
+          "@type": "Person",
+          "name": "Sophia Chen",
+          "url": "https://cryptocasinomedia.com/authors/sophia-chen/",
+          "jobTitle": "Regulatory Editor",
+          "worksFor": {
+            "@type": "Organization",
+            "@id": "https://cryptocasinomedia.com/#organization",
+            "name": "CryptoCasinoMedia"
+          }
+        },
+        "publisher": {
+          "@id": "https://cryptocasinomedia.com/#organization"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3045006&p=facebook",
+          "caption": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™",
+          "width": "1200",
+          "height": "675"
+        },
+        "articleSection": "Regulation",
+        "genre": "Submitted Press Release",
+        "keywords": "Regulation, Licensing, Compliance",
+        "articleBody": "With Unisys as a strategic partner, Cushman & Wakefield migrated four on-premises data centers to Microsoft Azure and deployed AI-powered service desk solutions, transforming operations for more than 52,000 employees across nearly 60 countries. The collaboration delivered 99.99% infrastructure availability, a 73% drop in major incidents, a 40% reduction in time to resolution, a 13% rise in automated resolutions, and more than $35 million in five-year savings. \"This award reflects what's possible when a client and provider work as one team,\" said Chris Arrasmith, chief operating officer of Unisys. \"Together with Cushman & Wakefield, we've built a secure cloud foundation and an AI-powered service that grows with the business, and we're proud that ISG recognized the measurable results they deliver.\" Today, Unisys supports&nbsp;Cushman & Wakefield across infrastructure, workplace, security and program management areas. Services include a 24/7/365 AI-powered Agentic Service Desk, Unisys Enterprise Service Management on the ServiceNow AI Platform. Unisys also provided 24/7 security operations center monitoring and has cleaned up more than 100,000 unused resources to tighten security and control costs. \"Our partnership with Unisys has been about far more than technology modernization,\" said Simon Springett, chief technology officer, Cushman & Wakefield. \"A shared focus on delivering meaningful business outcomes has helped us fundamentally strengthen the digital foundation of Cushman & Wakefield through our cloud transformation and enhanced cybersecurity capabilities. These efforts have helped create a more resilient, agile and innovative global business. The progress we've achieved together has created a strong platform for future growth, and we're excited to build on that momentum by leveraging AI, automation, analytics and cloud technologies to deliver even greater outcomes for our clients and colleagues.\" The Excellence category honors service providers that deliver exceptional client outcomes, innovative solutions and strong partnership value. This is the first year Unisys has won a Paragon Award in the Excellence category; previously, the company won in the Impact, Workplace of the Future, Transformation and Innovation categories. Learn more&nbsp;about the 2026 ISG Paragon Awards™.",
+        "dateline": "NEW YORK /PRNewswire/",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#article-headline",
+            "#p-0"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What key milestone or platform enhancement has Unisys introduced in this development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Unisys as a strategic partner, Cushman & Wakefield migrated four on-premises data centers to Microsoft Azure and deployed AI-powered service desk solutions, transforming operations for more than 52,000 employees across nearly 60 countries. The collaboration delivered 99.99% infrastructure availability, a 73% drop in major incidents, a 40% reduction in time to resolution, a 13% rise in automated resolutions, and more than $35 million in five-year savings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What legal precedents and regulatory compliance risks should operators and stakeholders monitor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"This award reflects what's possible when a client and provider work as one team,\" said Chris Arrasmith, chief operating officer of Unisys. \"Together with Cushman & Wakefield, we've built a secure cloud foundation and an AI-powered service that grows with the business, and we're proud that ISG recognized the measurable results they deliver.\""
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cryptocasinomedia.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Press Releases",
+            "item": "https://cryptocasinomedia.com/press-releases/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regulation",
+            "item": "https://cryptocasinomedia.com/regulation/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™",
+            "item": "https://cryptocasinomedia.com/press-releases/unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "article": {
+    "id": "prn-wire-469774",
+    "slug": "unisys-and-cushman-wakefield-named-paragon-champions-for-excellence-at-2026-isg-2026",
+    "title": "Unisys and Cushman & Wakefield Named Paragon Champions for Excellence at 2026 ISG Paragon Awards™",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "modifiedAt": "2026-11-24T14:00:00Z",
+    "dateline": "NEW YORK /PRNewswire/",
+    "company": "Unisys",
+    "sourceName": "PR Newswire",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/unisys-and-cushman--wakefield-named-paragon-champions-for-excellence-at-2026-isg-paragon-awards-302923285.html",
+    "primaryCategory": "regulation",
+    "topics": [
+      "Regulation",
+      "Licensing",
+      "Compliance"
+    ],
+    "region": "Global",
+    "imageUrl": "https://mmx.prnewswire.com/media/MS652613/Unisys-Logo-Logo.jpg?id=OA3045006&p=facebook",
+    "excerpt": "Unisys (NYSE: UIS) and client Cushman & Wakefield, a global commercial real estate services leader, have been named Paragon Champions in the...",
+    "lede": "With Unisys as a strategic partner, Cushman & Wakefield migrated four on-premises data centers to Microsoft Azure and deployed AI-powered service desk solutions, transforming operations for more than 52,000 employees across nearly 60 countries. The collaboration delivered 99.99% infrastructure availability, a 73% drop in major incidents, a 40% reduction in time to resolution, a 13% rise in automated resolutions, and more than $35 million in five-year savings.",
+    "body": [
+      "With Unisys as a strategic partner, Cushman & Wakefield migrated four on-premises data centers to Microsoft Azure and deployed AI-powered service desk solutions, transforming operations for more than 52,000 employees across nearly 60 countries. The collaboration delivered 99.99% infrastructure availability, a 73% drop in major incidents, a 40% reduction in time to resolution, a 13% rise in automated resolutions, and more than $35 million in five-year savings.",
+      "\"This award reflects what's possible when a client and provider work as one team,\" said Chris Arrasmith, chief operating officer of Unisys. \"Together with Cushman & Wakefield, we've built a secure cloud foundation and an AI-powered service that grows with the business, and we're proud that ISG recognized the measurable results they deliver.\"",
+      "Today, Unisys supports&nbsp;Cushman & Wakefield across infrastructure, workplace, security and program management areas. Services include a 24/7/365 AI-powered Agentic Service Desk, Unisys Enterprise Service Management on the ServiceNow AI Platform. Unisys also provided 24/7 security operations center monitoring and has cleaned up more than 100,000 unused resources to tighten security and control costs.",
+      "\"Our partnership with Unisys has been about far more than technology modernization,\" said Simon Springett, chief technology officer, Cushman & Wakefield. \"A shared focus on delivering meaningful business outcomes has helped us fundamentally strengthen the digital foundation of Cushman & Wakefield through our cloud transformation and enhanced cybersecurity capabilities. These efforts have helped create a more resilient, agile and innovative global business. The progress we've achieved together has created a strong platform for future growth, and we're excited to build on that momentum by leveraging AI, automation, analytics and cloud technologies to deliver even greater outcomes for our clients and colleagues.\"",
+      "The Excellence category honors service providers that deliver exceptional client outcomes, innovative solutions and strong partnership value. This is the first year Unisys has won a Paragon Award in the Excellence category; previously, the company won in the Impact, Workplace of the Future, Transformation and Innovation categories.",
+      "Learn more&nbsp;about the 2026 ISG Paragon Awards™."
+    ]
+  }
+}
