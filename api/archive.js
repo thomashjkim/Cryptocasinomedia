@@ -170,6 +170,7 @@ function renderHtml(a) {
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-248GHH3FQZ');</script>
     <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
     <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/js/view-switcher.js"></script>
     <link rel="stylesheet" href="/tailwind.css">
     <style>body{font-family:'Inter',system-ui,-apple-system,sans-serif;}</style>
 </head>

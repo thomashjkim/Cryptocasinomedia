@@ -3474,6 +3474,10 @@ for root, dirs, files in os.walk(output_base_dir):
         hcontent = hcontent.replace("</head>", f"{va_init_snippet}\n</head>", 1)
         modified_html = True
 
+    if '/js/view-switcher.js' not in hcontent and "</head>" in hcontent:
+        hcontent = hcontent.replace("</head>", '    <script defer src="/js/view-switcher.js"></script>\n</head>', 1)
+        modified_html = True
+
     if modified_html:
         with open(html_path, "w", encoding="utf-8") as hf:
             hf.write(hcontent)
